@@ -1408,15 +1408,18 @@ crates
 only
 the
 tests
-and
 the
 tools
+and
+the
+build
+scripts
 build
 which
-the
-product
     
 #
+the
+product
 document
 leaves
 out
@@ -1463,6 +1466,7 @@ len
 crates
 )
 }
+build
 test
 and
 tooling
@@ -1986,18 +1990,20 @@ A
 crate
 only
 tests
-or
 tools
+or
+build
+scripts
 use
 ships
 in
 nothing
 ;
 the
-build
-tooling
     
 #
+build
+tooling
 document
 has
 it
@@ -2039,24 +2045,16 @@ c
 in
 crates
 if
-{
 "
 normal
 "
-"
-build
-"
-}
-&
-set
-(
+in
 c
 [
 "
 kinds
 "
 ]
-)
 )
         
 log
@@ -2107,6 +2105,7 @@ len
 tooling
 )
 }
+build
 test
 and
 tooling
@@ -2118,10 +2117,10 @@ left
 to
 the
 build
-tooling
 "
             
 "
+tooling
 document
 .
 "
