@@ -381,6 +381,16 @@ return
 false
 ;
 }
+static
+bool
+SupportsAndNot
+(
+)
+{
+return
+false
+;
+}
 void
 executableCopy
 (
