@@ -902,6 +902,16 @@ animated
 jxl
 "
 "
+lossless_noninterleaved
+.
+jpg
+"
+"
+lossless_noninterleaved_truncated
+.
+jpg
+"
+"
 multilayer
 .
 avif
