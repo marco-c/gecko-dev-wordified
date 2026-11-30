@@ -3833,15 +3833,31 @@ build
 )
 )
         
+abspath
+=
+mozpath
+.
+join
+(
+config
+.
+topobjdir
+"
+qux
+"
+)
+        
 path
 =
 AbsolutePath
 (
 ctxt
+f
 "
 %
-/
-qux
+{
+abspath
+}
 "
 )
         
@@ -3850,10 +3866,12 @@ self
 assertEqual
 (
 path
+f
 "
 %
-/
-qux
+{
+abspath
+}
 "
 )
         
@@ -3864,10 +3882,7 @@ assertEqual
 path
 .
 full_path
-"
-/
-qux
-"
+abspath
 )
         
 with

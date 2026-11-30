@@ -49,12 +49,12 @@ libmozglue
 .
 so
 "
+f
 "
 %
-/
-usr
-/
-bin
+{
+TOPOBJDIR
+}
 /
 llvm
 -
