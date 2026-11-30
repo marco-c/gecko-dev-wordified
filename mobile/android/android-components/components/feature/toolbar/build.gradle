@@ -196,18 +196,6 @@ project
 :
 components
 :
-support
--
-utils
-'
-)
-implementation
-project
-(
-'
-:
-components
-:
 ui
 -
 icons
@@ -219,8 +207,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .
