@@ -13593,6 +13593,13 @@ js
 ]
 [
 "
+test_tcpsocket_tls_open_race
+.
+js
+"
+]
+[
+"
 test_te_remove
 .
 js
