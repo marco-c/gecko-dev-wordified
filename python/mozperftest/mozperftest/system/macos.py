@@ -539,20 +539,19 @@ CalledProcessError
 as
 e
 :
-#
-noqa
                 
 self
 .
 warning
 (
+f
 "
 Detach
 failed
 {
 e
 .
-stdout
+stderr
 }
 "
 )
