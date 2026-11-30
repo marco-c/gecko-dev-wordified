@@ -515,6 +515,11 @@ string
 .
 customize_menu_cannot_hide_section
 )
+settings
+=
+components
+.
+settings
 )
 CustomizeMenuNavigationMiddleware
 (

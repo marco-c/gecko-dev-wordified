@@ -518,6 +518,11 @@ string
 .
 edit_menu_items_section_cannot_be_empty
 )
+settings
+=
+requireComponents
+.
+settings
 )
 EditMenuItemsNavigationMiddleware
 (

@@ -1452,6 +1452,17 @@ DefaultBrowserMenuItemProvider
 class
 FenixMenuItem
 .
+CustomizeMenuBanner
+:
+:
+class
+to
+CustomizeMenuBannerMenuItemProvider
+:
+:
+class
+FenixMenuItem
+.
 CustomizeReaderView
 :
 :

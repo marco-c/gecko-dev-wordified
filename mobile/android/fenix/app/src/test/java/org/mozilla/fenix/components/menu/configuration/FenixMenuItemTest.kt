@@ -213,6 +213,16 @@ default_browser_banner
 "
 FenixMenuItem
 .
+CustomizeMenuBanner
+:
+:
+class
+to
+"
+customize_menu_banner
+"
+FenixMenuItem
+.
 CustomizeReaderView
 :
 :
