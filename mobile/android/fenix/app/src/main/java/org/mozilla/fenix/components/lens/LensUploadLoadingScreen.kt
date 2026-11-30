@@ -595,7 +595,7 @@ ui
 .
 colors
 .
-PhotonColors
+NovaColors
 import
 org
 .
@@ -1980,12 +1980,12 @@ colors
 =
 listOf
 (
-PhotonColors
+NovaColors
 .
-Orange60
-PhotonColors
+Orange50
+NovaColors
 .
-Violet60
+Violet50
 )
 )
 }
