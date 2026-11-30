@@ -2400,6 +2400,8 @@ load_license_notices
         
 merge_license_notices
         
+prebuilt_records
+        
 unattached_notices
     
 )
@@ -3103,6 +3105,20 @@ licenses
 .
 json
 "
+)
+)
+    
+records
+.
+extend
+(
+prebuilt_records
+(
+topsrcdir
+notices
+log
+=
+log
 )
 )
     
