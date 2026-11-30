@@ -894,6 +894,9 @@ firstIndex
 dragState
 itemSpacing
 actions
+actionsItemId
+.
+value
 )
 item
 (
@@ -966,6 +969,9 @@ firstHiddenIndex
 dragState
 itemSpacing
 actions
+actionsItemId
+.
+value
 )
 }
 EditMenuItemActionsSheetOf
@@ -1520,6 +1526,10 @@ Dp
 actions
 :
 EditMenuItemsActions
+highlightedItemId
+:
+String
+?
 )
 {
 itemsIndexed
@@ -1563,6 +1573,14 @@ itemSpacing
 actions
 =
 actions
+isHighlighted
+=
+row
+.
+key
+=
+=
+highlightedItemId
 )
 }
 }
