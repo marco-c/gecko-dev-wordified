@@ -2071,6 +2071,13 @@ html
 ]
 [
 "
+test_ime_content_observer_text_change_by_dom_mutations
+.
+html
+"
+]
+[
+"
 test_initial_selection_and_caret_of_designMode
 .
 html
