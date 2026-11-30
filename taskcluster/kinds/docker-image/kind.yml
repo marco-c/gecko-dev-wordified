@@ -3169,6 +3169,6 @@ tests
 )
 parent
 :
-ubuntu2204
+ubuntu2404
 -
 base
