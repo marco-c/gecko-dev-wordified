@@ -310,7 +310,7 @@ textColor
 "
 color
 /
-fx_mobile_text_color_oncolor_primary
+novaWhite
 "
 tools
 :
@@ -403,7 +403,7 @@ textColor
 "
 color
 /
-fx_mobile_text_color_oncolor_secondary
+novaWhite
 "
 tools
 :
