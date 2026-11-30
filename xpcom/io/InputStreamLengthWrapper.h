@@ -356,9 +356,6 @@ mWeakAsyncInputStream
 int64_t
 mLength
 ;
-bool
-mConsumed
-;
 mozilla
 :
 :

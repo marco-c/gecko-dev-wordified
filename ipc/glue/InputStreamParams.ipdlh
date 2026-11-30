@@ -302,9 +302,6 @@ stream
 int64_t
 length
 ;
-bool
-consumed
-;
 }
 ;
 }
