@@ -1787,7 +1787,7 @@ services
 .
 *
 /
-private
+internal
 fun
 LazyListState
 .
