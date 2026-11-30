@@ -401,6 +401,12 @@ or
 removing
 a
 variable
+or
+reviewing
+a
+diff
+that
+does
 read
 css_guidelines
 "
@@ -434,6 +440,11 @@ Before
 editing
 a
 token
+or
+reviewing
+a
+token
+edit
 read
 the
 README
