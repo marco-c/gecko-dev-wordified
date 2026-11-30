@@ -656,6 +656,13 @@ beforeContentPadding
 Int
 =
 10
+override
+val
+afterContentPadding
+:
+Int
+=
+0
 )
 :
 LazyListLayoutInfo
