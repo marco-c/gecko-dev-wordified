@@ -94,6 +94,10 @@ isTabDescriptor
 :
 boolean
 ;
+isLocalTab
+:
+boolean
+;
 }
 ;
 targetConfigurationCommand
