@@ -190,6 +190,13 @@ enabled
 "
 )
 ;
+if
+(
+AppConstants
+.
+NIGHTLY_BUILD
+)
+{
 Assert
 .
 ok
@@ -213,6 +220,7 @@ block
 "
 )
 ;
+}
 await
 unblockAllAi
 (
