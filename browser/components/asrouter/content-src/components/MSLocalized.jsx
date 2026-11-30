@@ -126,6 +126,9 @@ paddingInlineEnd
 textAlign
 "
 "
+textWrap
+"
+"
 whiteSpace
 "
 "
