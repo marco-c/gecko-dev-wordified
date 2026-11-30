@@ -1323,6 +1323,11 @@ id
 )
 )
 )
+movedItemId
+=
+Print
+.
+id
 )
 )
 verify

@@ -646,6 +646,11 @@ hiddenItems
 emptyList
 (
 )
+movedItemId
+=
+"
+b
+"
 )
 )
 assertEquals
@@ -772,6 +777,11 @@ hidden
 "
 )
 )
+movedItemId
+=
+"
+b
+"
 )
 )
 assertEquals
@@ -899,6 +909,11 @@ hiddenItems
 emptyList
 (
 )
+movedItemId
+=
+"
+b
+"
 )
 )
 assertEquals
@@ -1241,6 +1256,11 @@ hiddenItems
 emptyList
 (
 )
+movedItemId
+=
+"
+more
+"
 )
 )
 assertEquals

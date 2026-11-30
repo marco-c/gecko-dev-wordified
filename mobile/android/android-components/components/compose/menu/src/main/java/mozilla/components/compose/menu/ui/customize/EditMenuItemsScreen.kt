@@ -1423,6 +1423,9 @@ hiddenItems
 moved
 .
 hidden
+movedItemId
+=
+itemId
 )
 )
 announcer

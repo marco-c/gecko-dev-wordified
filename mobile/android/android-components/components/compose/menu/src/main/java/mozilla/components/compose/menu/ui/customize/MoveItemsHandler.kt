@@ -369,6 +369,9 @@ val
 itemId
 =
 draggedItemId
+as
+?
+String
 val
 target
 =
@@ -430,6 +433,9 @@ outcome
 items
 .
 hidden
+movedItemId
+=
+itemId
 )
 )
 DropOutcome
@@ -437,12 +443,6 @@ DropOutcome
 RejectedAsSubItem
 -
 >
-if
-(
-itemId
-is
-String
-)
 store
 .
 dispatch
