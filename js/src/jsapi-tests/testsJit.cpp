@@ -129,6 +129,16 @@ js
 :
 jit
 ;
+masm
+.
+indirectTarget
+(
+TargetKind
+:
+:
+Call
+)
+;
 #
 if
 defined
