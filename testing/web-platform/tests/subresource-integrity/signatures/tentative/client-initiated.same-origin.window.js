@@ -204,7 +204,9 @@ oPPsw3c5D0bs
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 /
 /
@@ -345,9 +347,12 @@ signature
 signature
 =
 :
-gHim9e5Pk2H7c9BStOmxSmkyc8
+SbCdPUyjc0IBJjFbVRWs81ucEUcFz87b37nQ63d6kDW
 +
-ioZgoxynu3d4INAT4dwfj5LhvaV9DFnEQ9p7C0hzW4o4Qpkm5aApd6WLLCw
+/
+JvDmET6O5cSdwlddePvlwemLdaWFuY6pQGO
++
+hrkAg
 =
 =
 :
@@ -381,7 +386,9 @@ rfc
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 }
 ;
@@ -575,7 +582,9 @@ rfc
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 }
 ;

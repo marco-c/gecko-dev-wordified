@@ -264,7 +264,9 @@ oPPsw3c5D0bs
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 /
 /
@@ -405,7 +407,9 @@ rfc
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 signatureBase
 :
@@ -475,7 +479,9 @@ oPPsw3c5D0bs
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 }
 /
@@ -548,7 +554,9 @@ rfc
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 signatureBase
 :
@@ -618,7 +626,9 @@ oPPsw3c5D0bs
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 }
 ]

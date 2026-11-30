@@ -210,7 +210,9 @@ oPPsw3c5D0bs
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 /
 /

@@ -783,7 +783,9 @@ PUBLIC_KEY
 tag
 =
 "
-sri
+ed25519
+-
+integrity
 "
 '
 )
@@ -795,13 +797,16 @@ JSON_VALID_SIGNATURE
 signature
 =
 :
-gHim9e5Pk2H7c9BStOmxSmkyc8
+SbCdPUyjc0IBJjFbVRWs81ucEUcFz87b37nQ63d6kDW
 +
-ioZgoxynu3d4INAT4dwfj
+/
+JvD
 "
     
 "
-5LhvaV9DFnEQ9p7C0hzW4o4Qpkm5aApd6WLLCw
+mET6O5cSdwlddePvlwemLdaWFuY6pQGO
++
+hrkAg
 =
 =
 :
@@ -860,13 +865,17 @@ SCRIPT_EXECUTE_VALID_SIGNATURE
 signature
 =
 :
-A1wOGCGrcfN34uMe2Umt7hJ6Su1MQFUL1QuT5nmk1R8I761e
+c7bMDgqzbSrojbHC0ewzJBqcI7i0b
+/
+KgVFZFIOCS49mrSyxJ
 "
     
 "
-XUt2Zv4D5fOt1h1
+j
 +
-4DlHPiA1FVwfJLbwlWnpBw
+Fqq0ioPySY4fvnq79rGpphAZ
++
+9rYBW83vTCw
 =
 =
 :
