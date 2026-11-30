@@ -282,6 +282,11 @@ CT_HIGH
 0
 .
 9
+CT_VERY_HIGH
+=
+0
+.
+95
 #
 The
 confidence
@@ -331,6 +336,12 @@ CT_HIGH
 :
 "
 high
+"
+    
+CT_VERY_HIGH
+:
+"
+very_high
 "
 }
 GROUP_TRANSLATIONS
