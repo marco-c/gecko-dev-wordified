@@ -373,16 +373,6 @@ return
 true
 ;
 }
-virtual
-nsresult
-OnProcessDatagram
-(
-)
-{
-return
-NS_OK
-;
-}
 protected
 :
 bool
