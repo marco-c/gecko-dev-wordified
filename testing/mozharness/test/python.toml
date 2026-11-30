@@ -78,6 +78,13 @@ py
 ]
 [
 "
+test_mozilla_talos
+.
+py
+"
+]
+[
+"
 test_mozilla_testing_errors
 .
 py
