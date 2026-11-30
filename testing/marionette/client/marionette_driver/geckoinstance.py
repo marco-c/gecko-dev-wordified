@@ -153,6 +153,8 @@ os
 import
 shutil
 import
+signal
+import
 sys
 import
 tempfile
@@ -215,6 +217,42 @@ ProcessHandler
 class
 GeckoInstance
 :
+    
+#
+Force
+-
+kill
+instead
+of
+mozprocess
+'
+SIGTERM
+-
+first
+fallback
+    
+#
+which
+Firefox
+on
+Linux
+handles
+as
+a
+clean
+shutdown
+.
+    
+kill_signal
+=
+getattr
+(
+signal
+"
+SIGKILL
+"
+None
+)
     
 required_prefs
 =
@@ -4097,7 +4135,7 @@ False
 "
 "
         
-Close
+Kill
 the
 managed
 Gecko
@@ -4156,6 +4194,11 @@ runner
 .
 stop
 (
+sig
+=
+self
+.
+kill_signal
 )
             
 if
@@ -4450,6 +4493,33 @@ FennecInstance
 GeckoInstance
 )
 :
+    
+#
+Without
+a
+signal
+the
+device
+runner
+stops
+the
+application
+through
+the
+    
+#
+activity
+manager
+which
+force
+-
+stops
+it
+.
+    
+kill_signal
+=
+None
     
 fennec_prefs
 =
@@ -5118,7 +5188,7 @@ False
 "
 "
         
-Close
+Kill
 the
 managed
 Gecko
