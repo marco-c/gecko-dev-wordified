@@ -2665,6 +2665,11 @@ HomeMenuConfiguration
 .
 sections
 (
+customizationInfo
+=
+readMenuCustomization
+(
+)
 )
 MenuAccessPoint
 .

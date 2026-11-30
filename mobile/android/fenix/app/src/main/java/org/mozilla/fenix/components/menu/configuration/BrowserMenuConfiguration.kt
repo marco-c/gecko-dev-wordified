@@ -677,7 +677,6 @@ READER_VIEW_GROUP_ID
 "
 reader_view
 "
-VisibleForTesting
 internal
 const
 val
@@ -686,7 +685,6 @@ VPN_GROUP_ID
 "
 vpn
 "
-VisibleForTesting
 internal
 const
 val
@@ -695,7 +693,6 @@ TOOLS_GROUP_ID
 "
 tools
 "
-VisibleForTesting
 internal
 const
 val
@@ -704,7 +701,6 @@ LIBRARY_GROUP_ID
 "
 library
 "
-VisibleForTesting
 internal
 const
 val
@@ -713,7 +709,6 @@ ACCOUNTS_AND_SETTINGS_GROUP_ID
 "
 accounts_and_settings
 "
-VisibleForTesting
 internal
 const
 val
