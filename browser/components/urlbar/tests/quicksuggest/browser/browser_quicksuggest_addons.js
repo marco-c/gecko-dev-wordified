@@ -2311,8 +2311,6 @@ querySelector
 urlbarView
 -
 title
--
-l10n
 "
 )
 ;

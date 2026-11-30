@@ -2272,9 +2272,7 @@ key
 =
 span
 .
-getHTML
-(
-)
+innerHTML
 ;
 }
 }
