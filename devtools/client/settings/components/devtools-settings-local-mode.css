@@ -251,6 +251,12 @@ small
 .
 folder
 {
+align
+-
+self
+:
+start
+;
 word
 -
 break
