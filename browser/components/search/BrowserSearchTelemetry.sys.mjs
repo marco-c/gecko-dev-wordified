@@ -1470,7 +1470,17 @@ search
 *
 param
 {
+Pick
+<
 SearchSubmissionData
+"
+partnerCode
+"
+|
+"
+telemetryId
+"
+>
 }
 [
 details
