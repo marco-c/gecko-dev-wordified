@@ -1640,13 +1640,6 @@ global
 is
 not
 .
-savedStacks_
-.
-trace
-(
-trc
-)
-;
 DebugAPI
 :
 :
@@ -2402,6 +2395,12 @@ objects_
 iteratorCache
 .
 clearAndCompact
+(
+)
+;
+savedStacks_
+.
+purgePCLocationMap
 (
 )
 ;
