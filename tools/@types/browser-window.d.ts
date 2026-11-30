@@ -519,6 +519,17 @@ ctrlTab
 ;
 declare
 var
+ZoomManager
+:
+BrowserWindow
+[
+"
+ZoomManager
+"
+]
+;
+declare
+var
 StatusPanel
 :
 BrowserWindow
