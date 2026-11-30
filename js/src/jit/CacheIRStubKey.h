@@ -184,6 +184,9 @@ kind
 ICStubEngine
 engine
 ;
+bool
+recordsProfilerCallSites
+;
 Lookup
 (
 CacheKind
@@ -196,6 +199,8 @@ uint8_t
 code
 uint32_t
 length
+bool
+recordsProfilerCallSites
 )
 :
 code
@@ -229,6 +234,7 @@ uint32_t
 (
 engine
 )
+recordsProfilerCallSites
 )
 )
 kind
@@ -238,6 +244,10 @@ kind
 engine
 (
 engine
+)
+recordsProfilerCallSites
+(
+recordsProfilerCallSites
 )
 {
 }

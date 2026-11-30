@@ -13165,6 +13165,13 @@ writer
 codeLength
 (
 )
+/
+*
+recordsProfilerCallSites
+=
+*
+/
+false
 )
 ;
 CacheIRStubInfo
@@ -13264,6 +13271,13 @@ IonIC
 makesGCCalls
 stubDataOffset
 writer
+/
+*
+recordsProfilerCallSites
+=
+*
+/
+false
 )
 ;
 if
