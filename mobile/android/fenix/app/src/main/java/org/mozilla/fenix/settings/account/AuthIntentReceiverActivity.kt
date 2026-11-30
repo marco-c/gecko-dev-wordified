@@ -256,7 +256,7 @@ components
 .
 intentProcessors
 .
-privateCustomTabIntentProcessor
+privateAuthCustomTabIntentProcessor
 .
 process
 (
@@ -269,7 +269,7 @@ components
 .
 intentProcessors
 .
-customTabIntentProcessor
+authCustomTabIntentProcessor
 .
 process
 (
