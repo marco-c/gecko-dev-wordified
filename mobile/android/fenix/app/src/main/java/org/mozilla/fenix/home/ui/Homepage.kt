@@ -2151,6 +2151,12 @@ interactor
 :
 :
 onSportsWidgetWallpapersClicked
+onShare
+=
+interactor
+:
+:
+onSportsWidgetShareClicked
 onRemove
 =
 interactor
