@@ -24,13 +24,6 @@ js
 ]
 [
 "
-browser_registerProtocolHandler_frame_telemetry
-.
-js
-"
-]
-[
-"
 browser_registerProtocolHandler_notification
 .
 js
