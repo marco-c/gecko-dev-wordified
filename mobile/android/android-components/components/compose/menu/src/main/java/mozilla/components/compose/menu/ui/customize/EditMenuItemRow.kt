@@ -380,10 +380,9 @@ if
 it
 is
 of
-a
-shown
-*
+an
 item
+*
 which
 is
 not
@@ -653,10 +652,6 @@ get
 (
 )
 =
-!
-isHidden
-&
-&
 !
 isExpanded
 Composable
