@@ -42,11 +42,6 @@ link_open_stories
 json
 "
 "
-newtab_sections
-.
-json
-"
-"
 redirect_to
 .
 sjs
@@ -359,13 +354,6 @@ js
 [
 "
 browser_newtab_runtime_metrics
-.
-js
-"
-]
-[
-"
-browser_newtab_sections_column_layout
 .
 js
 "

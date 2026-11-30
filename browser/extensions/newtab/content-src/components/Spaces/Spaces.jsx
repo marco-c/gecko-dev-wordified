@@ -413,7 +413,7 @@ col
 count
 its
 grid
-inherits
+sets
 ;
 the
 grid

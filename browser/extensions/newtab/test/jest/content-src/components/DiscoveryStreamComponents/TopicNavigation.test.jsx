@@ -802,9 +802,6 @@ TopicNavigation
 =
 >
 {
-let
-originalResizeObserver
-;
 beforeEach
 (
 (
@@ -828,12 +825,6 @@ observers
 =
 [
 ]
-;
-originalResizeObserver
-=
-globalThis
-.
-ResizeObserver
 ;
 globalThis
 .
@@ -1000,11 +991,10 @@ restoreAllMocks
 (
 )
 ;
+delete
 globalThis
 .
 ResizeObserver
-=
-originalResizeObserver
 ;
 delete
 Element
