@@ -365,8 +365,6 @@ const
 nsACString
 &
 host
-bool
-isHttps
 const
 OriginAttributes
 &
@@ -387,8 +385,6 @@ const
 nsACString
 &
 host
-bool
-isHttps
 const
 OriginAttributes
 &
@@ -446,8 +442,6 @@ const
 nsACString
 &
 host
-bool
-isHttps
 const
 OriginAttributes
 &
@@ -467,8 +461,6 @@ const
 nsACString
 &
 hostname
-bool
-isHttps
 const
 OriginAttributes
 &

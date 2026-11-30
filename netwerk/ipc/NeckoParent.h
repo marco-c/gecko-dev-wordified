@@ -841,10 +841,6 @@ nsACString
 &
 hostname
 const
-bool
-&
-isHttps
-const
 OriginAttributes
 &
 aOriginAttributes
@@ -888,10 +884,6 @@ const
 nsACString
 &
 hostname
-const
-bool
-&
-isHttps
 const
 OriginAttributes
 &

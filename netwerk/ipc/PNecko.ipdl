@@ -271,9 +271,6 @@ HTMLDNSPrefetchArgs
 nsCString
 hostname
 ;
-bool
-isHttps
-;
 OriginAttributes
 originAttributes
 ;
@@ -550,8 +547,6 @@ HTMLDNSPrefetch
 (
 nsCString
 hostname
-bool
-isHttps
 OriginAttributes
 originAttributes
 DNSFlags
@@ -572,8 +567,6 @@ CancelHTMLDNSPrefetch
 (
 nsCString
 hostname
-bool
-isHttps
 OriginAttributes
 originAttributes
 DNSFlags
