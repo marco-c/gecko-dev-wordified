@@ -67,9 +67,9 @@ PACKAGE_VERSION
 "
 1
 .
-1
+2
 .
-3
+0
 "
 deps
 =
