@@ -4905,6 +4905,14 @@ step
 ;
 [
 CEReactions
+Reflect
+]
+attribute
+boolean
+switch
+;
+[
+CEReactions
 ]
 attribute
 DOMString

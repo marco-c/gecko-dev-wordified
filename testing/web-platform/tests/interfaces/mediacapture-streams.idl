@@ -158,7 +158,12 @@ onremovetrack
 [
 Exposed
 =
+(
 Window
+DedicatedWorker
+)
+Transferable
+SameAgentCluster
 ]
 interface
 MediaStreamTrack
@@ -633,7 +638,10 @@ track
 [
 Exposed
 =
+(
 Window
+DedicatedWorker
+)
 ]
 interface
 OverconstrainedError
