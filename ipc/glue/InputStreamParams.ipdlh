@@ -182,6 +182,9 @@ curPos
 bool
 closed
 ;
+bool
+exactLength
+;
 }
 ;
 struct
