@@ -10814,6 +10814,16 @@ extensionID
 ]
 :
 {
+id
+:
+extensionWidget
+.
+extensionID
+extensionID
+:
+extensionWidget
+.
+extensionID
 src
 :
 "
@@ -10829,6 +10839,9 @@ w
 .
 html
 "
+enabled
+:
+true
 }
 }
 ;
