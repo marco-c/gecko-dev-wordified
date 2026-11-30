@@ -314,6 +314,11 @@ aData
 )
 override
 ;
+void
+FlushIncomingDatagrams
+(
+)
+;
 bool
 OnActivated
 (
