@@ -1060,7 +1060,7 @@ aStreamId
 0
 ;
 virtual
-nsresult
+void
 SendHTTPDatagram
 (
 uint64_t
@@ -1667,7 +1667,7 @@ nsIUDPSocket
 *
 socket
 bool
-aIsInTunnel
+aIsTunnel
 =
 false
 )
@@ -2430,7 +2430,7 @@ aTimestamp
 )
 override
 ;
-nsresult
+void
 SendHTTPDatagram
 (
 uint64_t
@@ -2692,6 +2692,16 @@ bool
 aIsExtendedCONNECT
 )
 ;
+void
+SetIsInTunnel
+(
+)
+{
+mIsInTunnel
+=
+true
+;
+}
 void
 SetDontExclude
 (
