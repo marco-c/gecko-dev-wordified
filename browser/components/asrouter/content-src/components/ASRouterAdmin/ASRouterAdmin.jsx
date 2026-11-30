@@ -928,17 +928,6 @@ data
 }
 )
 {
-/
-/
-These
-only
-exists
-due
-to
-onPrefChange
-events
-in
-ASRouter
 switch
 (
 type
