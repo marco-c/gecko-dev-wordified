@@ -6907,6 +6907,16 @@ cd
 MOZ_FETCHES_DIR
 &
 &
+export
+PATH
+=
+PWD
+/
+node
+:
+PATH
+&
+&
 python3
 python
 /
