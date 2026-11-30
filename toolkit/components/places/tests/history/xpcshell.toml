@@ -38,6 +38,13 @@ js
 ]
 [
 "
+test_countVisits
+.
+js
+"
+]
+[
+"
 test_fetch
 .
 js
