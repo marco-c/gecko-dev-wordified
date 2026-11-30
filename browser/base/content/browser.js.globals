@@ -477,6 +477,9 @@ TabContextMenu
 fxAccounts
 "
 "
+FullZoom
+"
+"
 PlacesTreeView
 "
 "
@@ -493,9 +496,6 @@ PrintUtils
 "
 "
 ZoomManager
-"
-"
-FullZoom
 "
 "
 PanelUI
