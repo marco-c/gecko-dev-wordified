@@ -2656,16 +2656,6 @@ dom
 .
 quotaManager
 .
-loadQuotaFromCache
-"
-false
-]
-[
-"
-dom
-.
-quotaManager
-.
 temporaryStorage
 .
 fixedLimit
