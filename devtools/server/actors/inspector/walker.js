@@ -15019,7 +15019,7 @@ window
 .
 document
 .
-shadowRootAttachedEventEnabled
+devToolsAnonymousAndShadowEventsEnabled
 =
 true
 ;
