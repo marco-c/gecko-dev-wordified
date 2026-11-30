@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-247
+261
 *
 pdfjsBuild
 =
-e47398270
+9548d30dd
 *
 /
 ;
@@ -231,6 +231,11 @@ FONT_IDENTITY_MATRIX
 0
 0
 ]
+;
+const
+TEXT_CONTENT_CHUNK_SIZE
+=
+100
 ;
 const
 DEFAULT_VERTICAL_ORIGIN_Y
@@ -53954,7 +53959,7 @@ workerVersion
 .
 0
 .
-247
+261
 "
 ;
 const
