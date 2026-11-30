@@ -1042,6 +1042,14 @@ entry
 l10nId
 }
 >
+{
+!
+entry
+.
+generated
+&
+&
+(
 <
 moz
 -
@@ -1120,6 +1128,8 @@ widget
 -
 header
 >
+)
+}
 {
 !
 frameSrc
@@ -1171,6 +1181,13 @@ name
 failure
 .
 title
+}
+headerless
+=
+{
+entry
+.
+generated
 }
 errorType
 =
