@@ -268,7 +268,7 @@ net
 struct
 HTMLDNSPrefetchArgs
 {
-nsString
+nsCString
 hostname
 ;
 bool
@@ -548,7 +548,7 @@ anonymous
 async
 HTMLDNSPrefetch
 (
-nsString
+nsCString
 hostname
 bool
 isHttps
@@ -570,7 +570,7 @@ prefetches
 async
 CancelHTMLDNSPrefetch
 (
-nsString
+nsCString
 hostname
 bool
 isHttps

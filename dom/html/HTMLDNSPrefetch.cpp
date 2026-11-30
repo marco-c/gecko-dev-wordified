@@ -1564,7 +1564,7 @@ HTMLDNSPrefetch
 Prefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 bool
@@ -1621,10 +1621,7 @@ IsEmpty
 &
 net_IsValidDNSHost
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 )
 )
 {
@@ -1712,10 +1709,7 @@ sDNSService
 >
 AsyncResolveNative
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 nsIDNSService
 :
 :
@@ -1740,10 +1734,7 @@ tmpOutstanding
 return
 IssueSpeculativeAddrPrefetch
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 flags
 aPartitionedPrincipalOriginAttributes
 )
@@ -1756,7 +1747,7 @@ HTMLDNSPrefetch
 Prefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 bool
@@ -1933,10 +1924,7 @@ oa
 return
 CancelPrefetch
 (
-NS_ConvertUTF8toUTF16
-(
 hostname
-)
 isHttps
 oa
 flags
@@ -1951,7 +1939,7 @@ HTMLDNSPrefetch
 CancelPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 bool
@@ -2025,10 +2013,7 @@ IsEmpty
 &
 net_IsValidDNSHost
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 )
 )
 {
@@ -2107,10 +2092,7 @@ rv
 =
 CancelSpeculativeAddrPrefetch
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 flags
 aReason
 aPartitionedPrincipalOriginAttributes
@@ -2142,10 +2124,7 @@ sDNSService
 >
 CancelAsyncResolveNative
 (
-NS_ConvertUTF16toUTF8
-(
 hostname
-)
 nsIDNSService
 :
 :
@@ -2177,7 +2156,7 @@ HTMLDNSPrefetch
 CancelPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 bool
@@ -2435,10 +2414,7 @@ gNeckoChild
 >
 SendHTMLDNSPrefetch
 (
-NS_ConvertUTF8toUTF16
-(
 hostName
-)
 isHttps
 oa
 aFlags
@@ -3205,10 +3181,7 @@ aOut
 =
 HTMLDNSPrefetchArgs
 (
-NS_ConvertUTF8toUTF16
-(
 hostName
-)
 uri
 -
 >
