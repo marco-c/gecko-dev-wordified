@@ -7409,7 +7409,7 @@ name
 onboarding_preferences_dialog_positive_button
 "
 >
-Hecho
+Listo
 <
 /
 string
@@ -41496,9 +41496,10 @@ preference_enhanced_tracking_protection
 >
 Protecci
 n
-contra
-rastreo
 mejorada
+contra
+el
+rastreo
 <
 /
 string
@@ -60006,7 +60007,7 @@ name
 translations_bottom_sheet_negative_button_error
 "
 >
-Hecho
+Listo
 <
 /
 string
@@ -64416,9 +64417,10 @@ protection_panel_etp_toggle_label
 >
 Protecci
 n
-de
-seguimiento
 mejorada
+contra
+el
+rastreo
 <
 /
 string
