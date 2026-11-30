@@ -495,6 +495,16 @@ MenuItemIconRes
 (
 0
 )
+actionButtonText
+=
+Text
+.
+String
+(
+"
+Button
+"
+)
 onClickEvent
 =
 TestEvent

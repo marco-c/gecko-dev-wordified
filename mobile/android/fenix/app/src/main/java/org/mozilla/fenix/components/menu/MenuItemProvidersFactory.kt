@@ -1048,6 +1048,9 @@ app_name
 target
 =
 target
+scope
+=
+menuViewScope
 setAsDefaultBrowser
 =
 setAsDefaultBrowserDelegate
