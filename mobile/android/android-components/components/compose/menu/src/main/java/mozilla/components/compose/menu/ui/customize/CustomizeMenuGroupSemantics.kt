@@ -518,7 +518,7 @@ action
 >
 action
 .
-movedGroups
+result
 ?
 .
 let

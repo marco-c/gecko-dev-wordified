@@ -1709,7 +1709,7 @@ groupId
 ?
 :
 return
-CustomizeMenuSectionActionsSheet
+CustomizeMenuActionsSheet
 (
 actions
 =
