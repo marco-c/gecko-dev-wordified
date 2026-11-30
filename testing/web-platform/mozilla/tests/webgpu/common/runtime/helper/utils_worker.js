@@ -196,6 +196,14 @@ casesBetweenReplacingDevice
 }
 globalTestConfig
 .
+oneDevice
+=
+ctsOptions
+.
+oneDevice
+;
+globalTestConfig
+.
 logToWebSocket
 =
 ctsOptions

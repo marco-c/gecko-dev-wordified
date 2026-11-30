@@ -468,6 +468,14 @@ casesBetweenReplacingDevice
 }
 globalTestConfig
 .
+oneDevice
+=
+options
+.
+oneDevice
+;
+globalTestConfig
+.
 logToWebSocket
 =
 options

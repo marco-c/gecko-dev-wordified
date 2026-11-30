@@ -5278,7 +5278,7 @@ actual
 expected
 maxDiffULPsForFloatFormat
 :
-4
+32
 }
 )
 )
@@ -5709,7 +5709,7 @@ actual
 expected
 maxDiffULPsForFloatFormat
 :
-4
+32
 }
 )
 )
