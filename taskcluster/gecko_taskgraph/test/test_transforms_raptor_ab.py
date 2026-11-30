@@ -248,9 +248,6 @@ dependencies
 attributes
 =
 None
-tier
-=
-1
 )
 :
     
@@ -358,11 +355,6 @@ sp3
 p
 )
 "
-"
-tier
-"
-:
-tier
 }
         
 "
@@ -536,9 +528,6 @@ kwargs
 def
 car_task
 (
-tier
-=
-2
 )
 :
     
@@ -625,31 +614,12 @@ car
 "
         
 }
-        
-tier
-=
-tier
     
 )
-pytest
-.
-mark
-.
-parametrize
-(
-"
-car_tier
-"
-[
-2
-3
-]
-)
 def
-test_replaces_car_task_with_vs_car_task
+test_adds_vs_car_task
 (
 run_transform
-car_tier
 )
 :
     
@@ -666,7 +636,6 @@ firefox_task
 )
 car_task
 (
-car_tier
 )
 ]
 )
@@ -691,6 +660,8 @@ tasks
         
 FIREFOX_LABEL
         
+CAR_LABEL
+        
 f
 "
 {
@@ -707,6 +678,7 @@ car
 ]
     
 original
+_
 task
 =
 tasks
@@ -819,38 +791,6 @@ car
 ab
 )
 "
-    
-assert
-original
-[
-"
-treeherder
-"
-]
-[
-"
-tier
-"
-]
-=
-=
-1
-    
-assert
-task
-[
-"
-treeherder
-"
-]
-[
-"
-tier
-"
-]
-=
-=
-car_tier
     
 assert
 task
