@@ -454,3 +454,10 @@ win
 '
 "
 ]
+[
+"
+browser_window_close_tabs_prompt
+.
+js
+"
+]
