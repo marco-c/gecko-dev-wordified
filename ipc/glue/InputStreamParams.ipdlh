@@ -162,15 +162,6 @@ InputStreamParams
 ]
 streams
 ;
-uint32_t
-currentStream
-;
-nsresult
-status
-;
-bool
-startedReadingCurrent
-;
 }
 ;
 struct
