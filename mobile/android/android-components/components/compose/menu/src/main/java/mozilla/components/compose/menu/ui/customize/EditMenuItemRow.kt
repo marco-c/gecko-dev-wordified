@@ -890,7 +890,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceContainerHighest
+surfaceDim
 else
 -
 >

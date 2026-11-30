@@ -848,7 +848,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceContainerHighest
+surfaceDim
 else
 -
 >
@@ -1556,7 +1556,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceContainerHighest
+surfaceDim
 shape
 )
 else
