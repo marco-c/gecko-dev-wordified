@@ -46725,6 +46725,13 @@ MUnbox
 Infallible
 ;
 }
+HashNumber
+valueHash
+(
+)
+const
+override
+;
 bool
 congruentTo
 (
@@ -47009,6 +47016,13 @@ MUnbox
 Infallible
 ;
 }
+HashNumber
+valueHash
+(
+)
+const
+override
+;
 bool
 congruentTo
 (
