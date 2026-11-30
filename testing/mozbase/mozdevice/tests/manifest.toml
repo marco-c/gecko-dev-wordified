@@ -29,6 +29,13 @@ py
 ]
 [
 "
+test_pidof
+.
+py
+"
+]
+[
+"
 test_remote_process_monitor
 .
 py
