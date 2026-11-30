@@ -172,7 +172,7 @@ aPreferAcceleration
 MOZ_ASSERT
 (
 !
-mInited
+mDrawTargetCreationAttempted
 )
 ;
 mPreferAcceleration
@@ -460,7 +460,7 @@ mInvalidContents
 true
 ;
 bool
-mInited
+mDrawTargetCreationAttempted
 =
 false
 ;
