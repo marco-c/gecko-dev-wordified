@@ -227,6 +227,11 @@ in
 Page
 "
 "
+Help
+and
+Report
+"
+"
 Share
 Ideas
 and
