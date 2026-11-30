@@ -28502,7 +28502,7 @@ override
 if
 (
 !
-congruentIfOperandsEqual
+binaryCongruentTo
 (
 ins
 )
