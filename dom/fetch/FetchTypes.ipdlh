@@ -523,9 +523,9 @@ hasStreamBody
 nsCString
 fragment
 ;
-PrincipalInfo
-?
-principalInfo
+nullable
+nsIPrincipal
+principal
 ;
 nullable
 nsIPrincipal
@@ -582,9 +582,9 @@ nullable
 nsITransportSecurityInfo
 securityInfo
 ;
-PrincipalInfo
-?
-principalInfo
+nullable
+nsIPrincipal
+principal
 ;
 nullable
 BlobImpl
