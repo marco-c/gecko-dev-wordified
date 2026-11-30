@@ -6095,7 +6095,7 @@ generics
 color
 :
 :
-ColorMixFlags
+ColorMixKind
 )
 ;
 #

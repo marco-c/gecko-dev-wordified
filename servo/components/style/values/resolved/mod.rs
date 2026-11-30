@@ -768,7 +768,7 @@ generics
 color
 :
 :
-ColorMixFlags
+ColorMixKind
 )
 ;
 trivial_to_resolved_value

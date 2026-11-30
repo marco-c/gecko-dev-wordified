@@ -3258,7 +3258,7 @@ generics
 color
 :
 :
-ColorMixFlags
+ColorMixKind
 )
 ;
 /
