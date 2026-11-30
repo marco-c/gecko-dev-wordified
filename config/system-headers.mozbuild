@@ -4030,6 +4030,13 @@ h
 "
 sanitizer
 /
+linux_syscall_hooks
+.
+h
+"
+"
+sanitizer
+/
 lsan_interface
 .
 h
