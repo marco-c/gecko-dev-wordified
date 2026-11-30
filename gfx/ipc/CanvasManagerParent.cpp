@@ -1752,7 +1752,7 @@ SourceSurface
 CanvasManagerParent
 :
 :
-GetCanvasSurface
+TryResolveCanvasSurface
 (
 dom
 :
@@ -1764,7 +1764,7 @@ aManagerId
 ActorId
 aCanvasId
 uintptr_t
-aSurfaceId
+aExportId
 Maybe
 <
 layers
@@ -1773,7 +1773,7 @@ layers
 SurfaceDescriptor
 >
 *
-aDesc
+aOutSharedSurfaceDesc
 )
 {
 IProtocol
@@ -1828,10 +1828,10 @@ return
 trans
 -
 >
-WaitForSurface
+TryResolveExportedSurface
 (
-aSurfaceId
-aDesc
+aExportId
+aOutSharedSurfaceDesc
 )
 ;
 }

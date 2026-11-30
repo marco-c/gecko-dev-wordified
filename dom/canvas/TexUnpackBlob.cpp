@@ -6994,7 +6994,7 @@ gfx
 CanvasManagerParent
 :
 :
-GetCanvasSurface
+TryResolveCanvasSurface
 (
 webgl
 -

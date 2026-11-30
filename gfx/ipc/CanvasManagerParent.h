@@ -346,7 +346,7 @@ already_AddRefed
 <
 SourceSurface
 >
-GetCanvasSurface
+TryResolveCanvasSurface
 (
 dom
 :
@@ -358,7 +358,7 @@ aManagerId
 ActorId
 aCanvasId
 uintptr_t
-aSurfaceId
+aExportId
 Maybe
 <
 layers
@@ -367,7 +367,7 @@ layers
 SurfaceDescriptor
 >
 *
-aDesc
+aOutSharedSurfaceDesc
 =
 nullptr
 )
