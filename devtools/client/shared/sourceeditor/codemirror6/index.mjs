@@ -188,6 +188,19 @@ xml
 import
 *
 as
+codemirrorLangVue
+from
+"
+codemirror
+/
+lang
+-
+vue
+"
+;
+import
+*
+as
 lezerHighlight
 from
 "
@@ -249,6 +262,7 @@ codemirrorLangJson
 codemirrorLangCss
 codemirrorLangHtml
 codemirrorLangXml
+codemirrorLangVue
 lezerHighlight
 }
 ;
