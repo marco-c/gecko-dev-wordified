@@ -274,6 +274,9 @@ mozac_ic_arrow_clockwise_24
 isSticky
 =
 true
+showTitles
+=
+false
 )
 MenuItemsGroup
 .

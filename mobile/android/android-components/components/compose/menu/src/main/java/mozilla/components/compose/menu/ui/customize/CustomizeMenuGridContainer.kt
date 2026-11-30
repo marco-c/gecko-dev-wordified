@@ -810,5 +810,8 @@ mozac_ic_arrow_clockwise_24
 )
 )
 )
+showTitles
+=
+false
 )
 }
