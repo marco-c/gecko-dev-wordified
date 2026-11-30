@@ -904,7 +904,7 @@ icon
 container
 color
 is
-surfaceContainerLowest
+surfaceBright
 (
 )
 {
@@ -920,7 +920,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceContainerLowest
+surfaceBright
 MenuItemState
 .
 ACTIVE
