@@ -771,6 +771,11 @@ opt
 linux2404
 -
 64
+(
+-
+artifact
+)
+?
 /
 debug
 :
@@ -807,6 +812,14 @@ macosx1470
 opt
 :
 4
+macosx1500
+-
+.
+*
+/
+debug
+:
+2
 windows
 .
 *
