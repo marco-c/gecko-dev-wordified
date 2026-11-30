@@ -211,6 +211,7 @@ connect
 (
 )
 ;
+await
 Promise
 .
 all

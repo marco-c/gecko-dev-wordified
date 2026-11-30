@@ -384,6 +384,7 @@ generic_access
 '
 )
 ;
+await
 assert_promise_rejects_with_message
 (
 devices
@@ -599,12 +600,10 @@ heart_rate
 }
 else
 {
+await
 assert_promise_rejects_with_message
 (
-devices
-[
-0
-]
+device
 .
 gatt
 .

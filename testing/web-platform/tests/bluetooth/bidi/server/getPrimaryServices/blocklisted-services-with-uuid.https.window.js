@@ -185,6 +185,7 @@ human_interface_device
 }
 )
 ;
+await
 assert_promise_rejects_with_message
 (
 device
@@ -199,6 +200,7 @@ human_interface_device
 )
 expected
 )
+;
 }
 test_desc
 )
