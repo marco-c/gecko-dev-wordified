@@ -257,7 +257,10 @@ IPProtectionShowActionSettingsSnackbar
 (
 action
 .
-title
+titleResId
+action
+.
+arguments
 )
 )
 }
