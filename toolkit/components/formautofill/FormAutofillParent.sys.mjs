@@ -8144,6 +8144,14 @@ top
 .
 embedderElement
 ;
+const
+innerWindowID
+=
+browser
+?
+.
+innerWindowID
+;
 if
 (
 !
@@ -8185,6 +8193,7 @@ noteAuthorized
 payment
 "
 browser
+innerWindowID
 )
 ;
 if

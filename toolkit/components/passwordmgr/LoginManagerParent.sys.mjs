@@ -9312,6 +9312,14 @@ this
 origin
 ;
 const
+innerWindowID
+=
+browser
+?
+.
+innerWindowID
+;
+const
 osAuth
 =
 await
@@ -9377,6 +9385,7 @@ noteAuthorized
 password
 "
 browser
+innerWindowID
 )
 ;
 if
