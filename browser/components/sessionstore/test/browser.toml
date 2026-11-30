@@ -529,6 +529,13 @@ js
 ]
 [
 "
+browser_discard_restore_no_about_blank_entry
+.
+js
+"
+]
+[
+"
 browser_docshell_uuid_consistency
 .
 js
