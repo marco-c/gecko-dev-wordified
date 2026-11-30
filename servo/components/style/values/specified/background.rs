@@ -1411,6 +1411,13 @@ value_info
 skip
 )
 ]
+#
+[
+typed
+(
+skip
+)
+]
 BorderAreaText
 }
 bitflags
