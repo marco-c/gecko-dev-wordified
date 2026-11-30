@@ -123,7 +123,13 @@ l10n
 getStr
 (
 "
-messageToggleDetails
+webconsole
+-
+message
+-
+toggle
+-
+details
 "
 )
 ;

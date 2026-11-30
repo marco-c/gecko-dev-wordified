@@ -889,8 +889,10 @@ l10n
 getStr
 (
 "
-multiProcessBrowserConsole
-.
+browserconsole
+-
+multiprocess
+-
 title
 "
 )
@@ -916,8 +918,12 @@ l10n
 getStr
 (
 "
-parentProcessBrowserConsole
-.
+browserconsole
+-
+parent
+-
+process
+-
 title
 "
 )

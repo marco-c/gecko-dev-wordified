@@ -452,6 +452,9 @@ serviceContainer
 open
 :
 true
+badge
+:
+42
 }
 )
 )
@@ -517,6 +520,9 @@ serviceContainer
 timestampsVisible
 :
 false
+badge
+:
+42
 }
 )
 )

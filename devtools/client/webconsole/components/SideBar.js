@@ -551,9 +551,13 @@ getStr
 (
 "
 webconsole
-.
-closeSidebarButton
-.
+-
+close
+-
+sidebar
+-
+button
+-
 tooltip
 "
 )
