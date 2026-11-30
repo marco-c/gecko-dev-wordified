@@ -1136,7 +1136,6 @@ wallpapersEnabled
 toggleWidgetsManagementPanel
 showWidgetsManagementPanel
 widgetsEnabled
-onClose
 lockedPrefs
 =
 [
@@ -3367,11 +3366,6 @@ showPanel
 =
 {
 showWidgetsManagementPanel
-}
-onClose
-=
-{
-onClose
 }
 /
 >
