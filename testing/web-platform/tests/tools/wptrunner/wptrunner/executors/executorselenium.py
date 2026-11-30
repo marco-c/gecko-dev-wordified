@@ -282,6 +282,21 @@ url
 )
     
 def
+refresh
+(
+self
+)
+:
+        
+self
+.
+webdriver
+.
+refresh
+(
+)
+    
+def
 wait
 (
 self

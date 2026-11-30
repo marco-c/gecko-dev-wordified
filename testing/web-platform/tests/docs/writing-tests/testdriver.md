@@ -723,6 +723,16 @@ autofunction
 test_driver
 .
 navigate
+.
+.
+js
+:
+autofunction
+:
+:
+test_driver
+.
+refresh
 #
 #
 #
