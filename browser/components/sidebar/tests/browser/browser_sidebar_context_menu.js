@@ -2731,7 +2731,7 @@ on
 -
 vertical
 -
-tabs
+tabs2
 "
 args
 :
@@ -2932,7 +2932,7 @@ off
 -
 vertical
 -
-tabs
+tabs2
 "
 args
 :

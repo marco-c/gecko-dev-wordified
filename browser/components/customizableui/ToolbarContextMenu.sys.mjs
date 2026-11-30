@@ -1711,7 +1711,7 @@ off
 -
 vertical
 -
-tabs
+tabs2
 "
 :
 "
@@ -1725,7 +1725,7 @@ on
 -
 vertical
 -
-tabs
+tabs2
 "
 )
 ;
