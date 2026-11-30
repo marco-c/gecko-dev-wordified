@@ -8828,7 +8828,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-431
+432
 /
 /
 uniffi_tabs_fn_method_remotecommandstore_add_remote_command
@@ -8961,7 +8961,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-432
+433
 /
 /
 uniffi_tabs_fn_method_remotecommandstore_add_remote_command_at
@@ -9063,7 +9063,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-433
+434
 /
 /
 uniffi_tabs_fn_method_remotecommandstore_get_unsent_commands
@@ -9188,7 +9188,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-434
+435
 /
 /
 uniffi_tabs_fn_method_remotecommandstore_remove_remote_command
@@ -9281,7 +9281,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-435
+436
 /
 /
 uniffi_tabs_fn_method_remotecommandstore_set_pending_command_sent
@@ -10216,7 +10216,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-436
+437
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_apply
@@ -10298,7 +10298,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-437
+438
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_ensure_current_sync_id
@@ -10366,7 +10366,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-438
+439
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_last_sync
@@ -10419,7 +10419,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-439
+440
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_reset
@@ -10470,7 +10470,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-440
+441
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_reset_last_sync
@@ -10530,7 +10530,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-441
+442
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_reset_sync_id
@@ -10597,7 +10597,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-442
+443
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_set_clients
@@ -10686,7 +10686,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-443
+444
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_set_uploaded
@@ -10767,7 +10767,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-444
+445
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_store_incoming
@@ -10824,7 +10824,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-445
+446
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_sync_finished
@@ -10885,7 +10885,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-446
+447
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_sync_id
@@ -10938,7 +10938,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-447
+448
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_sync_started
@@ -10989,7 +10989,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-448
+449
 /
 /
 uniffi_tabs_fn_method_tabsbridgedengine_wipe
@@ -11857,7 +11857,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-449
+450
 /
 /
 uniffi_tabs_fn_constructor_tabsstore_new
@@ -11912,7 +11912,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-450
+451
 /
 /
 uniffi_tabs_fn_method_tabsstore_bridged_engine
@@ -11958,7 +11958,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-451
+452
 /
 /
 uniffi_tabs_fn_method_tabsstore_close_connection
@@ -12015,7 +12015,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-452
+453
 /
 /
 uniffi_tabs_fn_method_tabsstore_get_all
@@ -12070,7 +12070,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-453
+454
 /
 /
 uniffi_tabs_fn_method_tabsstore_new_remote_command_store
@@ -12116,7 +12116,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-454
+455
 /
 /
 uniffi_tabs_fn_method_tabsstore_register_with_sync_manager
@@ -12190,7 +12190,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-455
+456
 /
 /
 uniffi_tabs_fn_method_tabsstore_set_local_tabs
@@ -12269,7 +12269,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-456
+457
 /
 /
 uniffi_tabs_fn_method_tabsstore_set_local_tabs_info
