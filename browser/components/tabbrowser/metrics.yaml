@@ -2500,6 +2500,16 @@ bugzil
 la
 /
 2020866
+-
+https
+:
+/
+/
+bugzil
+.
+la
+/
+2021316
 data_reviews
 :
 -
@@ -2534,6 +2544,8 @@ reopen
 open_tabmenu
 -
 open_appmenu_list
+-
+open_toolbar_list
 -
 open_recent
 -
