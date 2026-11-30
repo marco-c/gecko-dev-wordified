@@ -3064,6 +3064,13 @@ html
 ]
 [
 "
+test_selection_listener_range_order
+.
+html
+"
+]
+[
+"
 test_setInterval_from_start
 .
 html
