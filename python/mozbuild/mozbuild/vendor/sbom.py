@@ -2778,6 +2778,10 @@ notices
 is_file
 =
 None
+elsewhere
+=
+(
+)
 )
 :
     
@@ -2938,6 +2942,25 @@ path
 isfile
 .
     
+elsewhere
+holds
+records
+another
+document
+describes
+whose
+code
+must
+    
+not
+come
+back
+as
+a
+notice
+component
+.
+    
 "
 "
 "
@@ -2945,11 +2968,17 @@ isfile
 known
 =
 {
+        
 location
 for
 record
 in
+[
+*
 records
+*
+elsewhere
+]
 for
 location
 in
@@ -2957,6 +2986,7 @@ _locations
 (
 record
 )
+    
 }
     
 def
