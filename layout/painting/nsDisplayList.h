@@ -26211,13 +26211,10 @@ mHasStyle
 )
 ;
 return
+BackgroundClipIncludesText
+(
 mBottomLayerClip
-=
-=
-StyleBackgroundClip
-:
-:
-Text
+)
 ;
 }
 void
