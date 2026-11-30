@@ -88,6 +88,16 @@ rumdl
 5
 pypi
 :
+simplejson
+=
+=
+3
+.
+20
+.
+1
+pypi
+:
 werkzeug
 =
 =
