@@ -702,7 +702,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 |
 |
 aModuleType

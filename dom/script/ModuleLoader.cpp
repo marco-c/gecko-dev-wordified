@@ -4336,7 +4336,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 aIntegrity
 aReferrer
 aContext

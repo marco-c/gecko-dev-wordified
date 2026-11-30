@@ -2893,7 +2893,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 :
 to
 .

@@ -6375,7 +6375,7 @@ URI
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 )
 )
 )
@@ -7047,7 +7047,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 dom
 :
 :

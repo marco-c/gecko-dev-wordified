@@ -3737,7 +3737,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 :
 return
 nsIContentPolicy
@@ -3883,7 +3883,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 :
 return
 nsIContentPolicy

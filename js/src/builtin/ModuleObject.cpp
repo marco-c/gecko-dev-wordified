@@ -2589,7 +2589,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 ;
 return
 true
@@ -2674,7 +2674,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 ;
 if
 (
