@@ -407,9 +407,11 @@ bool
 ShapeText
 (
 const
-char16_t
+void
 *
 aText
+TextEncoding
+aEncoding
 uint32_t
 aOffset
 uint32_t
@@ -857,9 +859,11 @@ aOffset
 uint32_t
 aLength
 const
-char16_t
+void
 *
 aText
+TextEncoding
+aEncoding
 bool
 aVertical
 RoundingFlags
