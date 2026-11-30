@@ -39432,7 +39432,7 @@ MIRType
 type
 )
 {
-Label
+NearLabel
 done
 ;
 if
@@ -39578,7 +39578,7 @@ MIRType
 type
 )
 {
-Label
+NearLabel
 done
 ;
 branchTestNeedsMarkingBarrier
@@ -39666,7 +39666,7 @@ Register
 scratch
 )
 {
-Label
+NearLabel
 done
 ;
 branchTestNeedsMarkingBarrierAnyZone
