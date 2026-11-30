@@ -2171,6 +2171,9 @@ None
 rustc
 =
 None
+target
+=
+None
 )
 :
     
@@ -2272,6 +2275,23 @@ RUSTC
 ahead
 of
 PATH
+.
+A
+    
+target
+triple
+leaves
+out
+the
+dependencies
+only
+another
+platform
+'
+s
+    
+cfg
+selects
 .
     
 Returns
@@ -2514,6 +2534,25 @@ version
 offline
 "
 ]
+            
++
+(
+[
+"
+-
+-
+filter
+-
+platform
+"
+target
+]
+if
+target
+else
+[
+]
+)
             
 cwd
 =
