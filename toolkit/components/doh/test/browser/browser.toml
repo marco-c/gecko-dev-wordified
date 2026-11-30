@@ -63,6 +63,13 @@ js
 ]
 [
 "
+browser_extensionControl
+.
+js
+"
+]
+[
+"
 browser_platformDetection
 .
 js
