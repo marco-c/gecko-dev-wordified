@@ -13857,6 +13857,13 @@ js
 ]
 [
 "
+test_tls_server_session_tickets
+.
+js
+"
+]
+[
+"
 test_traceable_channel
 .
 js
