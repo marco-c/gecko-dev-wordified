@@ -1866,11 +1866,11 @@ object
 .
 See
 *
-browser
--
-customization
+BrowserCustomization
 .
-js
+sys
+.
+mjs
 .
 *
 *
