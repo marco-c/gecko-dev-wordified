@@ -6928,10 +6928,6 @@ moz_historyvisits
 WHERE
 visit_date
 >
-0
-AND
-visit_date
->
 strftime
 (
 '
@@ -9385,8 +9381,10 @@ linkMap
 if
 (
 cache
+?
 .
 linkMap
+?
 .
 get
 (
