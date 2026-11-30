@@ -3649,15 +3649,6 @@ warmUp
 (
 )
 }
-if
-(
-Config
-.
-channel
-.
-isDebug
-)
-{
 requirePreference
 <
 SwitchPreferenceCompat
@@ -3675,7 +3666,6 @@ apply
 isVisible
 =
 enabled
-}
 }
 return
 super
@@ -3708,7 +3698,7 @@ Config
 .
 channel
 .
-isDebug
+isNightlyOrDebug
 &
 &
 context
