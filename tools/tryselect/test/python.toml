@@ -64,6 +64,13 @@ py
 ]
 [
 "
+test_perfutils
+.
+py
+"
+]
+[
+"
 test_presets
 .
 py
