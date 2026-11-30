@@ -975,7 +975,7 @@ shownSections
 =
 BrowserMenuConfiguration
 .
-sections
+customizableSections
 (
 isToolbarAtBottom
 isExpandedToolbarEnabled
@@ -1092,7 +1092,7 @@ shownSections
 =
 BrowserMenuConfiguration
 .
-sections
+customizableSections
 (
 isToolbarAtBottom
 isExpandedToolbarEnabled
@@ -1103,7 +1103,7 @@ defaultShownSections
 =
 BrowserMenuConfiguration
 .
-sections
+customizableSections
 (
 isToolbarAtBottom
 isExpandedToolbarEnabled

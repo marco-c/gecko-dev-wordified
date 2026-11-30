@@ -1045,6 +1045,9 @@ string
 .
 app_name
 )
+target
+=
+target
 setAsDefaultBrowser
 =
 setAsDefaultBrowserDelegate
