@@ -2670,6 +2670,11 @@ customizationInfo
 readMenuCustomization
 (
 )
+customizedSectionsInfo
+=
+readSectionsCustomization
+(
+)
 )
 MenuAccessPoint
 .
