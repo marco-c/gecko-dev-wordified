@@ -131,6 +131,13 @@ js
 ]
 [
 "
+browser_privacy_dnsoverhttps_extension
+.
+js
+"
+]
+[
+"
 browser_privacy_dnsoverhttps_policy
 .
 js
