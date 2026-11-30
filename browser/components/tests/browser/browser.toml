@@ -421,6 +421,13 @@ js
 ]
 [
 "
+browser_search_cmdline
+.
+js
+"
+]
+[
+"
 browser_startup_homepage
 .
 js
