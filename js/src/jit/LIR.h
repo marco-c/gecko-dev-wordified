@@ -122,6 +122,15 @@ h
 #
 include
 "
+mozilla
+/
+HashFunctions
+.
+h
+"
+#
+include
+"
 jit
 /
 Bailouts
@@ -14217,7 +14226,10 @@ v
 )
 {
 return
-HashNumber
+mozilla
+:
+:
+HashGeneric
 (
 v
 .
