@@ -548,16 +548,7 @@ forced
 -
 colors
 )
-and
-(
-forced
--
-colors
-:
-active
-)
-both
-turn
+turns
 true
 ;
 (
