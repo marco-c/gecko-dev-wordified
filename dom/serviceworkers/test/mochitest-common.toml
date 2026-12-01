@@ -14,11 +14,6 @@ enabled
 true
 "
 ]
-tags
-=
-"
-condprof
-"
 support
 -
 files
