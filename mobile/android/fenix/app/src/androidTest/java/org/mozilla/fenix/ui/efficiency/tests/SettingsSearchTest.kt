@@ -806,9 +806,6 @@ engineName
 "
 Reddit
 "
-checkboxIndex
-=
-10
 )
 .
 selectSearchShortcut
@@ -818,9 +815,6 @@ engineName
 "
 YouTube
 "
-checkboxIndex
-=
-13
 )
 on
 .
