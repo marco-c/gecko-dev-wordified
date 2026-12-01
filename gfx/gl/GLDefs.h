@@ -306,6 +306,13 @@ LOCAL_EGL_PLATFORM_ANGLE_TYPE_OPENGLES_ANGLE
 0x320E
 /
 /
+EGL_ANGLE_platform_angle_vulkan
+#
+define
+LOCAL_EGL_PLATFORM_ANGLE_TYPE_VULKAN_ANGLE
+0x3450
+/
+/
 EGL_ANGLE_platform_angle_display_key
 #
 define

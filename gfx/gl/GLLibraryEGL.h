@@ -391,6 +391,7 @@ ANGLE_platform_angle
 ANGLE_platform_angle_d3d
 ANGLE_platform_angle_metal
 ANGLE_platform_angle_opengl
+ANGLE_platform_angle_vulkan
 ANGLE_platform_angle_display_key
 ANGLE_platform_angle_device_id
 EXT_device_enumeration
