@@ -112,6 +112,12 @@ aarch64
 "
     
 "
+emulator_memory
+"
+:
+4096
+    
+"
 emulator_extra_args
 "
 :
@@ -159,15 +165,6 @@ selinux
         
 "
 permissive
-"
-        
-"
--
-memory
-"
-        
-"
-4096
 "
         
 "
