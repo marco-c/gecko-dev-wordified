@@ -276,7 +276,7 @@ sys
 mjs
 ExperimentAPI
 .
-init
+initAfterUIStartup
 category
 browser
 -
