@@ -45815,13 +45815,6 @@ defined
 (
 JS_CODEGEN_NONE
 )
-&
-&
-!
-defined
-(
-JS_CODEGEN_WASM32
-)
 static_assert
 (
 ABINonArgReg0
@@ -46075,13 +46068,6 @@ if
 defined
 (
 JS_CODEGEN_NONE
-)
-&
-&
-!
-defined
-(
-JS_CODEGEN_WASM32
 )
 static_assert
 (

@@ -226,25 +226,6 @@ h
 elif
 defined
 (
-JS_CODEGEN_WASM32
-)
-#
-include
-"
-jit
-/
-wasm32
-/
-MacroAssembler
--
-wasm32
-.
-h
-"
-#
-elif
-defined
-(
 JS_CODEGEN_NONE
 )
 #
@@ -858,7 +839,6 @@ x86
 x64
 loong64
 riscv64
-wasm32
 #
 define
 ALL_SHARED_ARCH
@@ -868,7 +848,6 @@ loong64
 mips64
 riscv64
 x86_shared
-wasm32
 /
 /
 *
@@ -1179,9 +1158,6 @@ define
 DEFINED_ON_riscv64
 #
 define
-DEFINED_ON_wasm32
-#
-define
 DEFINED_ON_none
 /
 /
@@ -1294,19 +1270,6 @@ DEFINED_ON_riscv64
 #
 define
 DEFINED_ON_riscv64
-define
-#
-elif
-defined
-(
-JS_CODEGEN_WASM32
-)
-#
-undef
-DEFINED_ON_wasm32
-#
-define
-DEFINED_ON_wasm32
 define
 #
 elif
@@ -4596,7 +4559,6 @@ mips64
 x86_shared
 loong64
 riscv64
-wasm32
 )
 ;
 /
@@ -5393,7 +5355,6 @@ arm
 arm64
 loong64
 riscv64
-wasm32
 )
 ;
 void
@@ -5407,7 +5368,6 @@ arm
 arm64
 loong64
 riscv64
-wasm32
 )
 ;
 /
@@ -11134,7 +11094,6 @@ arm
 arm64
 loong64
 riscv64
-wasm32
 )
 ;
 inline
@@ -11254,7 +11213,6 @@ arm
 arm64
 loong64
 riscv64
-wasm32
 )
 ;
 inline
@@ -15486,7 +15444,6 @@ DEFINED_ON
 (
 x86
 arm
-wasm32
 )
 ;
 template
@@ -28085,7 +28042,6 @@ arm64
 mips64
 loong64
 riscv64
-wasm32
 x64
 x86
 )
@@ -28104,7 +28060,6 @@ arm64
 mips64
 loong64
 riscv64
-wasm32
 x64
 x86
 )
@@ -29803,7 +29758,6 @@ x64
 mips64
 loong64
 riscv64
-wasm32
 )
 ;
 void
@@ -29832,7 +29786,6 @@ x64
 mips64
 loong64
 riscv64
-wasm32
 )
 ;
 void
@@ -29895,7 +29848,6 @@ x64
 mips64
 loong64
 riscv64
-wasm32
 )
 ;
 void
@@ -29924,7 +29876,6 @@ x64
 mips64
 loong64
 riscv64
-wasm32
 )
 ;
 void
@@ -35785,7 +35736,6 @@ DEFINED_ON
 (
 arm
 x86
-wasm32
 )
 ;
 FaultingCodeRange
@@ -35811,7 +35761,6 @@ DEFINED_ON
 (
 arm
 x86
-wasm32
 )
 ;
 /
@@ -43512,7 +43461,6 @@ DEFINED_ON
 mips64
 loong64
 riscv64
-wasm32
 arm
 x86
 x64

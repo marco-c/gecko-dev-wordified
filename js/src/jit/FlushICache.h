@@ -248,12 +248,6 @@ defined
 (
 JS_CODEGEN_NONE
 )
-|
-|
-defined
-(
-JS_CODEGEN_WASM32
-)
 inline
 void
 FlushICache
@@ -372,12 +366,6 @@ elif
 defined
 (
 JS_CODEGEN_NONE
-)
-|
-|
-defined
-(
-JS_CODEGEN_WASM32
 )
 inline
 void
