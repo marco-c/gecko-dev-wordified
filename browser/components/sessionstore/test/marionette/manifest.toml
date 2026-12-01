@@ -913,6 +913,13 @@ Bug
 ]
 [
 "
+test_saved_groups_survive_unusable_session
+.
+py
+"
+]
+[
+"
 test_session_availability
 .
 py
