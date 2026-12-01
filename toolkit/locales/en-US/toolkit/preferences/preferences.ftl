@@ -268,15 +268,6 @@ meter
 Password
 quality
 meter
-set
--
-password
--
-meter
--
-loading
-=
-Loading
 primary
 -
 password

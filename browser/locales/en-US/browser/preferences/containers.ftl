@@ -111,16 +111,6 @@ width
 32em
 containers
 -
-window
--
-close
-=
-.
-key
-=
-w
-containers
--
 name
 -
 label2
