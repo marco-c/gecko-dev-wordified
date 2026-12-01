@@ -105,6 +105,9 @@ const
 auto
 reversedRange
 =
+mozilla
+:
+:
 detail
 :
 :
@@ -217,6 +220,9 @@ in
 auto
 reversedRange
 =
+mozilla
+:
+:
 detail
 :
 :
