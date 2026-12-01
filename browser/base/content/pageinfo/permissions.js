@@ -117,6 +117,11 @@ protocol
 -
 handler
 "
+"
+clipboard
+-
+read
+"
 ]
 ;
 /
