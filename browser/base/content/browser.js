@@ -1939,8 +1939,9 @@ mjs
 )
 ;
 return
-new
 FullZoom
+.
+forWindow
 (
 window
 )
