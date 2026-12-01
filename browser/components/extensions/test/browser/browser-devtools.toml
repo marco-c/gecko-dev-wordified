@@ -77,6 +77,11 @@ file_dummy
 .
 html
 "
+"
+file_dummy
+.
+txt
+"
 ]
 [
 "
@@ -145,6 +150,13 @@ js
 https_first_disabled
 =
 true
+[
+"
+browser_ext_devtools_network_access
+.
+js
+"
+]
 [
 "
 browser_ext_devtools_network_targetSwitch
