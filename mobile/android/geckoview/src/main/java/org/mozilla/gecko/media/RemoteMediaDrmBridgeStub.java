@@ -137,17 +137,6 @@ mCallbacks
 =
 null
 ;
-/
-/
-Underlying
-bridge
-implmenetaion
-i
-.
-e
-.
-GeckoMediaDrmBrdigeV21
-.
 private
 GeckoMediaDrmBridge
 mBridge

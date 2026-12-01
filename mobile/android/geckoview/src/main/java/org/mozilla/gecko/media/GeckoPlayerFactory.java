@@ -150,6 +150,10 @@ BaseHlsPlayer
 )
 cls
 .
+getDeclaredConstructor
+(
+)
+.
 newInstance
 (
 )
