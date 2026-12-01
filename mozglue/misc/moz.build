@@ -649,7 +649,7 @@ Mutex_futex
 cpp
 "
 "
-RWLock_futex
+RWLock_windows
 .
 cpp
 "
@@ -732,7 +732,7 @@ Mutex_futex
 cpp
 "
 "
-RWLock_futex
+RWLock_posix
 .
 cpp
 "
