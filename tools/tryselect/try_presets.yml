@@ -287,8 +287,6 @@ asan
 !
 tsan
 !
-condprof
-!
 ioi
 "
 -
@@ -1423,8 +1421,6 @@ hw
 mochitest
 -
 webgl
-'
-nofis
 "
 #
 Reftests
@@ -1800,8 +1796,6 @@ hw
 mochitest
 -
 webgl
-'
-nofis
 "
 #
 Reftests
@@ -2614,8 +2608,6 @@ msix
 !
 nofis
 !
-condprof
-!
 android
 "
 -
@@ -2968,8 +2960,6 @@ asan
 !
 tsan
 !
-condprof
-!
 ioi
 "
 devtools
@@ -3060,8 +3050,6 @@ nofis
 asan
 !
 tsan
-!
-condprof
 !
 ioi
 "
@@ -3589,8 +3577,6 @@ jsreftest
 shippable
 !
 webgl
-!
-condprof
 !
 media
 !
