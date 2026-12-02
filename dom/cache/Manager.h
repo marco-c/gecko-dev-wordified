@@ -1459,6 +1459,10 @@ aCacheStreamControlParentId
 endif
 private
 :
+friend
+class
+ContextTestPeer
+;
 class
 Factory
 ;

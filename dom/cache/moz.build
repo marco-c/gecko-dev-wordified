@@ -585,3 +585,13 @@ QuotaClientImpl
 h
 "
 ]
+TEST_DIRS
++
+=
+[
+"
+test
+/
+gtest
+"
+]
