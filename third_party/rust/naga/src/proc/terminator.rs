@@ -354,6 +354,15 @@ SubgroupGather
 S
 :
 :
+SubgroupBallotFindBit
+{
+.
+.
+}
+|
+S
+:
+:
 ControlBarrier
 (
 _

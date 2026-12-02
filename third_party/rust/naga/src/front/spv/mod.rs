@@ -11399,6 +11399,15 @@ SubgroupGather
 S
 :
 :
+SubgroupBallotFindBit
+{
+.
+.
+}
+|
+S
+:
+:
 RayPipelineFunction
 (
 .
