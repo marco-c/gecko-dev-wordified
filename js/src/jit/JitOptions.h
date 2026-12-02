@@ -290,9 +290,6 @@ bool
 disablePruning
 ;
 bool
-disableInstructionReordering
-;
-bool
 disableIteratorIndices
 ;
 bool
