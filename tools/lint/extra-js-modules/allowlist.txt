@@ -5176,17 +5176,6 @@ toolkit
 /
 components
 /
-timermanager
-/
-UpdateTimerManager
-.
-sys
-.
-mjs
-toolkit
-/
-components
-/
 urlformatter
 /
 URLFormatter
