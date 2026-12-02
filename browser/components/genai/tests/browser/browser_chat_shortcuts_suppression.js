@@ -151,16 +151,6 @@ set
 "
 browser
 .
-highlightToSearch
-.
-featureGate
-"
-false
-]
-[
-"
-browser
-.
 ml
 .
 chat
