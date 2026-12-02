@@ -5329,7 +5329,7 @@ mEntry
 loadingEntry
 -
 >
-SetInfo
+ReplaceInfo
 (
 &
 newInfo
