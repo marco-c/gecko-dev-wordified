@@ -762,6 +762,11 @@ CustomKeys
 :
 CapturedKey
 "
+"
+CustomKeys
+:
+KeyChanged
+"
 ]
 RPMGetFormatURLPref
 :
