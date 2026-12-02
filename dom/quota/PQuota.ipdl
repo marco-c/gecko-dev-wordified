@@ -435,6 +435,16 @@ response
 )
 ;
 async
+FlushDirtyOriginInfos
+(
+)
+returns
+(
+BoolResponse
+response
+)
+;
+async
 TemporaryGroupInitialized
 (
 PrincipalInfo

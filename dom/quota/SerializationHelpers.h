@@ -456,6 +456,7 @@ mLastAccessTime
 mLastMaintenanceDate
 mAccessed
 mPersisted
+mDirty
 mClientUsages
 mOriginUsage
 mQuotaVersion
