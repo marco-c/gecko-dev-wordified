@@ -438,9 +438,6 @@ Init
 struct
 MFCDMInitParamsIPDL
 {
-nsString
-origin
-;
 nsCString
 nodeId
 ;
