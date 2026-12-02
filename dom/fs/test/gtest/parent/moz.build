@@ -94,6 +94,11 @@ TestFileSystemUsageTracking
 .
 cpp
 "
+"
+TestFileSystemWritableFileStreamParent
+.
+cpp
+"
 ]
 include
 (
@@ -138,6 +143,12 @@ fs
 test
 /
 gtest
+"
+"
+/
+dom
+/
+quota
 "
 ]
 SOURCE_HEADERS
