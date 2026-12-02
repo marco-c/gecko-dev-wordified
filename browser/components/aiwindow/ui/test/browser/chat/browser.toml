@@ -33,3 +33,10 @@ browser_chat_copy_message
 js
 "
 ]
+[
+"
+browser_chat_followup_prompts
+.
+js
+"
+]
