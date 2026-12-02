@@ -833,7 +833,7 @@ R
 .
 string
 .
-ip_protection_menu_try_vpn_cta
+ip_protection_menu_try_vpn_cta_2
 )
 )
 )
