@@ -2072,7 +2072,7 @@ mozac_menu_customize_item_moved
 %
 1
 s
-movidos
+movido
 para
 a
 posi
@@ -2402,10 +2402,9 @@ name
 mozac_menu_customize_unhide_item
 "
 >
-Passar
-a
-mostrar
+Mostrar
 item
+oculto
 <
 /
 string
@@ -2571,7 +2570,7 @@ mozac_menu_customize_item_shown
 %
 1
 s
-adicionados
+adicionado
 ao
 menu
 <
