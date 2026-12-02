@@ -594,6 +594,11 @@ UsageInfo
 .
 h
 "
+"
+WriteLease
+.
+h
+"
 ]
 XPCOM_MANIFESTS
 +
