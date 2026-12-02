@@ -83,10 +83,6 @@ lib
 lib
 /
 *
-.
-sys
-.
-mjs
 )
 res
 /
