@@ -6425,20 +6425,6 @@ raptor
 return
 False
         
-if
-attributes
-.
-get
-(
-"
-ab_profiles
-"
-)
-:
-            
-return
-False
-        
 try_name
 =
 attributes
