@@ -3351,7 +3351,9 @@ mPositionStateChangedEvent
 .
 Notify
 (
-aState
+GetCurrentPositionState
+(
+)
 )
 ;
 }
