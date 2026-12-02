@@ -282,3 +282,15 @@ text
 -
 justify
 ]
+-
+wrap
+-
+inside
+-
+*
+:
+[
+wrap
+-
+inside
+]
