@@ -118,6 +118,13 @@ js
 ]
 [
 "
+browser_settings_pref_observers
+.
+js
+"
+]
+[
+"
 browser_settings_preference_bindings
 .
 js
