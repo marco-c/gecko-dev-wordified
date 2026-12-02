@@ -156,6 +156,13 @@ js
 ]
 [
 "
+browser_delete_profile_page_locked_cards
+.
+js
+"
+]
+[
+"
 browser_delete_profile_page_test
 .
 js
@@ -366,6 +373,13 @@ js
 [
 "
 browser_update_profile_on_window_switch
+.
+js
+"
+]
+[
+"
+browser_window_instances
 .
 js
 "
