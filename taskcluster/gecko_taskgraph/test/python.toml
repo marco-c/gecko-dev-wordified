@@ -239,13 +239,6 @@ py
 ]
 [
 "
-test_util_partners
-.
-py
-"
-]
-[
-"
 test_util_runnable_jobs
 .
 py
