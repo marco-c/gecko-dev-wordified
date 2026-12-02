@@ -7317,6 +7317,12 @@ final
 NonNull
 String
 placementToken
+final
+NonNull
+PictureInPictureController
+.
+VideoDetails
+videoDetails
 )
 {
 final
