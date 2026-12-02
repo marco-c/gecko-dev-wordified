@@ -730,7 +730,10 @@ element
 state_and_attributes
 :
 :
+{
+invalidated_sibling_subtree
 propagate_dirty_bit_up_to
+}
 ;
 use
 style
@@ -51324,6 +51327,13 @@ restyle_subtree
 )
 ;
 }
+invalidated_sibling_subtree
+(
+sib
+element
+false
+)
+;
 sibling
 =
 get_sibling
