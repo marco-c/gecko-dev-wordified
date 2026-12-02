@@ -6221,7 +6221,7 @@ height
 ;
 assert
 throws
-INDEX_SIZE_ERR
+RangeError
 new
 ImageData
 (
