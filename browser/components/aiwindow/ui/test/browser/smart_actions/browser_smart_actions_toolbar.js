@@ -53,7 +53,6 @@ function
 {
 win
 tab
-mockEngine
 }
 =
 await
@@ -97,6 +96,13 @@ async
 =
 >
 {
+mockEngine
+=
+new
+MockEngineManager
+(
+)
+;
 sandbox
 =
 sinon
@@ -190,7 +196,7 @@ added
 await
 mockEngine
 .
-rejectAllRequests
+cleanupMocks
 (
 )
 ;

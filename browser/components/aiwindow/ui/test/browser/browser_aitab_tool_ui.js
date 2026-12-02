@@ -1442,12 +1442,6 @@ async
 await
 mockEngine
 .
-rejectAllRequests
-(
-)
-;
-mockEngine
-.
 cleanupMocks
 (
 )

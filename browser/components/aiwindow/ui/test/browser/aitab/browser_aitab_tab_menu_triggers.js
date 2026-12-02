@@ -343,12 +343,6 @@ d
 await
 gMockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-gMockEngineManager
-.
 cleanupMocks
 (
 )

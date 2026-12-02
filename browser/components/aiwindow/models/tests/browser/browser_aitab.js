@@ -1527,7 +1527,7 @@ finally
 await
 mockEngine
 .
-rejectAllRequests
+cleanupMocks
 (
 )
 ;
@@ -1537,12 +1537,6 @@ lazy
 AITabStore
 .
 destroyDatabase
-(
-)
-;
-mockEngine
-.
-cleanupMocks
 (
 )
 ;

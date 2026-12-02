@@ -795,7 +795,7 @@ finally
 await
 mockEngineManager
 .
-rejectAllRequests
+cleanupMocks
 (
 )
 ;
@@ -805,12 +805,6 @@ Promise
 allSettled
 (
 fetchPromises
-)
-;
-mockEngineManager
-.
-cleanupMocks
-(
 )
 ;
 activeWindowStub
@@ -4054,9 +4048,10 @@ rejectAllRequests
 (
 )
 ;
+await
 mockEngineManager
 .
-rejectAllRequests
+cleanupMocks
 (
 )
 ;
@@ -11174,7 +11169,7 @@ request
 "
 )
 ;
-mockEngineManager
+chatEngine
 .
 rejectAllRequests
 (

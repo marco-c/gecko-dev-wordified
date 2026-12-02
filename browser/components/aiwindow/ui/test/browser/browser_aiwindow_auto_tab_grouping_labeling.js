@@ -685,6 +685,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -888,6 +889,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -1076,6 +1078,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -1165,6 +1168,11 @@ buildProposals
 ]
 )
 ;
+const
+{
+reject
+}
+=
 await
 mockEngine
 .
@@ -1192,11 +1200,16 @@ the
 model
 call
 .
-await
-mockEngine
-.
-rejectAllRequests
+reject
 (
+new
+Error
+(
+"
+Rate
+limited
+"
+)
 )
 ;
 const
@@ -1246,6 +1259,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks

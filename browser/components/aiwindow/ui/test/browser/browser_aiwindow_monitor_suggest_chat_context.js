@@ -1645,12 +1645,6 @@ win
 await
 mockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-mockEngineManager
-.
 cleanupMocks
 (
 )
@@ -2016,12 +2010,6 @@ cleanupMocks
 )
 ;
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 mockEngineManager
 .
 cleanupMocks

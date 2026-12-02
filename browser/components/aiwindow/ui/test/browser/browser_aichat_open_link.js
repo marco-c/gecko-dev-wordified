@@ -841,13 +841,6 @@ async
 >
 {
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
-await
 BrowserTestUtils
 .
 closeWindow
@@ -862,6 +855,7 @@ popPrefEnv
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

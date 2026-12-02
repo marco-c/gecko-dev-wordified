@@ -673,6 +673,7 @@ restoreSignIn
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks
@@ -1170,6 +1171,7 @@ restoreSignIn
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks
@@ -1367,6 +1369,7 @@ restoreSignIn
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

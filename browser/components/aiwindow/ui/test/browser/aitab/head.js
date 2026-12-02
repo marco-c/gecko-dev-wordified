@@ -658,6 +658,7 @@ catch
 error
 )
 {
+await
 mockEngineManager
 .
 cleanupMocks
@@ -689,13 +690,6 @@ cleanup
 )
 {
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
-await
 BrowserTestUtils
 .
 closeWindow
@@ -703,6 +697,7 @@ closeWindow
 win
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

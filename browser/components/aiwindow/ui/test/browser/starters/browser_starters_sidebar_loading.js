@@ -138,14 +138,6 @@ mock
 .
 mockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-mock
-.
-mockEngineManager
-.
 cleanupMocks
 (
 )

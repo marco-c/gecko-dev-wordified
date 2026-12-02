@@ -2089,6 +2089,7 @@ reopenedTab
 null
 ;
 }
+await
 mockEngineManager
 .
 cleanupMocks
@@ -2703,12 +2704,7 @@ assertPendingAITabRestored
 }
 finally
 {
-mockEngine
-.
-rejectAllRequests
-(
-)
-;
+await
 mockEngine
 .
 cleanupMocks

@@ -396,6 +396,7 @@ cleanup
 (
 )
 {
+await
 mockEngineManager
 .
 cleanupMocks

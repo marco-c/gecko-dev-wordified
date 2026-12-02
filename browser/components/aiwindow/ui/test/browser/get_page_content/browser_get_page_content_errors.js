@@ -178,13 +178,6 @@ openAIWindowWithSidebar
 )
 ;
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
-await
 typeInSmartbar
 (
 sidebarBrowser
@@ -243,12 +236,6 @@ async
 >
 {
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 mockEngineManager
 .
 cleanupMocks

@@ -260,12 +260,6 @@ GC
 await
 mockEngineMan
 .
-rejectAllRequests
-(
-)
-;
-mockEngineMan
-.
 cleanupMocks
 (
 )

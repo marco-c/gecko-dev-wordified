@@ -369,7 +369,6 @@ function
 {
 win
 tab
-mockEngine
 }
 =
 await
@@ -378,6 +377,14 @@ openToolbarWindow
 )
 )
 ;
+await
+withMockedEngines
+(
+async
+setupEngine
+=
+>
+{
 await
 loadInTab
 (
@@ -389,7 +396,10 @@ await
 respondWithStarter
 (
 win
-mockEngine
+setupEngine
+)
+;
+}
 )
 ;
 }
@@ -419,6 +429,13 @@ async
 =
 >
 {
+mockEngine
+=
+new
+MockEngineManager
+(
+)
+;
 sandbox
 =
 sinon
@@ -506,7 +523,7 @@ added
 await
 mockEngine
 .
-rejectAllRequests
+cleanupMocks
 (
 )
 ;

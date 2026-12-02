@@ -840,6 +840,7 @@ resolve
 )
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks
@@ -1040,6 +1041,7 @@ resolve
 )
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks
@@ -1247,6 +1249,7 @@ resolve
 )
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks
@@ -1609,6 +1612,7 @@ resolve
 )
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

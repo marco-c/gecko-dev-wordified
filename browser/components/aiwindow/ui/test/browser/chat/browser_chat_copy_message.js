@@ -714,12 +714,6 @@ gWin
 await
 gMockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-gMockEngineManager
-.
 cleanupMocks
 (
 )
