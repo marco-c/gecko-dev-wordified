@@ -1497,11 +1497,9 @@ MFCDMChild
 Init
 (
 const
-nsACString
+nsAString
 &
-aNodeId
-MFCDMStoreType
-aStoreType
+aOrigin
 const
 CopyableTArray
 <
@@ -1616,11 +1614,10 @@ aProxyCallback
 MFCDMInitParamsIPDL
 params
 {
-nsCString
+nsString
 (
-aNodeId
+aOrigin
 )
-aStoreType
 aInitDataTypes
 aDistinctiveID
 aPersistentState
