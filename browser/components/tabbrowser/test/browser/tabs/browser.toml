@@ -3015,6 +3015,13 @@ js
 ]
 [
 "
+browser_tab_splitview_keyboard_shortcuts
+.
+js
+"
+]
+[
+"
 browser_tab_splitview_resize
 .
 js

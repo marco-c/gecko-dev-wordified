@@ -2594,6 +2594,9 @@ footer_separate
 "
 mini_window
 "
+"
+keyboard_shortcut_separate
+"
 .
 *
 /

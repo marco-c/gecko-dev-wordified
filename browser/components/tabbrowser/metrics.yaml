@@ -4961,7 +4961,8 @@ icon_close
 tab_close
 footer_separate
 footer_close
-keyboard_shortcut
+keyboard_shortcut_separate
+keyboard_shortcut_close
 mini_window
 )
 type
@@ -5049,6 +5050,11 @@ split
 view
 footer
 menu
+keyboard_shortcut
+for
+a
+custom
+shortcut
 )
 type
 :
