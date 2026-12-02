@@ -1702,6 +1702,8 @@ aWhichClipboard
 PendingCopy
 *
 aPendingCopy
+int32_t
+aSequenceNumber
 bool
 aAllowed
 )
