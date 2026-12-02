@@ -2780,8 +2780,6 @@ provider
 .
 info
 )
-SummarizationState
-.
 Error
 (
 SummarizationError

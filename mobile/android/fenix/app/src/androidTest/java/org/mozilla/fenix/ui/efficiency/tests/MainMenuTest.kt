@@ -1123,8 +1123,6 @@ MAIN_MENU_BUTTON_UIAUTOMATOR
 .
 mozClick
 (
-MainMenuSelectors
-.
 BOOKMARK_THIS_PAGE_BUTTON
 )
 .
@@ -1149,8 +1147,6 @@ EDIT_BOOKMARKS_VIEW
 .
 mozClick
 (
-BookmarksSelectors
-.
 DELETE_BOOKMARK_BUTTON
 )
 on
@@ -1567,8 +1563,6 @@ navigateToPage
 .
 mozVerifyElementIsNotEnabled
 (
-MainMenuSelectors
-.
 DESKTOP_SITE_BUTTON
 )
 }
@@ -2934,8 +2928,6 @@ navigateToPage
 .
 mozLongClick
 (
-MainMenuSelectors
-.
 BACK_BUTTON
 )
 on
@@ -3069,8 +3061,6 @@ navigateToPage
 .
 mozClick
 (
-MainMenuSelectors
-.
 BACK_BUTTON
 )
 on
@@ -3090,8 +3080,6 @@ navigateToPage
 .
 mozLongClick
 (
-MainMenuSelectors
-.
 FORWARD_BUTTON
 )
 on

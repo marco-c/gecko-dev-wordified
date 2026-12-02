@@ -2805,12 +2805,6 @@ mediaTab
 val
 inOrder
 =
-org
-.
-mockito
-.
-Mockito
-.
 inOrder
 (
 delegate

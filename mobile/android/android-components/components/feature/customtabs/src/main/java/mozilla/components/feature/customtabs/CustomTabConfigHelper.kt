@@ -1859,8 +1859,6 @@ SafeIntent
 getColorSchemeParams
 (
 safeIntent
-CustomTabsIntent
-.
 COLOR_SCHEME_LIGHT
 )
 private
@@ -1875,8 +1873,6 @@ SafeIntent
 getColorSchemeParams
 (
 safeIntent
-CustomTabsIntent
-.
 COLOR_SCHEME_DARK
 )
 /

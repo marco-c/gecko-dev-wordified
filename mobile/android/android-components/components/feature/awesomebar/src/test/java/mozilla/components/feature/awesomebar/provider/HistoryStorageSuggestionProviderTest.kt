@@ -703,8 +703,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -830,8 +828,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -957,8 +953,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -1104,8 +1098,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -1216,8 +1208,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -1335,8 +1325,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -1459,8 +1447,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -1673,8 +1659,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -2267,8 +2251,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )
@@ -2448,8 +2430,6 @@ eq
 moz
 "
 )
-Mockito
-.
 anyInt
 (
 )

@@ -279,7 +279,6 @@ hideKeyboard
 /
 *
 *
-*
 A
 customizable
 "
@@ -545,8 +544,6 @@ null
 {
 view
 =
-View
-.
 inflate
 (
 context

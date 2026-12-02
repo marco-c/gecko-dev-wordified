@@ -685,8 +685,6 @@ testEngine
 .
 clearData
 (
-Engine
-.
 BrowsingData
 .
 all

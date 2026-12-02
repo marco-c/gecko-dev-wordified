@@ -204,19 +204,12 @@ view
 .
 TextureView
 import
-android
-.
-view
-.
-View
-import
 androidx
 .
 annotation
 .
 VisibleForTesting
 /
-*
 *
 *
 A
@@ -318,10 +311,10 @@ based
 on
 the
 ratio
-*
 calculated
 from
 the
+*
 parameters
 .
 Note
@@ -336,7 +329,6 @@ don
 t
 matter
 that
-*
 is
 calling
 setAspectRatio
@@ -345,6 +337,7 @@ setAspectRatio
 3
 )
 and
+*
 setAspectRatio
 (
 4
@@ -435,8 +428,6 @@ heightMeasureSpec
 val
 width
 =
-View
-.
 MeasureSpec
 .
 getSize
@@ -446,8 +437,6 @@ widthMeasureSpec
 val
 height
 =
-View
-.
 MeasureSpec
 .
 getSize

@@ -558,8 +558,6 @@ tabDrawer
 .
 mozVerifyElementIsNotSelected
 (
-TabDrawerSelectors
-.
 TAB_GROUPS_BUTTON
 )
 on
@@ -598,8 +596,6 @@ tabDrawer
 .
 mozVerify
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 website
@@ -2762,8 +2758,6 @@ title
 .
 mozLongClick
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 webPages
@@ -2787,8 +2781,6 @@ SELECTION_COUNTER
 .
 mozClick
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 webPages
@@ -2812,8 +2804,6 @@ SELECTION_COUNTER
 .
 mozClick
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 webPages
@@ -2977,8 +2967,6 @@ title
 .
 mozLongClick
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 webPages
@@ -3002,8 +2990,6 @@ SELECTION_COUNTER
 .
 mozClick
 (
-TabDrawerSelectors
-.
 TAB_ITEM_WITH_TITLE
 (
 webPages

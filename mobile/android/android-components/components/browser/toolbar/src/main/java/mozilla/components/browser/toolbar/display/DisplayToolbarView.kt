@@ -87,12 +87,6 @@ AttributeSet
 import
 android
 .
-view
-.
-View
-import
-android
-.
 widget
 .
 ImageView
@@ -236,8 +230,6 @@ backgroundView
 .
 visibility
 =
-View
-.
 INVISIBLE
 super
 .

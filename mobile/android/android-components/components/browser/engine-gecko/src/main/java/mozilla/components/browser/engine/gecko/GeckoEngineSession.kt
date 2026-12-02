@@ -6622,8 +6622,6 @@ createNavigationDelegate
 =
 object
 :
-GeckoSession
-.
 NavigationDelegate
 {
 override

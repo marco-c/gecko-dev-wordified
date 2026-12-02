@@ -276,16 +276,6 @@ fenix
 helpers
 .
 Constants
-import
-org
-.
-mozilla
-.
-fenix
-.
-helpers
-.
-Constants
 .
 TAG
 import
@@ -614,8 +604,6 @@ Log
 .
 i
 (
-Constants
-.
 TAG
 "
 verifyMultiSelectionCheckmark

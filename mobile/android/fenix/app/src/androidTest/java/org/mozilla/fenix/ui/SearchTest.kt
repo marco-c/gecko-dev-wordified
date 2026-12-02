@@ -4219,8 +4219,6 @@ openRecentlyVisitedSearchGroupHistoryList
 queryString
 )
 {
-TestHelper
-.
 longTapSelectItem
 (
 firstPageUrl

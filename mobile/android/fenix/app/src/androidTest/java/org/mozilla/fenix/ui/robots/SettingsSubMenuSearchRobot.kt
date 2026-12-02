@@ -314,16 +314,6 @@ espresso
 matcher
 .
 ViewMatchers
-import
-androidx
-.
-test
-.
-espresso
-.
-matcher
-.
-ViewMatchers
 .
 Visibility
 import
@@ -866,8 +856,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -1003,8 +991,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -2397,8 +2383,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -2553,8 +2537,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -2708,8 +2690,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -2861,8 +2841,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -3017,8 +2995,6 @@ matches
 (
 withEffectiveVisibility
 (
-ViewMatchers
-.
 Visibility
 .
 VISIBLE
@@ -6059,8 +6035,6 @@ SettingsSubMenuSearchRobot
 Unit
 )
 :
-SettingsSubMenuSearchRobot
-.
 Transition
 {
 Log
@@ -6150,8 +6124,6 @@ interact
 (
 )
 return
-SettingsSubMenuSearchRobot
-.
 Transition
 (
 )

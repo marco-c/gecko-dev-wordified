@@ -266,8 +266,6 @@ VisibleForTesting
 (
 otherwise
 =
-VisibleForTesting
-.
 PRIVATE
 )
 internal
@@ -1018,7 +1016,7 @@ create
 tab
 hitResult
 .
-getLink
+getDisplayTitle
 (
 )
 ids

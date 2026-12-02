@@ -5268,8 +5268,6 @@ SettingsSubMenuAutofillRobot
 Unit
 )
 :
-SettingsSubMenuAutofillRobot
-.
 Transition
 {
 Log
@@ -5322,8 +5320,6 @@ interact
 (
 )
 return
-SettingsSubMenuAutofillRobot
-.
 Transition
 (
 composeTestRule
@@ -5346,8 +5342,6 @@ SettingsSubMenuAutofillRobot
 Unit
 )
 :
-SettingsSubMenuAutofillRobot
-.
 Transition
 {
 Log
@@ -5402,8 +5396,6 @@ interact
 (
 )
 return
-SettingsSubMenuAutofillRobot
-.
 Transition
 (
 composeTestRule
@@ -5423,8 +5415,6 @@ SettingsSubMenuAutofillRobot
 Unit
 )
 :
-SettingsSubMenuAutofillRobot
-.
 Transition
 {
 Log
@@ -5479,8 +5469,6 @@ interact
 (
 )
 return
-SettingsSubMenuAutofillRobot
-.
 Transition
 (
 composeTestRule

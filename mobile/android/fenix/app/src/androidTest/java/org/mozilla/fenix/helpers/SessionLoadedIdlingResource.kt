@@ -179,8 +179,6 @@ Log
 .
 i
 (
-Constants
-.
 TAG
 "
 SessionLoadedIdlingResource

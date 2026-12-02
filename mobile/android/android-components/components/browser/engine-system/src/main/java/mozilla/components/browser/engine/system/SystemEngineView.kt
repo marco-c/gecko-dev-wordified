@@ -3725,17 +3725,11 @@ mozac_system_engine_webview
 val
 layoutParams
 =
-FrameLayout
-.
 LayoutParams
 (
-FrameLayout
-.
 LayoutParams
 .
 MATCH_PARENT
-FrameLayout
-.
 LayoutParams
 .
 MATCH_PARENT
@@ -3749,8 +3743,6 @@ this
 .
 visibility
 =
-View
-.
 INVISIBLE
 }
 session
@@ -3816,8 +3808,6 @@ this
 .
 visibility
 =
-View
-.
 VISIBLE
 }
 removeView

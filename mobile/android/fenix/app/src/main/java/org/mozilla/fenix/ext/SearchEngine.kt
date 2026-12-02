@@ -411,10 +411,6 @@ CUSTOM
 "
 custom
 "
-SearchEngine
-.
-Type
-.
 APPLICATION
 -
 >

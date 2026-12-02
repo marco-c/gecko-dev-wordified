@@ -2025,8 +2025,6 @@ if
 layoutDirection
 =
 =
-View
-.
 LAYOUT_DIRECTION_LTR
 )
 {
@@ -3104,8 +3102,6 @@ current
 layoutDirection
 =
 =
-View
-.
 LAYOUT_DIRECTION_LTR
 )
 {

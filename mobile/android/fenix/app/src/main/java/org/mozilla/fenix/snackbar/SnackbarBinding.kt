@@ -1175,8 +1175,6 @@ string
 deleting_browsing_data_in_progress
 duration
 =
-Snackbar
-.
 LENGTH_INDEFINITE
 )
 appStore
@@ -1245,8 +1243,6 @@ string
 translation_in_progress_snackbar
 duration
 =
-Snackbar
-.
 LENGTH_INDEFINITE
 )
 appStore

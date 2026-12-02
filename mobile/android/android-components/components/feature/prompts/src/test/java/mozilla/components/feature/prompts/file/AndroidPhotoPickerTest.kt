@@ -578,8 +578,6 @@ capture
 )
 assertIs
 <
-ActivityResultContracts
-.
 PickVisualMedia
 >
 (

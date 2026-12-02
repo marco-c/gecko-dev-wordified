@@ -164,12 +164,6 @@ org
 junit
 .
 Assert
-import
-org
-.
-junit
-.
-Assert
 .
 assertEquals
 import
@@ -1512,8 +1506,6 @@ scheduler
 advanceUntilIdle
 (
 )
-Assert
-.
 assertFalse
 (
 closed
@@ -1670,8 +1662,6 @@ scheduler
 advanceUntilIdle
 (
 )
-Assert
-.
 assertFalse
 (
 closed
@@ -1696,8 +1686,6 @@ scheduler
 advanceUntilIdle
 (
 )
-Assert
-.
 assertFalse
 (
 closed

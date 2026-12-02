@@ -799,10 +799,6 @@ searchWidgetInstalled
 android_version
 "
 to
-android
-.
-os
-.
 Build
 .
 VERSION

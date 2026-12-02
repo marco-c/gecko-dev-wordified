@@ -564,10 +564,6 @@ when
 indicatorDirection
 )
 {
-CFRPopup
-.
-IndicatorDirection
-.
 UP
 -
 >
@@ -777,10 +773,6 @@ close
 }
 )
 }
-CFRPopup
-.
-IndicatorDirection
-.
 DOWN
 -
 >

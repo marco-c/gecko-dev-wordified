@@ -2557,8 +2557,6 @@ listOf
 Print
 .
 id
-FenixMenuItem
-.
 SummarizePage
 .
 id
@@ -2621,8 +2619,6 @@ More
 listOf
 (
 Print
-FenixMenuItem
-.
 SummarizePage
 )
 )
@@ -2799,8 +2795,6 @@ subItemIds
 =
 listOf
 (
-FenixMenuItem
-.
 SummarizePage
 .
 id
@@ -2819,8 +2813,6 @@ id
 )
 CustomizedItemInfo
 (
-FenixMenuItem
-.
 OpenInApp
 .
 id
@@ -3435,8 +3427,6 @@ listOf
 Print
 .
 id
-FenixMenuItem
-.
 SummarizePage
 .
 id
@@ -3491,8 +3481,6 @@ More
 listOf
 (
 Print
-FenixMenuItem
-.
 SummarizePage
 )
 )

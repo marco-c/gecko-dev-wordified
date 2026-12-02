@@ -582,8 +582,6 @@ showControls
 {
 visibility
 =
-View
-.
 VISIBLE
 requestFocus
 (
@@ -615,8 +613,6 @@ hideControls
 {
 visibility
 =
-View
-.
 GONE
 }
 /
@@ -692,8 +688,6 @@ null
 {
 view
 =
-View
-.
 inflate
 (
 context

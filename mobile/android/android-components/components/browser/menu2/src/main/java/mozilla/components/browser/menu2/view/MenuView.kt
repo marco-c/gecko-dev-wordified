@@ -87,12 +87,6 @@ LayoutInflater
 import
 android
 .
-view
-.
-View
-import
-android
-.
 widget
 .
 FrameLayout
@@ -357,8 +351,6 @@ Unit
 }
 init
 {
-View
-.
 inflate
 (
 context

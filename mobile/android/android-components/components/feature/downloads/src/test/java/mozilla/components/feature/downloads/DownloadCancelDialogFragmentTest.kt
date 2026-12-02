@@ -748,8 +748,6 @@ window
 attributes
 )
 {
-Assert
-.
 assertTrue
 (
 gravity
@@ -759,8 +757,6 @@ Gravity
 .
 TOP
 )
-Assert
-.
 assertTrue
 (
 width

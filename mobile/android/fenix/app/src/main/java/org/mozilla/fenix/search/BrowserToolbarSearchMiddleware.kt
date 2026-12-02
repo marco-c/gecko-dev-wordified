@@ -1973,10 +1973,6 @@ reconcileSelectedEngine
 type
 =
 =
-SearchEngine
-.
-Type
-.
 APPLICATION
 )
 {

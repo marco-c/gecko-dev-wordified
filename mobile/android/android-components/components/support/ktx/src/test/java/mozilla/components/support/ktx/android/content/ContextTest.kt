@@ -866,8 +866,6 @@ chooserIntent
 .
 flags
 and
-Intent
-.
 FLAG_ACTIVITY_NEW_TASK
 !
 =

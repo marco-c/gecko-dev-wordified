@@ -65,6 +65,12 @@ lib
 .
 publicsuffixlist
 import
+java
+.
+net
+.
+IDN
+import
 mozilla
 .
 components
@@ -76,14 +82,7 @@ publicsuffixlist
 ext
 .
 binarySearch
-import
-java
-.
-net
-.
-IDN
 /
-*
 *
 *
 Class
@@ -281,8 +280,6 @@ rule
 ]
 !
 =
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 )
 {
@@ -301,8 +298,6 @@ if
 rule
 =
 =
-PublicSuffixListData
-.
 PREVAILING_RULE
 )
 {
@@ -329,8 +324,6 @@ rule
 ]
 =
 =
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 )
 {
@@ -554,8 +547,6 @@ return
 (
 "
 {
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 }
 exceptionMatch
@@ -584,8 +575,6 @@ null
 )
 {
 return
-PublicSuffixListData
-.
 PREVAILING_RULE
 }
 val
@@ -602,8 +591,6 @@ split
 )
 ?
 :
-PublicSuffixListData
-.
 EMPTY_RULE
 val
 wildcardRuleLabels
@@ -619,8 +606,6 @@ split
 )
 ?
 :
-PublicSuffixListData
-.
 EMPTY_RULE
 return
 if
@@ -642,7 +627,6 @@ wildcardRuleLabels
 }
 }
 /
-*
 *
 *
 Returns
@@ -752,7 +736,6 @@ return
 null
 }
 /
-*
 *
 *
 Returns
@@ -897,8 +880,6 @@ labelsWithWildcard
 labelIndex
 ]
 =
-PublicSuffixListData
-.
 WILDCARD_LABEL
 val
 rule

@@ -729,10 +729,6 @@ verifyPrivateTabsNotification
 {
 if
 (
-Build
-.
-VERSION
-.
 SDK_INT
 >
 =
@@ -2610,10 +2606,6 @@ UiObject
 return
 if
 (
-Build
-.
-VERSION
-.
 SDK_INT
 >
 =

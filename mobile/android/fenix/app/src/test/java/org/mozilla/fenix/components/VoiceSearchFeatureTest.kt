@@ -376,8 +376,6 @@ appStore
 .
 dispatch
 (
-VoiceSearchAction
-.
 VoiceInputRequested
 )
 testDispatcher

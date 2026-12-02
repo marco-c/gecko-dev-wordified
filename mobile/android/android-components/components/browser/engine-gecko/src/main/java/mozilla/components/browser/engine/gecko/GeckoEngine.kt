@@ -10669,10 +10669,6 @@ useContentBlockingDatabase
 }
 internal
 fun
-ContentBlockingController
-.
-LogEntry
-.
 BlockingData
 .
 getLoadedCategory
@@ -11420,10 +11416,6 @@ installedExtension
 }
 internal
 fun
-ContentBlockingController
-.
-LogEntry
-.
 BlockingData
 .
 hasBlockedCookies
@@ -11490,10 +11482,6 @@ COOKIES_BLOCKED_SOCIALTRACKER
 }
 internal
 fun
-ContentBlockingController
-.
-LogEntry
-.
 BlockingData
 .
 unBlockedBySmartBlock
@@ -11512,10 +11500,6 @@ ALLOWED_TRACKING_CONTENT
 }
 internal
 fun
-ContentBlockingController
-.
-LogEntry
-.
 BlockingData
 .
 getBlockedCategory

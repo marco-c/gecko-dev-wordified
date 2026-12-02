@@ -14133,8 +14133,6 @@ BrowserRobot
 Unit
 )
 :
-BrowserRobot
-.
 Transition
 {
 val
@@ -14265,8 +14263,6 @@ interact
 (
 )
 return
-BrowserRobot
-.
 Transition
 (
 composeTestRule

@@ -3857,12 +3857,8 @@ if
 (
 stopped
 )
-Player
-.
 STATE_IDLE
 else
-Player
-.
 STATE_READY
 )
 .
@@ -3884,8 +3880,6 @@ setContentPositionMs
 setPlayWhenReady
 (
 shouldPlay
-Player
-.
 PLAY_WHEN_READY_CHANGE_REASON_USER_REQUEST
 )
 .

@@ -352,12 +352,6 @@ org
 mockito
 .
 Mockito
-import
-org
-.
-mockito
-.
-Mockito
 .
 spy
 import
@@ -1107,8 +1101,6 @@ menu
 invalidate
 (
 )
-Mockito
-.
 verify
 (
 adapter
@@ -1335,10 +1327,6 @@ default
 {
 assertEquals
 (
-BrowserMenu
-.
-Orientation
-.
 DOWN
 BrowserMenu
 .
@@ -1459,10 +1447,6 @@ layoutParams
 params
 assertEquals
 (
-BrowserMenu
-.
-Orientation
-.
 DOWN
 BrowserMenu
 .

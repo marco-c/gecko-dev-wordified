@@ -1777,8 +1777,6 @@ iconTintColorResource
 :
 Int
 =
-ViewGroup
-.
 NO_ID
 private
 val
@@ -1999,8 +1997,6 @@ tintColorResource
 :
 Int
 =
-ViewGroup
-.
 NO_ID
 )
 {

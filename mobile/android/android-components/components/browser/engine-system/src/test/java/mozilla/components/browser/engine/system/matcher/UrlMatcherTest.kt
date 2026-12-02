@@ -2249,17 +2249,9 @@ safeListJson
 )
 setOf
 (
-UrlMatcher
-.
 ADVERTISING
-UrlMatcher
-.
 ANALYTICS
-UrlMatcher
-.
 SOCIAL
-UrlMatcher
-.
 CONTENT
 )
 )

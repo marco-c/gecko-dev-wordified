@@ -1196,8 +1196,6 @@ Until
 .
 findObjects
 (
-By
-.
 res
 (
 resourceName

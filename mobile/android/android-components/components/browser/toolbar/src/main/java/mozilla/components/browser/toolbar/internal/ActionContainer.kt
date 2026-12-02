@@ -260,8 +260,6 @@ orientation
 HORIZONTAL
 visibility
 =
-View
-.
 GONE
 context
 .
@@ -324,8 +322,6 @@ visible
 {
 visibility
 =
-View
-.
 VISIBLE
 action
 .
@@ -752,8 +748,6 @@ CustomTransition
 var
 updatedVisibility
 =
-View
-.
 GONE
 for
 (
@@ -779,8 +773,6 @@ visible
 {
 updatedVisibility
 =
-View
-.
 VISIBLE
 }
 if

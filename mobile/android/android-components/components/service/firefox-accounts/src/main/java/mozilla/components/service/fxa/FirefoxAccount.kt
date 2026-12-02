@@ -187,12 +187,6 @@ Logger
 typealias
 PersistCallback
 =
-mozilla
-.
-appservices
-.
-fxaclient
-.
 FxaClient
 .
 PersistCallback

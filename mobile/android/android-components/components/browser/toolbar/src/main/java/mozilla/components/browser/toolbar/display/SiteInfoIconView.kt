@@ -79,12 +79,6 @@ util
 .
 AttributeSet
 import
-android
-.
-view
-.
-View
-import
 androidx
 .
 appcompat
@@ -303,8 +297,6 @@ extraSpace
 +
 1
 )
-View
-.
 mergeDrawableStates
 (
 drawableState
@@ -348,8 +340,6 @@ extraSpace
 +
 1
 )
-View
-.
 mergeDrawableStates
 (
 drawableState

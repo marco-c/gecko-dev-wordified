@@ -839,8 +839,6 @@ emptyArray
 (
 )
 true
-PromptRequest
-.
 File
 .
 FacingMode
@@ -882,8 +880,6 @@ assertEquals
 filePickerRequest
 .
 captureMode
-PromptRequest
-.
 File
 .
 FacingMode
@@ -1005,15 +1001,11 @@ username
 "
 password
 "
-PromptRequest
-.
 Authentication
 .
 Method
 .
 HOST
-PromptRequest
-.
 Authentication
 .
 Level
@@ -1717,6 +1709,9 @@ cardType
 "
 amex
 "
+cardCvv
+=
+null
 )
 var
 onDismissCalled

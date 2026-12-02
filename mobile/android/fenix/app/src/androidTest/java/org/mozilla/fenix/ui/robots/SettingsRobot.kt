@@ -5714,8 +5714,6 @@ Until
 .
 findObject
 (
-By
-.
 textContains
 (
 getStringResource

@@ -672,8 +672,6 @@ stickyItemPosition
 RecyclerView
 .
 NO_POSITION
-Assert
-.
 assertFalse
 (
 manager

@@ -182,12 +182,6 @@ org
 junit
 .
 Assert
-import
-org
-.
-junit
-.
-Assert
 .
 assertEquals
 import
@@ -847,8 +841,6 @@ any
 .
 thenAnswer
 {
-Assert
-.
 assertEquals
 (
 Bitmap
@@ -867,8 +859,6 @@ Bitmap
 .
 CompressFormat
 )
-Assert
-.
 assertEquals
 (
 90
@@ -940,8 +930,6 @@ assertNotNull
 (
 data
 )
-Assert
-.
 assertEquals
 (
 "

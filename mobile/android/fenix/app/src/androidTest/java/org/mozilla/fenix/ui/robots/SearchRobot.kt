@@ -5013,8 +5013,6 @@ mDevice
 .
 findObject
 (
-By
-.
 textContains
 (
 "

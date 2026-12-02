@@ -333,13 +333,9 @@ isFocusable
 true
 textDirection
 =
-View
-.
 TEXT_DIRECTION_LTR
 layoutDirection
 =
-View
-.
 LAYOUT_DIRECTION_LTR
 setOnClickListener
 {
@@ -406,8 +402,6 @@ id
 mozac_browser_toolbar_title_view
 visibility
 =
-View
-.
 GONE
 setTextSize
 (

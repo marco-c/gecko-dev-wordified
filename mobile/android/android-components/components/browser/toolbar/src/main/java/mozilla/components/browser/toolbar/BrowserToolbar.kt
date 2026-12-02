@@ -2718,15 +2718,11 @@ show
 .
 visibility
 =
-View
-.
 VISIBLE
 hide
 .
 visibility
 =
-View
-.
 GONE
 }
 private

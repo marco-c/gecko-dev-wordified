@@ -458,8 +458,6 @@ playWhenReady
 playbackState
 !
 =
-Player
-.
 STATE_READY
 )
 return
@@ -1011,14 +1009,10 @@ if
 playbackState
 =
 =
-Player
-.
 STATE_ENDED
 )
 playbackState
 =
-Player
-.
 STATE_READY
 return
 Futures

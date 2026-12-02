@@ -69,12 +69,6 @@ widget
 import
 android
 .
-app
-.
-Activity
-import
-android
-.
 content
 .
 ActivityNotFoundException
@@ -137,6 +131,12 @@ app
 .
 AppCompatActivity
 import
+java
+.
+util
+.
+Locale
+import
 mozilla
 .
 components
@@ -162,14 +162,7 @@ utils
 ext
 .
 getParcelableCompat
-import
-java
-.
-util
-.
-Locale
 /
-*
 *
 *
 Launches
@@ -198,7 +191,6 @@ AppCompatActivity
 /
 *
 *
-*
 Holds
 the
 intent
@@ -207,7 +199,6 @@ initially
 started
 this
 activity
-*
 so
 that
 it
@@ -387,7 +378,6 @@ finish
 /
 *
 *
-*
 Language
 locale
 for
@@ -404,7 +394,6 @@ getCurrentLocale
 :
 Locale
 /
-*
 *
 *
 Speech
@@ -441,6 +430,7 @@ the
 spokenText
 .
 *
+*
 param
 spokenText
 what
@@ -475,8 +465,6 @@ activityResult
 resultCode
 =
 =
-Activity
-.
 RESULT_OK
 )
 {
@@ -548,7 +536,6 @@ it
 }
 }
 /
-*
 *
 *
 Displays
@@ -665,7 +652,6 @@ set
 to
 true
 .
-*
 Returns
 false
 if
@@ -715,7 +701,6 @@ components
 previous_intent
 "
 /
-*
 *
 *
 In

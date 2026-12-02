@@ -2822,10 +2822,6 @@ CONTENT_LENGTH
 .
 addHeader
 (
-Headers
-.
-Names
-.
 CONTENT_DISPOSITION
 "
 attachment
@@ -4040,8 +4036,6 @@ LoadUrlFlags
 .
 select
 (
-LoadUrlFlags
-.
 EXTERNAL
 )
 )
@@ -4075,8 +4069,6 @@ org
 .
 flags
 (
-LoadUrlFlags
-.
 EXTERNAL
 )
 )
@@ -5137,8 +5129,6 @@ flags
 .
 contains
 (
-LoadUrlFlags
-.
 EXTERNAL
 )
 )
@@ -5192,8 +5182,6 @@ flags
 .
 contains
 (
-LoadUrlFlags
-.
 LOAD_FLAGS_BYPASS_LOAD_URI_DELEGATE
 )
 )
@@ -23102,8 +23090,6 @@ LOAD_FLAGS_BYPASS_PROXY
 )
 assertEquals
 (
-LoadUrlFlags
-.
 EXTERNAL
 GeckoSession
 .

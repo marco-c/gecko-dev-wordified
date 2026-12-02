@@ -6147,8 +6147,6 @@ System
 .
 getString
 (
-TestHelper
-.
 appContext
 .
 contentResolver
@@ -6732,8 +6730,6 @@ resourceId
 (
 "
 {
-TestHelper
-.
 packageName
 }
 :
@@ -7206,8 +7202,6 @@ apply
 {
 package
 =
-TestHelper
-.
 packageName
 flags
 =

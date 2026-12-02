@@ -5847,8 +5847,6 @@ normalTabsListGridView
 =
 onNodeWithTag
 (
-TabsTrayTestTag
-.
 NORMAL_TABS_LIST
 )
 /
@@ -5876,8 +5874,6 @@ normalTabsListView
 =
 onNodeWithTag
 (
-TabsTrayTestTag
-.
 NORMAL_TABS_LIST
 useUnmergedTree
 =

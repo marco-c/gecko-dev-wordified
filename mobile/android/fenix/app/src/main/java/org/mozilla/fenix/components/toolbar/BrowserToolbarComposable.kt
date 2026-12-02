@@ -238,14 +238,6 @@ coordinatorlayout
 widget
 .
 CoordinatorLayout
-import
-androidx
-.
-coordinatorlayout
-.
-widget
-.
-CoordinatorLayout
 .
 LayoutParams
 import
@@ -1615,8 +1607,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .
@@ -1673,8 +1663,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .
@@ -1714,8 +1702,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .
@@ -1746,8 +1732,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .
@@ -1928,8 +1912,6 @@ when
 toolbarPosition
 )
 {
-ToolbarPosition
-.
 BOTTOM
 -
 >
@@ -1959,8 +1941,6 @@ expandToolbarAndMakeItFixed
 )
 }
 }
-ToolbarPosition
-.
 TOP
 -
 >
@@ -2010,8 +1990,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .
@@ -2057,8 +2035,6 @@ layout
 .
 layoutParams
 as
-CoordinatorLayout
-.
 LayoutParams
 )
 .

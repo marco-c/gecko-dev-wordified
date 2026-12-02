@@ -87,12 +87,6 @@ LayoutInflater
 import
 android
 .
-view
-.
-View
-import
-android
-.
 widget
 .
 TextView
@@ -432,8 +426,6 @@ subtitle
 .
 visibility
 =
-View
-.
 GONE
 }
 }
