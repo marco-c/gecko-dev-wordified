@@ -1762,15 +1762,7 @@ private
 PortMapping
 (
 )
-{
-external_socket_
--
->
-close
-(
-)
 ;
-}
 /
 /
 If
