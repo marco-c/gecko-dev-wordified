@@ -348,9 +348,12 @@ nsIFile
 &
 aDatabaseFile
 const
-nsACString
+quota
+:
+:
+OriginMetadata
 &
-aOrigin
+aOriginMetadata
 uint32_t
 aTelemetryId
 )
