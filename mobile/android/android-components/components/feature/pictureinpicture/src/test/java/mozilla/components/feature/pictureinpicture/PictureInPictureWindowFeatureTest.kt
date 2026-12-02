@@ -791,5 +791,12 @@ String
 )
 =
 Unit
+override
+fun
+isAppInForeground
+(
+)
+=
+false
 }
 }
