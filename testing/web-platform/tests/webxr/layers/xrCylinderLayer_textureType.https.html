@@ -248,11 +248,9 @@ stereo
 }
 else
 {
-assert_throws_dom
+assert_throws_js
 (
-'
-InvalidStateError
-'
+TypeError
 (
 )
 =
@@ -286,7 +284,7 @@ array
 '
 must
 throw
-InvalidStateError
+TypeError
 on
 WebGL
 .
