@@ -1474,14 +1474,6 @@ else
 get
 a
 window
-from
-{
-doc
-}
-/
-browser
-/
-BrowserWindowTracker
 and
 call
 the
