@@ -246,6 +246,11 @@ TestQuotaManager
 cpp
 "
 "
+TestQuotaReservations
+.
+cpp
+"
+"
 TestResultExtensions
 .
 cpp
