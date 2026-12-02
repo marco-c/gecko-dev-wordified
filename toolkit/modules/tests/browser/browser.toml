@@ -218,13 +218,6 @@ js
 ]
 [
 "
-browser_ShortcutUtils_hasShortcut
-.
-js
-"
-]
-[
-"
 browser_ShortcutUtils_modifierOrder
 .
 js

@@ -430,17 +430,6 @@ gNavToolbox
 ]
 ;
 declare
-var
-gNavigatorBundle
-:
-BrowserWindow
-[
-"
-gNavigatorBundle
-"
-]
-;
-declare
 const
 DynamicShortcutTooltip
 :
