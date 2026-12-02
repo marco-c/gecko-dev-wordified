@@ -90,8 +90,6 @@ mozpack
 path
 as
 mozpath
-import
-requests
 from
 mozbuild
 .
@@ -4271,7 +4269,11 @@ else
                     
 req
 =
-requests
+self
+.
+source_host
+.
+session
 .
 get
 (
