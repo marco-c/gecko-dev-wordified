@@ -506,6 +506,13 @@ js
 ]
 [
 "
+browser_sidebar_tooltips_without_shortcut
+.
+js
+"
+]
+[
+"
 browser_syncedtabs_sidebar
 .
 js
