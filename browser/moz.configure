@@ -91,13 +91,6 @@ True
 imply_option
 (
 "
-MOZ_NORMANDY
-"
-True
-)
-imply_option
-(
-"
 MOZ_PROFILE_MIGRATOR
 "
 True
@@ -724,9 +717,6 @@ moz_child_process_name
 moz_eme_process_name
 moz_gpu_process_name
 moz_pkcs11_process_name
-milestone
-.
-is_nightly
 disable_smart_cards
 target
 "
@@ -801,7 +791,6 @@ child_process_name
 eme_process_name
 gpu_process_name
 pkcs11_process_name
-is_nightly
 no_smart_cards
 target
 default_browser_agent
@@ -1014,8 +1003,6 @@ DMOZ_ANGLE_RENDERER
 "
 )
 if
-is_nightly
-and
 not
 no_smart_cards
 :

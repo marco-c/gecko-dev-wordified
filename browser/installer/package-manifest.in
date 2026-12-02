@@ -473,9 +473,6 @@ MOZ_GPU_PROCESS_NAME
 app
 /
 #
-ifdef
-NIGHTLY_BUILD
-#
 ifndef
 MOZ_NO_SMART_CARDS
 BINPATH
@@ -484,8 +481,6 @@ MOZ_PKCS11_PROCESS_NAME
 .
 app
 /
-#
-endif
 #
 endif
 #
