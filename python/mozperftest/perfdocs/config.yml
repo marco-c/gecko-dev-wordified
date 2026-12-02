@@ -983,6 +983,14 @@ js
 "
 "
 "
+browser_shadowHostManyChildren
+.
+js
+"
+:
+"
+"
+"
 browser_testCSSVisibilityChange
 .
 js
