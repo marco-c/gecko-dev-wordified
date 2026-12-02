@@ -266,6 +266,12 @@ InitParams
 nsString
 mOrigin
 ;
+nsCString
+mNodeId
+;
+MFCDMStoreType
+mStoreType
+;
 CopyableTArray
 <
 nsString
