@@ -130,11 +130,5 @@ returns
 )
 ;
 }
-null
-[
-"
-arraybuffer
-"
-]
 )
 ;
