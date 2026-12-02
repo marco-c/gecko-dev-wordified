@@ -797,7 +797,7 @@ SafariProfileMigrator
 .
 prototype
 "
-getMigrateData
+getImportableMigrateData
 "
 )
 .
