@@ -1013,7 +1013,7 @@ DOMString
 )
 html
 optional
-SetHTMLUnsafeOptions
+ParseHTMLUnsafeOptions
 options
 =
 {

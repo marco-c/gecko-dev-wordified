@@ -143078,7 +143078,7 @@ TrustedHTMLOrString
 &
 aHTML
 const
-SetHTMLUnsafeOptions
+ParseHTMLUnsafeOptions
 &
 aOptions
 nsIPrincipal
