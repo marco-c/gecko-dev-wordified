@@ -48948,6 +48948,9 @@ paddingInlineEnd
 "
 width
 "
+"
+fill
+"
 ]
 ;
 const
