@@ -18464,8 +18464,9 @@ Update
 OriginInfo
 too
 if
+the
 temporary
-storage
+origin
 was
 already
 initialized
@@ -18476,6 +18477,14 @@ aQuotaManager
 .
 IsTemporaryStorageInitializedInternal
 (
+)
+&
+&
+aQuotaManager
+.
+IsTemporaryOriginInitializedInternal
+(
+originMetadata
 )
 )
 {

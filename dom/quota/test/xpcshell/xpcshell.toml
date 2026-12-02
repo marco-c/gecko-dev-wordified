@@ -691,6 +691,13 @@ js
 ]
 [
 "
+test_persist_originNotInMemory
+.
+js
+"
+]
+[
+"
 test_quotaClientInteractions
 .
 js
