@@ -1005,15 +1005,11 @@ of
 sphinx
 search
 on
-firefox
--
 source
--
-docs
 .
-mozilla
+firefox
 .
-org
+com
 if
 (
     
