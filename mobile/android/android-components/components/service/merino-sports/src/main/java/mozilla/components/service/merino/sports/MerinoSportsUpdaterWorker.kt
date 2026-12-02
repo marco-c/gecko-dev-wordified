@@ -190,13 +190,13 @@ try
 {
 when
 {
-MerinoSportsUseCases
+GlobalMerinoSportsDependencyProvider
+.
+requireUseCases
 (
 )
 .
 refreshMatches
-.
-invoke
 (
 )
 -

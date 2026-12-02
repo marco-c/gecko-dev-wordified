@@ -3490,6 +3490,16 @@ sports
 .
 merinoMatchesStorage
 }
+useCases
+=
+lazy
+{
+components
+.
+sports
+.
+merinoSportsUseCases
+}
 )
 initializeRemoteSettingsSupport
 (
