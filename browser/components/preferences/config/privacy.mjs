@@ -20026,6 +20026,8 @@ extension
 controlling
 -
 doh
+-
+noicon
 "
 }
 onUserChange
@@ -21995,6 +21997,8 @@ blocking
 all
 -
 trackers
+-
+noicon
 "
 allowControl
 :
@@ -23695,6 +23699,8 @@ blocking
 all
 -
 trackers
+-
+noicon
 "
 }
 disabled
