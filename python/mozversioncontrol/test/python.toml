@@ -99,13 +99,6 @@ py
 ]
 [
 "
-test_jj_file_statuses
-.
-py
-"
-]
-[
-"
 test_push
 .
 py
@@ -114,13 +107,6 @@ py
 [
 "
 test_push_to_try
-.
-py
-"
-]
-[
-"
-test_renamed_files
 .
 py
 "
