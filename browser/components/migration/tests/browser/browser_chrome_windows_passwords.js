@@ -676,7 +676,7 @@ ChromeProfileMigrator
 .
 prototype
 "
-getImportableMigrateData
+getMigrateData
 "
 )
 .
