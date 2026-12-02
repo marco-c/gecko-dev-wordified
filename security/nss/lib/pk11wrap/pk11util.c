@@ -3959,19 +3959,6 @@ return
 publicFlags
 ;
 }
-unsigned
-long
-SECMOD_InternaltoPubCipherFlags
-(
-unsigned
-long
-internalFlags
-)
-{
-return
-internalFlags
-;
-}
 /
 *
 Funtion
@@ -9582,7 +9569,6 @@ slots
 [
 i
 ]
-PR_TRUE
 )
 ;
 /
