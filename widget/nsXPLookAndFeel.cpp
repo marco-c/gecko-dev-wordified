@@ -827,6 +827,11 @@ windowsMicaPopups
 "
 ui
 .
+windows11
+"
+"
+ui
+.
 macBigSurTheme
 "
 "

@@ -86,6 +86,14 @@ titlebar
 -
 moz
 -
+windows
+-
+11
+"
+"
+-
+moz
+-
 swipe
 -
 animation
