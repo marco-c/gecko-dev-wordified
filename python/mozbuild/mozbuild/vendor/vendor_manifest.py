@@ -7353,6 +7353,32 @@ source_suffixes
 +
 header_suffixes
         
+#
+Registering
+the
+vendored
+changes
+with
+version
+control
+has
+staged
+them
+        
+#
+on
+Git
+so
+they
+are
+no
+longer
+in
+the
+unstaged
+diff
+.
+        
 files_removed
 =
 self
@@ -7361,10 +7387,13 @@ repository
 .
 get_changed_files
 (
-diff_filter
-=
 "
 D
+"
+mode
+=
+"
+staged
 "
 )
         
@@ -7376,10 +7405,13 @@ repository
 .
 get_changed_files
 (
-diff_filter
-=
 "
 A
+"
+mode
+=
+"
+staged
 "
 )
         
