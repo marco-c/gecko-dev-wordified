@@ -13002,6 +13002,9 @@ GetLength
 )
 aSelected
 mSelectionType
+mHighlightData
+.
+mHighlightName
 )
 ;
 }
@@ -13633,6 +13636,9 @@ MayCrossShadowBoundaryEndOffset
 )
 aSelect
 mSelectionType
+mHighlightData
+.
+mHighlightName
 )
 ;
 return
@@ -14074,6 +14080,9 @@ startOffset
 endOffset
 aSelect
 mSelectionType
+mHighlightData
+.
+mHighlightName
 )
 ;
 }
@@ -14541,6 +14550,9 @@ MayCrossShadowBoundaryEndOffset
 )
 aSelect
 mSelectionType
+mHighlightData
+.
+mHighlightName
 )
 ;
 return
