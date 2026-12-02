@@ -1165,6 +1165,9 @@ offset
 offsets
 )
 {
+if
+(
+!
 file
 -
 >
@@ -1172,7 +1175,14 @@ set_offset
 (
 offset
 )
+)
+{
+return
+FONT_COMPRESSION_FAILURE
+(
+)
 ;
+}
 Font
 &
 font
