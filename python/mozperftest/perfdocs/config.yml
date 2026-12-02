@@ -998,6 +998,14 @@ js
 :
 "
 "
+"
+browser_addClickListenersToHiddenNodes
+.
+js
+"
+:
+"
+"
 toolkit
 /
 components
