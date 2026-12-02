@@ -250,7 +250,7 @@ template
 typename
 T
 >
-bool
+void
 FutexImpl
 <
 T
@@ -275,9 +275,6 @@ void
 mValue
 )
 )
-;
-return
-false
 ;
 }
 template
