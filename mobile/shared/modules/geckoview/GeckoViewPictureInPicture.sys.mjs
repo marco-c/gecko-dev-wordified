@@ -453,10 +453,7 @@ on
 request
 (
 sourceWGP
-{
 videoRef
-videoDetails
-}
 sourceDispatcher
 )
 {
@@ -692,7 +689,6 @@ Launch
 placementToken
 :
 token
-videoDetails
 }
 )
 ;
@@ -1073,6 +1069,8 @@ request
 (
 wgp
 found
+.
+videoRef
 sourceDispatcher
 )
 ;
@@ -1091,9 +1089,11 @@ found
 ?
 {
 wgp
-video
+videoRef
 :
 found
+.
+videoRef
 }
 :
 null
@@ -1307,6 +1307,8 @@ request
 (
 wgp
 found
+.
+videoRef
 sourceDispatcher
 )
 ;
@@ -1319,9 +1321,11 @@ push
 (
 {
 wgp
-video
+videoRef
 :
 found
+.
+videoRef
 }
 )
 ;
@@ -1395,7 +1399,7 @@ fallback
 wgp
 fallback
 .
-video
+videoRef
 sourceDispatcher
 )
 ;

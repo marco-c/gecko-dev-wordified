@@ -385,18 +385,6 @@ engine
 .
 media
 .
-PictureInPictureVideoDetails
-import
-mozilla
-.
-components
-.
-concept
-.
-engine
-.
-media
-.
 RecordingDevice
 import
 mozilla
@@ -1519,9 +1507,6 @@ onEnterPictureInPicture
 session
 :
 EngineSession
-videoDetails
-:
-PictureInPictureVideoDetails
 )
 {
 dispatchAsync
@@ -1532,7 +1517,6 @@ EnterAction
 (
 tabId
 session
-videoDetails
 )
 )
 }

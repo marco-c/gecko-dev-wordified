@@ -203,18 +203,6 @@ mozilla
 .
 components
 .
-concept
-.
-engine
-.
-media
-.
-PictureInPictureVideoDetails
-import
-mozilla
-.
-components
-.
 support
 .
 test
@@ -317,19 +305,6 @@ EngineSession
 mock
 (
 )
-private
-val
-videoDetails
-=
-PictureInPictureVideoDetails
-(
-videoWidth
-=
-1920
-videoHeight
-=
-1080
-)
 Test
 fun
 GIVEN
@@ -403,7 +378,6 @@ EnterAction
 tab
 "
 newEngineSession
-videoDetails
 )
 )
 dispatcher
@@ -432,7 +406,6 @@ PictureInPictureSession
 tab
 "
 newEngineSession
-videoDetails
 )
 store
 .
@@ -522,7 +495,6 @@ PictureInPictureSession
 other
 "
 replacedEngineSession
-videoDetails
 )
 requestedTabId
 =
@@ -543,7 +515,6 @@ EnterAction
 tab
 "
 newEngineSession
-videoDetails
 )
 )
 dispatcher
@@ -588,7 +559,6 @@ PictureInPictureSession
 tab
 "
 newEngineSession
-videoDetails
 )
 store
 .
@@ -668,7 +638,6 @@ PictureInPictureSession
 tab
 "
 replacedEngineSession
-videoDetails
 )
 requestedTabId
 =
@@ -691,7 +660,6 @@ tab
 mock
 (
 )
-videoDetails
 )
 )
 dispatcher
@@ -783,7 +751,6 @@ EnterAction
 tab
 "
 newEngineSession
-videoDetails
 )
 )
 dispatcher
@@ -908,7 +875,6 @@ PictureInPictureSession
 other
 "
 shownEngineSession
-videoDetails
 )
 requestedTabId
 =
@@ -929,7 +895,6 @@ EnterAction
 tab
 "
 newEngineSession
-videoDetails
 )
 )
 dispatcher
@@ -985,7 +950,6 @@ PictureInPictureSession
 other
 "
 shownEngineSession
-videoDetails
 )
 store
 .
@@ -1066,7 +1030,6 @@ EnterAction
 tab
 "
 newEngineSession
-videoDetails
 )
 )
 dispatcher
@@ -1171,7 +1134,6 @@ PictureInPictureSession
 tab
 "
 shownEngineSession
-videoDetails
 )
 )
 )
@@ -1280,7 +1242,6 @@ PictureInPictureSession
 tab
 "
 shownEngineSession
-videoDetails
 )
 )
 )
