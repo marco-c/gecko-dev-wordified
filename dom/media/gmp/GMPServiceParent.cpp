@@ -9350,6 +9350,11 @@ size
 aMaxLength
 )
 {
+PR_Close
+(
+f
+)
+;
 return
 NS_ERROR_FAILURE
 ;
