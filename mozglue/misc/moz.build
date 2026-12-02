@@ -802,6 +802,16 @@ Decimal
 cpp
 "
 ]
+SOURCE_HEADERS
++
+=
+[
+"
+TsanMutexAnnotations
+.
+h
+"
+]
 if
 CONFIG
 [

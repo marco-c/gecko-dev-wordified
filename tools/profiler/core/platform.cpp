@@ -3510,7 +3510,7 @@ aJsonValue
 )
 ;
 }
-MOZ_RUNINIT
+MOZ_GLOBINIT
 /
 *
 static
@@ -3923,7 +3923,7 @@ mLock
 ;
 }
 ;
-MOZ_RUNINIT
+MOZ_GLOBINIT
 /
 *
 static
@@ -14591,7 +14591,7 @@ detail
 :
 BaseProfilerAutoLock
 ;
-MOZ_RUNINIT
+MOZ_GLOBINIT
 static
 ProfilerStateChangeMutex
 gProfilerStateChangeMutex

@@ -91,7 +91,7 @@ sRegistryContainer
 static
 *
 /
-MOZ_RUNINIT
+MOZ_GLOBINIT
 ThreadRegistry
 :
 :
