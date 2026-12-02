@@ -1637,17 +1637,6 @@ about
 -
 webrtc
 -
-current
--
-framerate
--
-label
-=
-Framerate
-about
--
-webrtc
--
 width
 -
 px

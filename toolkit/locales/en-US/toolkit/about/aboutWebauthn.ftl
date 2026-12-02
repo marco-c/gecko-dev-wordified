@@ -1112,15 +1112,6 @@ button
 =
 Start
 enrollment
-about
--
-webauthn
--
-update
--
-button
-=
-Update
 #
 #
 Authenticator
