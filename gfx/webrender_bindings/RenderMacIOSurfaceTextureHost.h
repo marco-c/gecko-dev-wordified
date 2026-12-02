@@ -128,6 +128,13 @@ RenderTextureHostSWGL
 {
 public
 :
+static
+constexpr
+size_t
+kMaxPlanes
+=
+3
+;
 explicit
 RenderMacIOSurfaceTextureHost
 (
@@ -338,7 +345,7 @@ mGL
 GLuint
 mTextureHandles
 [
-3
+kMaxPlanes
 ]
 ;
 }

@@ -1056,7 +1056,7 @@ return
 false
 ;
 }
-MOZ_ASSERT
+MOZ_RELEASE_ASSERT
 (
 mPlanes
 .
@@ -1065,7 +1065,16 @@ size
 )
 <
 =
-3
+std
+:
+:
+size
+(
+aInfo
+-
+>
+textures
+)
 )
 ;
 for
