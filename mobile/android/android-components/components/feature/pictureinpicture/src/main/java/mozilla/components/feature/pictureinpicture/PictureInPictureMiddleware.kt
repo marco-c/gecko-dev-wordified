@@ -348,6 +348,9 @@ tabId
 action
 .
 engineSession
+action
+.
+videoDetails
 )
 )
 }
