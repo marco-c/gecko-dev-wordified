@@ -1134,6 +1134,14 @@ status
 {
 IPProtectionStatus
 .
+Enabled
+-
+>
+MenuItemState
+.
+ACTIVE
+IPProtectionStatus
+.
 DataLimitReached
 -
 >

@@ -781,6 +781,11 @@ badgeState
 MenuItemState
 .
 ACTIVE
+state
+=
+MenuItemState
+.
+ACTIVE
 )
 provider
 .
