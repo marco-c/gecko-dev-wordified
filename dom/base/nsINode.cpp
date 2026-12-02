@@ -4283,6 +4283,14 @@ sMutationObserverCallbackBitsGeneration
 =
 0
 ;
+uint64_t
+nsINode
+:
+:
+sChildListGeneration
+=
+0
+;
 static_assert
 (
 alignof
@@ -15556,6 +15564,10 @@ RemoveFromCache
 this
 )
 ;
++
++
+sChildListGeneration
+;
 if
 (
 mFirstChild
@@ -15639,6 +15651,10 @@ RemoveFromCache
 (
 this
 )
+;
++
++
+sChildListGeneration
 ;
 ChildIndexCache
 :
@@ -15745,6 +15761,10 @@ RemoveFromCache
 (
 this
 )
+;
++
++
+sChildListGeneration
 ;
 /
 /
