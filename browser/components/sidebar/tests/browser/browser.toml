@@ -229,6 +229,13 @@ js
 ]
 [
 "
+browser_history_sidebar_containers
+.
+js
+"
+]
+[
+"
 browser_history_sidebar_drag_and_drop
 .
 js
@@ -493,6 +500,13 @@ js
 [
 "
 browser_sidebar_splitter_keyboard
+.
+js
+"
+]
+[
+"
+browser_sidebar_tooltips_without_shortcut
 .
 js
 "
