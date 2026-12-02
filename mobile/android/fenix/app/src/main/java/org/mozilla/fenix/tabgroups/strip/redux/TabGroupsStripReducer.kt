@@ -215,5 +215,11 @@ ExpandGroupClicked
 -
 >
 state
+TabGroupsStripAction
+.
+StripScrolled
+-
+>
+state
 }
 }

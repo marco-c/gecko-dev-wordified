@@ -475,6 +475,10 @@ groupId
 is
 TabGroupsStripAction
 .
+StripScrolled
+is
+TabGroupsStripAction
+.
 TabGroupChanged
 is
 TabGroupsStripAction
