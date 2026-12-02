@@ -8313,7 +8313,7 @@ type
 Boolean
 default
 :
-true
+false
 enabled
 :
 description
@@ -8339,7 +8339,7 @@ type
 Boolean
 default
 :
-true
+false
 pairing
 -
 signin
