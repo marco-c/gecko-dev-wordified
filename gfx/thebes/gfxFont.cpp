@@ -21772,11 +21772,6 @@ mFUnitsConvFactor
 )
 ;
 }
-if
-(
-layers
-)
-{
 auto
 face
 (
@@ -21820,10 +21815,6 @@ Colors
 (
 )
 )
-;
-}
-return
-false
 ;
 }
 void
