@@ -328,16 +328,3 @@ digestId
 }
 }
 ;
-export
-function
-_clearDigestHighlightsForTesting
-(
-)
-{
-_clearedHighlightDigestIds
-.
-clear
-(
-)
-;
-}

@@ -124,6 +124,17 @@ test
 /
 browser
 /
+digests
+/
+browser
+.
+toml
+"
+"
+test
+/
+browser
+/
 firstrun
 /
 browser

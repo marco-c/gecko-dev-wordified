@@ -73,7 +73,9 @@ afterEach
 =
 >
 {
-_resetResumeSectionHiddenForTesting
+ResumeActivity
+.
+clearSectionHiddenForSession
 (
 )
 ;
