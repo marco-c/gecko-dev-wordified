@@ -1433,7 +1433,7 @@ WINNT
 :
 syscallsSandboxMinLevel
 =
-1
+6
 ;
 break
 ;
