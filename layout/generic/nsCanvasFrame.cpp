@@ -430,6 +430,15 @@ NodePrincipal
 IsSystemPrincipal
 (
 )
+&
+&
+!
+doc
+-
+>
+IsStaticDocument
+(
+)
 )
 {
 nsNodeInfoManager
