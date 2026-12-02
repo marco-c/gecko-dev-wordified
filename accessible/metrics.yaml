@@ -203,9 +203,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-A11Y_ALWAYS_UNDERLINE_LINKS
 hcm_background
 :
 type
@@ -290,9 +287,6 @@ never
 unit
 :
 nscolor
-telemetry_mirror
-:
-A11Y_HCM_BACKGROUND
 hcm_foreground
 :
 type
@@ -377,9 +371,6 @@ never
 unit
 :
 nscolor
-telemetry_mirror
-:
-A11Y_HCM_FOREGROUND
 backplate
 :
 type
@@ -455,9 +446,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-A11Y_BACKPLATE
 instantiators
 :
 type
@@ -558,9 +546,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-A11Y_INSTANTIATORS
 invert_colors
 :
 type
@@ -636,9 +621,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-A11Y_INVERT_COLORS
 theme
 :
 type
@@ -747,9 +729,6 @@ default
 always
 -
 never
-telemetry_mirror
-:
-A11Y_THEME
 consumers
 :
 type
@@ -914,9 +893,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-A11Y_CONSUMERS
 tree_update_timing
 :
 type
