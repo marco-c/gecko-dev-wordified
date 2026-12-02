@@ -2307,6 +2307,8 @@ address
 &
 &
 (
+existing
+.
 len
 >
 0
@@ -2322,6 +2324,8 @@ usize
 :
 next_power_of_two
 (
+existing
+.
 len
 )
 32
@@ -2337,6 +2341,8 @@ Layout
 :
 from_size_align_unchecked
 (
+existing
+.
 len
 align
 )
