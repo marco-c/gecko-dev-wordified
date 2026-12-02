@@ -3680,6 +3680,14 @@ sBlocklistInitAttempted
 =
 true
 ;
+SetDllBlocklistProcessTypeFlags
+(
+aInitFlags
+GetGeckoProcessType
+(
+)
+)
+;
 sInitFlags
 =
 aInitFlags
