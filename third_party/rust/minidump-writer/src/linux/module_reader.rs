@@ -412,7 +412,7 @@ text
 section
 :
 {
-section
+generated
 }
 "
 )

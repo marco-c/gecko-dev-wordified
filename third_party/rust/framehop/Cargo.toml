@@ -112,7 +112,7 @@ version
 "
 0
 .
-15
+16
 .
 0
 "
@@ -242,7 +242,7 @@ license
 =
 "
 MIT
-/
+OR
 Apache
 -
 2
@@ -395,7 +395,7 @@ version
 "
 0
 .
-32
+33
 "
 features
 =
@@ -491,7 +491,7 @@ version
 "
 0
 .
-37
+39
 "
 [
 profile

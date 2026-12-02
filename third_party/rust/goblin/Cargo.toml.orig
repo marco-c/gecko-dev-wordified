@@ -11,9 +11,9 @@ version
 "
 0
 .
-9
+10
 .
-2
+7
 "
 authors
 =
@@ -70,6 +70,15 @@ gmail
 com
 >
 "
+"
+Kento
+<
+hrn832
+gmail
+.
+com
+>
+"
 ]
 categories
 =
@@ -102,7 +111,7 @@ goblin
 edition
 =
 "
-2021
+2024
 "
 rust
 -
@@ -111,7 +120,7 @@ version
 "
 1
 .
-63
+85
 .
 0
 "
@@ -248,7 +257,7 @@ version
 "
 0
 .
-12
+13
 "
 default
 -
@@ -437,7 +446,7 @@ stderrlog
 "
 0
 .
-5
+6
 .
-4
+0
 "

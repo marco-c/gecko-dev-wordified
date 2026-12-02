@@ -231,11 +231,11 @@ oneof
 attribute
 :
 {
+attr
 :
 ?
 }
 "
-attr
 )
 }
 ;

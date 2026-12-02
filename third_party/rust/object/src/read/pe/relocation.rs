@@ -671,10 +671,16 @@ u32
 )
 typ
 :
+pe
+:
+:
+BaseRelocationType
+(
 reloc
 >
 >
 12
+)
 }
 )
 ;
@@ -741,5 +747,8 @@ constants
 pub
 typ
 :
-u16
+pe
+:
+:
+BaseRelocationType
 }

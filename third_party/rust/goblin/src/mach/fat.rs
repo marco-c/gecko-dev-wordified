@@ -65,10 +65,10 @@ cputype
 :
 :
 {
-CpuSubType
-CpuType
 CPU_ARCH_ABI64
 CPU_SUBTYPE_MASK
+CpuSubType
+CpuType
 }
 ;
 use

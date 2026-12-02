@@ -46,6 +46,8 @@ CpuInfoFileOpen
 StackPointerMapping
 ThreadStackCopy
 CrashingThreadIpCopy
+EnumerateMappingsFromProc
+DebuggerRendezvousNotConsistent
 }
 }
 pub
@@ -133,6 +135,9 @@ process_reader
 ;
 mod
 serializers
+;
+mod
+vec_extension
 ;
 /
 /

@@ -51,8 +51,8 @@ scroll
 :
 :
 {
-Pread
 BE
+Pread
 }
 ;
 use
@@ -1023,6 +1023,10 @@ segment
 :
 :
 RelocationIterator
+<
+'
+_
+>
 segment
 :
 :
@@ -1167,6 +1171,10 @@ exports
 :
 :
 Export
+<
+'
+_
+>
 >
 >
 {
@@ -1244,6 +1252,10 @@ imports
 :
 :
 Import
+<
+'
+_
+>
 >
 >
 {
@@ -3257,6 +3269,10 @@ error
 Result
 <
 SingleArch
+<
+'
+_
+>
 >
 {
 if
@@ -3746,6 +3762,10 @@ self
 -
 >
 FatArchIterator
+<
+'
+_
+>
 {
 FatArchIterator
 {

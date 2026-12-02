@@ -266,9 +266,7 @@ coff
 :
 {
 CoffHeader
-ImageSymbol
-as
-_
+Symbol
 }
 ;
 /

@@ -337,6 +337,9 @@ Error
 :
 :
 UnsupportedSegmentSize
+(
+segment_selector_size
+)
 )
 ;
 }

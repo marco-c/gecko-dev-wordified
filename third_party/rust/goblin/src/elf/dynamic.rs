@@ -3977,6 +3977,8 @@ a
 Dyn
 ]
 {
+unsafe
+{
 let
 dynp
 =
@@ -4035,6 +4037,7 @@ idx
 as
 usize
 )
+}
 }
 /
 /
@@ -4125,6 +4128,8 @@ Dyn
 ]
 >
 {
+unsafe
+{
 for
 phdr
 in
@@ -4171,6 +4176,7 @@ usize
 }
 }
 None
+}
 }
 /
 /
@@ -4239,6 +4245,8 @@ a
 str
 >
 {
+unsafe
+{
 let
 mut
 needed
@@ -4284,8 +4292,11 @@ lib
 =
 &
 (
+&
+(
 *
 strtab
+)
 )
 [
 dynamic
@@ -4305,6 +4316,7 @@ lib
 }
 }
 needed
+}
 }
 }
 }

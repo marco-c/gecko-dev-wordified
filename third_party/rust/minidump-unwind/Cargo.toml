@@ -114,9 +114,9 @@ version
 "
 0
 .
-26
+27
 .
-1
+0
 "
 authors
 =
@@ -356,9 +356,9 @@ version
 "
 0
 .
-26
+27
 .
-1
+0
 "
 [
 dependencies
@@ -387,7 +387,7 @@ version
 "
 0
 .
-15
+16
 "
 optional
 =
@@ -436,9 +436,9 @@ version
 "
 0
 .
-26
+27
 .
-1
+0
 "
 [
 dependencies
@@ -452,9 +452,9 @@ version
 "
 0
 .
-26
+27
 .
-1
+0
 "
 [
 dependencies
@@ -466,7 +466,7 @@ version
 "
 0
 .
-36
+40
 "
 features
 =
@@ -493,7 +493,7 @@ version
 "
 0
 .
-12
+13
 .
 0
 "

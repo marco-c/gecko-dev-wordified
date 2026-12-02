@@ -5114,6 +5114,12 @@ extensions
 DW_OP_GNU_push_tls_address
 =
 0xe0
+DW_OP_GNU_uninit
+=
+0xf0
+DW_OP_GNU_encoded_addr
+=
+0xf1
 DW_OP_GNU_implicit_pointer
 =
 0xf2
@@ -5144,6 +5150,9 @@ DW_OP_GNU_addr_index
 DW_OP_GNU_const_index
 =
 0xfc
+DW_OP_GNU_variable_value
+=
+0xfd
 /
 /
 Wasm

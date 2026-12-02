@@ -109,9 +109,7 @@ version
 "
 1
 .
-71
-.
-1
+85
 "
 name
 =
@@ -125,9 +123,9 @@ version
 "
 0
 .
-13
+14
 .
-5
+6
 "
 authors
 =
@@ -293,7 +291,7 @@ version
 =
 0
 .
-14
+15
 "
 [
 dependencies
@@ -340,3 +338,13 @@ extra
 traits
 "
 ]
+[
+lints
+.
+clippy
+]
+collapsible_if
+=
+"
+allow
+"

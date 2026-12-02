@@ -8,7 +8,7 @@ vec
 Vec
 ;
 use
-std
+core
 :
 :
 mem

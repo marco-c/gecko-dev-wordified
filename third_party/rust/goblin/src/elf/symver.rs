@@ -696,10 +696,10 @@ section_header
 :
 :
 {
-SectionHeader
 SHT_GNU_VERDEF
 SHT_GNU_VERNEED
 SHT_GNU_VERSYM
+SectionHeader
 }
 ;
 use
@@ -5836,10 +5836,10 @@ super
 :
 :
 {
-Versym
-VERSYM_HIDDEN
 VER_NDX_GLOBAL
 VER_NDX_LOCAL
+VERSYM_HIDDEN
+Versym
 }
 ;
 use

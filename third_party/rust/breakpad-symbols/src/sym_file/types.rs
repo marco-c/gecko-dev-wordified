@@ -52,6 +52,7 @@ symbol
 [
 derive
 (
+Clone
 Debug
 Eq
 PartialEq
@@ -1957,6 +1958,7 @@ symbols
 [
 derive
 (
+Clone
 Debug
 PartialEq
 Eq
