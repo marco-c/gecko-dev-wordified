@@ -327,6 +327,13 @@ js
 ]
 [
 "
+test_clearStoragesForClient_originNotInMemory
+.
+js
+"
+]
+[
+"
 test_clearStoragesForOriginAttributesPattern
 .
 js
