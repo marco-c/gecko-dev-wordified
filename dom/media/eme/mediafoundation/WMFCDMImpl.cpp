@@ -175,9 +175,6 @@ Init
 (
 aParams
 .
-mOrigin
-aParams
-.
 mNodeId
 aParams
 .

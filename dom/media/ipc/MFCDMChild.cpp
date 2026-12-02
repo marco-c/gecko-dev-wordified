@@ -1497,10 +1497,6 @@ MFCDMChild
 Init
 (
 const
-nsAString
-&
-aOrigin
-const
 nsACString
 &
 aNodeId
@@ -1620,10 +1616,6 @@ aProxyCallback
 MFCDMInitParamsIPDL
 params
 {
-nsString
-(
-aOrigin
-)
 nsCString
 (
 aNodeId
