@@ -1141,7 +1141,7 @@ distanceThreshold
 "
 0
 .
-4
+6
 )
 testFlag
 :
