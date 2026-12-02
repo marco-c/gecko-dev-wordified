@@ -273,6 +273,13 @@ js
 ]
 [
 "
+test_ready_notification
+.
+js
+"
+]
+[
+"
 test_reconnect_retry
 .
 js
