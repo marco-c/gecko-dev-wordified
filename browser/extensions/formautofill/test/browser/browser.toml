@@ -373,6 +373,13 @@ js
 ]
 [
 "
+browser_creditCard_migration_nss_key
+.
+js
+"
+]
+[
+"
 browser_creditCard_primaryPassword
 .
 js

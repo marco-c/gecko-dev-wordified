@@ -2786,6 +2786,13 @@ OSKeyStore
 .
 decrypt
 ;
+const
+realDecryptWithNSSKeyStore
+=
+OSKeyStore
+.
+decryptWithNSSKeyStore
+;
 /
 /
 Shaped
@@ -2805,6 +2812,10 @@ message
 OSKeyStore
 .
 decrypt
+=
+OSKeyStore
+.
+decryptWithNSSKeyStore
 =
 async
 function
@@ -2843,6 +2854,12 @@ OSKeyStore
 decrypt
 =
 realDecrypt
+;
+OSKeyStore
+.
+decryptWithNSSKeyStore
+=
+realDecryptWithNSSKeyStore
 ;
 }
 Assert
