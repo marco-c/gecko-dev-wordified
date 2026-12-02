@@ -118,6 +118,13 @@ js
 ]
 [
 "
+browser_settings_pref_locks
+.
+js
+"
+]
+[
+"
 browser_settings_pref_observers
 .
 js
