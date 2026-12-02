@@ -130,6 +130,7 @@ notRestoredReasons
 readonly
 attribute
 PerformanceTimingConfidence
+?
 confidence
 ;
 [

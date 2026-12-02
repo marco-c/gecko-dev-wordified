@@ -92,6 +92,16 @@ options
 }
 )
 ;
+undefined
+waitForToolsUntil
+(
+Promise
+<
+any
+>
+promise
+)
+;
 Promise
 <
 sequence

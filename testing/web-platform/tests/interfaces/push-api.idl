@@ -454,11 +454,13 @@ PushSubscriptionChangeEventInit
 ExtendableEventInit
 {
 PushSubscription
+?
 newSubscription
 =
 null
 ;
 PushSubscription
+?
 oldSubscription
 =
 null
