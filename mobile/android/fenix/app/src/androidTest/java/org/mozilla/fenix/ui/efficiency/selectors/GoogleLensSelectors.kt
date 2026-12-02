@@ -304,8 +304,8 @@ IDENTITY_ANCHOR
 /
 "
 Try
-it
-now
+Google
+Lens
 "
 on
 the
@@ -326,9 +326,9 @@ and
 opens
 the
 Lens
+/
+/
 camera
-/
-/
 screen
 (
 where
@@ -339,7 +339,7 @@ lives
 )
 .
 val
-OPT_OUT_TRY_IT_NOW
+OPT_OUT_TRY_GOOGLE_LENS
 =
 Selector
 (
@@ -356,7 +356,7 @@ R
 .
 string
 .
-lens_opt_out_try_it_now_button
+lens_opt_out_try_google_lens_button
 )
 description
 =
@@ -368,8 +368,8 @@ opt
 out
 '
 Try
-it
-now
+Google
+Lens
 '
 button
 "

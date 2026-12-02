@@ -314,8 +314,8 @@ sheet
 (
 "
 Try
-it
-now
+Google
+Lens
 "
 )
 :
@@ -341,7 +341,7 @@ mozClick
 (
 GoogleLensSelectors
 .
-OPT_OUT_TRY_IT_NOW
+OPT_OUT_TRY_GOOGLE_LENS
 )
 return
 this
