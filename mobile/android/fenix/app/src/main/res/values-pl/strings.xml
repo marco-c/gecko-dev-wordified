@@ -8442,7 +8442,7 @@ sprz
 towej
 i
 \
-u00a0sposobu
+u00a0sposobie
 korzystania
 z
 \
@@ -10428,7 +10428,8 @@ egnaj
 si
 z
 \
-u00a0koszmarnymi
+u00a0niepokoj
+cymi
 elementami
 ledz
 cymi
@@ -10612,7 +10613,7 @@ dzenie
 w
 \
 u00a0mgnieniu
-okna
+oka
 .
 Twoje
 dane
@@ -18227,7 +18228,7 @@ wallpapers_onboarding_dialog_title_text
 >
 Wypr
 buj
-odrobiny
+odrobin
 koloru
 <
 /
@@ -30214,7 +30215,7 @@ name
 tab_group_color_purple
 "
 >
-Purpurowy
+Fioletowy
 <
 /
 string
@@ -34133,8 +34134,6 @@ o
 Co
 powinno
 si
-by
-o
 sta
 ?
 Powiedz
@@ -37073,8 +37072,7 @@ bookmark_item_menu_button_content_description
 "
 >
 Menu
-element
-w
+elementu
 %
 s
 <
@@ -53013,6 +53011,13 @@ name
 =
 "
 ip_protection_data_limit_value
+"
+tools
+:
+ignore
+=
+"
+UnusedResources
 "
 >
 Pozosta
@@ -77057,8 +77062,10 @@ name
 settings_search_title
 "
 >
-Ustawienia
-wyszukiwania
+Szukaj
+w
+\
+u00a0ustawieniach
 <
 /
 string

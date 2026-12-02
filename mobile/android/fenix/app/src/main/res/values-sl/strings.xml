@@ -50618,6 +50618,13 @@ name
 "
 ip_protection_data_limit_value
 "
+tools
+:
+ignore
+=
+"
+UnusedResources
+"
 >
 Preostalo
 :
@@ -65677,6 +65684,7 @@ certificate_details_panel_issued_to_label
 >
 Potrdilo
 izdano
+za
 :
 <
 /

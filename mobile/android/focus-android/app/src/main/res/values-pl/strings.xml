@@ -2788,8 +2788,8 @@ preference_autocomplete_title_remove
 "
 >
 Usu
-inny
-adres
+inne
+adresy
 <
 /
 string
@@ -2985,7 +2985,6 @@ preference_autocomplete_add_confirmation
 Dodano
 nowy
 adres
-.
 <
 /
 string
