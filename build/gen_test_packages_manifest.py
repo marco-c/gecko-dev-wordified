@@ -95,6 +95,12 @@ mochitest
 "
     
 "
+mochitest
+-
+perftest
+"
+    
+"
 reftest
 "
     
@@ -172,6 +178,12 @@ cppunittest
     
 "
 mochitest
+"
+    
+"
+mochitest
+-
+perftest
 "
     
 "

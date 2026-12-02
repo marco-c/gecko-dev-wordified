@@ -118,6 +118,8 @@ artifact
 target
 .
 mochitest
+-
+perftest
 .
 tests
 .
