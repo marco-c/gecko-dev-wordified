@@ -67,6 +67,16 @@ TestConfigHelpers
 .
 cpp
 "
+"
+TestFontFileValidator
+.
+cpp
+"
+"
+TestSandboxBrokerLaunch
+.
+cpp
+"
 ]
 for
 var
