@@ -803,6 +803,10 @@ append
 "
 )
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -928,6 +932,10 @@ ret
 )
 ;
 }
+if
+(
+DEBUG
+)
 Log
 .
 d

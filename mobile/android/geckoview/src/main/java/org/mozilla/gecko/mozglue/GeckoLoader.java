@@ -197,6 +197,14 @@ GeckoLoader
 ;
 private
 static
+final
+boolean
+DEBUG
+=
+false
+;
+private
+static
 File
 sGREDir
 ;
@@ -1490,6 +1498,10 @@ substring
 lastSlash
 )
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -2009,6 +2021,10 @@ byte
 int
 read
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d

@@ -265,6 +265,14 @@ LOGTAG
 CrashPull
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 /
 *
 *
@@ -570,6 +578,10 @@ EventCallback
 callback
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d

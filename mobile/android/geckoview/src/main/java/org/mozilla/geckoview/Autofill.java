@@ -6806,6 +6806,10 @@ EventCallback
 callback
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d

@@ -191,6 +191,14 @@ LOGTAG
 EnterpriseRoots
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 /
 /
 Gecko
@@ -758,6 +766,10 @@ cee
 }
 }
 }
+if
+(
+DEBUG
+)
 Log
 .
 d

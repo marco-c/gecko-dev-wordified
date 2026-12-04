@@ -570,6 +570,14 @@ Prompts
 ;
 private
 static
+final
+boolean
+DEBUG
+=
+false
+;
+private
+static
 class
 PromptStorage
 implements
@@ -1035,6 +1043,10 @@ EventCallback
 callback
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d

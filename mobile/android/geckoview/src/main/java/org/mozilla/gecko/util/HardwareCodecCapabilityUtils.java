@@ -179,6 +179,14 @@ LOGTAG
 HardwareCodecCapability
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 /
 /
 List
@@ -1135,6 +1143,11 @@ getEncoderInfos
 true
 )
 ;
+if
+(
+DEBUG
+)
+{
 for
 (
 final
@@ -1158,6 +1171,7 @@ support
 typeit
 )
 ;
+}
 }
 return
 mimeTypes
@@ -1709,6 +1723,10 @@ String
 aMimeType
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -1933,6 +1951,10 @@ next
 one
 .
 }
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -1997,6 +2019,11 @@ getCapabilitiesForType
 aMimeType
 )
 ;
+if
+(
+DEBUG
+)
+{
 for
 (
 final
@@ -2078,6 +2105,7 @@ level
 )
 )
 ;
+}
 }
 final
 int
@@ -2500,6 +2528,10 @@ video
 )
 )
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d

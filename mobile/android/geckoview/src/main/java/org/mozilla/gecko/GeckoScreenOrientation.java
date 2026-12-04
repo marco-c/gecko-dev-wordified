@@ -182,6 +182,14 @@ LOGTAG
 GeckoScreenOrientation
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 /
 /
 Make
@@ -942,6 +950,10 @@ mScreenOrientation
 =
 screenOrientation
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d
