@@ -770,8 +770,15 @@ aUnitType
 SVG_ANGLETYPE_GRAD
 ;
 }
+/
+*
 static
+*
+/
 bool
+SVGAnimatedOrient
+:
+:
 GetValueFromString
 (
 const
