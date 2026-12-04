@@ -107,6 +107,12 @@ mozilla
 .
 components
 .
+ExperimentalAndroidComponentsApi
+import
+mozilla
+.
+components
+.
 feature
 .
 ipprotection
@@ -329,6 +335,16 @@ item
 .
 *
 /
+OptIn
+(
+ExperimentalAndroidComponentsApi
+:
+:
+class
+)
+/
+/
+currentAuthProvider
 internal
 fun
 IPProtectionState
@@ -355,4 +371,7 @@ Metered
 ?
 .
 max
+currentAuthProvider
+=
+currentAuthProvider
 )
