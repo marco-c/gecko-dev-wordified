@@ -875,7 +875,7 @@ recordKeyRegenerationEvent
 (
 KeyRegenerationEventReason
 .
-Other
+OTHER
 )
 tryWithStorageOr
 (
