@@ -1905,6 +1905,7 @@ EnumerationFlag
 AllowPermissionRequest
 EnumerateAudioOutputs
 ForceFakes
+ChromeCaller
 }
 ;
 using

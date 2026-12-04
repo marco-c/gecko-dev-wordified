@@ -3422,6 +3422,8 @@ MediaSourceEnum
 aMediaSource
 MediaSinkEnum
 aMediaSink
+bool
+aChromeCaller
 nsTArray
 <
 RefPtr

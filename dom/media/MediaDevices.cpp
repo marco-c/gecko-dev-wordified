@@ -2780,6 +2780,13 @@ MediaSinkEnum
 :
 :
 Other
+/
+*
+aChromeCaller
+=
+*
+/
+false
 fakeDevices
 )
 ;
@@ -2840,6 +2847,13 @@ MediaSinkEnum
 :
 :
 Other
+/
+*
+aChromeCaller
+=
+*
+/
+false
 fakeDevices
 )
 ;
