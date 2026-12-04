@@ -5683,7 +5683,7 @@ image
 =
 button
 .
-icon
+iconImage
 ;
 if
 (
