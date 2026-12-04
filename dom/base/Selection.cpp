@@ -11557,6 +11557,15 @@ to
 that
 behavior
 .
+Ranges
+with
+equal
+starts
+are
+in
+order
+already
+.
 if
 (
 compareResult
@@ -11565,9 +11574,8 @@ valueOr
 (
 1
 )
-!
-=
-1
+<
+0
 )
 {
 rangeOrderHasChanged
