@@ -172,11 +172,6 @@ WindowRenderer
 .
 h
 "
-"
-WrPathRecorder
-.
-h
-"
 ]
 EXPORTS
 .
@@ -266,11 +261,6 @@ cpp
 "
 "
 WindowRenderer
-.
-cpp
-"
-"
-WrPathRecorder
 .
 cpp
 "
