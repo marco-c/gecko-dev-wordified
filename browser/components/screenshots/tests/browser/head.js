@@ -268,13 +268,11 @@ src
 /
 /
 /
-browser
+toolkit
 /
-components
+modules
 /
-screenshots
-/
-ScreenshotsUtils
+ScreenshotDimensions
 .
 sys
 .

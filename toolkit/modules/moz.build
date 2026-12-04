@@ -1751,6 +1751,13 @@ sys
 .
 mjs
 "
+"
+ScreenshotDimensions
+.
+sys
+.
+mjs
+"
 ]
 if
 CONFIG
@@ -2306,9 +2313,6 @@ MOZ_WMF_CDM
 "
 "
 MOZ_CRASHREPORTER
-"
-"
-MOZ_NORMANDY
 "
 "
 MOZ_MAINTENANCE_SERVICE
