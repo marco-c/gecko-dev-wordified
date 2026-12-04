@@ -6351,7 +6351,7 @@ const
 char
 *
 aString
-uint32_t
+size_t
 aLength
 )
 {
