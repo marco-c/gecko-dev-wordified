@@ -721,6 +721,14 @@ js
 "
 "
 "
+browser_ml_embeddings_batch_perf
+.
+js
+"
+:
+"
+"
+"
 ML
 Semantic
 History
