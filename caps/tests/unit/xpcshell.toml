@@ -42,6 +42,13 @@ browser
 "
 [
 "
+test_same_site
+.
+js
+"
+]
+[
+"
 test_site_origin
 .
 js

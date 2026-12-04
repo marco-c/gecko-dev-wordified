@@ -45,6 +45,13 @@ js
 ]
 [
 "
+browser_framebusting_same_site
+.
+js
+"
+]
+[
+"
 browser_framebusting_sandbox
 .
 js
