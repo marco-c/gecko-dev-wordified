@@ -264,8 +264,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 type
 :
@@ -755,6 +756,7 @@ trending_search
 trending_search_rich
 top_pick
 top_site
+recent_search
 remote_tab
 addon
 general
@@ -1532,8 +1534,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 type
 :
@@ -2473,8 +2476,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 type
 :
@@ -3231,8 +3235,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 type
 :
@@ -5050,8 +5055,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 bugs
 :
@@ -5323,8 +5329,9 @@ handoff
 urlbar_newtab
 urlbar_addonpage
 newtab_searchbar
-and
 searchbar
+and
+smartbar
 .
 bugs
 :
