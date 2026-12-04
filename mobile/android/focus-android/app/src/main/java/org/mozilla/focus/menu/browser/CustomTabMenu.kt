@@ -900,6 +900,9 @@ navigationItems
 isSticky
 =
 true
+showTitles
+=
+false
 )
 MenuItemsGroup
 .

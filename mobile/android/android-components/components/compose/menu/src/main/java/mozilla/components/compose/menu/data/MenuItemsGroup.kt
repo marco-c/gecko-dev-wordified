@@ -321,12 +321,6 @@ below
 their
 icons
 .
-Sticky
-groups
-never
-show
-them
-.
 *
 /
 data
