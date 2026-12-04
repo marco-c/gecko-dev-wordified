@@ -41,6 +41,13 @@ js
 ]
 [
 "
+browser_BrowserThumbnails_windows
+.
+js
+"
+]
+[
+"
 browser_BrowserWindowTracker
 .
 js

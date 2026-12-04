@@ -1145,6 +1145,13 @@ MOZ_SRC_FILES
 =
 [
 "
+BrowserThumbnails
+.
+sys
+.
+mjs
+"
+"
 CanvasPermissionPromptHelper
 .
 sys

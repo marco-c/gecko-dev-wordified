@@ -246,7 +246,7 @@ we
 want
 to
 disable
-gBrowserThumbnails
+BrowserThumbnails
 on
 -
 load

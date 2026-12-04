@@ -318,16 +318,10 @@ NetUtil
 NewTabPagePreloading
 "
 "
-NewTabUtils
-"
-"
 NimbusFeatures
 "
 "
 PageActions
-"
-"
-PageThumbs
 "
 "
 PanelMultiView
@@ -550,9 +544,6 @@ gSafeBrowsing
 "
 "
 gSync
-"
-"
-gBrowserThumbnails
 "
 "
 nsContextMenu
