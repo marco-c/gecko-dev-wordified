@@ -481,12 +481,6 @@ BrowserPage
 ToolbarComponent
 "
 "
-CustomTabsPage
--
->
-BrowserPage
-"
-"
 HomePage
 -
 >
