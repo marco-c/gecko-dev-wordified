@@ -564,15 +564,6 @@ TargetPolicy
 >
 mPolicy
 ;
-const
-char
-*
-mSandboxKindLabel
-=
-"
-unknown
-"
-;
 bool
 mAllowRemoteImageLoads
 =

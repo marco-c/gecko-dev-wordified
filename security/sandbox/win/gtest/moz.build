@@ -72,11 +72,6 @@ TestFontFileValidator
 .
 cpp
 "
-"
-TestSandboxBrokerLaunch
-.
-cpp
-"
 ]
 for
 var
