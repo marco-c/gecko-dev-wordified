@@ -783,6 +783,16 @@ js
 ]
 [
 "
+browser_devices_get_user_media_screen_tabs
+.
+js
+"
+]
+https_first_disabled
+=
+true
+[
+"
 browser_devices_get_user_media_tear_off_tab
 .
 js
