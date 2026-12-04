@@ -502,9 +502,6 @@ SmartBlock
 0
 bytes
 )
-#
-ifdef
-MOZ_GTK
 browser
 /
 chrome
@@ -524,6 +521,9 @@ empty
 shim
 .
 txt
+#
+ifdef
+MOZ_GTK
 removed
 -
 files
