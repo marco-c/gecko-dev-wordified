@@ -241,6 +241,10 @@ kEarlyInitOk
 ;
 #
 else
+BrotliDecoderLazyStaticInit
+(
+)
+;
 return
 kLazyInitOk
 ;
