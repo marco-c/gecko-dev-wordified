@@ -2904,11 +2904,14 @@ Extensions
 is
 SupportedMenuNotifications
 .
-NotDefaultBrowser
+TabGroups
+-
+>
+TabGroup
 is
 SupportedMenuNotifications
 .
-TabGroups
+NotDefaultBrowser
 -
 >
 null
