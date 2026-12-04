@@ -1796,11 +1796,13 @@ preloaded
 browser
 existing
 .
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
 win
+.
+gBrowser
 )
 ;
 await

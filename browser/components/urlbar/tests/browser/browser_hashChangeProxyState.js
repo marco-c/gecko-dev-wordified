@@ -682,11 +682,11 @@ a
 load
 event
 .
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 let

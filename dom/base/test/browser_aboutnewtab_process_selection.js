@@ -656,11 +656,11 @@ new
 processes
 alive
 .
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 /
@@ -861,11 +861,11 @@ gBrowser
 selectedTab
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 }

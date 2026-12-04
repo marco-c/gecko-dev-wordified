@@ -259,7 +259,7 @@ linkedBrowser
 ;
 BrowserTestUtils
 .
-loadURIString
+startLoadingURIString
 (
 initialBrowser
 NON_REMOTE_PAGE
@@ -1672,11 +1672,11 @@ any
 existing
 preloaded
 browser
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 /

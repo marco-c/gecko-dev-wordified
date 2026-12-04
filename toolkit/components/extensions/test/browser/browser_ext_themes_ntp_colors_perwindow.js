@@ -1628,13 +1628,13 @@ getOuterWindowWithId
 winId
 )
 ;
-win
-.
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
 win
+.
+gBrowser
 )
 ;
 /

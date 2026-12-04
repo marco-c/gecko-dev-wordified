@@ -128,11 +128,11 @@ the
 handoff
 bar
 .
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 }

@@ -167,11 +167,11 @@ at
 preloading
 time
 .
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 let
