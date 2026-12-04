@@ -82,13 +82,6 @@ h
 #
 include
 "
-PangoAttrProxy
-.
-h
-"
-#
-include
-"
 mozilla
 /
 AutoRestore
@@ -635,7 +628,8 @@ GetPreeditString
 nsACString
 &
 aPreeditString
-PangoAttrListProxy
+PangoAttrList
+*
 *
 aAttrs
 /
@@ -720,10 +714,7 @@ aAttrs
 *
 aAttrs
 =
-PangoAttrListProxy
-(
 feedbackList
-)
 ;
 }
 else
