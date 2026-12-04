@@ -178,15 +178,3 @@ _findTabToBlurTo
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
 _printPreviewBrowsers
-#
-#
-TabProgressListener
-{
-js
-:
-autoclass
-}
-TabProgressListener
-:
-members
-:
