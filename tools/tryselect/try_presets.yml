@@ -1372,6 +1372,8 @@ media
 '
 plain
 !
+standalone
+!
 repeat
 "
 -
@@ -1396,6 +1398,8 @@ hw
 media
 '
 debug
+!
+standalone
 !
 repeat
 "
@@ -1747,6 +1751,8 @@ media
 '
 plain
 !
+standalone
+!
 repeat
 "
 -
@@ -1771,6 +1777,8 @@ hw
 media
 '
 debug
+!
+standalone
 !
 repeat
 "
@@ -2621,6 +2629,10 @@ a11y
 mochitest
 -
 a11y
+!
+standalone
+!
+repeat
 !
 spi
 !
@@ -4265,6 +4277,10 @@ media
 dfpi
 !
 nofis
+!
+standalone
+!
+repeat
 "
 -
 "
@@ -4278,6 +4294,8 @@ spi
 swr
 !
 lite
+!
+standalone
 "
 -
 "
@@ -4286,6 +4304,10 @@ mochitest
 browser
 -
 media
+!
+standalone
+!
+repeat
 "
 -
 "
@@ -4855,6 +4877,8 @@ spi
 swr
 !
 nofis
+!
+standalone
 !
 repeat
 '
