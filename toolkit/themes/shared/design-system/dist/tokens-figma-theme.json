@@ -16893,7 +16893,11 @@ forcedColors
 "
 :
 "
-transparent
+{
+HCM
+Theme
+CanvasText
+}
 "
 }
 "

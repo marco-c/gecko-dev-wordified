@@ -28893,6 +28893,11 @@ violet
 0
 )
 "
+forcedColors
+:
+"
+CanvasText
+"
 default
 :
 "
@@ -57014,6 +57019,11 @@ violet
 -
 0
 )
+"
+forcedColors
+:
+"
+CanvasText
 "
 default
 :
