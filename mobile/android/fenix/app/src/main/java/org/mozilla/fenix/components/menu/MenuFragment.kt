@@ -1823,6 +1823,16 @@ R
 string
 .
 browser_custom_tab_menu_handlebar_content_description
+MenuAccessPoint
+.
+Preview
+-
+>
+R
+.
+string
+.
+browser_close_custom_menu_preview_handlebar_content_description
 else
 -
 >
