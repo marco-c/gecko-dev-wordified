@@ -507,16 +507,6 @@ mozilla
 .
 fenix
 .
-perf
-.
-lazyMonitored
-import
-org
-.
-mozilla
-.
-fenix
-.
 utils
 .
 Settings
@@ -616,7 +606,7 @@ crashReporter
 :
 CrashReporter
 by
-lazyMonitored
+lazy
 {
 val
 services
@@ -765,6 +755,12 @@ add
 sentryService
 )
 }
+val
+appName
+=
+"
+Fenix
+"
 /
 /
 The
@@ -815,9 +811,7 @@ MozillaSocorroService
 context
 appName
 =
-"
-Fenix
-"
+appName
 vendor
 =
 MOZ_APP_VENDOR
@@ -972,6 +966,9 @@ MOZ_APP_VERSION
 appBuildId
 =
 MOZ_APP_BUILDID
+appName
+=
+appName
 isUploadEnabled
 =
 settings
@@ -1067,7 +1064,7 @@ crashFactCollector
 :
 CrashFactCollector
 by
-lazyMonitored
+lazy
 {
 CrashFactCollector
 (
@@ -1079,7 +1076,7 @@ metricsStorage
 :
 MetricsStorage
 by
-lazyMonitored
+lazy
 {
 DefaultMetricsStorage
 (
@@ -1106,7 +1103,7 @@ metrics
 :
 MetricController
 by
-lazyMonitored
+lazy
 {
 MetricController
 .

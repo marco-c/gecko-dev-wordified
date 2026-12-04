@@ -2437,6 +2437,12 @@ sentryService
 )
 }
 val
+appName
+=
+"
+Focus
+"
+val
 socorroService
 =
 MozillaSocorroService
@@ -2444,9 +2450,7 @@ MozillaSocorroService
 context
 appName
 =
-"
-Focus
-"
+appName
 version
 =
 org
@@ -2620,6 +2624,9 @@ geckoview
 BuildConfig
 .
 MOZ_APP_BUILDID
+appName
+=
+appName
 /
 /
 There
