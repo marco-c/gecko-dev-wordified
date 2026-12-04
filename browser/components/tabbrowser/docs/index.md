@@ -72,6 +72,13 @@ gbrowser
 opening
 -
 tabs
+moving
+-
+tabs
+-
+between
+-
+windows
 api
 tab
 -
