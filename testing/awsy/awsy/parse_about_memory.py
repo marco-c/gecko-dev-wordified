@@ -836,20 +836,25 @@ unclassified
     
 :
 param
-process_name
+process_names
 :
-Name
+List
 of
-processes
+process
+name
+substrings
 to
 limit
 reports
+     
 to
-.
 ie
+[
 '
 Main
 '
+]
+.
     
 "
 "

@@ -2084,7 +2084,7 @@ onPaused
 When
 reloading
 the
-togglePrettyPrint
+prettyPrintAndSelectSource
 action
 is
 called

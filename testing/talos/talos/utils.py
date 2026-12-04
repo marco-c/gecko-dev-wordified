@@ -109,7 +109,7 @@ file
 for
 use
 with
-interpolatePath
+interpolate
 (
 )
 here

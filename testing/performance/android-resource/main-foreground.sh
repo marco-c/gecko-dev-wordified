@@ -75,8 +75,10 @@ Description
 :
 Runs
 a
-background
+foreground
 CPU
+and
+memory
 test
 on
 mobile

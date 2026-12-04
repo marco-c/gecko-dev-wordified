@@ -704,7 +704,7 @@ sampling
 buffer
 size
 in
-bytes
+entries
 .
 *
 *
@@ -2371,17 +2371,13 @@ script
 src
 =
 "
-chrome
+resource
 :
 /
 /
 talos
 -
 powers
--
-content
-/
-content
 /
 TalosPowersContent
 .

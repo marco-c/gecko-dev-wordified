@@ -517,9 +517,8 @@ extra_options
         
 #
 If
-fields
+modifiers
 is
-not
 None
 then
 we
@@ -539,7 +538,7 @@ check
         
 #
 the
-fields
+modifiers
 that
 were
 given
@@ -6401,16 +6400,15 @@ the
 browsertime
 test
 results
-.
-Currently
-supports
-page
--
-load
+(
+pageload
+benchmark
         
-type
-tests
-only
+power
+and
+custom
+data
+)
 .
         
 The
@@ -6420,39 +6418,21 @@ either
 ran
 a
 single
-page
--
-load
 test
-(
-one
-URL
-)
 -
 or
 -
 an
 entire
 suite
-        
 of
-page
--
-load
 tests
-(
-multiple
-test
-URLs
-)
 .
+        
 Regardless
 every
 test
-URL
-measured
 will
-        
 have
 its
 own
@@ -6464,15 +6444,15 @@ json
 results
 file
 located
+        
 in
 a
 sub
 -
 folder
-names
+named
 after
 the
-        
 Raptor
 test
 name
@@ -6487,49 +6467,25 @@ browsertime
 results
 /
             
-raptor
--
-tp6
--
 amazon
--
-firefox
                 
 browsertime
 .
 json
             
-raptor
--
-tp6
--
 facebook
--
-firefox
                 
 browsertime
 .
 json
             
-raptor
--
-tp6
--
 google
--
-firefox
                 
 browsertime
 .
 json
             
-raptor
--
-tp6
--
 youtube
--
-firefox
                 
 browsertime
 .
@@ -7765,17 +7721,6 @@ alert_change_type
 None
                     
 )
-                    
-#
-All
-Browsertime
-measurements
-are
-elapsed
-times
-in
-milliseconds
-.
                     
 new_result
 [

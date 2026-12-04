@@ -199,9 +199,6 @@ None
 "
 Invoke
 node
-(
-interactively
-)
 with
 the
 given
@@ -236,14 +233,6 @@ append_env
 pass_thru
 =
 False
-#
-Allow
-user
-to
-run
-Node
-interactively
-.
             
 ensure_exit_code
 =

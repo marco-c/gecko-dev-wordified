@@ -811,16 +811,25 @@ metrics
 )
         
 #
-If
-perftest
-metrics
-is
+A
+list
+of
+metric
+names
+becomes
 a
-string
-split
-it
-up
-first
+list
+of
+{
+"
+name
+"
+:
+.
+.
+.
+}
+dicts
         
 if
 isinstance

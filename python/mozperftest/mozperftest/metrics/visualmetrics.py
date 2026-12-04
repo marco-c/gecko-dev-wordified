@@ -1382,8 +1382,8 @@ we
 are
 keeping
 the
-last
 5
+lowest
 percents
         
 percents

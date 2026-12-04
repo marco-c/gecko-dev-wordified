@@ -149,7 +149,7 @@ widths
 :
 list
 of
-str
+int
 -
 Widths
 of

@@ -1967,9 +1967,15 @@ val_list
 "
 "
 "
-v8
+kraken
 benchmark
 score
+:
+sum
+of
+the
+subtest
+values
 "
 "
 "

@@ -99,12 +99,11 @@ rAF
 Then
 record
 the
-average
+total
 /
 /
 time
-per
-rAF
+taken
 .
 The
 idea

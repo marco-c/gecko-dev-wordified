@@ -2569,17 +2569,38 @@ bin
 )
             
 #
-some
+legacy
+:
 tests
-like
-ts_paint
-return
-multiple
-results
+that
+report
+several
+event
+values
 in
 a
 single
 iteration
+            
+#
+(
+-
+-
+firstPaint
+/
+-
+-
+userReady
+with
+a
+testeventmap
+)
+;
+no
+current
+test
+does
+this
             
 if
 test
@@ -2754,15 +2775,11 @@ test_event_map
 )
                 
 #
-now
-we
-have
-three
+store
+the
 separate
 test
 results
-store
-them
                 
 for
 test_result

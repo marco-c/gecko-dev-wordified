@@ -237,8 +237,13 @@ results
 :
 list
 of
-RaptorTestResult
-instances
+result
+dicts
+built
+by
+the
+results
+handler
         
 "
 "
@@ -4488,7 +4493,9 @@ will
 be
 joined
 by
-dashes
+"
+/
+"
 arrays
 represent
         
@@ -8324,7 +8331,7 @@ is
 ONE
 pagecycle
 of
-speedometer
+webaudio
 :
         
 #
@@ -9685,7 +9692,7 @@ score
 will
 be
 the
-mean
+median
 of
         
 #
@@ -15450,8 +15457,7 @@ ingestion
         
 Note
 :
-For
-the
+The
 overall
 subtest
 values
@@ -15467,25 +15473,27 @@ each
 measurement
 type
 )
-we
-will
-use
+are
+computed
         
+from
+the
+replicates
+(
+geomean
+by
+default
+)
+;
 the
 Browsertime
 -
 provided
 statistics
-instead
-of
-calcuating
-our
-own
-geomeans
-from
-the
+are
+not
         
-replicates
+used
 .
         
 "

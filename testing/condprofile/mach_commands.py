@@ -619,13 +619,18 @@ strict
 help
 =
 "
-Errors
-out
-immediatly
-on
-a
+Currently
+has
+no
+effect
+;
 scenario
-failure
+failures
+are
+reported
+at
+the
+end
 "
     
 action

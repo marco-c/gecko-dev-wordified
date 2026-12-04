@@ -3340,7 +3340,9 @@ select
 .
         
 *
-platforms
+platform
+-
+restrictions
 :
 The
 platforms
@@ -3356,15 +3358,16 @@ app
 -
 restrictions
 :
-A
-list
-of
+The
 apps
 that
 the
 category
 can
 run
+for
+each
+suite
 .
         
 *

@@ -1426,19 +1426,13 @@ revision
 =
 17c7350cc37a4a85cea140a7ce54e9fd037b5365
         
-Otherwise
-we
-'
-ll
-use
-the
-default
-mach
-try
-perf
-        
-base
-behaviour
+If
+neither
+is
+provided
+BadComparatorArgs
+is
+raised
 .
         
 TODO
@@ -1491,11 +1485,7 @@ no
 options
 were
 provided
-use
-the
-default
-BasePerfComparator
-behaviour
+fail
         
 if
 not
@@ -1613,11 +1603,7 @@ no
 options
 were
 provided
-use
-the
-default
-BasePerfComparator
-behaviour
+fail
         
 if
 not

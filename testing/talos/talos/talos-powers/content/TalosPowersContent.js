@@ -82,8 +82,13 @@ script
 src
 =
 "
+resource
+:
 /
-scripts
+/
+talos
+-
+powers
 /
 TalosPowersContent
 .

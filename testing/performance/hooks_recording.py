@@ -704,7 +704,7 @@ defined
         
 #
 in
-SCM_LVL_1_SITES
+SCM_1_LOGIN_SITES
 .
         
 if
@@ -927,7 +927,7 @@ to
 the
 number
 of
-builds
+sites
     
 kw
 [
@@ -1387,57 +1387,6 @@ pref
 {
 val
 }
-"
-)
-        
-#
-Add
-prefs
-that
-will
-attempt
-to
-remove
-cookie
-banners
-        
-add_option
-(
-            
-env
-"
-firefox
-.
-preference
-"
-"
-cookiebanners
-.
-bannerClicking
-.
-enabled
-:
-true
-"
-        
-)
-        
-add_option
-(
-env
-"
-firefox
-.
-preference
-"
-"
-cookiebanners
-.
-service
-.
-mode
-:
-2
 "
 )
         

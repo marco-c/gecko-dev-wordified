@@ -189,12 +189,16 @@ Raptor
         
 1
 .
-Clone
-mozharness
+Check
+the
+Python
+version
         
 2
 .
 Make
+and
+write
 the
 config
 for
@@ -204,6 +208,10 @@ mozharness
 3
 .
 Run
+the
+in
+-
+tree
 mozharness
         
 "

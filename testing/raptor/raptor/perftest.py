@@ -3666,7 +3666,7 @@ provided
 in
 the
 test
-INI
+manifest
 add
 to
 our

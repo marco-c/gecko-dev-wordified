@@ -203,7 +203,9 @@ list
 of
 strings
 or
-None
+an
+empty
+list
 if
 no
 counter
@@ -1119,10 +1121,9 @@ counters
 #
 Main_RSS
 is
+no
+longer
 collected
-inside
-of
-pageloader
             
 if
 counter

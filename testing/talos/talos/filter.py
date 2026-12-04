@@ -144,6 +144,8 @@ filters
 data
 =
 filter
+.
+apply
 (
 data
 )

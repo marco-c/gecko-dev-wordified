@@ -370,10 +370,15 @@ kwargs
 "
 "
 "
-start
-from
+stop
+xperf
+and
+parse
+its
+output
+using
 a
-YAML
+JSON
 config
 file
 "
@@ -442,7 +447,7 @@ config_file
 override
 options
 from
-YAML
+JSON
 config
 file
         
@@ -581,7 +586,7 @@ debug
     
 #
 call
-start
+stop
     
 stop
 (

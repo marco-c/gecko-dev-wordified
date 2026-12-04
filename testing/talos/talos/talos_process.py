@@ -702,9 +702,12 @@ __endTimestamp
 we
 give
 it
-5
+20
     
 seconds
+(
+wait_for_quit_timeout
+)
 to
 quit
 and

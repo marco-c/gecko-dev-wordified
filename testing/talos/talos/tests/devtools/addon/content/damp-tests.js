@@ -785,8 +785,6 @@ the
 time
 to
 open
-/
-close
 toolbox
 on
 inspector

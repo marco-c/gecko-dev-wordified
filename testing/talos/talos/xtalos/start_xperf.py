@@ -262,7 +262,7 @@ kwargs
 start
 from
 a
-YAML
+JSON
 config
 file
 "
@@ -366,7 +366,7 @@ config_file
 override
 options
 from
-YAML
+JSON
 config
 file
         

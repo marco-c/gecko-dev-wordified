@@ -426,7 +426,8 @@ from
 running
 more
 than
-300
+this
+many
 tests
 at
 once
@@ -435,8 +436,8 @@ It
 '
 s
 possible
-but
 #
+but
 it
 '
 s
@@ -6125,7 +6126,7 @@ provided
 checked
 above
 )
-assuming
+unless
 this
 app
 was
@@ -6826,18 +6827,29 @@ this
 test
 .
         
-Returns
-a
-new
-category
-for
+Replaces
 the
-test
-to
-replace
-our
 existing
-ones
+categories
+with
+one
+category
+per
+test
+and
+        
+returns
+the
+set
+of
+task
+labels
+that
+run
+any
+of
+the
+tests
 .
         
 "
@@ -7435,20 +7447,13 @@ search
 :
 return
 :
-a
-tuple
-(
+the
+cached
 base_revision_treeherder
-date
-)
 if
 found
 else
-(
 None
-None
-)
-)
         
 "
 "
@@ -7882,16 +7887,16 @@ save
         
 :
 param
-base_revision_treeherder
-str
+push_to_vcs
+bool
 :
-The
-base
-revision
-of
-treeherder
-to
-save
+True
+if
+the
+pushes
+bypass
+Lando
+.
         
 :
 return

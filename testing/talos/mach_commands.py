@@ -137,7 +137,11 @@ Talos
         
 1
 .
-Clone
+Locate
+the
+in
+-
+tree
 mozharness
         
 2
@@ -1099,11 +1103,13 @@ arg
 lower
 (
 )
-=
-=
+.
+startswith
+(
 "
 pdfpaint
 "
+)
 for
 arg
 in

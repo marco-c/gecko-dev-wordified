@@ -979,31 +979,37 @@ any
 function
 that
 takes
-an
-argument
+a
+list
 of
-one
-pid
+pids
+(
+the
+browser
 and
     
+its
+children
+)
+and
 returns
 a
 piece
 of
 data
 about
-that
-process
+those
+processes
 .
     
 Some
 examples
 are
 :
-CalcCPUTime
 GetResidentSize
-and
 GetPrivateBytes
+and
+GetXRes
     
 "
 "

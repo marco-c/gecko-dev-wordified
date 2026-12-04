@@ -904,7 +904,7 @@ and
 wait
 for
 the
-upload
+download
 to
 complete
 let

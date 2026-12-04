@@ -210,7 +210,7 @@ geckoProfiles
 #
 Each
 test
-INI
+manifest
 can
 specify
 gecko_profile_interval

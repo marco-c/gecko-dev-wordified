@@ -2223,10 +2223,9 @@ flag
 .
 Instead
         
-the
-StructDocLogger
+PerfDocLogger
 .
-VALIDATION_LOG
+FAILED
 is
 used
 to
@@ -3675,30 +3674,26 @@ that
 was
 found
 .
+Issues
+are
+logged
         
-Returns
-True
-if
-it
+as
+PerfDocLogger
+warnings
+and
+an
+exception
 is
-good
-false
-otherwise
-.
+raised
+if
+no
+valid
         
-:
-return
-bool
-:
-True
-/
-False
-=
->
-Passed
-/
-Failed
-Validation
+directory
+is
+found
+.
         
 "
 "

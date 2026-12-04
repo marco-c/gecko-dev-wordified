@@ -347,7 +347,7 @@ with
 Defaults
 to
 '
-output
+test
 .
 etl
 '
@@ -463,9 +463,13 @@ write
 all
 output
 to
-default
-is
-stdout
+defaults
+to
+'
+etl_output
+.
+csv
+'
 "
         
 )

@@ -4603,7 +4603,7 @@ kwargs
 start
 from
 a
-YAML
+JSON
 config
 file
 "
@@ -4696,7 +4696,7 @@ kwargs
 #
 override
 from
-YAML
+JSON
 config
 file
     

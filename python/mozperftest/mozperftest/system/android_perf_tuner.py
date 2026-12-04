@@ -785,7 +785,7 @@ commands
         
 #
 Samsung
-A51
+A55
 perf
 tuning
 :
@@ -803,7 +803,7 @@ Bug
         
 #
 Samsung
-S21
+S24
 perf
 tuning
 :

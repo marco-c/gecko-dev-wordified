@@ -229,7 +229,8 @@ finding
 the
 field
 by
-id
+CSS
+selector
 await
 commands
 .
