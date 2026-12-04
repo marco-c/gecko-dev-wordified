@@ -1253,7 +1253,7 @@ error
 -
 title
 -
-1
+2
 "
 "
 Error
@@ -1262,8 +1262,10 @@ should
 say
 the
 VPN
-is
-unavailable
+couldn
+'
+t
+connect
 "
 )
 ;
@@ -2056,7 +2058,7 @@ error
 -
 title
 -
-1
+2
 "
 "
 Error
@@ -4353,6 +4355,8 @@ trying
 again
 -
 title
+-
+1
 "
 "
 Title
@@ -4639,6 +4643,8 @@ trying
 again
 -
 title
+-
+1
 "
 "
 Title
@@ -4768,7 +4774,7 @@ error
 -
 title
 -
-1
+2
 "
 "
 Title
