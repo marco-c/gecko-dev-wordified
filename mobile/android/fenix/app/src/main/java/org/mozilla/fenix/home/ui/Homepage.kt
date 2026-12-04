@@ -2133,6 +2133,12 @@ space
 .
 static500
 )
+onRefresh
+=
+interactor
+:
+:
+onSportsWidgetRefreshClicked
 onMatchClicked
 =
 interactor

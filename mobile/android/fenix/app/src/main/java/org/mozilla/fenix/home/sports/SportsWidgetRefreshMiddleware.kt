@@ -827,6 +827,10 @@ store
 is
 SportsWidgetAction
 .
+RefreshRequested
+is
+SportsWidgetAction
+.
 FetchMatches
 -
 >

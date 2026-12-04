@@ -261,6 +261,10 @@ isVisible
 SportsWidgetAction
 .
 FetchMatches
+is
+SportsWidgetAction
+.
+RefreshRequested
 -
 >
 state

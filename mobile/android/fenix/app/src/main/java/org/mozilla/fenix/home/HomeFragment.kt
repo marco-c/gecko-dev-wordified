@@ -9542,6 +9542,11 @@ sportsWidgetController
 =
 SportsWidgetController
 (
+appStore
+=
+requireComponents
+.
+appStore
 navController
 =
 findNavController

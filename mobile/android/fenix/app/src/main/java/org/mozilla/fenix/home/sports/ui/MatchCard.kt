@@ -795,14 +795,7 @@ state
 errorState
 onRefresh
 =
-{
 onRefresh
-(
-LiveMatchRefreshSource
-.
-LIVE_MATCH_CARD_ERROR_BUTTON
-)
-}
 )
 }
 else

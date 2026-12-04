@@ -207,6 +207,18 @@ home
 .
 sports
 .
+LiveMatchRefreshSource
+import
+org
+.
+mozilla
+.
+fenix
+.
+home
+.
+sports
+.
 MatchCard
 as
 MatchCardState
@@ -488,6 +500,7 @@ Modifier
 onRefresh
 :
 (
+LiveMatchRefreshSource
 )
 -
 >
@@ -822,6 +835,7 @@ SportCardErrorState
 onRefresh
 :
 (
+LiveMatchRefreshSource
 )
 -
 >
@@ -975,11 +989,7 @@ errorState
 errorState
 onRefresh
 =
-{
 onRefresh
-(
-)
-}
 onMatchClicked
 =
 onMatchClicked
