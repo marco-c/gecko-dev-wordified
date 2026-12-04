@@ -1601,6 +1601,14 @@ CreditCardSaveDialogContentPreview
 {
 AcornTheme
 {
+CreditCardSheet
+(
+onRequestDismiss
+=
+{
+}
+)
+{
 CreditCardSaveDialogContent
 (
 creditCard
@@ -1636,6 +1644,7 @@ onDismiss
 )
 }
 }
+}
 PreviewLightDark
 Composable
 private
@@ -1645,6 +1654,14 @@ CreditCardUpdateDialogContentPreview
 )
 {
 AcornTheme
+{
+CreditCardSheet
+(
+onRequestDismiss
+=
+{
+}
+)
 {
 CreditCardSaveDialogContent
 (
@@ -1688,5 +1705,6 @@ onDismiss
 {
 }
 )
+}
 }
 }
