@@ -6758,7 +6758,7 @@ customizedSectionsInfoFlow
 (
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 scope
 .
@@ -8388,9 +8388,6 @@ isMenuHighlightCustomizationRead
 settings
 .
 isMenuCustomizationScreenEnabled
-settings
-.
-isToolsMenuCustomizationEnabled
 )
 &
 &
@@ -8416,7 +8413,7 @@ customizedSectionsInfoIfEnabled
 (
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 )
 onClick

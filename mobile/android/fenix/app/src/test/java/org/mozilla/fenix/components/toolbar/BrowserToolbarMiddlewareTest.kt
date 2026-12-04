@@ -2979,6 +2979,11 @@ settings
 enableHomepageTrendingRecentSearch
 =
 false
+settings
+.
+isMenuCustomizationScreenEnabled
+=
+false
 }
 Test
 fun
@@ -21659,7 +21664,7 @@ testDispatcher
 {
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 =
 true
 val
@@ -21818,7 +21823,7 @@ testDispatcher
 {
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 =
 true
 val
@@ -22010,8 +22015,6 @@ highlighted
 Test
 fun
 GIVEN
-the
-tools
 menu
 customization
 is
@@ -22038,11 +22041,6 @@ runTest
 testDispatcher
 )
 {
-settings
-.
-isToolsMenuCustomizationEnabled
-=
-false
 val
 sectionsInfo
 =
@@ -22462,7 +22460,7 @@ ActionButtonRes
 Test
 fun
 GIVEN
-tools
+menu
 customization
 is
 on
@@ -22474,8 +22472,8 @@ notification
 WHEN
 the
 menu
-customization
-is
+sections
+are
 read
 before
 the
@@ -22503,11 +22501,6 @@ testDispatcher
 settings
 .
 isMenuCustomizationScreenEnabled
-=
-true
-settings
-.
-isToolsMenuCustomizationEnabled
 =
 true
 val

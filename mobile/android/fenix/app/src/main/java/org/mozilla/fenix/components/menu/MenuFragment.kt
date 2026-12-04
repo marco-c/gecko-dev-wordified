@@ -3037,7 +3037,7 @@ requireComponents
 .
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 {
 requireComponents

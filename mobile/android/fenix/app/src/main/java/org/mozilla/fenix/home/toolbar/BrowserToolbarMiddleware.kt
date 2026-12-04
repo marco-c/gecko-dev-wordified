@@ -3904,7 +3904,7 @@ customizedSectionsInfoFlow
 (
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 )
 {
@@ -4463,9 +4463,6 @@ isMenuHighlightCustomizationRead
 settings
 .
 isMenuCustomizationScreenEnabled
-settings
-.
-isToolsMenuCustomizationEnabled
 )
 &
 &
@@ -4491,7 +4488,7 @@ customizedSectionsInfoIfEnabled
 (
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 )
 onClick

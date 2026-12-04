@@ -1226,13 +1226,6 @@ components
 settings
 .
 isMenuCustomizationScreenEnabled
-context
-.
-components
-.
-settings
-.
-isToolsMenuCustomizationEnabled
 )
 &
 &
@@ -1272,7 +1265,7 @@ components
 .
 settings
 .
-isToolsMenuCustomizationEnabled
+isMenuCustomizationScreenEnabled
 )
 )
 onClick

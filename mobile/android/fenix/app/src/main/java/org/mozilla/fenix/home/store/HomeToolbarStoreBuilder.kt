@@ -543,15 +543,6 @@ components
 settings
 .
 isMenuCustomizationScreenEnabled
-|
-|
-context
-.
-components
-.
-settings
-.
-isToolsMenuCustomizationEnabled
 )
 {
 context
