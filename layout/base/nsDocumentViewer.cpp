@@ -10828,9 +10828,10 @@ mPreviousViewer
 previousViewer
 -
 >
-SetBounds
+SetBoundsWithFlags
 (
 aBounds
+aFlags
 )
 ;
 }
