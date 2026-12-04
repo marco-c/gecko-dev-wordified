@@ -2810,7 +2810,13 @@ nsJARChannel
 :
 :
 ContinueOpenLocalFile
+std
+:
+:
+move
+(
 input
+)
 false
 )
 ;
