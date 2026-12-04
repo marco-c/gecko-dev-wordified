@@ -974,6 +974,13 @@ xhtml
 ]
 [
 "
+test_xrayInstanceOf
+.
+xhtml
+"
+]
+[
+"
 test_xrayLargeTypedArray
 .
 html
