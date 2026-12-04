@@ -126,6 +126,11 @@ RISCV
 CPUs
 LIBYUV_DISABLE_RVV
 #
+#
+Hexagon
+CPUs
+LIBYUV_DISABLE_HVX
+#
 Test
 Width
 /
