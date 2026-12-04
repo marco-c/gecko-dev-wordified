@@ -8744,6 +8744,7 @@ title
 )
 HistoryRobot
 (
+composeTestRule
 )
 .
 interact

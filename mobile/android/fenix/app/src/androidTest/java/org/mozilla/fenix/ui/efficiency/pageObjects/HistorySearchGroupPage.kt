@@ -310,7 +310,7 @@ mozVerify
 (
 HistorySearchGroupSelectors
 .
-ITEM_URL
+LIST
 )
 return
 this

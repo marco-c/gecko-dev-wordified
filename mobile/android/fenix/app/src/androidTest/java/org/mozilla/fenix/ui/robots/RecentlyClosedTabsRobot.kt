@@ -1340,6 +1340,7 @@ button
 )
 HistoryRobot
 (
+composeTestRule
 )
 .
 interact

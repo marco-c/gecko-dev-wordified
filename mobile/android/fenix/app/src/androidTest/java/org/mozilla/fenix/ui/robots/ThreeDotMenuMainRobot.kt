@@ -7373,6 +7373,7 @@ design
 )
 HistoryRobot
 (
+composeTestRule
 )
 .
 interact
