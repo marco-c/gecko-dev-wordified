@@ -3063,14 +3063,6 @@ color
 :
 transparent
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 panel
@@ -3090,7 +3082,6 @@ color
 box
 )
 ;
-}
 -
 -
 panel
@@ -3118,14 +3109,6 @@ radius
 :
 2px
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 panel
@@ -3143,7 +3126,6 @@ text
 color
 )
 ;
-}
 -
 -
 panel

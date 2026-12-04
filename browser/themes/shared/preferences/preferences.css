@@ -280,14 +280,6 @@ enabled
 "
 )
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 background
@@ -322,7 +314,6 @@ gray
 )
 )
 ;
-}
 }
 user
 -

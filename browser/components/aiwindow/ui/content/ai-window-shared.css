@@ -834,14 +834,6 @@ custom
 colors
 *
 /
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 box
@@ -912,7 +904,6 @@ violet
 transparent
 )
 ;
-}
 -
 -
 smartwindow

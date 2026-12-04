@@ -32935,14 +32935,6 @@ suggestion
 -
 button
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -32964,7 +32956,6 @@ color
 selected
 )
 ;
-}
 color
 :
 var
@@ -33126,14 +33117,6 @@ message
 -
 container
 {
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 button
@@ -33144,7 +33127,6 @@ disabled
 :
 1
 ;
-}
 color
 :
 inherit

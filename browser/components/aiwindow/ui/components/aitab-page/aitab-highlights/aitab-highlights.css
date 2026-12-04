@@ -328,14 +328,6 @@ forced
 colors
 )
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 background
@@ -392,7 +384,6 @@ transparent
 )
 )
 ;
-}
 background
 -
 color

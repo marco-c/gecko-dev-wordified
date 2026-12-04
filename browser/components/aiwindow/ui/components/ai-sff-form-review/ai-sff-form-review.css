@@ -905,14 +905,6 @@ bottom
 -
 button
 {
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 button
@@ -923,7 +915,6 @@ disabled
 :
 1
 ;
-}
 inset
 -
 block
@@ -983,14 +974,6 @@ forced
 colors
 )
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -1012,7 +995,6 @@ accent
 primary
 )
 ;
-}
 -
 -
 button

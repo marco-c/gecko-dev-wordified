@@ -452,14 +452,6 @@ space
 small
 )
 ;
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -496,7 +488,6 @@ violet
 )
 )
 ;
-}
 white
 -
 space
@@ -516,14 +507,6 @@ nova
 .
 enabled
 "
-)
-{
-media
-not
-(
-prefers
--
-contrast
 )
 {
 -
@@ -566,7 +549,6 @@ desaturated
 )
 )
 ;
-}
 }
 }
 }

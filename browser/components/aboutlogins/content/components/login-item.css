@@ -133,14 +133,6 @@ dark
 :
 host
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 text
@@ -152,7 +144,6 @@ deemphasized
 #
 737373
 ;
-}
 }
 }
 media

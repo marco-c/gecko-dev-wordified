@@ -103,14 +103,6 @@ canvas
 #
 25003e
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 link
@@ -139,7 +131,6 @@ active
 :
 white
 ;
-}
 color
 -
 scheme
@@ -5177,14 +5168,6 @@ desaturated
 80
 )
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 link
@@ -5202,7 +5185,6 @@ violet
 10
 )
 ;
-}
 }
 }
 .

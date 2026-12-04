@@ -1112,14 +1112,6 @@ selected
 transparent
 )
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 tab
@@ -1201,7 +1193,6 @@ violet
 transparent
 )
 ;
-}
 }
 :
 host

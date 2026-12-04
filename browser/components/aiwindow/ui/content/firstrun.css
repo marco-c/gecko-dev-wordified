@@ -470,14 +470,6 @@ color
 box
 )
 ;
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 card
@@ -514,7 +506,6 @@ alpha
 )
 )
 ;
-}
 -
 -
 card
@@ -859,14 +850,6 @@ card
 bg
 )
 ;
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 card
@@ -905,7 +888,6 @@ desaturated
 )
 )
 ;
-}
 -
 -
 card

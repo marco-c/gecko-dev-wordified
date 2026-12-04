@@ -617,14 +617,6 @@ a11y
 contrast
 *
 /
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -663,7 +655,6 @@ gray
 )
 )
 ;
-}
 -
 -
 button

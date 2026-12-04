@@ -578,14 +578,6 @@ action
 -
 button
 {
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -672,7 +664,6 @@ text
 color
 )
 ;
-}
 -
 -
 button
@@ -3377,14 +3368,6 @@ gray
 )
 )
 ;
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 panel
@@ -3419,7 +3402,6 @@ gray
 )
 )
 ;
-}
 -
 -
 button

@@ -342,14 +342,6 @@ violet
 transparent
 )
 ;
-media
-not
-(
-prefers
--
-contrast
-)
-{
 -
 -
 button
@@ -390,7 +382,6 @@ violet
 90
 )
 ;
-}
 }
 &
 :

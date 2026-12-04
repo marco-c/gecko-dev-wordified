@@ -1307,14 +1307,6 @@ prompt
 -
 button
 {
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 button
@@ -1511,7 +1503,6 @@ transparent
 )
 )
 ;
-}
 -
 -
 button
@@ -4158,14 +4149,6 @@ background
 color
 )
 ;
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 button
@@ -4187,7 +4170,6 @@ gray
 20
 )
 ;
-}
 -
 -
 button
