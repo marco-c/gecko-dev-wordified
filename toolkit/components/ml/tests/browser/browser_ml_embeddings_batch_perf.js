@@ -523,6 +523,13 @@ generator
 embedMany
 (
 texts
+{
+purpose
+:
+"
+test
+"
+}
 )
 ;
 Assert

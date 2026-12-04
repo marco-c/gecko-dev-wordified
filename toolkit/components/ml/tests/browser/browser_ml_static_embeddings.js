@@ -1479,6 +1479,13 @@ quick
 brown
 fox
 "
+{
+purpose
+:
+"
+test
+"
+}
 )
 ;
 is
@@ -1593,6 +1600,13 @@ quick
 brown
 fox
 "
+{
+purpose
+:
+"
+test
+"
+}
 )
 ;
 Assert
