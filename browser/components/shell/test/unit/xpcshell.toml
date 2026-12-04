@@ -76,6 +76,13 @@ test_dynamicLauncher
 js
 "
 ]
+head
+=
+"
+head_dbusmock
+.
+js
+"
 environment
 =
 [
