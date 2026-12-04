@@ -109,6 +109,13 @@ js
 ]
 [
 "
+browser_frameOutsideFrameset
+.
+js
+"
+]
+[
+"
 browser_outline
 .
 js
