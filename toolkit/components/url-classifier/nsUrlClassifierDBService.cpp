@@ -5415,6 +5415,12 @@ Clear_Cache
 tables
 )
 ;
+mLastResults
+.
+Clear
+(
+)
+;
 return
 NS_OK
 ;
