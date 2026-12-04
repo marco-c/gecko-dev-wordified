@@ -78620,6 +78620,10 @@ feature_id
 ?
 :
 string
+finish_reason
+?
+:
+string
 flow_id
 ?
 :
