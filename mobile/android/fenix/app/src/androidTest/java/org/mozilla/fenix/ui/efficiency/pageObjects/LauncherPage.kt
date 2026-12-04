@@ -638,7 +638,7 @@ setAsVerticalList
 (
 )
 }
-runCatching
+try
 {
 drawer
 .
@@ -646,6 +646,14 @@ scrollTextIntoView
 (
 appName
 )
+}
+catch
+(
+_
+:
+Throwable
+)
+{
 }
 return
 mDevice

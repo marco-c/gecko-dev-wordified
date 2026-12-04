@@ -380,6 +380,10 @@ it
 (
 target
 )
+.
+let
+{
+}
 }
 }
 assertEquals

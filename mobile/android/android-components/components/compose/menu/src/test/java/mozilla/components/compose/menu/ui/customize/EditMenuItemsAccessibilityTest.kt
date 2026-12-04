@@ -4414,6 +4414,10 @@ moveFirstDown
 action
 (
 )
+.
+let
+{
+}
 moveSecondDown
 .
 action
@@ -4576,6 +4580,10 @@ action
 action
 (
 )
+.
+let
+{
+}
 action
 .
 action
@@ -6439,6 +6447,10 @@ unhideHidden
 action
 (
 )
+.
+let
+{
+}
 hideOnly
 .
 action
@@ -8712,6 +8724,10 @@ moveFirstDown
 action
 (
 )
+.
+let
+{
+}
 moveSecondInto
 .
 action

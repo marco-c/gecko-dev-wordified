@@ -345,6 +345,12 @@ libs
 .
 androidx
 .
+browser
+testImplementation
+libs
+.
+androidx
+.
 test
 .
 junit
