@@ -4051,6 +4051,9 @@ validTypes
 [
 BorderWidth
 ]
+shorthand
+:
+true
 }
 "
 border
@@ -4255,6 +4258,9 @@ validTypes
 [
 BorderWidth
 ]
+shorthand
+:
+true
 }
 "
 border
