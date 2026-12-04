@@ -81,7 +81,8 @@ builds
 .
 *
 /
-var
+export
+const
 DevelopmentHelpers
 =
 {
