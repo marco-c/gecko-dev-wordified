@@ -1956,6 +1956,9 @@ waitForContentMousePosition
 (
 lastX
 lastY
+0
+.
+5
 )
 ;
 let
@@ -2053,6 +2056,9 @@ waitForContentMousePosition
 (
 110
 110
+0
+.
+5
 )
 ;
 EventUtils
