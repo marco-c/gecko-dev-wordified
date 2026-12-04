@@ -8271,6 +8271,7 @@ CK_TOKEN_INFO
 tokenInfo
 =
 {
+0
 }
 ;
 /
@@ -12511,6 +12512,7 @@ CK_TOKEN_INFO
 tokenInfo
 =
 {
+0
 }
 ;
 if

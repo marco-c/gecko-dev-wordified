@@ -2345,7 +2345,7 @@ privKey
 -
 >
 keyType
-SEC_OID_SHA1
+SEC_OID_SHA256
 )
 ;
 if

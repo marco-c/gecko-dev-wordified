@@ -241,16 +241,6 @@ fd
 )
 ;
 SECStatus
-SSLInt_ShiftDtlsTimers
-(
-PRFileDesc
-*
-fd
-PRIntervalTime
-shift
-)
-;
-SECStatus
 SSLInt_SendImmediateACK
 (
 PRFileDesc

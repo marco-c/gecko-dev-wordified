@@ -159,6 +159,8 @@ ninja
 -
 build
 \
+parallel
+\
 pkg
 -
 config

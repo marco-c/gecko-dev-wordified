@@ -295,6 +295,9 @@ expression
 )
 {
 \
+if
+(
+!
 Poller
 :
 :
@@ -306,6 +309,8 @@ Instance
 Poll
 (
 )
+)
+break
 ;
 \
 if
