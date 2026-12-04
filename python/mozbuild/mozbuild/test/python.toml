@@ -172,6 +172,15 @@ py
 "
 action
 /
+test_rust_artifact_hashes
+.
+py
+"
+]
+[
+"
+action
+/
 test_tooltool
 .
 py

@@ -274,6 +274,17 @@ files
 tar
 .
 gz
+RUST_ARTIFACT_HASHES_FILE
+=
+(
+PKG_BASENAME
+)
+.
+rust
+-
+artifacts
+.
+txt
 #
 Code
 coverage
