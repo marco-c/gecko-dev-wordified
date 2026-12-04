@@ -174,6 +174,15 @@ include
 "
 mozilla
 /
+LateWriteChecks
+.
+h
+"
+#
+include
+"
+mozilla
+/
 ResultExtensions
 .
 h
@@ -3946,10 +3955,7 @@ TimeDuration
 :
 FromMilliseconds
 (
-double
-(
 duration
-)
 )
 ;
 result
@@ -4396,6 +4402,9 @@ NS_ERROR_INVALID_POINTER
 )
 ;
 }
+AutoSuspendLateWriteChecks
+suspendLateWriteChecks
+;
 AutoFDClose
 raiiFd
 ;
