@@ -150,6 +150,13 @@ csv
 ]
 [
 "
+browser_import_improvements
+.
+js
+"
+]
+[
+"
 browser_misc_telemetry
 .
 js
