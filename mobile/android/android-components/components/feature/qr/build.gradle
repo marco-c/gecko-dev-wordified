@@ -153,16 +153,12 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .
 androidx
 .
 fragment
-.
-ktx
 implementation
 libs
 .
