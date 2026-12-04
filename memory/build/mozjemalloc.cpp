@@ -32582,7 +32582,7 @@ return_type
 .
 .
 )
-CanonicalMalloc
+MozJemalloc
 :
 :
 name
@@ -33835,7 +33835,7 @@ table
 posix_memalign
 =
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 posix_memalign
@@ -33847,7 +33847,7 @@ table
 memalign
 !
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 memalign
@@ -33878,7 +33878,7 @@ table
 aligned_alloc
 =
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 aligned_alloc
@@ -33890,7 +33890,7 @@ table
 memalign
 !
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 memalign
@@ -33921,7 +33921,7 @@ table
 valloc
 =
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 valloc
@@ -33933,7 +33933,7 @@ table
 memalign
 !
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 memalign
@@ -33964,7 +33964,7 @@ table
 moz_create_arena_with_params
 =
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 moz_create_arena_with_params
@@ -33976,7 +33976,7 @@ table
 malloc
 !
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 malloc
@@ -34025,7 +34025,7 @@ table
 moz_arena_malloc
 =
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 moz_arena_malloc
@@ -34037,7 +34037,7 @@ table
 malloc
 !
 =
-CanonicalMalloc
+MozJemalloc
 :
 :
 malloc
