@@ -144,7 +144,7 @@ models
 /
 aitab
 /
-AITab
+AITabSources
 .
 sys
 .

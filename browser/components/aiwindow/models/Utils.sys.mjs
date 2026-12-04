@@ -1886,7 +1886,7 @@ component_schema
 .
 json
 (
-AITab
+AITabValidation
 .
 loadAssets
 rejects

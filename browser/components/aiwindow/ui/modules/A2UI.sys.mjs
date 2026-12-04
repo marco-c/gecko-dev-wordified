@@ -83,7 +83,7 @@ models
 /
 aitab
 /
-AITab
+AITabValidation
 .
 sys
 .
@@ -124,7 +124,7 @@ models
 /
 aitab
 /
-AITab
+AITabValidation
 .
 sys
 .
@@ -148,7 +148,7 @@ models
 /
 aitab
 /
-AITab
+AITabValidation
 .
 sys
 .

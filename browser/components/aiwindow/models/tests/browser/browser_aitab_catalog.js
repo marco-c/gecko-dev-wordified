@@ -86,7 +86,7 @@ reach
 .
 const
 {
-AITab
+AITabValidation
 }
 =
 ChromeUtils
@@ -111,7 +111,7 @@ models
 /
 aitab
 /
-AITab
+AITabValidation
 .
 sys
 .
@@ -125,7 +125,7 @@ loadAssets
 buildSurface
 }
 =
-AITab
+AITabValidation
 ;
 const
 {

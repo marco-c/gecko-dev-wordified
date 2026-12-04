@@ -435,11 +435,6 @@ chat
 content
 .
 mjs
-AITab
-.
-sys
-.
-mjs
 Tools
 .
 sys

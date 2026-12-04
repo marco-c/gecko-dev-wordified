@@ -35,7 +35,7 @@ strict
 ;
 const
 {
-AITab
+AITabSurface
 }
 =
 ChromeUtils
@@ -60,7 +60,7 @@ models
 /
 aitab
 /
-AITab
+AITabSurface
 .
 sys
 .
@@ -108,7 +108,7 @@ const
 parsePageConfig
 }
 =
-AITab
+AITabSurface
 ;
 const
 PAGE
@@ -623,7 +623,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -872,7 +872,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -921,7 +921,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -991,7 +991,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -1094,7 +1094,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -1316,7 +1316,7 @@ UrlTokenizer
 const
 tokenized
 =
-AITab
+AITabSurface
 .
 tokenizeSurfaceUrls
 (
@@ -1360,7 +1360,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -1554,7 +1554,7 @@ Assert
 .
 deepEqual
 (
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
@@ -1574,7 +1574,7 @@ kept
 const
 deep
 =
-AITab
+AITabSurface
 .
 expandSurfaceUrlTokens
 (
