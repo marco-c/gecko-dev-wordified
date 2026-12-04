@@ -1822,7 +1822,7 @@ R
 .
 string
 .
-browser_custom_tab_menu_handlebar_content_description
+browser_custom_tab_menu_handlebar_content_description_2
 MenuAccessPoint
 .
 Preview
