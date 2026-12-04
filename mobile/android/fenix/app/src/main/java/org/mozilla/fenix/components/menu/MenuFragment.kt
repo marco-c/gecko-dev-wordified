@@ -2676,6 +2676,17 @@ appStore
 requireComponents
 .
 appStore
+customizedMenuInfo
+=
+{
+requireComponents
+.
+menuCustomizationRepository
+.
+customizedMenuInfo
+.
+value
+}
 tabGroupsDiscovery
 =
 requireComponents
