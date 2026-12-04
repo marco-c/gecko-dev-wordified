@@ -361,7 +361,7 @@ Lost
 >
 KeyRegenerationEventReason
 .
-Lost
+LOST
 is
 KeyGenerationReason
 .
@@ -372,7 +372,7 @@ Corrupt
 >
 KeyRegenerationEventReason
 .
-Corrupt
+CORRUPT
 is
 KeyGenerationReason
 .
@@ -383,7 +383,7 @@ AbnormalState
 >
 KeyRegenerationEventReason
 .
-Other
+OTHER
 }
 recordKeyRegenerationEvent
 (
