@@ -6477,6 +6477,11 @@ getToken
 )
 readPage
 signal
+flowId
+:
+conversation
+.
+id
 }
 )
 ;
