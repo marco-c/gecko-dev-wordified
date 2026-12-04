@@ -2483,6 +2483,11 @@ enabled
 true
 }
 token
+chatId
+:
+conversation
+.
+id
 tools
 :
 TOOLS
