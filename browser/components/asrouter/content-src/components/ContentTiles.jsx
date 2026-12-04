@@ -272,6 +272,7 @@ from
 LinkParagraph
 "
 ;
+export
 const
 HEADER_STYLES
 =
@@ -320,6 +321,7 @@ paddingInline
 "
 ]
 ;
+export
 const
 CONTAINER_STYLES
 =
@@ -1987,6 +1989,8 @@ line
 jsx
 -
 a11y
+-
+x
 /
 heading
 -

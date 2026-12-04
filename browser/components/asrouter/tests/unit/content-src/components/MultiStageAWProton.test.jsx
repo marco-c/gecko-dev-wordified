@@ -402,9 +402,9 @@ content
 "
 prop
 "
-"
-MultiStageProtonScreen
-"
+screen
+.
+id
 )
 ;
 }

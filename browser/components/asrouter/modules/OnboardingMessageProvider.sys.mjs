@@ -5859,9 +5859,6 @@ checklist
 data
 :
 {
-inert
-:
-true
 style
 :
 {
@@ -6424,9 +6421,6 @@ checklist
 data
 :
 {
-inert
-:
-true
 style
 :
 {
