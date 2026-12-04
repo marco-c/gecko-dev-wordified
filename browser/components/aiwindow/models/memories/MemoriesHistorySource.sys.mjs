@@ -7275,6 +7275,17 @@ embedder
 embed
 (
 queryText
+{
+purpose
+:
+"
+memories
+:
+query
+-
+history
+"
+}
 )
 ;
 const
