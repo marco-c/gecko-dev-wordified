@@ -2116,4 +2116,16 @@ handleSportsWidgetRemoved
 (
 )
 }
+override
+fun
+onSportsWidgetShown
+(
+)
+{
+sportsWidgetController
+.
+handleSportsWidgetShown
+(
+)
+}
 }

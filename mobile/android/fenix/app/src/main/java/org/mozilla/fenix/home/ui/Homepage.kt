@@ -2169,6 +2169,12 @@ interactor
 :
 :
 onSportsWidgetRemoveClicked
+onShown
+=
+interactor
+:
+:
+onSportsWidgetShown
 )
 }
 MaybeAddSetupChecklist
