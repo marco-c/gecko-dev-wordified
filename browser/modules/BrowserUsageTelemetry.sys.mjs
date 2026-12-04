@@ -13197,7 +13197,7 @@ extra
 }
 /
 /
-Scalars
+Metrics
 for
 the
 new
@@ -13215,16 +13215,6 @@ collect
 the
 build
 version
-/
-/
-These
-are
-mirrored
-to
-legacy
-telemetry
-using
-GIFFT
 Glean
 .
 installationFirstSeen
