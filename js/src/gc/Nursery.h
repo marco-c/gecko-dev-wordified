@@ -2701,17 +2701,6 @@ size_t
 size
 )
 ;
-static
-constexpr
-size_t
-MaxNurseryBytesParam
-=
-128
-*
-1024
-*
-1024
-;
 inline
 void
 addMallocedBufferBytes

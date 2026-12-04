@@ -337,16 +337,6 @@ MaxHeapGrowthFactor
 =
 100
 ;
-static
-constexpr
-size_t
-MaxNurseryBytesParam
-=
-Nursery
-:
-:
-MaxNurseryBytesParam
-;
 namespace
 {
 /
