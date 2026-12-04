@@ -36557,6 +36557,10 @@ string
 }
 >
 ;
+widgetsMerinoResult
+:
+GleanDualLabeledCounter
+;
 widgetsReady
 :
 GleanEventWithExtras
