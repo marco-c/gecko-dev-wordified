@@ -14462,7 +14462,7 @@ requireComponents
 .
 settings
 .
-openLinksInYoutube
+openLinksInVideoSharing
 =
 requireContext
 (
@@ -14474,7 +14474,7 @@ R
 .
 string
 .
-pref_key_open_links_in_youtube_always
+pref_key_open_links_in_video_sharing_always
 )
 }
 private

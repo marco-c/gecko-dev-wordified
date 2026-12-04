@@ -5165,7 +5165,8 @@ both
 app
 links
 and
-YouTube
+video
+sharing
 preferences
 to
 always
@@ -5199,12 +5200,12 @@ R
 .
 string
 .
-pref_key_open_links_in_youtube_always
+pref_key_open_links_in_video_sharing_always
 )
 }
 returns
 "
-youtube_always
+video_sharing_always
 "
 fragment
 .
@@ -5225,10 +5226,10 @@ verify
 {
 settings
 .
-openLinksInYoutube
+openLinksInVideoSharing
 =
 "
-youtube_always
+video_sharing_always
 "
 }
 }

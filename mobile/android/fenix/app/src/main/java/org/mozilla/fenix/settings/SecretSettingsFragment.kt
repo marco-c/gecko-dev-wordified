@@ -2436,7 +2436,7 @@ R
 .
 string
 .
-pref_key_open_links_in_youtube_feature_enabled
+pref_key_open_links_in_video_sharing_feature_enabled
 )
 .
 apply
@@ -2452,7 +2452,7 @@ isChecked
 =
 settings
 .
-openLinksInYoutubeFeatureEnabled
+openLinksInVideoSharingFeatureEnabled
 onPreferenceChangeListener
 =
 SharedPreferenceUpdater

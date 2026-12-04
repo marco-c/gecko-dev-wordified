@@ -6055,7 +6055,7 @@ string
 name
 =
 "
-pref_key_open_links_in_youtube_feature_enabled
+pref_key_open_links_in_video_sharing_feature_enabled
 "
 translatable
 =
@@ -6063,7 +6063,7 @@ translatable
 false
 "
 >
-pref_key_open_links_in_youtube_feature_enabled
+pref_key_open_links_in_video_sharing_feature_enabled
 <
 /
 string
@@ -6073,7 +6073,7 @@ string
 name
 =
 "
-pref_key_open_links_in_youtube
+pref_key_open_links_in_video_sharing
 "
 translatable
 =
@@ -6081,7 +6081,7 @@ translatable
 false
 "
 >
-pref_key_open_links_in_youtube
+pref_key_open_links_in_video_sharing
 <
 /
 string
@@ -6091,7 +6091,7 @@ string
 name
 =
 "
-pref_key_open_links_in_youtube_always
+pref_key_open_links_in_video_sharing_title
 "
 translatable
 =
@@ -6099,7 +6099,7 @@ translatable
 false
 "
 >
-pref_key_open_links_in_youtube_always
+pref_key_open_links_in_video_sharing_title
 <
 /
 string
@@ -6109,7 +6109,7 @@ string
 name
 =
 "
-pref_key_open_links_in_youtube_ask
+pref_key_open_links_in_video_sharing_always
 "
 translatable
 =
@@ -6117,7 +6117,7 @@ translatable
 false
 "
 >
-pref_key_open_links_in_youtube_ask
+pref_key_open_links_in_video_sharing_always
 <
 /
 string
@@ -6127,7 +6127,7 @@ string
 name
 =
 "
-pref_key_open_links_in_youtube_never
+pref_key_open_links_in_video_sharing_ask
 "
 translatable
 =
@@ -6135,7 +6135,25 @@ translatable
 false
 "
 >
-pref_key_open_links_in_youtube_never
+pref_key_open_links_in_video_sharing_ask
+<
+/
+string
+>
+<
+string
+name
+=
+"
+pref_key_open_links_in_video_sharing_never
+"
+translatable
+=
+"
+false
+"
+>
+pref_key_open_links_in_video_sharing_never
 <
 /
 string
