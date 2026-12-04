@@ -268,14 +268,5 @@ stack
 .
 patch
 "
-"
-force
--
-full
--
-lto
-.
-patch
-"
 ]
 }
