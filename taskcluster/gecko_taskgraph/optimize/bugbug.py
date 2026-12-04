@@ -102,6 +102,8 @@ BugbugTimeoutException
     
 get_confidence_threshold
     
+push_rev
+    
 push_schedules
 )
 from
@@ -1266,12 +1268,10 @@ pushlog_id
         
 rev
 =
+push_rev
+(
 params
-[
-"
-head_rev
-"
-]
+)
         
 if
 self
@@ -1358,12 +1358,10 @@ current_push_id
                 
 rev
 =
+push_rev
+(
 params
-[
-"
-head_rev
-"
-]
+)
             
 else
 :
