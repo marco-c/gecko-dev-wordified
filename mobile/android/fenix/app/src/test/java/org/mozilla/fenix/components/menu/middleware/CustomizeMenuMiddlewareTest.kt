@@ -3163,9 +3163,6 @@ menu
 banner
 is
 disabled
-in
-this
-build
 WHEN
 the
 menu

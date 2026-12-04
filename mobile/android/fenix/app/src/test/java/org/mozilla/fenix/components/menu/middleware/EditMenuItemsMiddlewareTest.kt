@@ -2106,11 +2106,11 @@ Test
 fun
 GIVEN
 the
+customize
+menu
 banner
-feature
-flag
 is
-off
+disabled
 WHEN
 the
 user
