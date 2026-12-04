@@ -78628,6 +78628,12 @@ host_process
 ?
 :
 string
+http_status
+?
+:
+string
+|
+number
 input_tokens
 ?
 :
