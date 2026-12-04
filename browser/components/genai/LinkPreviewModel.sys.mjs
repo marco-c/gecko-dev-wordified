@@ -1035,6 +1035,17 @@ nPredict
 :
 SMOKE_N_PREDICT
 }
+{
+purpose
+:
+{
+FEATURE_ID
+}
+:
+smoke
+-
+test
+}
 )
 )
 {
