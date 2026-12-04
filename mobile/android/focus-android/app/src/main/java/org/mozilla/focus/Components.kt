@@ -1561,12 +1561,6 @@ shouldUseSafeBrowsing
 (
 )
 )
-EngineProvider
-.
-keepUrlClassifierTrackingProtection
-(
-this
-)
 WebCompatFeature
 .
 install
