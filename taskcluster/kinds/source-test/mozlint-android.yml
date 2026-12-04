@@ -1155,8 +1155,6 @@ mobile
 /
 android
 /
-shared
--
 lint
 .
 xml
@@ -1789,8 +1787,6 @@ mobile
 /
 android
 /
-shared
--
 lint
 .
 xml
@@ -2247,8 +2243,6 @@ mobile
 /
 android
 /
-shared
--
 lint
 .
 xml
@@ -2822,6 +2816,16 @@ gradlew
 gradlew
 .
 bat
+'
+-
+'
+mobile
+/
+android
+/
+lint
+.
+xml
 '
 -
 '

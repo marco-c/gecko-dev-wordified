@@ -157,6 +157,16 @@ mobile
 /
 android
 /
+lint
+.
+xml
+'
+-
+'
+mobile
+/
+android
+/
 gradle
 /
 *
