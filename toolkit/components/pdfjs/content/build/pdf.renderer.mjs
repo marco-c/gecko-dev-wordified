@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-304
+306
 *
 pdfjsBuild
 =
-b46b47f39
+99b87c5d5
 *
 /
 ;
@@ -53759,7 +53759,7 @@ workerVersion
 .
 0
 .
-304
+306
 "
 ;
 const
