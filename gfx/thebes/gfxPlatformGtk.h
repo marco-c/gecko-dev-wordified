@@ -321,6 +321,12 @@ CheckVariationFontSupport
 (
 )
 ;
+static
+bool
+CheckAvar2Support
+(
+)
+;
 protected
 :
 void
