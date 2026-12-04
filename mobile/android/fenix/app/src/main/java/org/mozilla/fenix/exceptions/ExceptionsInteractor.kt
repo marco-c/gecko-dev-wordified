@@ -71,7 +71,6 @@ exceptions
 Interface
 for
 exceptions
-view
 interactors
 .
 This
@@ -89,10 +88,9 @@ user
 *
 interaction
 on
-the
-[
-ExceptionsView
-]
+an
+exceptions
+screen
 .
 *
 /
