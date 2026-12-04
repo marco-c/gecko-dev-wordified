@@ -175,6 +175,13 @@ content
 separator
 -
 color
+{
+card
+.
+border
+.
+color
+}
 )
 "
 "
