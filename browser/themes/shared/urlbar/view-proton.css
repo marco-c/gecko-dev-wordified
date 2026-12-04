@@ -17379,6 +17379,14 @@ popup
 #
 PopupSearchAutoComplete
 {
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 panel
@@ -17425,6 +17433,7 @@ color
 focus
 )
 ;
+}
 -
 -
 panel

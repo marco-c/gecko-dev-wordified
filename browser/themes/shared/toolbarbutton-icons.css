@@ -3072,6 +3072,14 @@ control
 running
 ]
 {
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 toolbarbutton
@@ -3091,6 +3099,7 @@ color
 success
 )
 ;
+}
 /
 *
 Same

@@ -1860,6 +1860,14 @@ protocol
 -
 badge
 {
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 badge
@@ -1894,6 +1902,7 @@ color
 )
 )
 ;
+}
 -
 -
 badge

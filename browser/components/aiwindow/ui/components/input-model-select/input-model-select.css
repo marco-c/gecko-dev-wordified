@@ -863,6 +863,14 @@ shrink
 :
 0
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 badge
@@ -942,6 +950,7 @@ text
 color
 )
 ;
+}
 -
 -
 badge

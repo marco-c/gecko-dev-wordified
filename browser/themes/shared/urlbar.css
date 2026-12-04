@@ -3638,6 +3638,14 @@ background
 color
 )
 ;
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 toolbar
@@ -3659,6 +3667,7 @@ text
 color
 )
 ;
+}
 -
 -
 toolbar

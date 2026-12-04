@@ -1468,6 +1468,14 @@ color
 #
 d6b4fd
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 link
@@ -1488,6 +1496,7 @@ hover
 #
 d6b4fd
 ;
+}
 -
 -
 toolbar

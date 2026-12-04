@@ -152,6 +152,14 @@ rgba
 1
 )
 ;
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 message
@@ -174,6 +182,7 @@ currentColor
 transparent
 )
 ;
+}
 -
 -
 message
