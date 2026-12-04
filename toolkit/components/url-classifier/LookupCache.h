@@ -72,13 +72,6 @@ h
 #
 include
 "
-FullHashCache
-.
-h
-"
-#
-include
-"
 nsString
 .
 h
@@ -1098,7 +1091,6 @@ clear
 expired
 entries
 .
-virtual
 void
 InvalidateExpiredCacheEntries
 (
@@ -1113,7 +1105,6 @@ from
 another
 LookupCache
 .
-virtual
 void
 CopyFullHashCache
 (
@@ -1134,7 +1125,6 @@ fullhash
 gethash
 response
 .
-virtual
 void
 ClearCache
 (
@@ -1172,7 +1162,7 @@ const
 return
 mFullHashCache
 .
-Contains
+Get
 (
 key
 )
@@ -1205,7 +1195,6 @@ const
 ;
 #
 endif
-virtual
 void
 GetCacheInfo
 (
@@ -1553,7 +1542,6 @@ are
 output
 parameters
 .
-virtual
 nsresult
 CheckCache
 (
@@ -1649,7 +1637,7 @@ response
 (
 V2
 )
-FullHashCache
+FullHashResponseMap
 mFullHashCache
 ;
 RefPtr
