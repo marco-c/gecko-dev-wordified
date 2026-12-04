@@ -268,8 +268,13 @@ urlbar
 unifiedSearchButton
 .
 always
-and
-show
+.
+-
+The
+toolbar
+search
+bar
+shows
 recent
 searches
 regardless
