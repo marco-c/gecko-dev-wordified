@@ -755,6 +755,11 @@ tab
 gets
 its
 own
+{
+js
+:
+class
+}
 TabProgressListener
 wired
 to
