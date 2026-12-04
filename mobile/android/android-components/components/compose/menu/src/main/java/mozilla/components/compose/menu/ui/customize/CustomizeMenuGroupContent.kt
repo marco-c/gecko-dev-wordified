@@ -415,6 +415,18 @@ components
 .
 compose
 .
+base
+.
+theme
+.
+surfaceContainerSelected
+import
+mozilla
+.
+components
+.
+compose
+.
 menu
 .
 data
@@ -848,7 +860,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceDim
+surfaceContainerSelected
 else
 -
 >
@@ -1556,7 +1568,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceDim
+surfaceContainerSelected
 shape
 )
 else

@@ -289,6 +289,18 @@ components
 .
 compose
 .
+base
+.
+theme
+.
+surfaceContainerSelected
+import
+mozilla
+.
+components
+.
+compose
+.
 draggable
 .
 InteractableDragItemContainer
@@ -890,7 +902,7 @@ MaterialTheme
 .
 colorScheme
 .
-surfaceDim
+surfaceContainerSelected
 else
 -
 >
