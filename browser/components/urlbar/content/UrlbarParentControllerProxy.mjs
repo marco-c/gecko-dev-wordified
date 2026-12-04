@@ -408,11 +408,6 @@ sapName
 input
 .
 sapName
-isPrivate
-:
-input
-.
-isPrivate
 }
 )
 ;

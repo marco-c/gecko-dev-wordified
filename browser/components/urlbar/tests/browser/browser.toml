@@ -438,6 +438,13 @@ html
 ]
 [
 "
+browser_messagePath_isPrivate
+.
+js
+"
+]
+[
+"
 browser_middleClick
 .
 js
