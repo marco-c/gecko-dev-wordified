@@ -102,14 +102,6 @@ GdkEventKey
 =
 _GdkEventKey
 ;
-struct
-_PangoAttrList
-;
-using
-PangoAttrList
-=
-_PangoAttrList
-;
 namespace
 mozilla
 :
@@ -118,6 +110,9 @@ widget
 {
 class
 IMContextWrapper
+;
+class
+PangoAttrListProxy
 ;
 /
 *
@@ -276,8 +271,7 @@ GetPreeditString
 nsACString
 &
 aPreeditString
-PangoAttrList
-*
+PangoAttrListProxy
 *
 aAttrs
 =
