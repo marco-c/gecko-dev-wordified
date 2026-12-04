@@ -999,6 +999,13 @@ js
 ]
 [
 "
+browser_restore_javascript_uri
+.
+js
+"
+]
+[
+"
 browser_restore_pageProxyState
 .
 js
