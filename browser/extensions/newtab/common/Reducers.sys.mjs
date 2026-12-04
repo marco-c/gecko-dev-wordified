@@ -424,9 +424,9 @@ position
 assignedPartner
 :
 "
-moz
+frec
 -
-sales
+boost
 "
 }
 ]
