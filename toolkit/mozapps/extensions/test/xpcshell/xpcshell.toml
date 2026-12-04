@@ -106,6 +106,13 @@ feature
 ]
 [
 "
+test_AMGuardApprovals
+.
+js
+"
+]
+[
+"
 test_AbuseReporter
 .
 js
