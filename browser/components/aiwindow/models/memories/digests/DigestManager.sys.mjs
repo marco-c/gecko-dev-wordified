@@ -285,7 +285,9 @@ components
 /
 aiwindow
 /
-services
+models
+/
+memories
 /
 MemoryStoreConstants
 .

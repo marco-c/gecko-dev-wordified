@@ -129,6 +129,13 @@ js
 ]
 [
 "
+test_MemoryStore
+.
+js
+"
+]
+[
+"
 test_Message
 .
 js

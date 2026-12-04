@@ -873,6 +873,13 @@ js
 ]
 [
 "
+browser_smartwindow_sidebar_prefs
+.
+js
+"
+]
+[
+"
 browser_smartwindow_smartbar_contextmenu_autofill_dismiss
 .
 js
@@ -979,13 +986,6 @@ js
 [
 "
 browser_smartwindow_tasks_actors
-.
-js
-"
-]
-[
-"
-browser_smartwindow_telemetry
 .
 js
 "

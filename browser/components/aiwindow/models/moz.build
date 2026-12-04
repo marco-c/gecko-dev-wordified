@@ -111,6 +111,17 @@ toml
 "
 tests
 /
+browser
+/
+stores
+/
+browser
+.
+toml
+"
+"
+tests
+/
 browser_eval
 /
 eval

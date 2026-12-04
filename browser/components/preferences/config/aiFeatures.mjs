@@ -354,7 +354,9 @@ components
 /
 aiwindow
 /
-services
+models
+/
+memories
 /
 MemoryStore
 .
@@ -9360,9 +9362,9 @@ supportPage
 "
 firefox
 -
-ai
+custom
 -
-controls
+widgets
 "
 headingLevel
 :
