@@ -1417,7 +1417,7 @@ distanceThreshold
 =
 0
 .
-6
+4
 ]
 -
 Cosine
@@ -1484,7 +1484,7 @@ distanceThreshold
 =
 0
 .
-6
+4
 testFlag
 =
 false

@@ -1876,7 +1876,7 @@ semanticHistory
 .
 separateGroup
 "
-false
+true
 ]
 /
 /
@@ -5576,7 +5576,7 @@ semanticHistory
 .
 minLength
 "
-5
+8
 ]
 /
 /
