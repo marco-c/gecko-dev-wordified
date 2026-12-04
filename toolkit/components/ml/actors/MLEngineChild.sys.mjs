@@ -5551,6 +5551,11 @@ featureId
 pipelineOptions
 .
 featureId
+purpose
+:
+pipelineOptions
+.
+purpose
 engineId
 :
 pipelineOptions

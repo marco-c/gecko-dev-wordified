@@ -1898,6 +1898,7 @@ async
 function
 (
 request
+options
 )
 {
 const
@@ -1921,6 +1922,7 @@ call
 (
 this
 request
+options
 )
 ;
 }
@@ -1949,6 +1951,7 @@ call
 (
 this
 request
+options
 )
 ;
 recordRun
@@ -1983,6 +1986,7 @@ function
 *
 (
 request
+options
 )
 {
 const
@@ -2008,6 +2012,7 @@ call
 (
 this
 request
+options
 )
 ;
 }
@@ -2029,6 +2034,7 @@ call
 (
 this
 request
+options
 )
 ;
 let

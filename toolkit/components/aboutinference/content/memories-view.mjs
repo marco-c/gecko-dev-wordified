@@ -1649,7 +1649,6 @@ run
 args
 :
 prompt
-featureId
 inferenceParams
 :
 {
@@ -1657,6 +1656,11 @@ temperature
 :
 0
 }
+}
+{
+purpose
+:
+featureId
 }
 )
 ;
