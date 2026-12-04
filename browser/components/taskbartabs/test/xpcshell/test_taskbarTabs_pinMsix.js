@@ -530,6 +530,12 @@ resetHistory
 (
 )
 ;
+await
+saveTaskbarTabIconFile
+(
+taskbarTab
+)
+;
 Assert
 .
 equal
@@ -687,6 +693,12 @@ sinon
 .
 resetHistory
 (
+)
+;
+await
+saveTaskbarTabIconFile
+(
+invalidTaskbarTab
 )
 ;
 Assert

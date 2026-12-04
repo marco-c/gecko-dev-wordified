@@ -708,7 +708,7 @@ add_task
 (
 async
 function
-test_pin_saves_raster_icon
+test_saves_raster_icon
 (
 )
 {
@@ -743,7 +743,7 @@ gPngFavicon
 await
 TaskbarTabsPin
 .
-pinTaskbarTab
+saveTaskbarTabIcon
 (
 taskbarTab
 img
@@ -789,7 +789,7 @@ add_task
 (
 async
 function
-test_pin_saves_vector_icon
+test_saves_vector_icon
 (
 )
 {
@@ -824,7 +824,7 @@ gSvgFavicon
 await
 TaskbarTabsPin
 .
-pinTaskbarTab
+saveTaskbarTabIcon
 (
 taskbarTab
 img

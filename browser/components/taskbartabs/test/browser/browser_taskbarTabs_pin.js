@@ -286,8 +286,11 @@ firstCall
 .
 args
 [
-2
+1
 ]
+?
+.
+window
 move
 .
 window
@@ -398,7 +401,7 @@ firstCall
 .
 args
 [
-2
+1
 ]
 ?
 .
@@ -482,7 +485,7 @@ secondCall
 .
 args
 [
-2
+1
 ]
 ?
 .
