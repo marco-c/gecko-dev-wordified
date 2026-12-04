@@ -470,6 +470,7 @@ SetPrefs
 {
 oldPrefs
 newPrefs
+waitForContentClassifier
 }
 )
 {
@@ -482,6 +483,7 @@ setPrefs
 (
 oldPrefs
 newPrefs
+waitForContentClassifier
 )
 ;
 }
