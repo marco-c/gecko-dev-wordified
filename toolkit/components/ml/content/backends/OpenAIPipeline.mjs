@@ -2484,6 +2484,14 @@ finish_reason
 ?
 ?
 null
+usage
+:
+completion
+.
+usage
+?
+?
+null
 .
 .
 .
