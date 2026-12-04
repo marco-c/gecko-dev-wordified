@@ -6675,6 +6675,10 @@ DropFinish
 mCanDrop
 )
 ;
+mGtkSourceEnding
+=
+true
+;
 }
 int
 nsDragSession
