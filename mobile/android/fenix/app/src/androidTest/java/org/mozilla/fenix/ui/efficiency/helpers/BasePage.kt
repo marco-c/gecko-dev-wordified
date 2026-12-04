@@ -6808,14 +6808,13 @@ SemanticsActions
 SetProgress
 )
 {
+val
+_
+=
 it
 (
 value
 )
-.
-let
-{
-}
 }
 }
 }

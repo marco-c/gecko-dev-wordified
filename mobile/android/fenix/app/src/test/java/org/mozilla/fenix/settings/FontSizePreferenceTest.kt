@@ -376,14 +376,13 @@ SemanticsActions
 SetProgress
 )
 {
+val
+_
+=
 it
 (
 target
 )
-.
-let
-{
-}
 }
 }
 assertEquals

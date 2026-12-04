@@ -1701,6 +1701,9 @@ SemanticsActions
 SetProgress
 )
 {
+val
+_
+=
 it
 (
 seekBarPercentage
@@ -1709,10 +1712,6 @@ toFloat
 (
 )
 )
-.
-let
-{
-}
 }
 Log
 .
