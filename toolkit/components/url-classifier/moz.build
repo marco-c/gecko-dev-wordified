@@ -266,6 +266,11 @@ UrlClassifierTelemetryUtils
 .
 cpp
 "
+"
+V5FullHashCache
+.
+cpp
+"
 ]
 #
 define
@@ -619,6 +624,11 @@ h
 "
 "
 UrlClassifierTelemetryUtils
+.
+h
+"
+"
+V5FullHashCache
 .
 h
 "
