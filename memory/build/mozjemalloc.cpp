@@ -32057,16 +32057,6 @@ ReplaceMallocBridge
 ;
 #
 endif
-void
-phc_init
-(
-malloc_table_t
-*
-ReplaceMallocBridge
-*
-*
-)
-;
 bool
 Equals
 (
