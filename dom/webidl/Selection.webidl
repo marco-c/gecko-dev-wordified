@@ -267,6 +267,7 @@ range
 /
 [
 Throws
+NeedsCallerType
 ]
 Range
 getRangeAt
@@ -369,6 +370,9 @@ empty
 (
 )
 ;
+[
+NeedsCallerType
+]
 sequence
 <
 StaticRange
