@@ -27068,22 +27068,6 @@ enabled
 "
 )
     
-Atom
-(
-"
-dom_select_customizable_select_enabled
-"
-"
-dom
-.
-select
-.
-customizable_select
-.
-enabled
-"
-)
-    
 #
 Contextual
 Identity
