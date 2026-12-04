@@ -58,6 +58,11 @@ UNIFIED_SOURCES
 =
 [
 "
+TestGeoclueLocationProvider
+.
+cpp
+"
+"
 TestPortalLocationProvider
 .
 cpp
