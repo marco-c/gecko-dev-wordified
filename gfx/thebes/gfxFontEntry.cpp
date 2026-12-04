@@ -390,6 +390,10 @@ mSkipDefaultFeatureSpaceCheck
 (
 false
 )
+mAvar2Polyfilled
+(
+false
+)
 mSVGInitialized
 (
 false

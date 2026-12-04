@@ -83,6 +83,11 @@ TestArrayView
 cpp
 "
 "
+TestAvar2
+.
+cpp
+"
+"
 TestBSPTree
 .
 cpp
@@ -507,6 +512,11 @@ profiles
 lcms_thinkpad_w540
 .
 icc
+"
+"
+avar2_kern_test
+.
+ttf
 "
 ]
 include
