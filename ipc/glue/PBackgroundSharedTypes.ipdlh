@@ -370,6 +370,7 @@ allowlist
 ;
 [
 Comparable
+Tainted
 ]
 union
 PrincipalInfo

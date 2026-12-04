@@ -274,6 +274,14 @@ ignored
 async
 GetPrincipalKey
 (
+[
+NoTaint
+=
+"
+Bug
+2032435
+"
+]
 PrincipalInfo
 aPrincipal
 bool
