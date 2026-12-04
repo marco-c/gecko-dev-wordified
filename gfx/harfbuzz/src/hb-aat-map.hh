@@ -310,10 +310,10 @@ seq
 ;
 /
 *
-For
-stable
-sorting
-only
+Request
+order
+and
+identity
 .
 *
 /
@@ -441,7 +441,7 @@ a
 -
 >
 seq
-<
+>
 b
 -
 >
@@ -454,7 +454,7 @@ a
 -
 >
 seq
->
+<
 b
 -
 >
@@ -706,6 +706,12 @@ unsigned
 range_last
 =
 HB_FEATURE_GLOBAL_END
+;
+mutable
+int64_t
+budget
+=
+HB_BUDGET_AAT_MAP
 ;
 }
 ;

@@ -486,6 +486,17 @@ RK
 #
 REORDERING_KILLER
 export
+SP
+=
+57
+;
+#
+SPACE
+(
+independent
+cluster
+)
+export
 FAbv
 =
 24

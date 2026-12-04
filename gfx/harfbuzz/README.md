@@ -726,7 +726,7 @@ bindings
 #
 #
 #
-Experimental
+Rendering
 libraries
 |
 Library
@@ -800,8 +800,9 @@ to
 vector
 formats
 (
-currently
 SVG
+and
+PDF
 )
 including
 color

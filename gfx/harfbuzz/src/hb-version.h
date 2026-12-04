@@ -262,7 +262,7 @@ time
 #
 define
 HB_VERSION_MAJOR
-14
+15
 /
 *
 *
@@ -289,7 +289,7 @@ time
 #
 define
 HB_VERSION_MINOR
-6
+2
 /
 *
 *
@@ -344,9 +344,9 @@ time
 define
 HB_VERSION_STRING
 "
-14
+15
 .
-6
+2
 .
 0
 "

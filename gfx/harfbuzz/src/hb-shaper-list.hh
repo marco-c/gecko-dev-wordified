@@ -259,7 +259,7 @@ wasm
 endif
 #
 ifdef
-HAVE_GRAPHITE2
+HAVE_GRAPHITE
 /
 *
 Only

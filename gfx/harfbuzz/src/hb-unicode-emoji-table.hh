@@ -37,6 +37,11 @@ emoji
 data
 .
 txt
+emoji
+-
+test
+.
+txt
 *
 *
 on

@@ -434,6 +434,10 @@ use_syllable_machine_ex_SMBlw
 42u
 #
 define
+use_syllable_machine_ex_SP
+57u
+#
+define
 use_syllable_machine_ex_SUB
 11u
 #
@@ -482,7 +486,7 @@ use_syllable_machine_ex_ZWNJ
 14u
 #
 line
-104
+105
 "
 hb
 -
@@ -6270,7 +6274,7 @@ rl
 "
 #
 line
-186
+187
 "
 hb
 -
@@ -7022,7 +7026,7 @@ cs
 ;
 #
 line
-933
+934
 "
 hb
 -
@@ -7056,7 +7060,7 @@ act
 }
 #
 line
-286
+287
 "
 hb
 -
@@ -7078,7 +7082,7 @@ syllable_serial
 ;
 #
 line
-946
+947
 "
 hb
 -
@@ -7150,7 +7154,7 @@ break
 ;
 #
 line
-960
+961
 "
 hb
 -
@@ -7321,7 +7325,7 @@ case
 :
 #
 line
-173
+174
 "
 hb
 -
@@ -7357,7 +7361,7 @@ case
 :
 #
 line
-174
+175
 "
 hb
 -
@@ -7393,7 +7397,7 @@ case
 :
 #
 line
-175
+176
 "
 hb
 -
@@ -7429,7 +7433,7 @@ case
 :
 #
 line
-176
+177
 "
 hb
 -
@@ -7465,7 +7469,7 @@ case
 :
 #
 line
-177
+178
 "
 hb
 -
@@ -7501,7 +7505,7 @@ case
 :
 #
 line
-178
+179
 "
 hb
 -
@@ -7537,7 +7541,7 @@ case
 :
 #
 line
-179
+180
 "
 hb
 -
@@ -7573,7 +7577,7 @@ case
 :
 #
 line
-181
+182
 "
 hb
 -
@@ -7617,7 +7621,7 @@ case
 :
 #
 line
-182
+183
 "
 hb
 -
@@ -7653,7 +7657,7 @@ case
 :
 #
 line
-173
+174
 "
 hb
 -
@@ -7691,7 +7695,7 @@ case
 :
 #
 line
-174
+175
 "
 hb
 -
@@ -7729,7 +7733,7 @@ case
 :
 #
 line
-175
+176
 "
 hb
 -
@@ -7767,7 +7771,7 @@ case
 :
 #
 line
-176
+177
 "
 hb
 -
@@ -7805,7 +7809,7 @@ case
 :
 #
 line
-177
+178
 "
 hb
 -
@@ -7843,7 +7847,7 @@ case
 :
 #
 line
-178
+179
 "
 hb
 -
@@ -7881,7 +7885,7 @@ case
 :
 #
 line
-179
+180
 "
 hb
 -
@@ -7919,7 +7923,7 @@ case
 :
 #
 line
-181
+182
 "
 hb
 -
@@ -7965,7 +7969,7 @@ case
 :
 #
 line
-182
+183
 "
 hb
 -
@@ -8003,7 +8007,7 @@ case
 :
 #
 line
-178
+179
 "
 hb
 -
@@ -8134,7 +8138,7 @@ p
 }
 #
 line
-180
+181
 "
 hb
 -
@@ -8175,7 +8179,7 @@ p
 }
 #
 line
-181
+182
 "
 hb
 -
@@ -8199,7 +8203,7 @@ break
 ;
 #
 line
-1082
+1083
 "
 hb
 -
@@ -8243,7 +8247,7 @@ break
 ;
 #
 line
-1091
+1092
 "
 hb
 -
@@ -8309,7 +8313,7 @@ _eof_trans
 }
 #
 line
-291
+292
 "
 hb
 -

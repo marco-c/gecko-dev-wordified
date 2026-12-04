@@ -630,7 +630,8 @@ for
 GSUB
 edges
 ;
-0
+#
+HB_CODEPOINT_INVALID
 otherwise
 .
 *

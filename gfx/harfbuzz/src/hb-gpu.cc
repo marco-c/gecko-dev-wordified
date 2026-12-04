@@ -559,6 +559,10 @@ gid
 )
 ;
 *
+hb_glyph_extents_t
+extents
+;
+*
 hb_blob_t
 *
 blob
@@ -566,6 +570,8 @@ blob
 hb_gpu_draw_encode
 (
 draw
+&
+extents
 )
 ;
 *

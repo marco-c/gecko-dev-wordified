@@ -1219,6 +1219,14 @@ buffer
 start
 end
 )
+{
+hb_syllabic_record_cut
+(
+buffer
+start
+end
+)
+;
 buffer
 -
 >
@@ -1228,6 +1236,7 @@ start
 end
 )
 ;
+}
 return
 false
 ;
@@ -1523,7 +1532,6 @@ H
 &
 num_coengs
 <
-=
 2
 &
 &

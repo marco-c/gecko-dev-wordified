@@ -50,7 +50,7 @@ https
 :
 /
 /
-docs
+learn
 .
 microsoft
 .

@@ -466,6 +466,11 @@ semoji
 data
 .
 txt
+emoji
+-
+test
+.
+txt
 "
 %
 		
@@ -657,9 +662,6 @@ use
 crate
 :
 :
-hb
-:
-:
 unicode
 :
 :
@@ -762,6 +764,19 @@ Code
 '
 _hb_emoji
 '
+if
+language
+.
+name
+=
+=
+"
+c
+"
+else
+'
+emoji
+'
 )
 	
 if
@@ -824,6 +839,10 @@ is_
 '
 +
 typ
+.
+lower
+(
+)
 +
 '
 _u8
@@ -896,7 +915,7 @@ print
 print
 (
 "
-_hb_emoji_is_
+emoji_is_
 %
 s_u8
 (
@@ -910,6 +929,10 @@ usize
 "
 %
 typ
+.
+lower
+(
+)
 )
 		
 print

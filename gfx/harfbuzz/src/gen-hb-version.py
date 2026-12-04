@@ -130,12 +130,17 @@ HB_VERSION_STRING
 (
 \
 d
++
+\
 .
 \
 d
++
+\
 .
 \
 d
++
 )
 \
 "
