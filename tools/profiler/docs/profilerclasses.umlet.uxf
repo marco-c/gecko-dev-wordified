@@ -467,7 +467,7 @@ nsIEventTarget
 gt
 ;
 +
-ResetMainThread
+SetThread
 (
 nsIThread
 *
