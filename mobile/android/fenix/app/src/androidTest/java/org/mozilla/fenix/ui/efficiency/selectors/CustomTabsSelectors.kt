@@ -434,7 +434,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -477,7 +477,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -520,7 +520,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -563,7 +563,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -854,7 +854,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource

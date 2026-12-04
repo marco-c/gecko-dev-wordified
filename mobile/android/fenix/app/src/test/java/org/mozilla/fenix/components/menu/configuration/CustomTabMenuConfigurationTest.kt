@@ -79,12 +79,6 @@ kotlin
 .
 test
 .
-assertFalse
-import
-kotlin
-.
-test
-.
 assertTrue
 import
 org
@@ -377,6 +371,7 @@ assertEquals
 listOf
 (
 OpenInFirefox
+Bookmark
 FindInPage
 DesktopSite
 Extensions
@@ -444,6 +439,7 @@ assertEquals
 listOf
 (
 OpenInFirefox
+Bookmark
 FindInPage
 DesktopSite
 Translate
@@ -469,11 +465,15 @@ page
 controls
 contain
 the
-bookmark
-item
+navigation
+items
 in
 Grid
 mode
+and
+show
+their
+titles
 (
 )
 {
@@ -529,7 +529,6 @@ listOf
 (
 Back
 Forward
-Bookmark
 Share
 Refresh
 )
@@ -543,7 +542,7 @@ pageControlsSection
 .
 isSticky
 )
-assertFalse
+assertTrue
 (
 pageControlsSection
 .

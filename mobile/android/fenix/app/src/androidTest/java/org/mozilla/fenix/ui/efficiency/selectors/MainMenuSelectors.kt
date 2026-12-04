@@ -614,7 +614,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -664,7 +664,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -695,6 +695,11 @@ Group
 .
 EDIT_BOOKMARK_ACTIONS
 )
+scrollDirection
+=
+SwipeDirection
+.
+UP
 )
 val
 FIND_IN_PAGE_BUTTON
@@ -749,7 +754,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -791,7 +796,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -833,7 +838,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
@@ -875,7 +880,7 @@ strategy
 =
 SelectorStrategy
 .
-COMPOSE_BY_CONTENT_DESCRIPTION_UNDER_TAG
+COMPOSE_BY_TEXT_UNDER_TAG
 value
 =
 getStringResource
