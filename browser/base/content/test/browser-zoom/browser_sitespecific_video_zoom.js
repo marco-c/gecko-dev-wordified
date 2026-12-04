@@ -305,6 +305,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -348,6 +351,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 gLevel1
@@ -490,6 +496,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 let
@@ -809,6 +818,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 await
@@ -832,6 +844,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 await

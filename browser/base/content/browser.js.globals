@@ -297,6 +297,9 @@ E10SUtils
 ExtensionsUI
 "
 "
+FullZoom
+"
+"
 HomePage
 "
 "
@@ -466,9 +469,6 @@ TabContextMenu
 "
 "
 fxAccounts
-"
-"
-FullZoom
 "
 "
 PlacesTreeView

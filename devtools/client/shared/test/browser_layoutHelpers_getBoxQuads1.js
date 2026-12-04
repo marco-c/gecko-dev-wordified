@@ -168,6 +168,11 @@ FullZoom
 .
 enlarge
 (
+window
+.
+gBrowser
+.
+selectedBrowser
 )
 ;
 break
@@ -186,6 +191,11 @@ FullZoom
 .
 reset
 (
+window
+.
+gBrowser
+.
+selectedBrowser
 )
 ;
 break
@@ -203,6 +213,11 @@ FullZoom
 .
 reduce
 (
+window
+.
+gBrowser
+.
+selectedBrowser
 )
 ;
 break

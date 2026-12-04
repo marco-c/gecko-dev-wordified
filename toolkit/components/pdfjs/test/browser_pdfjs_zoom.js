@@ -1284,6 +1284,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 Assert
@@ -1318,6 +1321,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 is
@@ -1349,6 +1355,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 Assert

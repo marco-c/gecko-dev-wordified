@@ -131,7 +131,7 @@ removeByName
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 Cu
 .
 createLoadContext
@@ -319,6 +319,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 gLevel
