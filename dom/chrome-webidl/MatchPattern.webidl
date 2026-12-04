@@ -1113,5 +1113,10 @@ per
 -
 extension
 "
+"
+mozilla
+-
+fxa
+"
 }
 ;

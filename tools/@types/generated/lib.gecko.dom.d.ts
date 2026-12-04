@@ -468617,6 +468617,12 @@ per
 -
 extension
 "
+|
+"
+mozilla
+-
+fxa
+"
 ;
 type
 FetchState
