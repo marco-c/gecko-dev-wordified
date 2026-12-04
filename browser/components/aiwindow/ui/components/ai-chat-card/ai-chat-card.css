@@ -160,6 +160,14 @@ forced
 colors
 )
 {
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 card
@@ -194,6 +202,7 @@ violet
 )
 )
 ;
+}
 -
 -
 box

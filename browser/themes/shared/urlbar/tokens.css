@@ -164,6 +164,14 @@ scheme
 dark
 )
 {
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 urlbar
@@ -176,6 +184,7 @@ opacity
 :
 1
 ;
+}
 }
 }
 }

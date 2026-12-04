@@ -400,6 +400,14 @@ dark
 {
 dialog
 {
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 background
@@ -411,5 +419,6 @@ canvas
 #
 42414d
 ;
+}
 }
 }

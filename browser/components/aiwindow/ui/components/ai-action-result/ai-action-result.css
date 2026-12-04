@@ -1983,6 +1983,14 @@ font
 weight
 )
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 button
@@ -2179,6 +2187,7 @@ transparent
 )
 )
 ;
+}
 -
 -
 button

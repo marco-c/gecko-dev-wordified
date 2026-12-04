@@ -133,6 +133,14 @@ tokens
 table
 )
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 table
@@ -162,6 +170,7 @@ gray
 transparent
 )
 ;
+}
 -
 -
 outline
@@ -491,6 +500,14 @@ radius
 :
 0
 ;
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 button
@@ -508,6 +525,7 @@ border
 color
 )
 ;
+}
 min
 -
 width
@@ -1276,7 +1294,7 @@ text
 -
 align
 :
-left
+start
 ;
 width
 :

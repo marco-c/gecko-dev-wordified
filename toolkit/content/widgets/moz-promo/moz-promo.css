@@ -264,6 +264,14 @@ color
 vibrant
 )
 ;
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 promo
@@ -306,6 +314,7 @@ color
 vibrant
 )
 ;
+}
 }
 .
 container
@@ -1245,6 +1254,14 @@ color
 box
 )
 ;
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 button
@@ -1264,6 +1281,7 @@ text
 color
 )
 ;
+}
 }
 }
 /

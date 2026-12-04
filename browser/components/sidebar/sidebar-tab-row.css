@@ -1112,6 +1112,14 @@ selected
 transparent
 )
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 tab
@@ -1193,6 +1201,7 @@ violet
 transparent
 )
 ;
+}
 }
 :
 host
@@ -1337,7 +1346,7 @@ min
 -
 width
 :
-320px
+400px
 )
 {
 :
@@ -1401,7 +1410,7 @@ min
 -
 width
 :
-400px
+480px
 )
 {
 :

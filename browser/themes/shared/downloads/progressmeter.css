@@ -472,6 +472,14 @@ Bug
 2053911
 *
 /
+media
+not
+(
+prefers
+-
+contrast
+)
+{
 -
 -
 background
@@ -506,6 +514,7 @@ gray
 )
 )
 ;
+}
 background
 -
 color

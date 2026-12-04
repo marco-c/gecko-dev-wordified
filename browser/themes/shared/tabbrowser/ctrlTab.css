@@ -72,6 +72,14 @@ appearance
 :
 none
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 panel
@@ -102,6 +110,7 @@ color
 :
 white
 ;
+}
 -
 -
 panel

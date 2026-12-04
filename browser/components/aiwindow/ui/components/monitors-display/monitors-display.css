@@ -59,6 +59,14 @@ MPL
 :
 host
 {
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 color
@@ -93,6 +101,7 @@ gray
 )
 )
 ;
+}
 }
 .
 monitors

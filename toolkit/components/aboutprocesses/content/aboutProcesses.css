@@ -2112,6 +2112,14 @@ font
 :
 inherit
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 link
@@ -2140,6 +2148,7 @@ active
 :
 currentColor
 ;
+}
 }
 .
 name
