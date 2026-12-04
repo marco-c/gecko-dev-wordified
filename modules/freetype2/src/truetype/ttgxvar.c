@@ -3801,6 +3801,12 @@ regionCount
 =
 region_count
 ;
+#
+if
+FT_ULONG_MAX
+=
+=
+FT_UINT_MAX
 /
 *
 a
@@ -3868,6 +3874,8 @@ goto
 Exit
 ;
 }
+#
+endif
 if
 (
 FT_FRAME_ENTER
@@ -12199,6 +12207,14 @@ blend
 -
 >
 glyphoffsets
+)
+;
+FT_FREE
+(
+blend
+-
+>
+tuplecoords
 )
 ;
 blend
