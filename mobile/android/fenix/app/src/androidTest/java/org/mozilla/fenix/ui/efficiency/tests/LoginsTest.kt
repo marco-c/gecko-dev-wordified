@@ -1260,9 +1260,9 @@ SettingsLoginExceptionsSelectors
 .
 EXCEPTION_ROW
 (
-"
-localhost
-"
+loginPage
+.
+origin
 )
 )
 /
