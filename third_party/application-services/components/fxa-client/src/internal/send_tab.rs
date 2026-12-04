@@ -169,7 +169,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 send
 -
@@ -770,7 +772,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 send
 -
@@ -809,7 +813,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 send
 -

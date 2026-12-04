@@ -1785,7 +1785,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 command
 "

@@ -248,6 +248,15 @@ error
 -
 support
 =
+"
+0
+.
+1
+"
+metrics
+-
+support
+=
 {
 version
 =
@@ -260,8 +269,6 @@ features
 =
 [
 "
-glean
--
 fog
 "
 ]

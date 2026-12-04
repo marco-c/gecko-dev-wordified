@@ -613,7 +613,7 @@ to_string
 serde_json
 :
 :
-to_string_pretty
+to_string
 (
 &
 response

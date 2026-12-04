@@ -63,10 +63,7 @@ crate
 db
 :
 :
-{
 LoginDb
-LoginsDeletionMetrics
-}
 ;
 use
 crate
@@ -2660,7 +2657,8 @@ Self
 >
 ApiResult
 <
-LoginsDeletionMetrics
+(
+)
 >
 {
 /
@@ -2750,9 +2748,6 @@ lock_db
 )
 ?
 ;
-let
-deletion_stats
-=
 db
 .
 delete_undecryptable_records_for_remote_replacement
@@ -2775,7 +2770,8 @@ ServerTimestamp
 ;
 Ok
 (
-deletion_stats
+(
+)
 )
 }
 #
