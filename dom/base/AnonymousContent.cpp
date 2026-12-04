@@ -156,8 +156,6 @@ Create
 Document
 &
 aDoc
-bool
-aPrintable
 )
 {
 RefPtr
@@ -286,7 +284,6 @@ root
 forget
 (
 )
-aPrintable
 )
 )
 ;
@@ -306,8 +303,6 @@ already_AddRefed
 ShadowRoot
 >
 aRoot
-bool
-aPrintable
 )
 :
 mHost
@@ -317,10 +312,6 @@ aHost
 mRoot
 (
 aRoot
-)
-mPrintable
-(
-aPrintable
 )
 {
 MOZ_ASSERT

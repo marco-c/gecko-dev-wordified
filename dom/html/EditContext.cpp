@@ -1003,9 +1003,6 @@ document
 >
 InsertAnonymousContent
 (
-AnonymousContentOptions
-{
-}
 aRv
 )
 ;
