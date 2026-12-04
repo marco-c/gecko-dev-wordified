@@ -343,6 +343,13 @@ recentlyClosedTabs
 .
 deleteRecentlyClosedItem
 (
+website
+.
+url
+.
+toString
+(
+)
 )
 on
 .

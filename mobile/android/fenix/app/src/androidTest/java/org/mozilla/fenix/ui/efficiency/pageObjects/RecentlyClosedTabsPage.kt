@@ -430,6 +430,9 @@ this
 fun
 deleteRecentlyClosedItem
 (
+url
+:
+String
 )
 :
 RecentlyClosedTabsPage
@@ -439,6 +442,9 @@ mozClick
 RecentlyClosedTabsSelectors
 .
 ITEM_DELETE_BUTTON
+(
+url
+)
 )
 return
 this

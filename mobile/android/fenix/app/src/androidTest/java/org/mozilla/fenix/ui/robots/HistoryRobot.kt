@@ -2111,6 +2111,7 @@ button
 )
 RecentlyClosedTabsRobot
 (
+composeTestRule
 )
 .
 interact
@@ -2121,6 +2122,7 @@ RecentlyClosedTabsRobot
 .
 Transition
 (
+composeTestRule
 )
 }
 fun
