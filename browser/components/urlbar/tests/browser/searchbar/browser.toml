@@ -142,6 +142,13 @@ js
 ]
 [
 "
+browser_searchbar_pasteScroll
+.
+js
+"
+]
+[
+"
 browser_searchbar_queryContextCache
 .
 js
