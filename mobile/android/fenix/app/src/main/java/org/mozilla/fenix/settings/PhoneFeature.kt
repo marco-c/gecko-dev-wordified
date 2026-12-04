@@ -1237,7 +1237,7 @@ permission
 =
 permissions
 .
-first
+firstOrNull
 (
 )
 }
