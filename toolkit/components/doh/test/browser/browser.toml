@@ -49,6 +49,13 @@ js
 ]
 [
 "
+browser_defaultAfterManual
+.
+js
+"
+]
+[
+"
 browser_dirtyEnable
 .
 js
