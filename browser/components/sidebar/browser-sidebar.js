@@ -6207,7 +6207,7 @@ label
 =
 this
 .
-_positionStart
+positionStart
 =
 =
 RTL_UI
@@ -6416,7 +6416,7 @@ POSITION_START_PREF
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 }
@@ -6512,7 +6512,7 @@ order
 =
 this
 .
-_positionStart
+positionStart
 ?
 i
 +
@@ -6580,7 +6580,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 /
@@ -6617,7 +6617,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 sidebarMain
@@ -6632,7 +6632,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 /
@@ -6668,7 +6668,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 sidebarContainer
@@ -6683,7 +6683,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 this
@@ -6705,7 +6705,7 @@ positionend
 !
 this
 .
-_positionStart
+positionStart
 )
 ;
 this
@@ -17867,7 +17867,7 @@ left
 :
 this
 .
-_positionStart
+positionStart
 ?
 launcherRect
 .
@@ -17882,7 +17882,7 @@ right
 :
 this
 .
-_positionStart
+positionStart
 ?
 launcherRect
 .
@@ -18525,7 +18525,7 @@ value
 =
 this
 .
-_positionStart
+positionStart
 )
 {
 Glean
@@ -18737,7 +18737,7 @@ defineLazyPreferenceGetter
 (
 SidebarController
 "
-_positionStart
+positionStart
 "
 SidebarController
 .

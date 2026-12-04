@@ -4967,7 +4967,7 @@ win
 .
 SidebarController
 .
-_positionStart
+positionStart
 ;
 /
 /
@@ -6131,7 +6131,7 @@ win
 .
 SidebarController
 .
-_positionStart
+positionStart
 ?
 "
 topright

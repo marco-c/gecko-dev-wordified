@@ -5723,7 +5723,7 @@ verticalMode
 return
 SidebarController
 .
-_positionStart
+positionStart
 ?
 "
 topright

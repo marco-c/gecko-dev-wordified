@@ -3952,7 +3952,7 @@ window
 .
 SidebarController
 .
-_positionStart
+positionStart
 ;
 actions
 .
@@ -6197,7 +6197,7 @@ window
 .
 SidebarController
 .
-_positionStart
+positionStart
 ?
 "
 bottomright

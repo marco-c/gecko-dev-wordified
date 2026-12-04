@@ -1081,7 +1081,7 @@ this
 .
 sidebarController
 .
-_positionStart
+positionStart
 ?
 "
 after_start
