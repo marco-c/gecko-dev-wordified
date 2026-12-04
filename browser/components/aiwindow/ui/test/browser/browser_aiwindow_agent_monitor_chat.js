@@ -444,11 +444,6 @@ drops
 status
 :
 {
-label
-:
-"
-Watching
-"
 kind
 :
 "

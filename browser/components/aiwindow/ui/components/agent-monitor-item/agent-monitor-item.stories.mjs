@@ -257,13 +257,6 @@ conditionPresets
 status
 :
 {
-label
-:
-"
-278
-7
-%
-"
 kind
 :
 "
@@ -621,11 +614,6 @@ AGENT
 status
 :
 {
-label
-:
-"
-Watching
-"
 kind
 :
 "

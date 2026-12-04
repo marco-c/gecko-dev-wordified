@@ -2117,9 +2117,6 @@ status
 ?
 :
 {
-label
-:
-string
 kind
 ?
 :
