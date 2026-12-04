@@ -2935,13 +2935,11 @@ FullHashResponseMap
 aResponseMap
 )
 {
-CopyClassHashTable
-<
-FullHashResponseMap
->
+mFullHashCache
+.
+Add
 (
 aResponseMap
-mFullHashCache
 )
 ;
 return
@@ -3449,7 +3447,7 @@ str
 =
 entry
 .
-GetWeak
+GetRawPtr
 (
 )
 ;
@@ -3536,7 +3534,7 @@ str
 =
 entry
 .
-GetWeak
+GetRawPtr
 (
 )
 ;
