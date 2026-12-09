@@ -424,10 +424,6 @@ nsString
 ActionArgsJSONString
 (
 const
-char
-*
-aKey
-const
 nsString
 &
 aAction
