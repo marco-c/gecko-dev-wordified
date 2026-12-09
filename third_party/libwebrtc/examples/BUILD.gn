@@ -2607,6 +2607,14 @@ helpers_objc
 /
 sdk
 :
+logging_config_objc
+"
+"
+.
+.
+/
+sdk
+:
 mediaconstraints_objc
 "
 "
