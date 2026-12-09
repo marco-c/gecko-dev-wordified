@@ -105,6 +105,12 @@ None
 framework
 =
 None
+        
+repo
+=
+"
+try
+"
     
 )
 :
@@ -144,6 +150,12 @@ self
 framework
 =
 framework
+        
+self
+.
+repo
+=
+repo
         
 self
 .
@@ -358,6 +370,14 @@ base_revision
 self
 .
 new_revision
+            
+self
+.
+repo
+            
+self
+.
+repo
             
 self
 .

@@ -1984,7 +1984,7 @@ xfail
 reason
 =
 "
-_is_git_try
+push_to_try
 treats
 any
 non
@@ -3370,10 +3370,13 @@ cache_clear
 (
 )
         
+push_data
+=
 push
 .
 push_to_try
 (
+            
 "
 fuzzy
 "
@@ -3388,7 +3391,22 @@ MagicMock
 push_to_vcs
 =
 True
+        
 )
+    
+assert
+push_data
+=
+=
+{
+"
+revision
+"
+:
+"
+abc123
+"
+}
     
 message
 =
