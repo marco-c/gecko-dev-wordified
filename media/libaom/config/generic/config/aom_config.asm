@@ -129,9 +129,6 @@ equ
 AOM_ARCH_RISCV
 equ
 0
-AOM_ARCH_WASM
-equ
-0
 AOM_ARCH_X86
 equ
 0
@@ -351,9 +348,6 @@ equ
 HAVE_RVV
 equ
 0
-HAVE_SIMD128
-equ
-0
 HAVE_SSE
 equ
 0
@@ -382,9 +376,6 @@ HAVE_VSX
 equ
 0
 HAVE_WXWIDGETS
-equ
-0
-HAVE_X86_ASM
 equ
 0
 STATIC_LINK_JXL

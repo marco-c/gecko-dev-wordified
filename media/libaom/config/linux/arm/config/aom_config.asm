@@ -135,10 +135,6 @@ AOM_ARCH_RISCV
 0
 .
 equ
-AOM_ARCH_WASM
-0
-.
-equ
 AOM_ARCH_X86
 0
 .
@@ -431,10 +427,6 @@ HAVE_RVV
 0
 .
 equ
-HAVE_SIMD128
-0
-.
-equ
 HAVE_SSE
 0
 .
@@ -472,10 +464,6 @@ HAVE_VSX
 .
 equ
 HAVE_WXWIDGETS
-0
-.
-equ
-HAVE_X86_ASM
 0
 .
 equ

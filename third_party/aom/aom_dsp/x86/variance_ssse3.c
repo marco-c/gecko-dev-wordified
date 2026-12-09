@@ -160,9 +160,6 @@ aom_dsp_common
 .
 h
 "
-#
-if
-HAVE_X86_ASM
 /
 /
 The
@@ -2223,8 +2220,3 @@ FNS
 #
 undef
 FN
-#
-endif
-/
-/
-HAVE_X86_ASM

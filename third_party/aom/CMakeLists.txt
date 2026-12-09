@@ -266,7 +266,7 @@ VERSION
 .
 15
 .
-3
+2
 )
 #
 GENERATED
@@ -288,6 +288,11 @@ NEW
 )
 endif
 (
+)
+if
+(
+NOT
+EMSCRIPTEN
 )
 if
 (
@@ -316,6 +321,9 @@ or
 MinSizeRel
 "
 FORCE
+)
+endif
+(
 )
 endif
 (
@@ -501,7 +509,7 @@ LT_CURRENT
 set
 (
 LT_REVISION
-3
+2
 )
 set
 (

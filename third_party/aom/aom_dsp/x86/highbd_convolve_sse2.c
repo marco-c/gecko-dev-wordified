@@ -131,15 +131,6 @@ include
 "
 config
 /
-aom_config
-.
-h
-"
-#
-include
-"
-config
-/
 aom_dsp_rtcd
 .
 h
@@ -234,9 +225,6 @@ h
 -
 -
 -
-#
-if
-HAVE_X86_ASM
 static
 void
 aom_highbd_filter_block1d4_v4_sse2
@@ -2666,8 +2654,3 @@ src_stride
 3
 sse2
 )
-#
-endif
-/
-/
-HAVE_X86_ASM
