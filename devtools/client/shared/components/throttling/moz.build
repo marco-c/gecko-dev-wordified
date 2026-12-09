@@ -61,6 +61,11 @@ actions
 js
 "
 "
+l10n
+.
+js
+"
+"
 NetworkThrottlingMenu
 .
 js
