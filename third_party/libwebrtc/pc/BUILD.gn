@@ -23278,6 +23278,14 @@ create_modular_peer_connection_factory
 /
 api
 :
+data_channel_interface
+"
+"
+.
+.
+/
+api
+:
 jsep
 "
 "
