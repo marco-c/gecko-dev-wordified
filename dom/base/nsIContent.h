@@ -2838,6 +2838,8 @@ HandleShadowDOMRelatedInsertionSteps
 (
 bool
 aHadParent
+bool
+aIsMove
 )
 ;
 /

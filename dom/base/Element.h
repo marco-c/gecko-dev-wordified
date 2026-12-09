@@ -3555,6 +3555,15 @@ Document
 aDocument
 )
 ;
+void
+ClearServoDataIfParentIsUnstyled
+(
+const
+Element
+*
+aFlattenedTreeParent
+)
+;
 PopoverData
 *
 GetPopoverData
