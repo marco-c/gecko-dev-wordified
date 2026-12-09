@@ -356,9 +356,9 @@ as
 not
 to
 leave
-an
-empty
-iframe
+a
+broken
+image
 const
 errorImage
 =

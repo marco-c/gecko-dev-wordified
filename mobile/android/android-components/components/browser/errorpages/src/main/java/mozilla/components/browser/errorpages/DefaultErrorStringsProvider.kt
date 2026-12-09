@@ -372,7 +372,7 @@ iconsR
 .
 string
 .
-mozac_error_lock
+mozac_error_kit_peek
 )
 )
 ErrorType
@@ -428,7 +428,7 @@ iconsR
 .
 string
 .
-mozac_error_lock
+mozac_error_kit_peek
 )
 )
 ErrorType
@@ -484,7 +484,7 @@ iconsR
 .
 string
 .
-mozac_error_eye_roll
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -540,7 +540,7 @@ iconsR
 .
 string
 .
-mozac_error_asleep
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -596,7 +596,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -652,7 +652,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -708,7 +708,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -764,7 +764,7 @@ iconsR
 .
 string
 .
-mozac_error_surprised
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -820,7 +820,7 @@ iconsR
 .
 string
 .
-mozac_error_no_internet
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -876,7 +876,7 @@ iconsR
 .
 string
 .
-mozac_error_lock
+mozac_error_kit_peek
 )
 )
 ErrorType
@@ -932,7 +932,7 @@ iconsR
 .
 string
 .
-mozac_error_unplugged
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -988,7 +988,7 @@ iconsR
 .
 string
 .
-mozac_error_inspect
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1044,7 +1044,7 @@ iconsR
 .
 string
 .
-mozac_error_shred_file
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1100,7 +1100,7 @@ iconsR
 .
 string
 .
-mozac_error_surprised
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1156,7 +1156,7 @@ iconsR
 .
 string
 .
-mozac_error_surprised
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1212,7 +1212,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_plug
 )
 )
 ErrorType
@@ -1268,7 +1268,7 @@ iconsR
 .
 string
 .
-mozac_error_no_internet_connection
+mozac_error_kit_plug
 )
 errorCode
 =
@@ -1336,7 +1336,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1392,7 +1392,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1448,7 +1448,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1504,7 +1504,7 @@ iconsR
 .
 string
 .
-mozac_error_question_file
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1560,7 +1560,7 @@ iconsR
 .
 string
 .
-mozac_error_confused
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1616,7 +1616,7 @@ iconsR
 .
 string
 .
-mozac_error_unplugged
+mozac_error_kit_head_tilt
 )
 )
 ErrorType
@@ -1898,7 +1898,7 @@ iconsR
 .
 string
 .
-mozac_error_lock
+mozac_error_kit_peek
 )
 )
 ErrorType
@@ -1954,7 +1954,7 @@ iconsR
 .
 string
 .
-mozac_error_lock
+mozac_error_kit_peek
 )
 )
 }
