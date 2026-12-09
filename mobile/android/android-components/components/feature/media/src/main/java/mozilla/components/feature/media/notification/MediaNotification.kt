@@ -833,6 +833,11 @@ playPauseAction
 )
 contentIntent
 =
+intent
+?
+.
+let
+{
 PendingIntent
 .
 getActivity
@@ -847,11 +852,8 @@ AbstractMediaSessionService
 .
 PENDING_INTENT_TAG
 )
-intent
-?
+it
 .
-apply
-{
 putExtra
 (
 SwitchTabIntent
@@ -859,11 +861,11 @@ SwitchTabIntent
 EXTRA_TAB_ID
 id
 )
-}
 getUpdateNotificationFlag
 (
 )
 )
+}
 )
 }
 private
