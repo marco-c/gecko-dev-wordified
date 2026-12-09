@@ -3483,7 +3483,7 @@ script
 in
 the
 current
-realm
+compartment
 .
 MOZ_RELEASE_ASSERT
 (
@@ -3491,7 +3491,7 @@ MOZ_RELEASE_ASSERT
 cx
 -
 >
-realm
+compartment
 (
 )
 -
@@ -4043,7 +4043,7 @@ natives
 in
 the
 current
-realm
+compartment
 .
 MOZ_RELEASE_ASSERT
 (
@@ -4051,7 +4051,7 @@ MOZ_RELEASE_ASSERT
 cx
 -
 >
-realm
+compartment
 (
 )
 -

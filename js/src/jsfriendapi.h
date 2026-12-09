@@ -3129,7 +3129,7 @@ script
 in
 the
 interrupted
-realm
+compartment
 for
 test
 purposes
@@ -3142,9 +3142,9 @@ AutoAllowScriptInInterrupt
 JS
 :
 :
-Realm
+Compartment
 *
-realm_
+compartment_
 ;
 bool
 wasHandling_
