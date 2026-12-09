@@ -169,8 +169,6 @@ third_party
 angle
 skip
 -
-vendoring
--
 steps
 :
 [
@@ -185,8 +183,12 @@ moz
 build
 "
 ]
-update
+stages
+:
 -
+name
+:
+import
 actions
 :
 -
