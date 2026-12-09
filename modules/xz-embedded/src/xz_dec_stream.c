@@ -899,9 +899,8 @@ b
 size_t
 copy_size
 =
-min_t
+min
 (
-size_t
 b
 -
 >
@@ -5636,14 +5635,10 @@ xz_dec
 *
 s
 =
-kmalloc
-(
-sizeof
+kmalloc_obj
 (
 *
 s
-)
-GFP_KERNEL
 )
 ;
 if

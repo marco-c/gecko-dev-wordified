@@ -853,10 +853,10 @@ slot
 /
 static
 inline
-uint32_t
+size_t
 lzma_get_dist_state
 (
-uint32_t
+size_t
 len
 )
 {
