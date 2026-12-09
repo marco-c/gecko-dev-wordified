@@ -89,10 +89,9 @@ device_info_pipewire
 .
 cc
 |
-4
+3
 +
 +
--
 -
 modules
 /
@@ -116,7 +115,7 @@ insertions
 (
 +
 )
-3
+2
 deletions
 (
 -
@@ -278,7 +277,7 @@ index
 7eaf5fbd70
 .
 .
-7748fcf08f
+cdb23e8510
 100644
 -
 -
@@ -310,10 +309,10 @@ device_info_pipewire
 cc
 -
 43
-9
+7
 +
 43
-9
+8
 int32_t
 DeviceInfoPipeWire
 :
@@ -349,7 +348,6 @@ RTC_CHECK
 pipewire_session_
 )
 ;
--
 if
 (
 deviceNumber
@@ -359,10 +357,6 @@ NumberOfDevices
 (
 )
 )
-return
--
-1
-;
 diff
 -
 -
