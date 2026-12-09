@@ -378,6 +378,10 @@ for
 SelfHosting
 .
 cpp
+and
+Interpreter
+.
+cpp
 [
 [
 nodiscard

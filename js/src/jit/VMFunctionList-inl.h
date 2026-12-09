@@ -1290,6 +1290,15 @@ createWithoutEnclosing
 \
 _
 (
+CloneObjectOperation
+js
+:
+:
+CloneObjectOperation
+)
+\
+_
+(
 CloneRegExpObject
 js
 :
