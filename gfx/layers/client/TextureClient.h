@@ -3841,11 +3841,6 @@ SurfaceDescriptorRemoteDecoder
 aOutDesc
 )
 ;
-void
-CancelWaitForNotifyNotUsed
-(
-)
-;
 /
 *
 *
