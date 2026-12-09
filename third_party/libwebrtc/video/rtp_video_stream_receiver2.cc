@@ -2440,6 +2440,11 @@ rtp
 sframe_options
 .
 decryption_config
+config_
+.
+rtp
+.
+remote_ssrc
 )
 ;
 }
@@ -7599,6 +7604,11 @@ SframeVideoReceiveDelegate
 options
 .
 decryption_config
+config_
+.
+rtp
+.
+remote_ssrc
 )
 ;
 }
