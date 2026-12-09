@@ -345,14 +345,8 @@ PreserveWrapper
 JSContext
 *
 aCx
-JS
-:
-:
-Handle
-<
 JSObject
 *
->
 aObj
 )
 {

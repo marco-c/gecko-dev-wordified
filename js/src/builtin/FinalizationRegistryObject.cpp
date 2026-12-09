@@ -2452,10 +2452,10 @@ with
 the
 GC
 .
-RootedObject
+JSObject
+*
 object
-(
-cx
+=
 CheckedUnwrapDynamic
 (
 &
@@ -2465,7 +2465,6 @@ toObject
 (
 )
 cx
-)
 )
 ;
 if
@@ -5244,6 +5243,14 @@ compartment
 )
 )
 ;
+JS
+:
+:
+AssertObjectIsNotGray
+(
+queue
+)
+;
 /
 /
 2
@@ -5470,7 +5477,7 @@ isInRecordMap
 JS
 :
 :
-ExposeObjectToActiveJS
+AssertObjectIsNotGray
 (
 record
 )
