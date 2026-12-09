@@ -18750,6 +18750,10 @@ _generateCxxUnion
 ud
 )
 :
+#
+noqa
+:
+PLR0915
     
 #
 This
@@ -24887,6 +24891,11 @@ self
 p
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
 .

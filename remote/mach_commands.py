@@ -4634,6 +4634,10 @@ package
 def
 puppeteer_test
 (
+#
+noqa
+:
+PLR0913
     
 command_context
     

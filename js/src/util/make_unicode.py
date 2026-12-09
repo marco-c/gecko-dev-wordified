@@ -4486,6 +4486,10 @@ codepoint_table
 println
 )
 :
+#
+noqa
+:
+PLR0915
     
 def
 hexlit

@@ -8320,6 +8320,10 @@ prog
 body
 )
 :
+#
+noqa
+:
+PLR0915
     
 "
 "
