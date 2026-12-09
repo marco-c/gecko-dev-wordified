@@ -1235,7 +1235,7 @@ gl
 "
 )
 {
-verifyTopSiteContextMenuUrlErrorMessage
+verifyInvalidUrlError
 (
 )
 }

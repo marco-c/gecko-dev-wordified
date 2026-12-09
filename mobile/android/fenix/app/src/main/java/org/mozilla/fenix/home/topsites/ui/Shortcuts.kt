@@ -1781,10 +1781,8 @@ interactor
 onOpenInPrivateTabClicked
 onEditTopSiteClicked
 =
-interactor
-:
-:
-onEditTopSiteClicked
+{
+}
 onRemoveTopSiteClicked
 =
 interactor
