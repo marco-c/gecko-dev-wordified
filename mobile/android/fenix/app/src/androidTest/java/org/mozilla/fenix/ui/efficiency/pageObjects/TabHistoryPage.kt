@@ -596,7 +596,7 @@ mozVerifyElementAbsent
 (
 TabHistorySelectors
 .
-TAB_HISTORY_LIST_UIAUTOMATOR
+TAB_HISTORY_LIST
 )
 return
 this

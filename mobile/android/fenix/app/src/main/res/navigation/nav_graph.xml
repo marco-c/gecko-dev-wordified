@@ -10257,15 +10257,6 @@ tabhistory
 .
 TabHistoryDialogFragment
 "
-tools
-:
-layout
-=
-"
-layout
-/
-fragment_tab_history_dialog
-"
 >
 <
 argument

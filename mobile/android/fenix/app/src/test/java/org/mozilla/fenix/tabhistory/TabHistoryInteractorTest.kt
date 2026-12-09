@@ -99,7 +99,7 @@ true
 val
 interactor
 =
-TabHistoryInteractor
+DefaultTabHistoryInteractor
 (
 controller
 )
