@@ -42,14 +42,12 @@ firefox_binary
 tempdir
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 class
 Process
 :
@@ -323,12 +321,12 @@ pageset_name
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -340,7 +338,6 @@ amazon
 .
 manifest
 "
-)
 )
     
 config
@@ -362,14 +359,13 @@ playback_files
 [
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 pageset_name
-)
 )
 ]
         
@@ -658,12 +654,12 @@ pageset_name
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -675,7 +671,6 @@ amazon
 .
 manifest
 "
-)
 )
     
 config
@@ -948,12 +943,12 @@ pageset_name
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -965,7 +960,6 @@ amazon
 .
 manifest
 "
-)
 )
     
 config
@@ -1245,12 +1239,12 @@ pageset_name
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -1262,7 +1256,6 @@ amazon
 .
 manifest
 "
-)
 )
     
 config

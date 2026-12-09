@@ -306,13 +306,14 @@ os
 environ
 BROWSERTIME_ROOT
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 __file__
+)
+.
+parent
 )
 PILLOW_VERSION
 =
@@ -2479,16 +2480,17 @@ binary
     
 node_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 node_path
 (
 command_context
 )
+)
+.
+parent
 )
     
 if
@@ -2846,16 +2848,17 @@ API
     
 node_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 node_path
 (
 command_context
 )
+)
+.
+parent
 )
     
 path

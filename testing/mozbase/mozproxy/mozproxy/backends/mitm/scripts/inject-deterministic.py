@@ -62,10 +62,6 @@ re
 import
 time
 from
-os
-import
-path
-from
 pathlib
 import
 Path
@@ -1040,12 +1036,11 @@ open
                     
 Path
 (
-path
-.
-dirname
-(
 __file__
 )
+.
+parent
+/
 "
 catapult
 /
@@ -1053,7 +1048,6 @@ deterministic
 .
 js
 "
-)
                 
 )
 as

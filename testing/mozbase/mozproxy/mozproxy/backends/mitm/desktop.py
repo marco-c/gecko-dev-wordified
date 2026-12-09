@@ -684,13 +684,14 @@ self
 .
 policies_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 browser_path
+)
+.
+parent
 )
         
 #

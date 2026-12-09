@@ -1784,10 +1784,16 @@ path
 .
 append
 (
+str
+(
+Path
+(
 "
 /
 bin
 "
+)
+)
 )
     
 path_len

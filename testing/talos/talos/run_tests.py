@@ -131,11 +131,11 @@ this
 file
 here
 =
-os
+str
+(
+pathlib
 .
-path
-.
-dirname
+Path
 (
 os
 .
@@ -145,6 +145,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 LOG
 =

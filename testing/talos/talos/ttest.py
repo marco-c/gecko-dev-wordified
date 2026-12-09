@@ -486,11 +486,7 @@ configs
         
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -501,6 +497,8 @@ realpath
 __file__
 )
 )
+.
+parent
         
 if
 test_config
@@ -513,15 +511,13 @@ mainthread
             
 mainthread_io
 =
-Path
-(
 here
+/
 "
 mainthread_io
 .
 log
 "
-)
             
 setup
 .
@@ -1329,15 +1325,13 @@ mainthread
                     
 rawlog
 =
-Path
-(
 here
+/
 "
 mainthread_io
 .
 log
 "
-)
                     
 if
 os
@@ -1352,23 +1346,17 @@ rawlog
                         
 processedlog
 =
-Path
-(
 here
+/
 "
 mainthread_io
 .
 json
 "
-)
                         
 xre_path
 =
-os
-.
-path
-.
-dirname
+Path
 (
 browser_config
 [
@@ -1377,18 +1365,18 @@ browser_path
 "
 ]
 )
+.
+parent
                         
 mtio_py
 =
-Path
-(
 here
+/
 "
 mainthreadio
 .
 py
 "
-)
                         
 command
 =
@@ -1413,7 +1401,10 @@ str
 processedlog
 )
                             
+str
+(
 xre_path
+)
                         
 ]
                         

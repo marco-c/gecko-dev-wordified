@@ -55,6 +55,10 @@ MPL
 .
 import
 os
+from
+pathlib
+import
+Path
 import
 mozpack
 .
@@ -358,15 +362,16 @@ else
         
 node_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 self
 .
 node_path
+)
+.
+parent
 )
         
 path

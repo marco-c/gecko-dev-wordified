@@ -63,14 +63,12 @@ import
 Path
 HERE
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 def
 get_customizations
 (
@@ -105,11 +103,9 @@ continue
 yield
 str
 (
-Path
-(
 HERE
+/
 f
-)
 )
 def
 find_customization
@@ -157,14 +153,9 @@ relative
         
 rpath
 =
-str
-(
-Path
-(
 HERE
+/
 path_or_name
-)
-)
         
 if
 not
@@ -183,7 +174,10 @@ None
         
 path_or_name
 =
+str
+(
 rpath
+)
     
 return
 path_or_name
