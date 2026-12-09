@@ -1070,7 +1070,10 @@ func
 f
 (
 result
-string
+(
+list
+u32
+)
 )
 (
 canon
