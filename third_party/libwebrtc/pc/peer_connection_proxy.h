@@ -1015,7 +1015,7 @@ const
 IceCandidate
 *
 )
-PROXY_METHOD1
+PROXY_SECONDARY_METHOD1
 (
 RTCError
 SetBitrate
@@ -1023,7 +1023,7 @@ const
 BitrateSettings
 &
 )
-PROXY_METHOD1
+BYPASS_PROXY_METHOD1
 (
 void
 ReconfigureBandwidthEstimation
@@ -1031,13 +1031,13 @@ const
 BandwidthEstimationSettings
 &
 )
-PROXY_METHOD1
+PROXY_SECONDARY_METHOD1
 (
 void
 SetAudioPlayout
 bool
 )
-PROXY_METHOD1
+PROXY_SECONDARY_METHOD1
 (
 void
 SetAudioRecording
@@ -1147,7 +1147,7 @@ bool
 >
 can_trickle_ice_candidates
 )
-PROXY_METHOD1
+PROXY_SECONDARY_METHOD1
 (
 void
 AddAdaptationResource
@@ -1186,7 +1186,7 @@ PROXY_METHOD0
 void
 StopRtcEventLog
 )
-PROXY_METHOD1
+BYPASS_PROXY_METHOD1
 (
 void
 SetDataChannelEventObserver
