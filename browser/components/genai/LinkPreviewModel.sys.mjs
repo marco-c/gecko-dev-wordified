@@ -3367,12 +3367,6 @@ text
 -
 generation
 "
-useMlock
-:
-false
-useMmap
-:
-false
 .
 .
 .

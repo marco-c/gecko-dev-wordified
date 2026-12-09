@@ -8794,12 +8794,6 @@ numBatch
 flashAttn
 :
 false
-useMmap
-:
-false
-useMlock
-:
-true
 numThreadsDecoding
 :
 null

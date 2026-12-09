@@ -314,12 +314,6 @@ model
 revision
 }
 "
-useMmap
-:
-true
-useMlock
-:
-false
 }
 ;
 const
