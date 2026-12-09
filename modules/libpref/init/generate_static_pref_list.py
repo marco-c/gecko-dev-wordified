@@ -833,10 +833,6 @@ check_pref_list
 pref_list
 )
 :
-#
-noqa
-:
-PLR0912
     
 #
 Pref

@@ -2793,10 +2793,6 @@ transformer
 def
 filtered_metrics
 (
-#
-noqa
-:
-PLR0913
     
 metadata
     

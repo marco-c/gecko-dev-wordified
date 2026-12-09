@@ -716,10 +716,6 @@ TIMEOUT_BEFORE_SIGKILL
 def
 __init__
 (
-#
-noqa
-:
-PLR0913
             
 self
             

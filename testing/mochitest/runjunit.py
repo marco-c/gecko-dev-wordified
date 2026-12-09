@@ -2353,10 +2353,6 @@ test_filters
 None
 )
 :
-#
-noqa
-:
-PLR0915
         
 "
 "

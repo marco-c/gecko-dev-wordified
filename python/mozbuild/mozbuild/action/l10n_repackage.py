@@ -315,10 +315,6 @@ txt
 def
 l10n_repackage
 (
-#
-noqa
-:
-PLR0913
     
 locale
 :

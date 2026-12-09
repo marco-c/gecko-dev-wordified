@@ -1414,10 +1414,6 @@ target_machine
 def
 build_one_stage
 (
-#
-noqa
-:
-PLR0913
     
 cc
     
@@ -4388,11 +4384,6 @@ main
 (
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
     
 parser
 =

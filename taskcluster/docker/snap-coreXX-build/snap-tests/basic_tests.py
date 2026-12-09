@@ -198,10 +198,6 @@ self
 exp
 )
 :
-#
-noqa
-:
-PLR0915
         
 self
 .

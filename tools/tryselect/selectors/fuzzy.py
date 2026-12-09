@@ -865,10 +865,6 @@ overrides
 def
 run
 (
-#
-noqa
-:
-PLR0913
     
 metrics
     

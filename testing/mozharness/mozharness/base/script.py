@@ -9698,10 +9698,6 @@ commands
 def
 retry
 (
-#
-noqa
-:
-PLR0913
         
 self
         
@@ -11935,11 +11931,6 @@ True
 def
 run_command
 (
-#
-noqa
-:
-PLR0912
-PLR0913
         
 self
         
@@ -13489,11 +13480,6 @@ returncode
 def
 get_output_from_command
 (
-#
-noqa
-:
-PLR0912
-PLR0913
         
 self
         

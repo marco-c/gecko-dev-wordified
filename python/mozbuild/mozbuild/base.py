@@ -5546,10 +5546,6 @@ num_jobs
 def
 _run_make
 (
-#
-noqa
-:
-PLR0913
         
 self
         

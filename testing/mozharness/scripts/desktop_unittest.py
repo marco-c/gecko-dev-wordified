@@ -4722,11 +4722,6 @@ suite_category
 suite
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
         
 if
 self

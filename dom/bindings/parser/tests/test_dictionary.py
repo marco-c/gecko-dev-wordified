@@ -7,11 +7,6 @@ parser
 harness
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
     
 parser
 .

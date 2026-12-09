@@ -69,10 +69,6 @@ pytest_generate_tests
 metafunc
 )
 :
-#
-noqa
-:
-PLR0912
     
 "
 "

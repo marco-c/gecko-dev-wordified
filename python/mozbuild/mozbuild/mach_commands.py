@@ -2218,10 +2218,6 @@ return
 def
 _run_cargo_command
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     
@@ -7433,12 +7429,6 @@ would
 def
 gtest
 (
-#
-noqa
-:
-PLR0912
-PLR0913
-PLR0915
     
 command_context
     
@@ -14495,12 +14485,6 @@ kwargs
 def
 _run_android
 (
-#
-noqa
-:
-PLR0912
-PLR0913
-PLR0915
     
 command_context
     
@@ -17401,12 +17385,6 @@ MOZILLA_MACOS_TEAM_ID
 def
 _run_desktop
 (
-#
-noqa
-:
-PLR0912
-PLR0913
-PLR0915
     
 command_context
     
@@ -23244,10 +23222,6 @@ false
 def
 repackage_msix
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     
@@ -24760,10 +24734,6 @@ file
 def
 repackage_snap
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     
@@ -28764,10 +28734,6 @@ flatpak
 def
 repackage_flatpak
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     

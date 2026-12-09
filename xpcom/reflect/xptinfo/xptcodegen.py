@@ -1817,10 +1817,6 @@ fd
 header_fd
 )
 :
-#
-noqa
-:
-PLR0915
     
 #
 Perfect

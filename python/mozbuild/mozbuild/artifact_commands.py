@@ -1213,10 +1213,6 @@ times
 def
 artifact_install
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     
@@ -1840,12 +1836,6 @@ artifacts
 def
 artifact_toolchain
 (
-#
-noqa
-:
-PLR0912
-PLR0913
-PLR0915
     
 command_context
     

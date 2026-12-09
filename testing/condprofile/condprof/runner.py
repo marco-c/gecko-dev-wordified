@@ -1279,10 +1279,6 @@ archive
 def
 run
 (
-#
-noqa
-:
-PLR0913
     
 archive
     

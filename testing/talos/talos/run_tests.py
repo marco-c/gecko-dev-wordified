@@ -771,11 +771,6 @@ config
 browser_config
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
     
 "
 "

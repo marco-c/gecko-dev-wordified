@@ -3590,10 +3590,6 @@ iface
 fd
 )
 :
-#
-noqa
-:
-PLR0915
     
 if
 iface

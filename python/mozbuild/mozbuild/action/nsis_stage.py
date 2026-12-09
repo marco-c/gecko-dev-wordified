@@ -119,10 +119,6 @@ json
 def
 nsis_stage
 (
-#
-noqa
-:
-PLR0913
     
 config_dir
 :

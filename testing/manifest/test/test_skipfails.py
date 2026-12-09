@@ -1766,10 +1766,6 @@ test_task_to_skip_if
 (
 )
 :
-#
-noqa
-:
-PLR0915
     
 "
 "

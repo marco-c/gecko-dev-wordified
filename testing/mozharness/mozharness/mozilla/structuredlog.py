@@ -765,10 +765,6 @@ self
 line
 )
 :
-#
-noqa
-:
-PLR0912
         
 level
 =

@@ -153,10 +153,6 @@ py
 def
 repackage_snap
 (
-#
-noqa
-:
-PLR0913
     
 log
     

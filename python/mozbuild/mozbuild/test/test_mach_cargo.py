@@ -369,10 +369,6 @@ cat
 def
 _run
 (
-#
-noqa
-:
-PLR0913
         
 self
         

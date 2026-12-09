@@ -2417,10 +2417,6 @@ job
 taskdesc
 )
 :
-#
-noqa
-:
-PLR0912
     
 run
 =

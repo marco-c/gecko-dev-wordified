@@ -556,10 +556,6 @@ parse_args
 (
 )
 :
-#
-noqa
-:
-PLR0915
     
 "
 "

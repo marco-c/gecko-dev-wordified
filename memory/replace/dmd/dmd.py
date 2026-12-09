@@ -2098,11 +2098,6 @@ args
 inputFile
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
     
 #
 Handle
@@ -4449,10 +4444,6 @@ args
 digest
 )
 :
-#
-noqa
-:
-PLR0915
     
 dmdEnvVar
 =

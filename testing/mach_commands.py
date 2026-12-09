@@ -7627,10 +7627,6 @@ DD
 def
 test_report
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     

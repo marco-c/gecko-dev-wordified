@@ -951,10 +951,6 @@ args
 )
 )
 :
-#
-noqa
-:
-PLR0915
     
 #
 This

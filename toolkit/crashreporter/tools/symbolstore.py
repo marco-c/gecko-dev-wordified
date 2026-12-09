@@ -3874,10 +3874,6 @@ srcdirRepoInfo
 def
 __init__
 (
-#
-noqa
-:
-PLR0913
         
 self
         
@@ -4808,11 +4804,6 @@ cmdline
 def
 ProcessFileWork
 (
-#
-noqa
-:
-PLR0912
-PLR0915
         
 self
 file

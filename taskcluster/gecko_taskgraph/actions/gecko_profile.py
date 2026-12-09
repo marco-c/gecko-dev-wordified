@@ -916,10 +916,6 @@ task_group_id
 task_id
 )
 :
-#
-noqa
-:
-PLR0915
     
 task
 =

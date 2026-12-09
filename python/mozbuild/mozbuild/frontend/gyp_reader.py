@@ -858,11 +858,6 @@ lower
 def
 process_gyp_result
 (
-#
-noqa
-:
-PLR0912
-PLR0915
     
 gyp_result
     

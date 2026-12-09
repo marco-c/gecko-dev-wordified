@@ -1415,10 +1415,6 @@ guess_mozinfo_from_task
 def
 inner
 (
-#
-noqa
-:
-PLR0913
         
 os
         

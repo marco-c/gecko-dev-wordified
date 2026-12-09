@@ -23998,12 +23998,6 @@ firefoxes
 def
 runApp
 (
-#
-noqa
-:
-PLR0912
-PLR0913
-PLR0915
         
 self
         
@@ -28670,10 +28664,6 @@ manifestToFilter
 None
 )
 :
-#
-noqa
-:
-PLR0912
         
 "
 This
@@ -29823,10 +29813,6 @@ self
 options
 )
 :
-#
-noqa
-:
-PLR0915
         
 "
 "
@@ -33209,11 +33195,6 @@ manifestToFilter
 None
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
         
 #
 A
@@ -36415,10 +36396,6 @@ mozrunner
 def
 __init__
 (
-#
-noqa
-:
-PLR0913
             
 self
             

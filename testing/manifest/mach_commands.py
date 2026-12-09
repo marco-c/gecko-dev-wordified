@@ -851,10 +851,6 @@ mode
 def
 skipfails
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     

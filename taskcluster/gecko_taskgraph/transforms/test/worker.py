@@ -1883,10 +1883,6 @@ config
 tasks
 )
 :
-#
-noqa
-:
-PLR0912
     
 "
 "

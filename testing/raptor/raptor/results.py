@@ -261,10 +261,6 @@ results
 def
 __init__
 (
-#
-noqa
-:
-PLR0913
         
 self
         
@@ -3925,10 +3921,6 @@ tags
 def
 parse_browsertime_json
 (
-#
-noqa
-:
-PLR0913
         
 self
         
@@ -6395,11 +6387,6 @@ tests
 test_names
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
         
 "
 "

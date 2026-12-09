@@ -250,10 +250,6 @@ aarch64
 def
 repackage_rpm
 (
-#
-noqa
-:
-PLR0913
     
 log
     

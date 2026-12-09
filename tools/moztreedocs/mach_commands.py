@@ -802,10 +802,6 @@ bot
 def
 build_docs
 (
-#
-noqa
-:
-PLR0913
     
 command_context
     

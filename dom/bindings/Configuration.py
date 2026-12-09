@@ -510,11 +510,6 @@ generatedEvents
 ]
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
         
 DescriptorProvider
 .
@@ -4813,11 +4808,6 @@ desc
 attributeTemplates
 )
 :
-#
-noqa
-:
-PLR0912
-PLR0915
         
 DescriptorProvider
 .

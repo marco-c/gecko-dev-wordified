@@ -1763,10 +1763,6 @@ False
 def
 test_post_startup_delay
 (
-#
-noqa
-:
-PLR0913
     
 mock_info
     

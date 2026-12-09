@@ -3791,10 +3791,6 @@ commit
 None
 )
 :
-#
-noqa
-:
-PLR0912
     
 target_archive
 =

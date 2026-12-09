@@ -4479,10 +4479,6 @@ parser
 args
 )
 :
-#
-noqa
-:
-PLR0912
     
 ctx
 =

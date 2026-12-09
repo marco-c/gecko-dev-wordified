@@ -2694,10 +2694,6 @@ keyfile_name
 def
 push_to_try
 (
-#
-noqa
-:
-PLR0913
     
 method
     

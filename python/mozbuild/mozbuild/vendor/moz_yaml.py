@@ -2649,10 +2649,6 @@ require_license_file
 True
 )
 :
-#
-noqa
-:
-PLR0912
     
 "
 "

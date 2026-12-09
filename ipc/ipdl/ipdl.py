@@ -100,10 +100,6 @@ None
 def
 __init__
 (
-#
-noqa
-:
-PLR0913
         
 self
         
@@ -512,10 +508,6 @@ main
 (
 )
 :
-#
-noqa
-:
-PLR0915
     
 def
 log

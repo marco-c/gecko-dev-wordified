@@ -1642,10 +1642,6 @@ define_depth
 def
 __init__
 (
-#
-noqa
-:
-PLR0912
         
 self
         

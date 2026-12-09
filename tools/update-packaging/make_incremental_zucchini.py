@@ -3931,10 +3931,6 @@ patch
 def
 make_partial
 (
-#
-noqa
-:
-PLR0913
     
 from_mar_url
     
@@ -5496,10 +5492,6 @@ cleanup_workdir
 def
 process_single
 (
-#
-noqa
-:
-PLR0913
     
 update_number
     

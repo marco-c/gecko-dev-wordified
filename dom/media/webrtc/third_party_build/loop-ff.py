@@ -712,10 +712,6 @@ main
 (
 )
 :
-#
-noqa
-:
-PLR0915
     
 script_dir
 =

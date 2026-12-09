@@ -2372,10 +2372,6 @@ getters
 def
 gen_lir_class
 (
-#
-noqa
-:
-PLR0913
     
 name
     

@@ -1806,10 +1806,6 @@ path
 options
 )
 :
-#
-noqa
-:
-PLR0912
         
 test
 =

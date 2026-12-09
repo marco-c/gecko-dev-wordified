@@ -7,10 +7,6 @@ parser
 harness
 )
 :
-#
-noqa
-:
-PLR0915
     
 def
 checkArgument
@@ -149,10 +145,6 @@ value
 def
 checkMethod
 (
-#
-noqa
-:
-PLR0913
         
 method
         
