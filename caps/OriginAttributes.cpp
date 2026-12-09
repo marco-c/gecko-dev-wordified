@@ -817,6 +817,9 @@ return
 Add
 -
 on
+and
+ai
+:
 principals
 should
 never
@@ -855,6 +858,16 @@ EqualsLiteral
 moz
 -
 extension
+"
+)
+|
+|
+scheme
+.
+EqualsLiteral
+(
+"
+ai
 "
 )
 )
