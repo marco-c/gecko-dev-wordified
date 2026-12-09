@@ -158,6 +158,14 @@ aName
 const
 override
 ;
+virtual
+bool
+HasPrimaryAction
+(
+)
+const
+override
+;
 /
 /
 TextLeafAccessible
