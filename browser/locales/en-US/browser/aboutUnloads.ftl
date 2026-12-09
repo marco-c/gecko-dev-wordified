@@ -250,7 +250,7 @@ unloads
 -
 last
 -
-updated
+updated2
 =
 Last
 updated
@@ -289,10 +289,10 @@ second
 "
 numeric
 "
-hour12
+hourCycle
 :
 "
-false
+h23
 "
 )
 }
@@ -481,7 +481,7 @@ unloads
 -
 last
 -
-accessed
+accessed2
 =
 {
 DATETIME
@@ -517,10 +517,10 @@ second
 "
 numeric
 "
-hour12
+hourCycle
 :
 "
-false
+h23
 "
 )
 }
@@ -532,13 +532,13 @@ memory
 -
 in
 -
-mb
+mb2
 =
 {
 NUMBER
 (
 mem
-maxFractionalUnits
+maximumFractionDigits
 :
 2
 )
@@ -554,7 +554,7 @@ in
 -
 mb
 -
-tooltip
+tooltip2
 =
 .
 title
@@ -563,7 +563,7 @@ title
 NUMBER
 (
 mem
-maxFractionalUnits
+maximumFractionDigits
 :
 2
 )
