@@ -1137,9 +1137,9 @@ False
 )
 (
 "
-firefox
+fake
 -
-dev
+project
 "
 True
 )
@@ -1310,9 +1310,9 @@ t
 support
 the
 '
-firefox
+fake
 -
-dev
+project
 '
 "
 )
@@ -3420,9 +3420,9 @@ param
 (
             
 "
-firefox
+fake
 -
-dev
+project
 "
             
 True
