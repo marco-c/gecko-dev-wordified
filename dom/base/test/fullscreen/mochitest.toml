@@ -12,11 +12,6 @@ files
 =
 [
 "
-dummy_page
-.
-html
-"
-"
 file_fullscreen
 -
 api
@@ -519,13 +514,6 @@ Bug
 ]
 [
 "
-test_fullscreen_iframe_multiple_pagehide
-.
-html
-"
-]
-[
-"
 test_fullscreen_iframe_nested_multiple
 .
 html
@@ -585,11 +573,4 @@ aarch64
 #
 Bug
 2019466
-]
-[
-"
-test_fullscreen_xslt_source_document
-.
-html
-"
 ]
