@@ -2166,6 +2166,12 @@ space
 .
 static500
 )
+onFullCalendarClicked
+=
+interactor
+:
+:
+onSportsWidgetFullCalendarClicked
 onRefresh
 =
 interactor
