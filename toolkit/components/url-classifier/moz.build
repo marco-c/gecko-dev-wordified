@@ -217,6 +217,11 @@ nsUrlClassifierDBService
 cpp
 "
 "
+nsUrlClassifierHashCompleterBase
+.
+cpp
+"
+"
 nsUrlClassifierInfo
 .
 cpp
@@ -559,6 +564,11 @@ h
 "
 "
 nsUrlClassifierDBService
+.
+h
+"
+"
+nsUrlClassifierHashCompleterBase
 .
 h
 "
