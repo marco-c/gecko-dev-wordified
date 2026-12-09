@@ -323,7 +323,7 @@ onboarding
 .
 SummarizationFeatureDiscoveryConfiguration
 class
-SummarizeToolbarCFRBindingTest
+SummarizeToolbarCfrBindingTest
 {
 private
 val
@@ -405,7 +405,7 @@ BrowserToolbarCfr
 (
 tag
 =
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 .
 CFR_TAG_SHAKE_TO_SUMMARIZE
 enabled
@@ -1849,10 +1849,10 @@ BrowserToolbarStore
 )
 )
 :
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 {
 return
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 (
 featureDiscovery
 =
@@ -1958,10 +1958,10 @@ implemented
 }
 )
 :
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 {
 return
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 (
 featureDiscovery
 =

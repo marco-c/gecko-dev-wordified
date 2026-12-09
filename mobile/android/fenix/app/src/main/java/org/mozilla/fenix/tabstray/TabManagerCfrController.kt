@@ -289,7 +289,7 @@ dispatch
 (
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 )
 }
 /
@@ -339,7 +339,7 @@ dispatch
 (
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 )
 }
 /

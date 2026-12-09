@@ -18036,7 +18036,7 @@ dispatch
 (
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 (
 "
 http

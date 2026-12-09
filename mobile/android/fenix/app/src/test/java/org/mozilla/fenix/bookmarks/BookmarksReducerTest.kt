@@ -5352,7 +5352,7 @@ action
 =
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 (
 "
 1234
@@ -7775,7 +7775,7 @@ bookmarksReducer
 state
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 (
 "
 http

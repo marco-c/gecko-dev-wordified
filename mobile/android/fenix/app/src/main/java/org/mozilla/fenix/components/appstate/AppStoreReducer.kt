@@ -1438,7 +1438,7 @@ groupId
 is
 AppAction
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 -
 >
 state
@@ -1449,7 +1449,7 @@ snackbarState
 =
 SnackbarState
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 )
 is
 AppAction

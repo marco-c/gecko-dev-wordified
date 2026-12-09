@@ -337,7 +337,7 @@ TitleChanged
 is
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 is
 AddFolderAction
 .

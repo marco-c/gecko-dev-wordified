@@ -257,7 +257,7 @@ home
 .
 mars
 .
-MARSUseCases
+MarsUseCases
 import
 org
 .
@@ -783,7 +783,7 @@ clicked
 param
 marsUseCases
 [
-MARSUseCases
+MarsUseCases
 ]
 used
 for
@@ -842,7 +842,7 @@ private
 val
 marsUseCases
 :
-MARSUseCases
+MarsUseCases
 private
 val
 viewLifecycleScope

@@ -213,7 +213,7 @@ operations
 *
 /
 class
-MARSUseCases
+MarsUseCases
 (
 private
 val

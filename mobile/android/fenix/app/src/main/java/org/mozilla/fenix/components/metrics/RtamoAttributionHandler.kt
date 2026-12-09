@@ -432,7 +432,7 @@ Addons
 .
 RtamoFailedExtra
 (
-RTAMOFailReason
+RtamoFailReason
 .
 UNKNOWN_URL
 .
@@ -455,7 +455,7 @@ String
 val
 utmParams
 =
-UTMParams
+UtmParams
 .
 parseUTMParameters
 (
@@ -494,7 +494,7 @@ Addons
 .
 RtamoFailedExtra
 (
-RTAMOFailReason
+RtamoFailReason
 .
 INVALID_ID
 .
@@ -554,7 +554,7 @@ Addons
 .
 RtamoFailedExtra
 (
-RTAMOFailReason
+RtamoFailReason
 .
 UNKNOWN_URL
 .
@@ -616,7 +616,7 @@ object
 private
 enum
 class
-RTAMOFailReason
+RtamoFailReason
 (
 val
 value

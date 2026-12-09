@@ -2588,7 +2588,7 @@ TitleChanged
 is
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 is
 BookmarksLoaded
 is

@@ -407,7 +407,7 @@ details
 is
 CfrToolsAction
 .
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 -
 >
 {

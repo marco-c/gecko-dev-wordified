@@ -203,7 +203,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 /
 *
 *
@@ -802,7 +802,7 @@ updateDistributionIdFromUtmParams
 (
 utmParams
 :
-UTMParams
+UtmParams
 )
 {
 when

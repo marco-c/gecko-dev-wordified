@@ -177,7 +177,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 import
 org
 .
@@ -2167,7 +2167,7 @@ subject
 .
 updateDistributionIdFromUtmParams
 (
-UTMParams
+UtmParams
 (
 source
 =
@@ -2291,7 +2291,7 @@ subject
 .
 updateDistributionIdFromUtmParams
 (
-UTMParams
+UtmParams
 (
 source
 =
@@ -2410,7 +2410,7 @@ subject
 .
 updateDistributionIdFromUtmParams
 (
-UTMParams
+UtmParams
 (
 source
 =

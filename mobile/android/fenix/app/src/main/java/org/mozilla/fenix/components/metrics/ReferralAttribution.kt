@@ -167,7 +167,7 @@ s
 encoding
 ;
 [
-UTMParams
+UtmParams
 .
 parseInstallReferrer
 ]
@@ -298,7 +298,7 @@ UTM_CONTENT_PARAM_PREFIX
 =
 "
 {
-UTMParams
+UtmParams
 .
 UTM_CONTENT
 }
@@ -359,7 +359,7 @@ it
 out
 of
 [
-UTMParams
+UtmParams
 ]
 client_info
 .
@@ -634,7 +634,7 @@ blanking
 of
 *
 [
-UTMParams
+UtmParams
 .
 content
 ]
@@ -681,7 +681,7 @@ just
 the
 one
 [
-UTMParams
+UtmParams
 .
 parseInstallReferrer
 ]

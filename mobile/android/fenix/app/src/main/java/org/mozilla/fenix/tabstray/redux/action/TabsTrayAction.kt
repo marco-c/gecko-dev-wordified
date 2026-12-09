@@ -194,7 +194,6 @@ otherwise
 perform
 side
 effects
-*
 via
 [
 TabsTrayStore
@@ -209,7 +208,6 @@ TabsTrayAction
 Action
 {
 /
-*
 *
 *
 [
@@ -230,7 +228,6 @@ TabsStorageAction
 /
 *
 *
-*
 Dispatched
 when
 the
@@ -247,7 +244,6 @@ TabsTrayAction
 TabsStorageAction
 TabManagerUiStateStorageAction
 /
-*
 *
 *
 Dispatched
@@ -275,7 +271,6 @@ TabStorageUpdate
 TabsTrayAction
 TabManagerUiStateStorageAction
 /
-*
 *
 *
 Dispatched
@@ -310,7 +305,6 @@ TabsTrayAction
 /
 *
 *
-*
 Entered
 multi
 -
@@ -324,7 +318,6 @@ EnterSelectMode
 :
 TabsTrayAction
 /
-*
 *
 *
 Dispatched
@@ -350,7 +343,6 @@ TabsTrayAction
 /
 *
 *
-*
 Exited
 multi
 -
@@ -364,7 +356,6 @@ ExitSelectMode
 :
 TabsTrayAction
 /
-*
 *
 *
 Added
@@ -398,7 +389,6 @@ TabsTrayAction
 /
 *
 *
-*
 Removed
 a
 [
@@ -429,7 +419,6 @@ TabsTrayAction
 /
 *
 *
-*
 The
 active
 page
@@ -457,7 +446,6 @@ Page
 TabsTrayAction
 TabManagerUiStateStorageAction
 /
-*
 *
 *
 A
@@ -499,12 +487,12 @@ after
 SyncNow
 ]
 if
-*
 no
 sync
 action
 was
 able
+*
 to
 be
 performed
@@ -547,6 +535,7 @@ The
 updated
 boolean
 to
+*
 [
 org
 .
@@ -578,7 +567,6 @@ Boolean
 :
 TabsTrayAction
 /
-*
 *
 *
 Updates
@@ -701,7 +689,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -722,7 +709,6 @@ TabAutoCloseDialogShown
 :
 TabsTrayAction
 /
-*
 *
 *
 [
@@ -750,7 +736,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -776,7 +761,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -798,7 +782,6 @@ CloseAllNormalTabs
 :
 TabsTrayAction
 /
-*
 *
 *
 [
@@ -824,7 +807,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -848,7 +830,6 @@ ThreeDotMenuShown
 :
 TabsTrayAction
 /
-*
 *
 *
 [
@@ -880,7 +861,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -902,7 +882,6 @@ TabSearchClicked
 :
 TabsTrayAction
 /
-*
 *
 *
 [
@@ -973,7 +952,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -990,11 +968,10 @@ CFR
 *
 /
 object
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 :
 TabsTrayAction
 /
-*
 *
 *
 [
@@ -1157,7 +1134,6 @@ TabsTrayAction
 /
 *
 *
-*
 [
 TabsTrayAction
 ]
@@ -1180,7 +1156,6 @@ TabDragCancel
 :
 TabsTrayAction
 /
-*
 *
 *
 Long

@@ -346,7 +346,7 @@ UpdateInactiveExpanded
 is
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 is
 TabsTrayAction
 .
@@ -1421,7 +1421,7 @@ expanded
 is
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 -
 >
 state

@@ -270,10 +270,10 @@ TrustPanelAction
 s
 that
 are
-*
 dispatched
 to
 the
+*
 [
 TrustPanelStore
 ]
@@ -515,7 +515,7 @@ TrustPanelAction
 .
 Navigate
 .
-QWAC
+Qwac
 -
 >
 {

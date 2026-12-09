@@ -837,7 +837,7 @@ clipboard
 /
 data
 object
-URLCopiedToClipboard
+UrlCopiedToClipboard
 :
 SnackbarState
 (

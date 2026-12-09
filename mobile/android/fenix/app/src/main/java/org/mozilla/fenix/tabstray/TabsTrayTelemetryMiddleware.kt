@@ -878,7 +878,7 @@ TabsTrayAction
 UpdatePbmLockStatus
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 TabsTrayAction
 .
 DismissInactiveTabsAutoCloseDialog
@@ -1370,6 +1370,10 @@ TabAddedToExistingTabGroup
 is
 TabGroupAction
 .
+AddNewTabToGroupClicked
+is
+TabGroupAction
+.
 SelectedTabsAddedToGroup
 -
 >
@@ -1640,6 +1644,10 @@ is
 TabGroupAction
 .
 TabAddedToExistingTabGroup
+is
+TabGroupAction
+.
+AddNewTabToGroupClicked
 -
 >
 {

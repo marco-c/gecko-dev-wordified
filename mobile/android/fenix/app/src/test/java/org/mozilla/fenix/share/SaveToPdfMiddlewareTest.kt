@@ -356,7 +356,7 @@ RobolectricTestRunner
 class
 )
 class
-SaveToPDFMiddlewareTest
+SaveToPdfMiddlewareTest
 {
 private
 lateinit
@@ -395,7 +395,7 @@ lateinit
 var
 middleware
 :
-SaveToPDFMiddleware
+SaveToPdfMiddleware
 private
 val
 testDispatcher
@@ -432,7 +432,7 @@ just
 Runs
 middleware
 =
-SaveToPDFMiddleware
+SaveToPdfMiddleware
 (
 context
 =

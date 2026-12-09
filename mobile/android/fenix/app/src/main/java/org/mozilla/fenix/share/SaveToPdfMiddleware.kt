@@ -77,6 +77,12 @@ annotation
 .
 VisibleForTesting
 import
+java
+.
+io
+.
+IOException
+import
 kotlinx
 .
 coroutines
@@ -324,12 +330,6 @@ GeckoSession
 GeckoPrintException
 .
 ERROR_UNABLE_TO_RETRIEVE_CANONICAL_BROWSING_CONTEXT
-import
-java
-.
-io
-.
-IOException
 /
 *
 *
@@ -371,7 +371,7 @@ coroutines
 *
 /
 class
-SaveToPDFMiddleware
+SaveToPdfMiddleware
 (
 private
 val

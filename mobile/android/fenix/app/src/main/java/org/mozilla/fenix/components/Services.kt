@@ -195,7 +195,7 @@ fenix
 .
 utils
 .
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 import
 org
 .
@@ -411,7 +411,7 @@ storyUTMRequestInterceptor
 by
 lazy
 {
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 }

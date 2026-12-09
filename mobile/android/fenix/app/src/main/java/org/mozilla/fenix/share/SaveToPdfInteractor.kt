@@ -67,7 +67,6 @@ share
 /
 *
 *
-*
 Callbacks
 for
 possible
@@ -81,7 +80,7 @@ SaveToPDFItem
 *
 /
 interface
-SaveToPDFInteractor
+SaveToPdfInteractor
 {
 /
 *
@@ -97,6 +96,7 @@ given
 tabId
 ]
 .
+*
 *
 param
 tabId
@@ -132,6 +132,7 @@ given
 tabId
 ]
 .
+*
 *
 param
 tabId

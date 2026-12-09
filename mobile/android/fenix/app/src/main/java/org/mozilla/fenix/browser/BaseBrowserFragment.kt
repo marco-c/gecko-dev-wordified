@@ -1807,7 +1807,7 @@ fenix
 .
 bindings
 .
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 import
 org
 .
@@ -3511,7 +3511,7 @@ summarizeToolbarCfrBinding
 =
 ViewBoundFeatureWrapper
 <
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 >
 (
 )
@@ -8301,7 +8301,7 @@ set
 (
 feature
 =
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 (
 browserStore
 =

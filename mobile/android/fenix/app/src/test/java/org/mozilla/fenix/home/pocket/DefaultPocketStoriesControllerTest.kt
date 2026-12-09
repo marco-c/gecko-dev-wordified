@@ -417,7 +417,7 @@ home
 .
 mars
 .
-MARSUseCases
+MarsUseCases
 import
 org
 .
@@ -540,7 +540,7 @@ private
 val
 marsUseCases
 :
-MARSUseCases
+MarsUseCases
 =
 mockk
 (

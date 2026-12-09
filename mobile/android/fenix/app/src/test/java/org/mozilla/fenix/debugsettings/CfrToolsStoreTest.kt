@@ -790,7 +790,7 @@ dispatch
 (
 CfrToolsAction
 .
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 )
 assertEquals
 (

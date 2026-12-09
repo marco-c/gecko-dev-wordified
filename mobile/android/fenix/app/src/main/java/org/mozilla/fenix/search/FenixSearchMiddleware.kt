@@ -597,7 +597,7 @@ appstate
 .
 AppAction
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 import
 org
 .
@@ -3745,7 +3745,7 @@ appStore
 .
 dispatch
 (
-URLCopiedToClipboard
+UrlCopiedToClipboard
 )
 }
 }

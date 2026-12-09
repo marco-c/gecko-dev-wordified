@@ -479,7 +479,7 @@ home
 .
 mars
 .
-MARSUseCases
+MarsUseCases
 import
 org
 .
@@ -1091,7 +1091,7 @@ marsUseCases
 by
 lazy
 {
-MARSUseCases
+MarsUseCases
 (
 client
 .

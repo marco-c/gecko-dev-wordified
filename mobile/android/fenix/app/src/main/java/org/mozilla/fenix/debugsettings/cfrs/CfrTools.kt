@@ -594,7 +594,7 @@ dispatch
 (
 CfrToolsAction
 .
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 )
 }
 }

@@ -829,7 +829,7 @@ EditBookmarkAction
 )
 data
 class
-URLChanged
+UrlChanged
 (
 val
 url

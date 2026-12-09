@@ -546,7 +546,7 @@ preferences
 *
 /
 class
-SummarizeToolbarCFRBinding
+SummarizeToolbarCfrBinding
 (
 private
 val

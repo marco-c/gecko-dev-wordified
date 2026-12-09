@@ -2547,7 +2547,7 @@ dispatch
 (
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
 (
 qwac
 =
@@ -2617,7 +2617,7 @@ dispatch
 (
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
 (
 qwac
 =
@@ -2689,7 +2689,7 @@ dispatch
 (
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
 (
 qwac
 =
@@ -2767,7 +2767,7 @@ dispatch
 (
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
 (
 qwac
 =
@@ -2849,7 +2849,7 @@ dispatch
 (
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
 (
 qwac
 =

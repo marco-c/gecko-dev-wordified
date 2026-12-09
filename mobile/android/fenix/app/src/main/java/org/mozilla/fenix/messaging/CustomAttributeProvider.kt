@@ -165,7 +165,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 .
 Companion
 .
@@ -181,7 +181,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 .
 Companion
 .
@@ -197,7 +197,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 .
 Companion
 .
@@ -213,7 +213,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 .
 Companion
 .
@@ -229,7 +229,7 @@ components
 .
 metrics
 .
-UTMParams
+UtmParams
 .
 Companion
 .

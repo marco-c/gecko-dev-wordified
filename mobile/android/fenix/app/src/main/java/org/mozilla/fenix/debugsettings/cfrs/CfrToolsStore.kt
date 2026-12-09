@@ -353,7 +353,7 @@ to
 /
 data
 object
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 :
 CfrToolsAction
 (
@@ -709,7 +709,7 @@ pwaShown
 is
 CfrToolsAction
 .
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 -
 >
 state

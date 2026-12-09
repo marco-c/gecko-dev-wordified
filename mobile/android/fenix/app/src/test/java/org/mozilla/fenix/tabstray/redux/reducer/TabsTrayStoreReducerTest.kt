@@ -2229,7 +2229,7 @@ isLocked
 Test
 fun
 WHEN
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 THEN
 showInactiveTabsCFR
 is
@@ -2265,7 +2265,7 @@ reduce
 initialState
 TabsTrayAction
 .
-DismissInactiveTabsCFR
+DismissInactiveTabsCfr
 )
 assertFalse
 (
@@ -2470,6 +2470,9 @@ expectedSelectedPrivateTabIndex
 tabGroups
 =
 expectedTabGroups
+tabGroupsEnabled
+=
+true
 )
 )
 val
@@ -2528,6 +2531,16 @@ TabGroupState
 groups
 =
 expectedTabGroups
+)
+config
+=
+TabsTrayState
+.
+TabsTrayConfig
+(
+tabGroupsEnabled
+=
+true
 )
 hasTabDataLoaded
 =

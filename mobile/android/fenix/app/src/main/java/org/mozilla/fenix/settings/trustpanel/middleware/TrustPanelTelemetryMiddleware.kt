@@ -298,7 +298,7 @@ TrustPanelAction
 .
 Navigate
 .
-QWAC
+Qwac
 -
 >
 {
@@ -417,11 +417,15 @@ WebsitePermissionAction
 is
 TrustPanelAction
 .
-RequestQWAC
+RequestQwac
 is
 TrustPanelAction
 .
-UpdateQWAC
+UpdateQwac
+is
+TrustPanelAction
+.
+UpdateSecurityInfo
 is
 TrustPanelAction
 .

@@ -590,7 +590,7 @@ TrustPanelAction
 .
 Navigate
 .
-QWAC
+Qwac
 )
 assertNotNull
 (

@@ -2456,7 +2456,7 @@ dispatch
 (
 TrustPanelAction
 .
-RequestQWAC
+RequestQwac
 )
 }
 AnimatedContent
@@ -2697,7 +2697,7 @@ TrustPanelAction
 .
 Navigate
 .
-QWAC
+Qwac
 )
 }
 onSecureConnectionClick

@@ -2316,7 +2316,7 @@ SnackbarShown
 is
 SnackbarState
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 -
 >
 {

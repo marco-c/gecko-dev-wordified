@@ -148,7 +148,7 @@ RobolectricTestRunner
 class
 )
 class
-PersistStoryUTMRequestInterceptorTest
+PersistStoryUtmRequestInterceptorTest
 {
 private
 val
@@ -184,7 +184,7 @@ URL
 val
 interceptor
 =
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 val
@@ -290,7 +290,7 @@ response
 val
 interceptor
 =
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 val
@@ -366,7 +366,7 @@ response
 val
 interceptor
 =
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 val
@@ -454,7 +454,7 @@ response
 val
 interceptor
 =
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 val
@@ -543,7 +543,7 @@ response
 val
 interceptor
 =
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 (
 )
 val

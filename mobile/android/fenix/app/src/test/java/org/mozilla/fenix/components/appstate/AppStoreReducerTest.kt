@@ -1466,13 +1466,13 @@ reduce
 initialState
 AppAction
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 )
 assertEquals
 (
 SnackbarState
 .
-URLCopiedToClipboard
+UrlCopiedToClipboard
 finalState
 .
 snackbarState

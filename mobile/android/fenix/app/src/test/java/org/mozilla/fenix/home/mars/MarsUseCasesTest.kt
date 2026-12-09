@@ -222,7 +222,7 @@ FetchResponseClose
 "
 )
 class
-MARSUseCasesTest
+MarsUseCasesTest
 {
 private
 val
@@ -242,7 +242,7 @@ lateinit
 var
 useCases
 :
-MARSUseCases
+MarsUseCases
 Before
 fun
 setUp
@@ -256,7 +256,7 @@ mockk
 )
 useCases
 =
-MARSUseCases
+MarsUseCases
 (
 client
 testDispatcher

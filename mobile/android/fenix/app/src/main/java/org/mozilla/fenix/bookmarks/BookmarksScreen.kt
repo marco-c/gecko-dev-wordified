@@ -6944,7 +6944,7 @@ dispatch
 (
 EditBookmarkAction
 .
-URLChanged
+UrlChanged
 (
 it
 )

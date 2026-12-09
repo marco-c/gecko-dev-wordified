@@ -1345,7 +1345,7 @@ clipboard
 /
 data
 object
-URLCopiedToClipboard
+UrlCopiedToClipboard
 :
 AppAction
 (

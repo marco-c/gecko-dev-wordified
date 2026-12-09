@@ -1206,7 +1206,7 @@ dispatch
 (
 CfrToolsAction
 .
-ResetLastCFRTimestampButtonClicked
+ResetLastCfrTimestampButtonClicked
 )
 assertTrue
 (

@@ -89,7 +89,6 @@ AppShareOption
 /
 *
 *
-*
 Interactor
 for
 the
@@ -111,7 +110,7 @@ ShareController
 ShareCloseInteractor
 ShareToAccountDevicesInteractor
 ShareToAppsInteractor
-SaveToPDFInteractor
+SaveToPdfInteractor
 {
 override
 fun

@@ -1559,7 +1559,7 @@ fenix
 .
 share
 .
-SaveToPDFMiddleware
+SaveToPdfMiddleware
 import
 org
 .
@@ -2982,7 +2982,7 @@ protectionsStorage
 SessionPrioritizationMiddleware
 (
 )
-SaveToPDFMiddleware
+SaveToPdfMiddleware
 (
 context
 )

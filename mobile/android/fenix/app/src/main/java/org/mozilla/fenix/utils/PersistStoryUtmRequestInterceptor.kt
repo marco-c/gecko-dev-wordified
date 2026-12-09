@@ -126,11 +126,11 @@ specific
 story
 UTM
 parameters
-*
 between
 previous
 and
 new
+*
 loaded
 URL
 in
@@ -142,7 +142,7 @@ requests
 *
 /
 class
-PersistStoryUTMRequestInterceptor
+PersistStoryUtmRequestInterceptor
 :
 RequestInterceptor
 {
