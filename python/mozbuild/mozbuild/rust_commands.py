@@ -5198,9 +5198,9 @@ intercept_tls_get_addr
 return
 env
 def
-_features_arg
+features_arg
 (
-cmd
+features
 workspace_hack
 =
 True
@@ -5211,8 +5211,6 @@ features
 =
 list
 (
-cmd
-.
 features
 )
     
@@ -5416,9 +5414,11 @@ argv
 .
 extend
 (
-_features_arg
+features_arg
 (
 cmd
+.
+features
 workspace_hack
 )
 )
@@ -5579,9 +5579,11 @@ argv
 .
 extend
 (
-_features_arg
+features_arg
 (
 cmd
+.
+features
 )
 )
     
@@ -5820,9 +5822,11 @@ argv
 .
 extend
 (
-_features_arg
+features_arg
 (
 cmd
+.
+features
 )
 )
     
