@@ -38050,7 +38050,12 @@ featureOptions
 )
 {
 return
-false
+RejectWithPendingException
+(
+cx
+promise
+callArgs
+)
 ;
 }
 auto
