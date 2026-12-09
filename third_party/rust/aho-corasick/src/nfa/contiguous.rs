@@ -7707,14 +7707,8 @@ state
 .
 fn
 transitions
-<
-'
-b
->
 (
 &
-'
-b
 self
 )
 -
@@ -7731,7 +7725,7 @@ StateID
 >
 +
 '
-b
+_
 {
 let
 mut

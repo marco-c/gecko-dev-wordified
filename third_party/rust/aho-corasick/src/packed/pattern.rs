@@ -1889,7 +1889,6 @@ String
 :
 from_utf8_lossy
 (
-&
 self
 .
 0
@@ -1973,7 +1972,6 @@ self
 u8
 ]
 {
-&
 self
 .
 0

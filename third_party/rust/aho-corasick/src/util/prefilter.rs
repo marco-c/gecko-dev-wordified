@@ -2560,7 +2560,6 @@ self
 .
 find_in
 (
-&
 haystack
 span
 )
@@ -4469,8 +4468,6 @@ len
 ]
 =
 b
-as
-u8
 ;
 len
 +
@@ -4815,9 +4812,8 @@ rarest
 match
 bytes
 .
-get
+first
 (
-0
 )
 {
 None
@@ -6551,9 +6547,8 @@ byte
 =
 bytes
 .
-get
+first
 (
-0
 )
 {
 self

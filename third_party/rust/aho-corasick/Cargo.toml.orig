@@ -15,7 +15,7 @@ version
 .
 1
 .
-0
+5
 "
 #
 :
@@ -632,7 +632,7 @@ we
 enable
 the
 '
-doc_auto_cfg
+doc_cfg
 '
 feature
 .
