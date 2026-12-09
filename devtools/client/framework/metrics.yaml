@@ -70,15 +70,13 @@ https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 toolkit
 /
@@ -197,9 +195,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_CURRENT_THEME
 cold_toolbox_open_delay
 :
 type
@@ -384,9 +379,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_COLD_TOOLBOX_OPEN_DELAY_MS
 warm_toolbox_open_delay
 :
 type
@@ -572,9 +564,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_WARM_TOOLBOX_OPEN_DELAY_MS
 toolbox_page_reload_delay
 :
 type
@@ -762,9 +751,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_TOOLBOX_PAGE_RELOAD_DELAY_MS
 toolbox_host
 :
 type
@@ -929,9 +915,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_TOOLBOX_HOST
 devtools
 .
 tool
@@ -1108,9 +1091,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_TOOL_REGISTERED
 devtools
 .
 toolbox
@@ -1219,6 +1199,3 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_TOOLBOX_TABS_REORDERED

@@ -70,15 +70,13 @@ https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 toolkit
 /
@@ -251,9 +249,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_NODE_INSPECTED_COUNT
 select_accessible_for_node
 :
 type
@@ -399,9 +394,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_SELECT_ACCESSIBLE_FOR_NODE
 accessible_context_menu_opened
 :
 type
@@ -507,9 +499,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_ACCESSIBLE_CONTEXT_MENU_OPENED
 accessible_context_menu_item_activated
 :
 type
@@ -637,9 +626,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_ACCESSIBLE_CONTEXT_MENU_ITEM_ACTIVATED
 audit_activated
 :
 type
@@ -765,9 +751,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_AUDIT_ACTIVATED
 simulation_activated
 :
 type
@@ -892,6 +875,3 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-DEVTOOLS_ACCESSIBILITY_SIMULATION_ACTIVATED

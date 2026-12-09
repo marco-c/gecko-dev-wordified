@@ -120,15 +120,13 @@ https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 "
         

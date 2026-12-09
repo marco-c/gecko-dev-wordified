@@ -464,19 +464,17 @@ package
 documented
 at
                        
-http
+https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 python
 /

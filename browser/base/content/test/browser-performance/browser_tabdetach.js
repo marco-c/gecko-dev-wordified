@@ -66,15 +66,13 @@ https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 performance
 /
@@ -118,7 +116,7 @@ and
 -
 drop
 .
-js
+mjs
 "
 "
 startTabDrag
@@ -138,7 +136,7 @@ and
 -
 drop
 .
-js
+mjs
 "
 "
 handle_dragstart
@@ -158,7 +156,7 @@ and
 -
 drop
 .
-js
+mjs
 "
 "
 on_dragstart
@@ -290,7 +288,7 @@ and
 -
 drop
 .
-js
+mjs
 "
 "
 handle_dragstart
@@ -310,7 +308,7 @@ and
 -
 drop
 .
-js
+mjs
 "
 "
 on_dragstart

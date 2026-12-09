@@ -106,7 +106,7 @@ less
 than
 1024px
 the
-panle
+panel
 is
 collapsed
 by
@@ -349,7 +349,7 @@ This
 item
 is
 shown
-whwn
+when
 the
 current
 file
@@ -688,7 +688,7 @@ item
 is
 shown
 when
-opning
+opening
 a
 revision
 -
@@ -1675,7 +1675,7 @@ section
 shows
 links
 to
-externsion
+external
 tools
 .
 HG
@@ -1751,15 +1751,13 @@ https
 :
 /
 /
-firefox
--
 source
--
+.
+firefox
+.
+dev
+/
 docs
-.
-mozilla
-.
-org
 /
 .
 This
