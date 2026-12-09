@@ -1734,11 +1734,6 @@ tab
 ;
 }
 )
-tabGroups
-:
-rustClient
-.
-tabGroups
 lastModified
 :
 rustClient
