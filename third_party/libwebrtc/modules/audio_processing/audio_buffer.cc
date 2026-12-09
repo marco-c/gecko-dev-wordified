@@ -633,7 +633,7 @@ i
 ;
 i
 <
-buffer_internal_num_channels_
+buffer_num_channels_
 ;
 +
 +
@@ -681,7 +681,7 @@ float
 >
 (
 buffer_num_frames_
-buffer_internal_num_channels_
+buffer_num_channels_
 num_bands_
 )
 )
@@ -693,7 +693,7 @@ reset
 new
 SplittingFilter
 (
-buffer_internal_num_channels_
+buffer_num_channels_
 num_bands_
 buffer_num_frames_
 )
