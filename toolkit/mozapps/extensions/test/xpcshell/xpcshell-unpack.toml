@@ -49,15 +49,6 @@ test_filepointer
 js
 "
 ]
-skip
--
-if
-=
-[
-"
-require_signing
-"
-]
 [
 "
 test_webextension_paths
