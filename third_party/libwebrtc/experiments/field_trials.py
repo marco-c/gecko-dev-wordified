@@ -931,6 +931,24 @@ FieldTrial
 '
 WebRTC
 -
+MovingAverageWeightInversion
+'
+               
+583728033
+               
+date
+(
+2027
+5
+1
+)
+)
+    
+FieldTrial
+(
+'
+WebRTC
+-
 NoSdpMangleAllowForTesting
 '
                

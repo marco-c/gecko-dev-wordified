@@ -1783,6 +1783,11 @@ kDefaultFieldTrials
 rtt_estimate_
 (
 kDefaultRttEstimateHalfTimeMs
+env_
+.
+field_trials
+(
+)
 )
 {
 RTC_DCHECK_RUN_ON
