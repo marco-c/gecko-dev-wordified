@@ -63,11 +63,13 @@ MPL
 /
 .
 import
-os
-import
 subprocess
 import
 sys
+from
+pathlib
+import
+Path
 import
 xtalos
 def
@@ -427,11 +429,7 @@ exists
     
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 kwargs
 [
@@ -439,6 +437,10 @@ kwargs
 xperf_path
 "
 ]
+)
+.
+exists
+(
 )
 :
         

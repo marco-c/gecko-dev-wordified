@@ -618,13 +618,10 @@ LOG_VERBOSE
     
 assert
 not
-os
-.
-path
+yml_file
 .
 exists
 (
-yml_file
 )
     
 write_yml_file
@@ -634,13 +631,10 @@ yml_data
 )
     
 assert
-os
-.
-path
+yml_file
 .
 exists
 (
-yml_file
 )
     
 with

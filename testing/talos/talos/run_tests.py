@@ -3361,13 +3361,15 @@ is
 None
 or
 not
-os
+pathlib
 .
-path
+Path
+(
+profile_zip_path
+)
 .
 exists
 (
-profile_zip_path
 )
 :
         

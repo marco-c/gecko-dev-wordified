@@ -121,13 +121,13 @@ generate_zip_file
 )
     
 assert
-os
-.
-path
+Path
+(
+test_file
+)
 .
 exists
 (
-test_file
 )
     
 os
@@ -199,15 +199,15 @@ is
 True
     
 assert
-os
-.
-path
-.
-exists
+Path
 (
 file
 .
 recording_path
+)
+.
+exists
+(
 )
     
 os

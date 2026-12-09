@@ -137,13 +137,13 @@ json
     
 if
 not
-os
-.
-path
+Path
+(
+path_or_name
+)
 .
 exists
 (
-path_or_name
 )
 :
         
@@ -159,13 +159,10 @@ path_or_name
         
 if
 not
-os
-.
-path
+rpath
 .
 exists
 (
-rpath
 )
 :
             

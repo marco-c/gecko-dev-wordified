@@ -1431,15 +1431,17 @@ chromedriver_version
                 
 if
 not
-os
+pathlib
 .
-path
-.
-exists
+Path
 (
 self
 .
 browsertime_chromedriver
+)
+.
+exists
+(
 )
 :
                     

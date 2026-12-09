@@ -1008,23 +1008,19 @@ archive_name
 parent
 )
             
-if
-not
-os
-.
-path
-.
-exists
+Path
 (
 dir
 )
-:
-                
-os
 .
-makedirs
+mkdir
 (
-dir
+parents
+=
+True
+exist_ok
+=
+True
 )
             
 archiver
@@ -1755,13 +1751,13 @@ geckodriver_logs
 :
                 
 if
-os
-.
-path
+Path
+(
+logfile
+)
 .
 exists
 (
-logfile
 )
 :
                     

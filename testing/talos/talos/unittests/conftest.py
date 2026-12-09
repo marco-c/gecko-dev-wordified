@@ -206,13 +206,15 @@ continue
     
 if
 not
-os
+pathlib
 .
-path
+Path
+(
+manifestName
+)
 .
 exists
 (
-manifestName
 )
 :
         
@@ -221,12 +223,6 @@ try
             
 if
 not
-os
-.
-path
-.
-exists
-(
 pathlib
 .
 Path
@@ -235,6 +231,9 @@ manifestName
 )
 .
 parent
+.
+exists
+(
 )
 :
                 

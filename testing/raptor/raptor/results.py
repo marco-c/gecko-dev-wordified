@@ -2352,25 +2352,27 @@ failed_vismets
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 _root_results_dir
 )
+.
+exists
+(
+)
 :
             
-os
-.
-mkdir
+Path
 (
 self
 .
 _root_results_dir
+)
+.
+mkdir
+(
 )
         
 self
@@ -3740,13 +3742,13 @@ test
 )
         
 if
-os
-.
-path
+Path
+(
+test_result_dir
+)
 .
 exists
 (
-test_result_dir
 )
 :
             
@@ -3785,21 +3787,17 @@ profiling
         
 if
 not
-os
-.
-path
+profiling_dir
 .
 exists
 (
-profiling_dir
 )
 :
             
-os
+profiling_dir
 .
 mkdir
 (
-profiling_dir
 )
         
 return
@@ -6630,13 +6628,13 @@ json
 )
             
 if
-os
-.
-path
+Path
+(
+bt_res_json
+)
 .
 exists
 (
-bt_res_json
 )
 :
                 
@@ -7126,25 +7124,25 @@ json
                 
 has_extra_profiler_run
 =
+(
+                    
 test_config
 .
 get
 (
-                    
 "
 extra_profiler_run
 "
 False
-                
 )
+                    
 and
-os
-.
-path
+bt_profiling_res_json
 .
 exists
 (
-bt_profiling_res_json
+)
+                
 )
                 
 if

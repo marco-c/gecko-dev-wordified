@@ -54,9 +54,13 @@ MPL
 /
 .
 import
-os
-import
 contextlib
+import
+os
+from
+pathlib
+import
+Path
 import
 attr
 from
@@ -74,17 +78,17 @@ util
 import
 (
     
+DEFAULT_PREFS
+    
 BaseEnv
+    
+get_current_platform
+    
+get_version
     
 latest_nightly
     
 logger
-    
-get_version
-    
-get_current_platform
-    
-DEFAULT_PREFS
 )
 attr
 .
@@ -218,8 +222,6 @@ log_file
         
 except
 ProcessLookupError
-as
-e
 :
             
 return
@@ -361,20 +363,20 @@ binary
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 firefox
 )
+.
+exists
+(
+)
 :
                 
 raise
-IOError
+OSError
 (
 self
 .

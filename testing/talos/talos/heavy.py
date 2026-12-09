@@ -625,13 +625,13 @@ profiles_dir
     
 if
 not
-os
-.
-path
+Path
+(
+profiles_dir
+)
 .
 exists
 (
-profiles_dir
 )
 :
         
@@ -669,13 +669,10 @@ cache
     
 if
 not
-os
-.
-path
+cache_dir
 .
 exists
 (
-cache_dir
 )
 :
         
@@ -710,13 +707,10 @@ url
 )
     
 if
-os
-.
-path
+target
 .
 exists
 (
-target
 )
 :
         
