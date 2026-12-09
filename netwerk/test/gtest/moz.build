@@ -369,6 +369,11 @@ SOURCES
 =
 [
 "
+Http3TestStubs
+.
+cpp
+"
+"
 TestCacheCrypto
 .
 cpp
@@ -385,6 +390,11 @@ cpp
 "
 "
 TestHappyEyeballsNetAddrArray
+.
+cpp
+"
+"
+TestHttp2StreamTunnel
 .
 cpp
 "
@@ -785,6 +795,11 @@ SOURCE_HEADERS
 +
 =
 [
+"
+Http3TestStubs
+.
+h
+"
 "
 TestCommon
 .
