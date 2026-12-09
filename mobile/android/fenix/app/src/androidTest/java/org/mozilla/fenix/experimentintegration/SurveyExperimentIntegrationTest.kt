@@ -278,6 +278,9 @@ clickSettingsButton
 }
 .
 openExperimentsMenu
+(
+composeTestRule
+)
 {
 verifyExperimentExists
 (
