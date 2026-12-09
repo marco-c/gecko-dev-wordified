@@ -305,11 +305,6 @@ gfx
 /
 namespace
 mozilla
-bool
-NS_SVGNewGetBBoxEnabled
-(
-)
-;
 namespace
 mozilla
 {
