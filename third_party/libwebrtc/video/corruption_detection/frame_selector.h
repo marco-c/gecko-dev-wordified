@@ -184,17 +184,6 @@ random
 .
 h
 "
-#
-include
-"
-rtc_base
-/
-system
-/
-rtc_export
-.
-h
-"
 namespace
 webrtc
 {
@@ -412,7 +401,6 @@ key
 superframe
 .
 class
-RTC_EXPORT
 FrameSelector
 {
 public

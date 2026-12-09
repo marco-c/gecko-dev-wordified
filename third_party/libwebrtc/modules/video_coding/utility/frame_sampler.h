@@ -123,6 +123,17 @@ video_frame
 .
 h
 "
+#
+include
+"
+rtc_base
+/
+system
+/
+rtc_export
+.
+h
+"
 namespace
 webrtc
 {
@@ -176,6 +187,7 @@ timestamp
 difference
 .
 class
+RTC_EXPORT
 FrameSampler
 {
 public
