@@ -184,6 +184,13 @@ sys
 mjs
 "
 "
+GeckoViewPictureInPictureSourceParent
+.
+sys
+.
+mjs
+"
+"
 GeckoViewPrintDelegateChild
 .
 sys
