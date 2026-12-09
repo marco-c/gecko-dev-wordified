@@ -1385,7 +1385,7 @@ missing
 )
     
 def
-test_setdep_on_edits_deps_file_without_checkout
+test_setdep_on_passes_deps_file
 (
 self
 )
@@ -1418,12 +1418,6 @@ run_command
 roll_deps
 .
 _RunCommand
-        
-is_existing_dir
-=
-roll_deps
-.
-_IsExistingDir
         
 roll_deps
 .
@@ -1491,25 +1485,6 @@ HEAD
 '
 ]
 )
-                
-self
-.
-assertTrue
-(
-roll_deps
-.
-_IsExistingDir
-(
-'
-/
-does
-/
-not
-/
-exist
-'
-)
-)
             
 self
 .
@@ -1529,16 +1504,6 @@ roll_deps
 _RunCommand
 =
 run_command
-        
-self
-.
-assertIs
-(
-roll_deps
-.
-_IsExistingDir
-is_existing_dir
-)
         
 self
 .
