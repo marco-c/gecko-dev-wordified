@@ -577,6 +577,10 @@ Keep
 64
 -
 bit
+and
+128
+-
+bit
 literals
 from
 straddling
@@ -585,9 +589,9 @@ lines
 .
 Code
 starts
+/
+/
 CodeAlignment
-/
-/
 aligned
 so
 aligned
@@ -602,7 +606,7 @@ constexpr
 size_t
 kPoolDataAlignment
 =
-8
+16
 ;
 static_assert
 (
