@@ -3147,12 +3147,15 @@ a
 )
 :
             
+self
+.
+assertEqual
+(
 val
-=
-=
 "
 foo
 "
+)
         
 #
 But
