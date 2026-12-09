@@ -931,7 +931,9 @@ net
 .
 connect
 (
-8443
+{
+gTLSServerPort
+}
 "
 127
 .
@@ -2353,11 +2355,6 @@ com
 "
 ;
 const
-TLS_PORT
-=
-8443
-;
-const
 url
 =
 https
@@ -2369,7 +2366,7 @@ host
 }
 :
 {
-TLS_PORT
+gTLSServerPort
 }
 /
 ;
@@ -3031,11 +3028,6 @@ com
 "
 ;
 const
-TLS_PORT
-=
-8443
-;
-const
 url
 =
 https
@@ -3047,7 +3039,7 @@ host
 }
 :
 {
-TLS_PORT
+gTLSServerPort
 }
 /
 ;

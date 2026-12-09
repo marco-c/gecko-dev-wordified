@@ -387,11 +387,6 @@ example
 com
 "
 ;
-const
-kPort
-=
-8443
-;
 let
 callbackServer
 ;
@@ -937,7 +932,7 @@ kHost
 }
 :
 {
-kPort
+gTLSServerPort
 }
 /
 ;

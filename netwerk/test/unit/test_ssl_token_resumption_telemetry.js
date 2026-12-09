@@ -263,7 +263,7 @@ aFlags
 CL_ALLOW_UNKNOWN_CL
 aPort
 =
-8443
+gTLSServerPort
 )
 {
 let
@@ -713,7 +713,9 @@ tlsflags0x00000000
 kHost
 }
 :
-8443
+{
+gTLSServerPort
+}
 )
 ;
 let
@@ -1317,7 +1319,9 @@ https
 kDeclineRequestCertHost
 }
 :
-8443
+{
+gTLSServerPort
+}
 /
 )
 ;
