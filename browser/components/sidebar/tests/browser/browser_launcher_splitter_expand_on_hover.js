@@ -512,16 +512,6 @@ density
 ]
 [
 "
-browser
-.
-compactmode
-.
-show
-"
-true
-]
-[
-"
 sidebar
 .
 animation

@@ -205,12 +205,6 @@ in
 about
 :
 preferences
-and
-on
-*
-the
-Customize
-page
 .
 *
 *
