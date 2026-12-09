@@ -9869,6 +9869,13 @@ js
 ]
 [
 "
+test_http_challenge_parser
+.
+js
+"
+]
+[
+"
 test_http_headers
 .
 js

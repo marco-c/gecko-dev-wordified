@@ -134,6 +134,11 @@ nsIHttpAuthManager
 idl
 "
 "
+nsIHttpChallengeParser
+.
+idl
+"
+"
 nsIHttpChannel
 .
 idl
@@ -717,6 +722,11 @@ cpp
 "
 "
 nsHttpBasicAuth
+.
+cpp
+"
+"
+nsHttpChallengeParser
 .
 cpp
 "
@@ -1424,6 +1434,11 @@ h
 "
 "
 nsHttpBasicAuth
+.
+h
+"
+"
+nsHttpChallengeParser
 .
 h
 "
