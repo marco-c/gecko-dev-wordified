@@ -144,13 +144,6 @@ defined
 (
 WEBRTC_CHROMIUM_BUILD
 )
-&
-&
-!
-defined
-(
-WEBRTC_ANDROID
-)
 constexpr
 bool
 kEnabledByDefault
