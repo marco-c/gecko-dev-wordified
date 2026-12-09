@@ -2520,13 +2520,6 @@ cpp
 "
 ipc
 /
-APZCTreeManagerChild
-.
-cpp
-"
-"
-ipc
-/
 CanvasChild
 .
 cpp
