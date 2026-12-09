@@ -227,6 +227,11 @@ GeckoProfiler
 cpp
 "
 "
+ProfileAdditionalInformationTest
+.
+cpp
+"
+"
 ThreadProfileTest
 .
 cpp
