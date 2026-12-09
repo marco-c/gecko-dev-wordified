@@ -1293,7 +1293,7 @@ capture_downmix_method_stereo_aec
 DownmixMethod
 :
 :
-kAverageChannels
+kAdaptive
 ;
 }
 pipeline

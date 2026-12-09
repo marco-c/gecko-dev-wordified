@@ -331,6 +331,24 @@ FieldTrial
 '
 WebRTC
 -
+ApmAdaptiveCaptureMixingForStereoKillSwitch
+'
+               
+42221468
+               
+date
+(
+2027
+8
+1
+)
+)
+    
+FieldTrial
+(
+'
+WebRTC
+-
 ApmEnforce48kHzProcessingRate
 '
                
