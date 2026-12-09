@@ -1607,7 +1607,7 @@ monkeypatch
 setenv
 (
 "
-GECKO_HEAD_REV
+MOZ_SOURCE_CHANGESET
 "
 "
 landedrev
@@ -6706,7 +6706,7 @@ monkeypatch
 setenv
 (
 "
-GECKO_HEAD_REV
+MOZ_SOURCE_CHANGESET
 "
 "
 otherrev
@@ -7238,8 +7238,20 @@ monkeypatch
 delenv
 (
 "
+MOZ_SOURCE_CHANGESET
+"
+)
+    
+monkeypatch
+.
+delenv
+(
+"
 GECKO_HEAD_REV
 "
+raising
+=
+False
 )
     
 before
