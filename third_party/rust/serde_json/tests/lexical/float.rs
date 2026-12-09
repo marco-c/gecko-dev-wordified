@@ -40,15 +40,6 @@ rounding
 :
 round_nearest_tie_even
 ;
-use
-std
-:
-:
-{
-f32
-f64
-}
-;
 /
 /
 NORMALIZE
