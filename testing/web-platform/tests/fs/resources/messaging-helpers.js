@@ -69,8 +69,6 @@ const
 kDocumentMessageTarget
 =
 '
-.
-.
 /
 fs
 /
@@ -87,8 +85,6 @@ const
 kSharedWorkerMessageTarget
 =
 '
-.
-.
 /
 fs
 /
@@ -109,8 +105,6 @@ const
 kServiceWorkerMessageTarget
 =
 '
-.
-.
 /
 fs
 /
@@ -131,8 +125,6 @@ const
 kDedicatedWorkerMessageTarget
 =
 '
-.
-.
 /
 fs
 /
