@@ -197,6 +197,11 @@ Classifier
 cpp
 "
 "
+FullHashCache
+.
+cpp
+"
+"
 LookupCache
 .
 cpp
@@ -394,6 +399,11 @@ h
 "
 "
 Entries
+.
+h
+"
+"
+FullHashCache
 .
 h
 "

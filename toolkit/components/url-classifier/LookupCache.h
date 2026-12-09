@@ -72,6 +72,13 @@ h
 #
 include
 "
+FullHashCache
+.
+h
+"
+#
+include
+"
 nsString
 .
 h
@@ -1162,7 +1169,7 @@ const
 return
 mFullHashCache
 .
-Get
+Contains
 (
 key
 )
@@ -1637,7 +1644,7 @@ response
 (
 V2
 )
-FullHashResponseMap
+FullHashCache
 mFullHashCache
 ;
 RefPtr
