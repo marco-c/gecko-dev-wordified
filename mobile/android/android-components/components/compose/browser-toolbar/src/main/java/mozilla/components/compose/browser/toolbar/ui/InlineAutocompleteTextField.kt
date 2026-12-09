@@ -2604,10 +2604,10 @@ replace
 (
 selection
 .
-start
+min
 selection
 .
-end
+max
 pastedText
 )
 }
