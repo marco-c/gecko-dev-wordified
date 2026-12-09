@@ -115,6 +115,11 @@ initializer
 js
 "
 "
+l10n
+.
+js
+"
+"
 models
 .
 js
