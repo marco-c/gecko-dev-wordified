@@ -249,14 +249,6 @@ AppCompatImageButton
 import
 androidx
 .
-core
-.
-view
-.
-WindowInsetsCompat
-import
-androidx
-.
 fragment
 .
 app
@@ -2369,7 +2361,11 @@ stateCallback
 onError
 (
 camera
-0
+CameraDevice
+.
+StateCallback
+.
+ERROR_CAMERA_DEVICE
 )
 verify
 (
@@ -2440,7 +2436,9 @@ thenThrow
 (
 CameraAccessException
 (
-123
+CameraAccessException
+.
+CAMERA_ERROR
 )
 )
 qrFragment
@@ -2743,7 +2741,9 @@ thenThrow
 (
 CameraAccessException
 (
-123
+CameraAccessException
+.
+CAMERA_ERROR
 )
 )
 val
@@ -5054,7 +5054,7 @@ mockWindowInsets
 .
 getInsetsIgnoringVisibility
 (
-WindowInsetsCompat
+WindowInsets
 .
 Type
 .
@@ -5062,7 +5062,7 @@ navigationBars
 (
 )
 or
-WindowInsetsCompat
+WindowInsets
 .
 Type
 .

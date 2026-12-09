@@ -147,6 +147,16 @@ view
 .
 ViewCompat
 .
+SCROLL_AXIS_HORIZONTAL
+import
+androidx
+.
+core
+.
+view
+.
+ViewCompat
+.
 SCROLL_AXIS_VERTICAL
 import
 androidx
@@ -517,7 +527,7 @@ nestedWebView
 .
 startNestedScroll
 (
-1
+SCROLL_AXIS_HORIZONTAL
 )
 verify
 (
@@ -526,7 +536,7 @@ mockChildHelper
 .
 startNestedScroll
 (
-1
+SCROLL_AXIS_HORIZONTAL
 )
 nestedWebView
 .

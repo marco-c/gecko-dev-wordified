@@ -81,6 +81,12 @@ android
 .
 graphics
 .
+PixelFormat
+import
+android
+.
+graphics
+.
 Rect
 import
 android
@@ -221,7 +227,9 @@ getOpacity
 Int
 {
 return
-0
+PixelFormat
+.
+UNKNOWN
 }
 override
 fun

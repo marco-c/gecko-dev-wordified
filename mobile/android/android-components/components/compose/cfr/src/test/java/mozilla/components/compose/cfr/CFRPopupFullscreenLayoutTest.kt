@@ -75,9 +75,9 @@ android
 .
 content
 .
-pm
+res
 .
-ActivityInfo
+Configuration
 import
 android
 .
@@ -3816,9 +3816,9 @@ configuration
 .
 orientation
 =
-ActivityInfo
+Configuration
 .
-SCREEN_ORIENTATION_LANDSCAPE
+ORIENTATION_LANDSCAPE
 popupView
 .
 orientationChangeListener

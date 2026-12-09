@@ -107,6 +107,12 @@ android
 .
 view
 .
+View
+import
+android
+.
+view
+.
 ViewParent
 import
 android
@@ -552,7 +558,9 @@ et
 onFocusChanged
 (
 false
-0
+View
+.
+FOCUS_FORWARD
 null
 )
 et
@@ -579,7 +587,9 @@ et
 onFocusChanged
 (
 false
-0
+View
+.
+FOCUS_FORWARD
 null
 )
 assertTrue
@@ -616,7 +626,9 @@ et
 onFocusChanged
 (
 true
-0
+View
+.
+FOCUS_FORWARD
 null
 )
 assertFalse

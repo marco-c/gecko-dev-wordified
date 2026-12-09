@@ -318,9 +318,7 @@ manager
 .
 canAuthenticate
 (
-any
-(
-)
+BIOMETRIC_WEAK
 )
 }
 returns
@@ -340,9 +338,7 @@ manager
 .
 canAuthenticate
 (
-any
-(
-)
+BIOMETRIC_WEAK
 )
 }
 returns
@@ -643,7 +639,9 @@ callback
 .
 onAuthenticationError
 (
-0
+BiometricPrompt
+.
+ERROR_CANCELED
 "
 "
 )

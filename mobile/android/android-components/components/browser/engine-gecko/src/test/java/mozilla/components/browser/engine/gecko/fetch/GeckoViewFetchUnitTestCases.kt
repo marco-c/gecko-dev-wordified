@@ -1873,8 +1873,12 @@ thenAnswer
 throw
 WebRequestError
 (
-0
-0
+WebRequestError
+.
+ERROR_UNKNOWN
+WebRequestError
+.
+ERROR_CATEGORY_UNKNOWN
 )
 }
 geckoWebExecutor
