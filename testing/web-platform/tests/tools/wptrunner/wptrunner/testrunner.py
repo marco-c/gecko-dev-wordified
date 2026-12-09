@@ -3197,6 +3197,11 @@ current_group
             
 while
 current_group
+is
+not
+None
+and
+current_group
 .
 test_queue
 is
@@ -6023,6 +6028,26 @@ TIMEOUT
 "
 }
         
+restart_for_status
+=
+status
+in
+(
+"
+CRASH
+"
+"
+EXTERNAL
+-
+TIMEOUT
+"
+"
+INTERNAL
+-
+ERROR
+"
+)
+        
 status
 =
 status_subns
@@ -6356,30 +6381,13 @@ retry_index
 >
 0
 or
+                               
 test
 .
 restart_after
 or
                                
-file_result
-.
-status
-in
-(
-"
-CRASH
-"
-"
-EXTERNAL
--
-TIMEOUT
-"
-"
-INTERNAL
--
-ERROR
-"
-)
+restart_for_status
 or
                                
 (
@@ -6439,8 +6447,6 @@ test
 if
 (
 not
-file_result
-.
 status
 =
 =
