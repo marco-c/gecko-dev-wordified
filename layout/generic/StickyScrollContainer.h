@@ -301,11 +301,7 @@ ScrollContainer
 (
 )
 const
-{
-return
-mScrollContainerFrame
 ;
-}
 /
 /
 Compute
@@ -1236,10 +1232,10 @@ GetStickyScrollport
 )
 const
 ;
-ScrollContainerFrame
+nsIFrame
 *
 const
-mScrollContainerFrame
+mOwnerFrame
 ;
 DepthOrderedFrameList
 mFrames
