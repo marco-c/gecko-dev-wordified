@@ -62,9 +62,9 @@ re
 import
 time
 from
-pathlib
+os
 import
-Path
+path
 from
 mitmproxy
 import
@@ -1034,13 +1034,16 @@ with
 open
 (
                     
-Path
+path
+.
+join
+(
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
-/
 "
 catapult
 /
@@ -1048,6 +1051,7 @@ deterministic
 .
 js
 "
+)
                 
 )
 as

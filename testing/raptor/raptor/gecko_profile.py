@@ -89,7 +89,11 @@ import
 symbolicate_profile_file
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -100,8 +104,6 @@ realpath
 __file__
 )
 )
-.
-parent
 LOG
 =
 RaptorLogger
@@ -349,12 +351,13 @@ symbols_path
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
                 
-Path
-(
-                    
 os
 .
 environ
@@ -371,8 +374,6 @@ crashreporter
 -
 symbols
 "
-                
-)
             
 )
         
@@ -464,7 +465,11 @@ self
 .
 profile_arcname
 =
-Path
+os
+.
+path
+.
+join
 (
             
 self
@@ -805,13 +810,13 @@ path
                 
 if
 not
-Path
-(
-profile_path
-)
+os
+.
+path
 .
 exists
 (
+profile_path
 )
 :
                     
@@ -918,9 +923,11 @@ came
                 
 sym_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 sym_dir
 f
@@ -933,7 +940,6 @@ jslb
 .
 gz
 "
-)
 )
                 
 archived_path
@@ -1285,9 +1291,6 @@ RAPTOR_LATEST_PROFILE
 "
 ]
 =
-str
-(
 self
 .
 profile_arcname
-)

@@ -64,10 +64,6 @@ os
 import
 urllib
 from
-pathlib
-import
-Path
-from
 urllib
 import
 parse
@@ -544,18 +540,29 @@ save_stream_file
         
 json_file_name
 =
-Path
+os
+.
+path
+.
+join
+(
+            
+os
+.
+path
+.
+dirname
 (
 recording_file_name
 )
-.
-parent
-/
-(
             
-f
 "
-{
+%
+s
+.
+json
+"
+%
 os
 .
 path
@@ -567,17 +574,13 @@ recording_file_name
 .
 split
 (
-'
+"
 .
-'
+"
 )
 [
 0
 ]
-}
-.
-json
-"
         
 )
         

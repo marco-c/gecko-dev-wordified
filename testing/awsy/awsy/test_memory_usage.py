@@ -57,10 +57,6 @@ import
 os
 import
 sys
-from
-pathlib
-import
-Path
 import
 mozinfo
 import
@@ -78,9 +74,17 @@ import
 get_playback
 AWSY_PATH
 =
-str
+os
+.
+path
+.
+dirname
 (
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -91,10 +95,6 @@ realpath
 __file__
 )
 )
-.
-parent
-.
-parent
 )
 if
 AWSY_PATH
@@ -312,9 +312,11 @@ self
         
 default_tp6_pages_manifest
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 AWSY_PATH
 "
@@ -327,7 +329,6 @@ pages
 .
 yml
 "
-)
 )
         
 tp6_pages_manifest
@@ -480,9 +481,11 @@ pageset
         
 tp6_pageset_manifest
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 AWSY_PATH
 "
@@ -492,7 +495,6 @@ pageset
 .
 manifest
 "
-)
 )
         
 config

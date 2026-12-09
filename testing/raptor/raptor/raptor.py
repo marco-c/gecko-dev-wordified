@@ -68,10 +68,6 @@ import
 sys
 import
 traceback
-from
-pathlib
-import
-Path
 import
 mozinfo
 #
@@ -90,18 +86,20 @@ via
 mach
 here
 =
-str
+os
+.
+path
+.
+abspath
 (
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
-)
-.
-parent
 )
 try
 :
@@ -1288,13 +1286,13 @@ result_dir
 )
         
 if
-Path
-(
-result_dir
-)
+os
+.
+path
 .
 exists
 (
+result_dir
 )
 :
             

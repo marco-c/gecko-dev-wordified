@@ -84,10 +84,6 @@ import
 re
 import
 sys
-from
-pathlib
-import
-Path
 #
 load
 modules
@@ -101,9 +97,11 @@ path
 insert
 (
 1
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 sys
 .
@@ -111,9 +109,6 @@ path
 [
 0
 ]
-)
-.
-parent
 )
 )
 import
@@ -191,34 +186,42 @@ import
 TooltoolMixin
 scripts_path
 =
-str
+os
+.
+path
+.
+abspath
 (
-Path
+os
+.
+path
+.
+dirname
+(
+os
+.
+path
+.
+dirname
 (
 mozharness
 .
 __file__
 )
-.
-parent
-.
-parent
-.
-absolute
-(
 )
 )
 external_tools_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 scripts_path
 "
 external_tools
 "
-)
 )
 class
 AWSY
@@ -687,9 +690,11 @@ self
 .
 awsy_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -698,15 +703,16 @@ testdir
 awsy
 "
 )
-)
         
 self
 .
 awsy_libdir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -715,15 +721,16 @@ awsy_path
 awsy
 "
 )
-)
         
 self
 .
 webroot_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -732,15 +739,16 @@ testdir
 html
 "
 )
-)
         
 self
 .
 results_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -748,7 +756,6 @@ testdir
 "
 results
 "
-)
 )
         
 self
@@ -806,11 +813,13 @@ abs_blob_upload_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 abs_dirs
 [
 "
@@ -820,7 +829,6 @@ abs_work_dir
 "
 blobber_upload_dir
 "
-)
         
 )
         
@@ -831,9 +839,11 @@ abs_test_install_dir
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 abs_dirs
 [
@@ -844,7 +854,6 @@ abs_work_dir
 "
 tests
 "
-)
 )
         
 abs_dirs
@@ -922,9 +931,11 @@ requirements_files
 =
 [
             
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -937,7 +948,6 @@ marionette_requirements
 .
 txt
 "
-)
 )
         
 ]
@@ -1012,11 +1022,13 @@ env
         
 error_summary_file
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 dirs
 [
 "
@@ -1028,7 +1040,6 @@ marionette_errorsummary
 .
 log
 "
-)
         
 )
         
@@ -1083,16 +1094,15 @@ False
         
 dmd_py_lib_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 self
 .
 binary_path
-)
-.
-parent
 )
         
 if
@@ -1151,9 +1161,11 @@ py
             
 dmd_py_lib_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dmd_py_lib_dir
 "
@@ -1161,15 +1173,17 @@ dmd_py_lib_dir
 .
 /
 Resources
+/
 "
-)
 )
         
 dmd_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dmd_py_lib_dir
 "
@@ -1177,7 +1191,6 @@ dmd
 .
 py
 "
-)
 )
         
 if
@@ -1340,9 +1353,11 @@ external_tools_path
         
 runtime_testvars_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1354,7 +1369,6 @@ testvars
 .
 json
 "
-)
 )
         
 runtime_testvars_file
@@ -1438,25 +1452,31 @@ cmd
 .
 append
 (
-f
+            
 "
 -
 -
 testvars
 =
-{
-Path
+%
+s
+"
+%
+os
+.
+path
+.
+join
 (
 self
 .
 awsy_path
-'
+"
 conf
-'
+"
 test_vars_file
 )
-}
-"
+        
 )
         
 cmd
@@ -1530,27 +1550,33 @@ cmd
 .
 append
 (
-f
 "
 -
 -
 profile
 =
-{
-Path
+%
+s
+"
+%
+(
+os
+.
+path
+.
+join
 (
 dirs
 [
-'
-abs_work_dir
-'
-]
-'
-profile
-'
-)
-}
 "
+abs_work_dir
+"
+]
+"
+profile
+"
+)
+)
 )
         
 if
@@ -1611,7 +1637,7 @@ cmd
 .
 append
 (
-f
+            
 "
 -
 -
@@ -1619,23 +1645,29 @@ gecko
 -
 log
 =
-{
-Path
+%
+s
+"
+%
+os
+.
+path
+.
+join
 (
 dirs
 [
-'
+"
 abs_blob_upload_dir
-'
+"
 ]
-'
+"
 gecko
 .
 log
-'
-)
-}
 "
+)
+        
 )
         
 #
@@ -1685,9 +1717,11 @@ test_about_blank
             
 test_file
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1697,7 +1731,6 @@ test_base_memory_usage
 .
 py
 "
-)
 )
             
 prefs_file
@@ -1715,9 +1748,11 @@ else
             
 test_file
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1727,7 +1762,6 @@ test_memory_usage
 .
 py
 "
-)
 )
             
 prefs_file
@@ -1744,25 +1778,31 @@ cmd
 .
 append
 (
-f
+            
 "
 -
 -
 preferences
 =
-{
-Path
+%
+s
+"
+%
+os
+.
+path
+.
+join
 (
 self
 .
 awsy_path
-'
+"
 conf
-'
+"
 prefs_file
 )
-}
-"
+        
 )
         
 if

@@ -66,10 +66,6 @@ tempfile
 import
 zipfile
 from
-pathlib
-import
-Path
-from
 unittest
 .
 mock
@@ -93,24 +89,37 @@ via
 mach
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 raptor_dir
 =
-str
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+dirname
 (
 here
-.
-parent
-/
+)
 "
 raptor
 "
@@ -212,9 +221,11 @@ single_profile
 =
 [
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -236,7 +247,6 @@ json
 .
 gz
 "
-)
 )
     
 ]
@@ -336,9 +346,11 @@ profiles
 =
 [
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -364,11 +376,12 @@ json
 gz
 "
 )
-)
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -394,11 +407,12 @@ json
 gz
 "
 )
-)
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -423,7 +437,6 @@ json
 .
 gz
 "
-)
 )
     
 ]
@@ -481,9 +494,11 @@ warm_profile
 =
 [
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -505,7 +520,6 @@ json
 .
 gz
 "
-)
 )
     
 ]
@@ -555,9 +569,11 @@ json
 =
 [
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 nav
@@ -577,7 +593,6 @@ cycle
 .
 json
 "
-)
 )
     
 ]
@@ -632,13 +647,19 @@ tarfile
 .
 open
 (
+os
+.
+path
+.
+join
+(
 here
-/
 "
 geckoProfileTest
 .
 tar
 "
+)
 )
 as
 f
@@ -718,15 +739,16 @@ True
 browsertime_result_dir
 "
 :
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 result_dir
 "
 amazon
 "
-)
 )
     
 }

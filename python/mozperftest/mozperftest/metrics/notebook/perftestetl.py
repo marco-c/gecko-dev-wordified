@@ -862,11 +862,11 @@ filepath
             
 filepath
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 filepath
 f
@@ -880,7 +880,6 @@ output
 .
 json
 "
-)
 )
         
 return

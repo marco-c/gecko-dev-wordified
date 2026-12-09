@@ -62,11 +62,8 @@ MPL
 0
 /
 .
-from
-pathlib
 import
-Path
-PurePosixPath
+os
 from
 cmdline
 import
@@ -648,22 +645,23 @@ EXTERNAL_STORAGE
             
 per_app_dir
 =
-str
+os
+.
+path
+.
+join
 (
                 
-PurePosixPath
-(
-                    
 external_storage
-                    
+                
 "
 Android
 "
-                    
+                
 "
 data
 "
-                    
+                
 self
 .
 config
@@ -672,30 +670,29 @@ config
 binary
 "
 ]
-                    
+                
 "
 files
 "
-                    
+                
 "
 test_root
 "
-                
-)
             
 )
             
 download_dir
 =
-str
-(
-PurePosixPath
+os
+.
+path
+.
+join
 (
 external_storage
 "
 Download
 "
-)
 )
             
 #
@@ -1940,9 +1937,11 @@ profile
             
 path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1952,7 +1951,6 @@ raptor
 -
 android
 "
-)
 )
             
 LOG
@@ -2224,16 +2222,17 @@ self
 .
 geckodriver_profile
 =
-str
+os
+.
+path
+.
+join
 (
             
-PurePosixPath
-(
-                
 self
 .
 android_external_storage
-                
+            
 f
 "
 {
@@ -2251,8 +2250,6 @@ geckodriver
 -
 profile
 "
-            
-)
         
 )
         

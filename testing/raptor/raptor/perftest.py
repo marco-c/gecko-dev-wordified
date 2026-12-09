@@ -67,6 +67,8 @@ json
 import
 os
 import
+pathlib
+import
 re
 import
 shutil
@@ -83,10 +85,6 @@ abc
 import
 ABCMeta
 abstractmethod
-from
-pathlib
-import
-Path
 import
 mozinfo
 import
@@ -121,16 +119,21 @@ via
 mach
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 paths
 =
 [
@@ -144,10 +147,13 @@ paths
     
 if
 not
+os
+.
 path
 .
 exists
 (
+path
 )
 :
         
@@ -173,10 +179,7 @@ path
 insert
 (
 0
-str
-(
 path
-)
 )
 from
 addon_utils
@@ -1145,14 +1148,17 @@ self
 .
 raptor_venv
 =
-str
-(
-Path
+os
 .
-cwd
+path
+.
+join
+(
+os
+.
+getcwd
 (
 )
-/
 "
 raptor
 -
@@ -1696,9 +1702,11 @@ created
         
 condprof_copy
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1708,7 +1716,6 @@ _get_temp_dir
 "
 profile
 "
-)
 )
         
 shutil
@@ -2717,26 +2724,27 @@ self
 .
 conditioned_profile_dir
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 temp_download_dir
 cond_prof_target_dir
-)
         
 )
         
 if
 not
-Path
-(
-cond_prof_target_dir
-)
+os
+.
+path
 .
 exists
 (
+cond_prof_target_dir
 )
 :
             
@@ -2921,7 +2929,11 @@ profiles
 with
 open
 (
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -2959,15 +2971,16 @@ base_profiles
             
 path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 profile_data_dir
 profile
-)
 )
             
 LOG
@@ -3443,11 +3456,13 @@ environ
 :
             
 return
-str
+os
+.
+path
+.
+join
 (
                 
-Path
-(
 os
 .
 environ
@@ -3462,7 +3477,6 @@ testing
 "
 profiles
 "
-)
             
 )
         
@@ -3471,9 +3485,11 @@ build
 :
             
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 build
 .
@@ -3485,13 +3501,15 @@ testing
 profiles
 "
 )
-)
         
 return
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 profile_data
 "
@@ -3540,12 +3558,13 @@ environ
                 
 artifact_dir
 =
-str
+os
+.
+path
+.
+join
 (
                     
-Path
-(
-                        
 os
 .
 environ
@@ -3554,20 +3573,18 @@ environ
 MOZ_DEVELOPER_REPO_DIR
 "
 ]
-                        
+                    
 "
 testing
 "
-                        
+                    
 "
 mozharness
 "
-                        
+                    
 "
 build
 "
-                    
-)
                 
 )
             
@@ -3576,10 +3593,7 @@ else
                 
 artifact_dir
 =
-str
-(
 here
-)
         
 elif
 os
@@ -4301,9 +4315,11 @@ artifact
         
 raptor_json_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -4313,7 +4329,6 @@ raptor
 .
 json
 "
-)
 )
         
 if
@@ -4333,14 +4348,17 @@ False
             
 raptor_json_path
 =
-str
-(
-Path
+os
 .
-cwd
+path
+.
+join
+(
+os
+.
+getcwd
 (
 )
-/
 "
 local
 .
@@ -4673,6 +4691,8 @@ clean
             
 mitmproxy_dir
 =
+pathlib
+.
 Path
 (
 "
@@ -4734,13 +4754,13 @@ _dirs_to_remove
             
 if
 not
-Path
-(
-dir_to_rm
-)
+os
+.
+path
 .
 exists
 (
+dir_to_rm
 )
 :
                 
@@ -4832,6 +4852,8 @@ result_dir
             
 artifact_dir
 =
+pathlib
+.
 Path
 (
 self
@@ -4957,7 +4979,11 @@ localhost
         
 userjspath
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -5056,15 +5082,20 @@ playback
         
 playback_dir
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 tooltool
 -
 manifests
 "
-/
 manifests_subdir
+)
         
 playback_manifest
 =
@@ -5091,10 +5122,13 @@ playback_files
 =
 [
             
-str
+os
+.
+path
+.
+join
 (
 playback_dir
-/
 manifest
 )
 for
@@ -6789,9 +6823,11 @@ profile
             
 path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -6801,7 +6837,6 @@ raptor
 -
 android
 "
-)
 )
             
 LOG
@@ -7856,6 +7891,8 @@ try
                             
 binary_path
 =
+pathlib
+.
 Path
 (
 self

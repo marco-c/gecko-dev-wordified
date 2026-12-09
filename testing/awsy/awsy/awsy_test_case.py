@@ -71,10 +71,6 @@ import
 tempfile
 import
 time
-from
-pathlib
-import
-Path
 import
 mozlog
 .
@@ -102,9 +98,17 @@ import
 MarionetteTestCase
 AWSY_PATH
 =
-str
+os
+.
+path
+.
+dirname
 (
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -115,10 +119,6 @@ realpath
 __file__
 )
 )
-.
-parent
-.
-parent
 )
 if
 AWSY_PATH
@@ -424,15 +424,16 @@ glob
 .
 glob
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 _resultsDir
 patt
-)
 )
 )
 :
@@ -694,7 +695,11 @@ perf_blob
             
 perf_file
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -814,7 +819,7 @@ environ
 :
                 
 for
-name
+file
 in
 os
 .
@@ -828,15 +833,16 @@ _resultsDir
                     
 file
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 _resultsDir
-name
-)
+file
 )
                     
 if
@@ -927,7 +933,7 @@ tmpdir
 )
         
 for
-name
+f
 in
 fnmatch
 .
@@ -948,13 +954,14 @@ gz
             
 f
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 tmpdir
-name
-)
+f
 )
             
 #
@@ -1324,15 +1331,16 @@ gz
         
 checkpoint_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 _resultsDir
 checkpoint_file
-)
 )
         
 #
@@ -2133,7 +2141,11 @@ os
 .
 remove
 (
-Path
+os
+.
+path
+.
+join
 (
 tmpdir
 f

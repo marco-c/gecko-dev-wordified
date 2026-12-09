@@ -135,10 +135,6 @@ collections
 import
 defaultdict
 from
-pathlib
-import
-Path
-from
 urllib
 .
 parse
@@ -1085,13 +1081,13 @@ path
                 
 if
 not
-Path
-(
+os
+.
 path
-)
 .
 exists
 (
+path
 )
 :
                     
@@ -1149,24 +1145,35 @@ flows
                 
 proto
 =
-Path
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+dirname
 (
 path
 )
-.
-parent
-/
 "
 metadata
 .
 json
 "
+)
                 
 if
-proto
+os
+.
+path
 .
 exists
 (
+proto
 )
 :
                     
@@ -1850,7 +1857,11 @@ path
 .
 normpath
 (
-Path
+os
+.
+path
+.
+join
 (
 ctx
 .

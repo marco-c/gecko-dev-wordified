@@ -265,10 +265,6 @@ from
 io
 import
 StringIO
-from
-pathlib
-import
-Path
 import
 mozpack
 .
@@ -306,14 +302,13 @@ os
 environ
 BROWSERTIME_ROOT
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
-)
-.
-parent
 )
 PILLOW_VERSION
 =
@@ -605,7 +600,11 @@ state_dir
     
 cache_path
 =
-Path
+os
+.
+path
+.
+join
 (
 state_dir
 "
@@ -705,27 +704,27 @@ None
 :
         
 return
-str
-(
-Path
+os
+.
+path
+.
+abspath
 (
 node_exe
 [
 0
 ]
 )
-.
-absolute
-(
-)
-)
     
 if
 not
-cache_path
+os
+.
+path
 .
 exists
 (
+cache_path
 )
 :
         
@@ -774,7 +773,11 @@ exe
         
 node_exe_path
 =
-Path
+os
+.
+path
+.
+join
 (
             
 state_dir
@@ -800,7 +803,11 @@ else
         
 node_exe_path
 =
-Path
+os
+.
+path
+.
+join
 (
             
 state_dir
@@ -827,7 +834,11 @@ bin
     
 node_exe
 =
-Path
+os
+.
+path
+.
+join
 (
 node_exe_path
 node_name
@@ -835,10 +846,13 @@ node_name
     
 if
 not
-node_exe
+os
+.
+path
 .
 exists
 (
+node_exe
 )
 :
         
@@ -849,13 +863,13 @@ NODE_FAILURE_MSG
 )
     
 return
-str
+os
+.
+path
+.
+abspath
 (
 node_exe
-.
-absolute
-(
-)
 )
 def
 package_path
@@ -1769,7 +1783,11 @@ extraction
                 
 path
 =
-Path
+os
+.
+path
+.
+join
 (
 state_path
 (
@@ -1787,10 +1805,13 @@ path
                 
 if
 not
+os
+.
 path
 .
 exists
 (
+path
 )
 :
                     
@@ -1859,7 +1880,11 @@ dirs
                             
 loc_to_change
 =
-Path
+os
+.
+path
+.
+join
 (
 root
 edir
@@ -1896,7 +1921,11 @@ files
                             
 loc_to_change
 =
-Path
+os
+.
+path
+.
+join
 (
 root
 efile
@@ -2036,9 +2065,11 @@ new_upstream_url
         
 package_json_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 BROWSERTIME_ROOT
 "
@@ -2046,7 +2077,6 @@ package
 .
 json
 "
-)
 )
         
 command_context
@@ -2474,17 +2504,16 @@ binary
     
 node_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 node_path
 (
 command_context
 )
-)
-.
-parent
 )
     
 if
@@ -2842,17 +2871,16 @@ API
     
 node_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 node_path
 (
 command_context
 )
-)
-.
-parent
 )
     
 path
@@ -3048,7 +3076,11 @@ path
 abspath
 (
         
-Path
+os
+.
+path
+.
+join
 (
 command_context
 .
@@ -4205,15 +4237,15 @@ presence
     
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 browsertime_path
 (
 )
-)
-.
-exists
-(
 )
 :
         

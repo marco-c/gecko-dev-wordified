@@ -69,15 +69,13 @@ contextlib
 import
 logging
 import
+os
+import
 posixpath
 import
 tempfile
 import
 time
-from
-pathlib
-import
-Path
 import
 attr
 from
@@ -2555,7 +2553,11 @@ posixpath
                 
 logfile
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .

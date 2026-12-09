@@ -71,10 +71,6 @@ import
 os
 import
 shutil
-from
-pathlib
-import
-Path
 import
 mozversion
 from
@@ -295,15 +291,20 @@ dmg
             
 target
 =
-str
+os
+.
+path
+.
+join
 (
-Path
+os
+.
+path
+.
+dirname
 (
 firefox
 )
-.
-parent
-/
 "
 firefox
 .
@@ -319,9 +320,11 @@ target
             
 firefox
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 target
 "
@@ -333,7 +336,6 @@ MacOS
 "
 firefox
 "
-)
 )
         
 self
@@ -518,15 +520,15 @@ lame
             
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 firefox
-)
-.
-exists
-(
 )
 :
                 
@@ -542,9 +544,11 @@ environ
                     
 target
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -558,16 +562,15 @@ self
 .
 firefox
 )
-)
                     
 if
-Path
-(
-target
-)
+os
+.
+path
 .
 exists
 (
+target
 )
 :
                         
@@ -579,15 +582,15 @@ target
             
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 firefox
-)
-.
-exists
-(
 )
 :
                 
@@ -662,26 +665,33 @@ archive
 "
 )
             
-Path
+if
+not
+os
+.
+path
+.
+exists
 (
 self
 .
 archive
 )
+:
+                
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
+self
+.
+archive
 exist_ok
 =
 True
 )
         
 if
-(
-            
 shutil
 .
 which
@@ -692,19 +702,18 @@ geckodriver
 )
 is
 None
-            
 and
 not
-Path
-(
-self
+os
 .
-geckodriver
-)
+path
 .
 exists
 (
-)
+            
+self
+.
+geckodriver
         
 )
 :

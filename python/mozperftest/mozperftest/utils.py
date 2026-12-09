@@ -5720,7 +5720,11 @@ sdk_root
         
 adb_path
 =
-Path
+os
+.
+path
+.
+join
 (
 sdk_root
 "
@@ -5734,18 +5738,18 @@ adb
 )
         
 if
-adb_path
+os
+.
+path
 .
 exists
 (
+adb_path
 )
 :
             
 return
-str
-(
 adb_path
-)
     
 return
 "
@@ -5817,9 +5821,11 @@ sdk_root
         
 _prepend_to_path
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 sdk_root
 "
@@ -5827,7 +5833,6 @@ platform
 -
 tools
 "
-)
 )
 )
 def
@@ -5918,9 +5923,11 @@ glob
 .
 glob
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 sdk_root
 "
@@ -5934,7 +5941,6 @@ tools
 "
 bin
 "
-)
 )
 )
 :
@@ -6063,9 +6069,11 @@ glob
 glob
 (
         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 fetches_dir
 "
@@ -6081,7 +6089,6 @@ Contents
 Home
 "
 )
-)
     
 )
 +
@@ -6089,9 +6096,11 @@ glob
 .
 glob
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 fetches_dir
 "
@@ -6100,7 +6109,6 @@ jdk
 "
 *
 "
-)
 )
 )
     
@@ -6117,7 +6125,11 @@ path
 .
 isfile
 (
-Path
+os
+.
+path
+.
+join
 (
 java_home
 "
@@ -6143,15 +6155,16 @@ java_home
             
 _prepend_to_path
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 java_home
 "
 bin
 "
-)
 )
 )
             

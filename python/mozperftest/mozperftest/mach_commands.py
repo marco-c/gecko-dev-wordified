@@ -56,15 +56,13 @@ MPL
 import
 logging
 import
+os
+import
 sys
 from
 functools
 import
 partial
-from
-pathlib
-import
-Path
 from
 mach
 .
@@ -175,12 +173,14 @@ browsertime
 }
 HERE
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 def
 get_perftest_parser
 (
@@ -783,6 +783,11 @@ kwargs
 :
     
 from
+pathlib
+import
+Path
+    
+from
 mozperftest
 .
 utils
@@ -876,6 +881,11 @@ command_context
 kwargs
 )
 :
+    
+from
+pathlib
+import
+Path
     
 from
 mozperftest

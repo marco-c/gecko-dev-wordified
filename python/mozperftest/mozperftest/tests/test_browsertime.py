@@ -8,6 +8,8 @@ bin
 env
 python
 import
+os
+import
 pathlib
 import
 random
@@ -73,14 +75,14 @@ silence
 temporary_env
 HERE
 =
-pathlib
+os
 .
-Path
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 #
 Combine
 these
@@ -226,10 +228,13 @@ url
 :
     
 return
-str
+os
+.
+path
+.
+join
 (
 HERE
-/
 "
 fetched_artifact
 .

@@ -12,10 +12,6 @@ import
 tempfile
 import
 unittest
-from
-pathlib
-import
-Path
 import
 responses
 from
@@ -58,15 +54,20 @@ tgz
 )
 PROFILE_FOR_TESTS
 =
-str
+os
+.
+path
+.
+join
 (
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
-/
 "
 profile
 "
@@ -144,7 +145,11 @@ it
         
 profile_tgz
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -252,15 +257,15 @@ cache
 )
         
 if
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 download_dir
-)
-.
-exists
-(
 )
 :
             
@@ -539,13 +544,13 @@ cache
 )
         
 if
-Path
-(
-download_dir
-)
+os
+.
+path
 .
 exists
 (
+download_dir
 )
 :
             
@@ -755,9 +760,11 @@ calls
         
 prefs_js
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -767,7 +774,6 @@ prefs
 .
 js
 "
-)
 )
         
 prefs
@@ -861,9 +867,11 @@ set
         
 user_js
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -873,7 +881,6 @@ user
 .
 js
 "
-)
 )
         
 for

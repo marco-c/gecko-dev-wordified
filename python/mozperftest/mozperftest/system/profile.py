@@ -54,6 +54,8 @@ MPL
 /
 .
 import
+os
+import
 shutil
 import
 tempfile
@@ -93,12 +95,14 @@ import
 Layer
 HERE
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 class
 Profile
 (
@@ -1021,13 +1025,13 @@ entries
 :
             
 if
-Path
-(
-entry
-)
+os
+.
+path
 .
 exists
 (
+entry
 )
 :
                 
@@ -1147,13 +1151,13 @@ _created_dirs
 :
             
 if
-Path
-(
-dir
-)
+os
+.
+path
 .
 exists
 (
+dir
 )
 :
                 

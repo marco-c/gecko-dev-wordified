@@ -78,10 +78,6 @@ urllib
 .
 parse
 from
-pathlib
-import
-Path
-from
 sys
 import
 stdout
@@ -118,9 +114,11 @@ interpolate
 )
 here
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -130,9 +128,6 @@ realpath
 (
 __file__
 )
-)
-.
-parent
 )
 class
 Timer

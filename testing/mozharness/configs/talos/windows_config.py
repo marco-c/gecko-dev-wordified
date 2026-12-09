@@ -61,10 +61,6 @@ import
 socket
 import
 sys
-from
-pathlib
-import
-Path
 PYTHON
 =
 sys
@@ -72,9 +68,11 @@ sys
 executable
 VENV_PATH
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -86,7 +84,6 @@ build
 /
 venv
 "
-)
 )
 config
 =
@@ -132,9 +129,11 @@ PYTHON
 hg
 "
 :
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -151,7 +150,6 @@ Mercurial
 hg
 "
 )
-)
         
 "
 tooltool
@@ -163,9 +161,11 @@ py
             
 PYTHON
             
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -180,7 +180,6 @@ tooltool
 .
 py
 "
-)
 )
         
 ]
@@ -253,9 +252,11 @@ tests
 tooltool_cache
 "
 :
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 "
 c
@@ -269,7 +270,6 @@ build
 "
 tooltool_cache
 "
-)
 )
     
 "
@@ -309,33 +309,32 @@ sys
 .
 executable
                 
-str
+os
+.
+path
+.
+join
 (
                     
-Path
-(
-                        
 os
 .
 getcwd
 (
 )
-                        
+                    
 "
 mozharness
 "
-                        
+                    
 "
 external_tools
 "
-                        
+                    
 "
 mouse_and_screen_resolution
 .
 py
 "
-                    
-)
                 
 )
                 
@@ -347,26 +346,27 @@ configuration
 file
 "
                 
-str
+os
+.
+path
+.
+join
 (
                     
-Path
-(
-                        
 os
 .
 getcwd
 (
 )
-                        
+                    
 "
 mozharness
 "
-                        
+                    
 "
 external_tools
 "
-                        
+                    
 "
 machine
 -
@@ -374,8 +374,6 @@ configuration
 .
 json
 "
-                    
-)
                 
 )
                 

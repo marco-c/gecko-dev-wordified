@@ -72,15 +72,13 @@ import
 os
 import
 sys
-from
-pathlib
-import
-Path
 AWSY_PATH
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -90,9 +88,6 @@ realpath
 (
 __file__
 )
-)
-.
-parent
 )
 if
 AWSY_PATH
@@ -1085,9 +1080,11 @@ glob
 .
 glob
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 data_path
 "
@@ -1096,7 +1093,6 @@ memory
 report
 *
 "
-)
 )
 )
 checkpoints
@@ -1115,9 +1111,11 @@ checkpoints
         
 memory_report_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 data_path
 checkpoint
@@ -1126,7 +1124,6 @@ checkpoint
 path
 "
 ]
-)
 )
         
 name_filter

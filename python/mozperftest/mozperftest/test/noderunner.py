@@ -55,10 +55,6 @@ MPL
 .
 import
 os
-from
-pathlib
-import
-Path
 import
 mozpack
 .
@@ -146,9 +142,11 @@ self
 .
 node_path
 =
-str
-(
-Path
+os
+.
+path
+.
+abspath
 (
 find_node_executable
 (
@@ -156,11 +154,6 @@ find_node_executable
 [
 0
 ]
-)
-.
-absolute
-(
-)
 )
     
 def
@@ -365,16 +358,15 @@ else
         
 node_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 self
 .
 node_path
-)
-.
-parent
 )
         
 path

@@ -54,6 +54,8 @@ MPL
 /
 .
 import
+os
+import
 pathlib
 from
 types
@@ -143,14 +145,22 @@ pathlib
 .
 Path
 (
+os
+.
+path
+.
+dirname
+(
+os
+.
+path
+.
+abspath
+(
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
+)
         
 self
 .

@@ -70,10 +70,6 @@ socket
 import
 sys
 from
-pathlib
-import
-Path
-from
 mach
 .
 decorators
@@ -94,9 +90,11 @@ BinaryNotFoundException
 MozbuildObject
 HERE
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -106,9 +104,6 @@ realpath
 (
 __file__
 )
-)
-.
-parent
 )
 class
 TalosRunner
@@ -442,9 +437,11 @@ self
 .
 talos_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -456,15 +453,16 @@ testing
 talos
 "
 )
-)
         
 self
 .
 mozharness_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -476,15 +474,16 @@ testing
 mozharness
 "
 )
-)
         
 self
 .
 talos_json
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -495,17 +494,18 @@ talos
 json
 "
 )
-)
         
 self
 .
 config_file_path
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 self
 .
 _topobjdir
@@ -519,7 +519,6 @@ in_tree_conf
 .
 json
 "
-)
         
 )
         
@@ -537,11 +536,13 @@ self
 .
 virtualenv_script
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 self
 .
 topsrcdir
@@ -559,7 +560,6 @@ virtualenv
 .
 py
 "
-)
         
 )
         
@@ -567,9 +567,11 @@ self
 .
 virtualenv_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -582,7 +584,6 @@ talos
 -
 venv
 "
-)
 )
         
 self
@@ -1225,7 +1226,11 @@ get_state_dir
     
 pdfs_dir
 =
-Path
+os
+.
+path
+.
+join
 (
 state_dir
 "
@@ -1248,8 +1253,13 @@ pdfs_dir
         
 task_id_path
 =
+os
+.
+path
+.
+join
+(
 pdfs_dir
-/
 "
 task
 -
@@ -1257,6 +1267,7 @@ id
 .
 txt
 "
+)
         
 if
 os

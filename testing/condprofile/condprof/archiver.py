@@ -73,10 +73,6 @@ os
 import
 tarfile
 from
-pathlib
-import
-Path
-from
 condprof
 import
 progress
@@ -230,15 +226,16 @@ when
 )
         
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 archives_dir
 archive
-)
 )
 archive
     
@@ -404,9 +401,11 @@ glob
 .
 glob
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -414,7 +413,6 @@ profile_dir
 "
 *
 "
-)
 )
 )
                 

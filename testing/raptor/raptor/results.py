@@ -2352,27 +2352,25 @@ failed_vismets
         
 if
 not
-Path
-(
-self
+os
 .
-_root_results_dir
-)
+path
 .
 exists
 (
-)
-:
-            
-Path
-(
 self
 .
 _root_results_dir
 )
+:
+            
+os
 .
 mkdir
 (
+self
+.
+_root_results_dir
 )
         
 self
@@ -3710,9 +3708,11 @@ self
 existing_results
         
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 results_root
 test
@@ -3721,7 +3721,6 @@ test
 name
 "
 ]
-)
 )
     
 def
@@ -3742,13 +3741,13 @@ test
 )
         
 if
-Path
-(
-test_result_dir
-)
+os
+.
+path
 .
 exists
 (
+test_result_dir
 )
 :
             
@@ -3772,7 +3771,11 @@ test
         
 profiling_dir
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -3787,24 +3790,25 @@ profiling
         
 if
 not
-profiling_dir
+os
+.
+path
 .
 exists
 (
+profiling_dir
 )
 :
             
-profiling_dir
+os
 .
 mkdir
 (
+profiling_dir
 )
         
 return
-str
-(
 profiling_dir
-)
     
 def
 add
@@ -6070,13 +6074,14 @@ args
             
 path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 *
 args
-)
 )
             
 return
@@ -6609,10 +6614,13 @@ False
             
 bt_res_json
 =
-str
+os
+.
+path
+.
+join
 (
-Path
-(
+                
 self
 .
 result_dir_for_test
@@ -6624,17 +6632,17 @@ browsertime
 .
 json
 "
-)
+            
 )
             
 if
-Path
-(
-bt_res_json
-)
+os
+.
+path
 .
 exists
 (
+bt_res_json
 )
 :
                 
@@ -6811,22 +6819,29 @@ raw_btresults
                 
 dirpath
 =
-Path
+os
+.
+path
+.
+dirname
+(
+os
+.
+path
+.
+abspath
 (
 result_json_path
 )
-.
-absolute
-(
 )
-.
-parent
                 
 _cold_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dirpath
 "
@@ -6837,13 +6852,14 @@ browsertime
 json
 "
 )
-)
                 
 _warm_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dirpath
 "
@@ -6853,7 +6869,6 @@ browsertime
 .
 json
 "
-)
 )
                 
 self
@@ -7102,7 +7117,11 @@ well
                 
 bt_profiling_res_json
 =
-Path
+os
+.
+path
+.
+join
 (
                     
 self
@@ -7121,25 +7140,25 @@ json
                 
 has_extra_profiler_run
 =
-(
-                    
 test_config
 .
 get
 (
+                    
 "
 extra_profiler_run
 "
 False
+                
 )
-                    
 and
-bt_profiling_res_json
+os
+.
+path
 .
 exists
 (
-)
-                
+bt_profiling_res_json
 )
                 
 if
@@ -8818,7 +8837,11 @@ browser_version
             
 jobs_file
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .

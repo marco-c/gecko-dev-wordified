@@ -67,10 +67,6 @@ import
 sys
 import
 time
-from
-pathlib
-import
-Path
 import
 mozinfo
 from
@@ -122,15 +118,21 @@ transform_platform
 )
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 mitm_folder
 =
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -141,8 +143,6 @@ realpath
 __file__
 )
 )
-.
-parent
 #
 maximal
 allowed
@@ -691,7 +691,11 @@ zip
 )
             
 if
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
@@ -703,10 +707,6 @@ get
 recording_file
 "
 )
-)
-.
-exists
-(
 )
 :
                 
@@ -1125,9 +1125,11 @@ self
 .
 mozproxy_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1138,7 +1140,6 @@ testing
 "
 mozproxy
 "
-)
 )
         
 LOG
@@ -1621,13 +1622,13 @@ continue
             
 if
 not
-Path
-(
-normalized
-)
+os
+.
+path
 .
 exists
 (
+normalized
 )
 :
                 
@@ -1831,11 +1832,17 @@ path
 normpath
 (
             
-Path
+os
+.
+path
+.
+join
 (
+                
 self
 .
 mozproxy_dir
+                
 f
 "
 mitmdump
@@ -1851,6 +1858,7 @@ playback_version
 ]
 }
 "
+            
 )
         
 )
@@ -1866,7 +1874,11 @@ path
 normpath
 (
             
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1893,17 +1905,19 @@ binaries
         
 manifest
 =
-str
+os
+.
+path
+.
+join
 (
             
 here
             
-/
 "
 manifests
 "
             
-/
 f
 "
 mitmproxy
@@ -1986,15 +2000,15 @@ bin
 exists
         
 if
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 mitmdump_path
-)
-.
-exists
-(
 )
 :
             
@@ -2051,19 +2065,23 @@ dir
 "
 )
             
-Path
+if
+not
+os
+.
+path
+.
+exists
 (
 download_path
 )
+:
+                
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
-exist_ok
-=
-True
+download_path
 )
             
 LOG
@@ -2167,9 +2185,11 @@ manifest
                 
 zip_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -2180,7 +2200,6 @@ file
 filename
 "
 ]
-)
 )
                 
 LOG
@@ -2356,9 +2375,11 @@ provided
                 
 dest
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -2370,7 +2391,6 @@ path
 basename
 (
 playback_file
-)
 )
 )
                 
@@ -2425,13 +2445,13 @@ continue
             
 if
 not
-Path
-(
-playback_file
-)
+os
+.
+path
 .
 exists
 (
+playback_file
 )
 :
                 
@@ -2591,21 +2611,27 @@ tooltool
 "
 "
         
-Path
+if
+not
+os
+.
+path
+.
+exists
 (
 self
 .
 mozproxy_dir
 )
+:
+            
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
-exist_ok
-=
-True
+self
+.
+mozproxy_dir
 )
         
 self
@@ -3359,14 +3385,16 @@ extend
 scripts
 "
                     
-str
+os
+.
+path
+.
+join
 (
 mitm_folder
-/
 "
 scripts
 "
-/
 "
 inject
 -
@@ -3828,12 +3856,17 @@ path
 .
 normpath
 (
+                        
+os
+.
+path
+.
+join
+(
 mitm_folder
-/
 "
 scripts
 "
-/
 "
 nav
 -
@@ -3841,6 +3874,8 @@ serverplayback
 .
 py
 "
+)
+                    
 )
                 
 ]
@@ -4012,12 +4047,17 @@ path
 .
 normpath
 (
+                        
+os
+.
+path
+.
+join
+(
 mitm_folder
-/
 "
 scripts
 "
-/
 "
 alt
 -
@@ -4025,6 +4065,8 @@ serverplayback
 .
 py
 "
+)
+                    
 )
                 
 ]
@@ -4180,12 +4222,17 @@ path
 normpath
 (
                         
+os
+.
+path
+.
+join
+(
+                            
 mitm_folder
-/
 "
 scripts
 "
-/
 "
 alternate
 -
@@ -4195,6 +4242,8 @@ replay
 .
 py
 "
+                        
+)
                     
 )
                 
@@ -4349,9 +4398,11 @@ PATH
         
 mitmproxy_log_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -4361,7 +4412,6 @@ mitmproxy
 .
 log
 "
-)
 )
         
 LOG
@@ -5408,13 +5458,13 @@ end_time
 :
             
 if
-Path
-(
-cert_path
-)
+os
+.
+path
 .
 exists
 (
+cert_path
 )
 :
                 

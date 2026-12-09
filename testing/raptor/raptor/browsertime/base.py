@@ -294,14 +294,13 @@ config
             
 root_results_dir
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 os
 .
 environ
@@ -322,8 +321,6 @@ browsertime
 -
 results
 "
-                
-)
             
 )
             
@@ -741,9 +738,11 @@ profile
         
 userjspath
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -1431,17 +1430,15 @@ chromedriver_version
                 
 if
 not
-pathlib
+os
 .
-Path
+path
+.
+exists
 (
 self
 .
 browsertime_chromedriver
-)
-.
-exists
-(
 )
 :
                     
@@ -1961,28 +1958,34 @@ settings
         
 browsertime_path
 =
-pathlib
+os
 .
-Path
+path
+.
+join
+(
+            
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
-/
 "
 .
 .
 "
-/
 "
 .
 .
 "
-/
 "
 browsertime
 "
+        
+)
         
 if
 test
@@ -2004,13 +2007,22 @@ scenario
             
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                
 browsertime_path
-/
+                
 "
 browsertime_scenario
 .
 js
 "
+            
+)
         
 elif
 (
@@ -2049,13 +2061,22 @@ None
             
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                
 browsertime_path
-/
+                
 "
 browsertime_benchmark
 .
 js
 "
+            
+)
         
 elif
 (
@@ -2238,13 +2259,21 @@ pageload
                 
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                    
 browsertime_path
-/
 "
 browsertime_pageload
 .
 js
 "
+                
+)
             
 elif
 browsertime_script
@@ -2257,13 +2286,21 @@ interactive
                 
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                    
 browsertime_path
-/
 "
 browsertime_interactive
 .
 js
 "
+                
+)
         
 elif
 test
@@ -2279,26 +2316,41 @@ False
             
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                
 browsertime_path
-/
+                
 "
 browsertime_interactive
 .
 js
 "
+            
+)
         
 else
 :
             
 browsertime_script
 =
+os
+.
+path
+.
+join
+(
+                
 browsertime_path
-/
+                
 test
 .
 get
 (
-                
 "
 test_script
 "
@@ -2307,6 +2359,7 @@ browsertime_pageload
 .
 js
 "
+)
             
 )
         
@@ -4731,10 +4784,7 @@ driver_paths
             
 +
 [
-str
-(
 browsertime_script
-)
 ]
             
 +
@@ -5914,9 +5964,11 @@ MOZ_AUTOMATION
             
 PAGELOAD_SITES
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
                 
 os
@@ -5943,9 +5995,17 @@ else
             
 base_dir
 =
-pathlib
+os
 .
-Path
+path
+.
+dirname
+(
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -5953,10 +6013,7 @@ getcwd
 (
 )
 )
-.
-parent
-.
-parent
+)
             
 pageload_subpath
 =
@@ -5972,9 +6029,15 @@ json
             
 PAGELOAD_SITES
 =
+os
+.
+path
+.
+join
+(
 base_dir
-/
 pageload_subpath
+)
         
 with
 open
@@ -6981,9 +7044,11 @@ else
                 
 utility_path
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 obj_dir
 "
@@ -8009,22 +8074,22 @@ browsertime_ffmpeg
             
 ffmpeg_dir
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+dirname
+(
+os
+.
+path
+.
+abspath
 (
 self
 .
 browsertime_ffmpeg
 )
-.
-absolute
-(
-)
-.
-parent
 )
             
 old_path
@@ -8240,9 +8305,11 @@ destructive
         
 browsertime_log_path
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
             
 os

@@ -68,16 +68,14 @@ import
 datetime
 import
 json
+import
+os
 from
 collections
 .
 abc
 import
 MutableMapping
-from
-pathlib
-import
-Path
 from
 condprof
 .
@@ -128,13 +126,14 @@ self
 .
 metadata_file
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 profile_dir
 METADATA_NAME
-)
 )
         
 logger
@@ -157,15 +156,15 @@ metadata_file
         
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 metadata_file
-)
-.
-exists
-(
 )
 :
             

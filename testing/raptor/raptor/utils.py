@@ -71,10 +71,6 @@ collections
 abc
 import
 Iterable
-from
-pathlib
-import
-Path
 import
 yaml
 from
@@ -101,7 +97,11 @@ utils
 )
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -112,8 +112,6 @@ realpath
 __file__
 )
 )
-.
-parent
 external_tools_path
 =
 os
@@ -143,7 +141,11 @@ mozharness
     
 TOOLTOOL_PATH
 =
-Path
+os
+.
+path
+.
+join
 (
 external_tools_path
 "
@@ -1188,13 +1190,13 @@ is
 None
 or
 not
-Path
-(
-profile_zip_path
-)
+os
+.
+path
 .
 exists
 (
+profile_zip_path
 )
 :
         

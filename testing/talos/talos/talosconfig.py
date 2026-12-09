@@ -55,10 +55,8 @@ MPL
 .
 import
 json
-from
-pathlib
 import
-Path
+os
 def
 writeConfigFile
 (
@@ -330,9 +328,11 @@ approot
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 browser_config
 [
@@ -340,9 +340,6 @@ browser_config
 browser_path
 "
 ]
-)
-.
-parent
 )
         
 bcontroller_vars

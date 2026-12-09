@@ -56,6 +56,8 @@ MPL
 import
 json
 import
+os
+import
 socketserver
 import
 threading
@@ -93,12 +95,14 @@ proxy
 )
 HERE
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 class
 PingServer
 (

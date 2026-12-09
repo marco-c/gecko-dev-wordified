@@ -74,10 +74,6 @@ import
 os
 import
 sys
-from
-pathlib
-import
-Path
 import
 mozinfo
 from
@@ -353,11 +349,13 @@ try
     
 DEFAULT_CERT_PATH
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
 os
 .
 getenv
@@ -379,7 +377,6 @@ cert
 .
 cer
 "
-)
     
 )
 except
@@ -388,12 +385,13 @@ Exception
     
 DEFAULT_CERT_PATH
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
-            
 os
 .
 getenv
@@ -402,7 +400,7 @@ getenv
 HOMEDRIVE
 "
 )
-            
+        
 os
 .
 getenv
@@ -411,12 +409,12 @@ getenv
 HOMEPATH
 "
 )
-            
+        
 "
 .
 mitmproxy
 "
-            
+        
 "
 mitmproxy
 -
@@ -426,8 +424,6 @@ cert
 .
 cer
 "
-        
-)
     
 )
 #
@@ -684,14 +680,13 @@ self
 .
 policies_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 browser_path
-)
-.
-parent
 )
         
 #
@@ -744,9 +739,11 @@ self
 .
 policies_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -759,7 +756,6 @@ policies_dir
 "
 Resources
 "
-)
 )
         
 #
@@ -781,9 +777,11 @@ self
 .
 policies_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -791,7 +789,6 @@ policies_dir
 "
 distribution
 "
-)
 )
         
 self
@@ -840,15 +837,15 @@ replace
         
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 policies_dir
-)
-.
-exists
-(
 )
 :
             
@@ -869,18 +866,13 @@ policies_dir
 "
 )
             
-Path
+os
+.
+makedirs
 (
 self
 .
 policies_dir
-)
-.
-mkdir
-(
-parents
-=
-True
 )
         
 else
@@ -1052,7 +1044,11 @@ policies_content
         
 policies_file
 =
-Path
+os
+.
+path
+.
+join
 (
 location
 "
@@ -1105,7 +1101,11 @@ location
         
 policies_file
 =
-Path
+os
+.
+path
+.
+join
 (
 location
 "

@@ -56,11 +56,9 @@ MPL
 import
 asyncio
 import
-random
-from
-pathlib
+os
 import
-Path
+random
 from
 arsenic
 .
@@ -419,14 +417,22 @@ filename
         
 path
 =
-Path
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
-/
 filename
+)
         
 with
 open

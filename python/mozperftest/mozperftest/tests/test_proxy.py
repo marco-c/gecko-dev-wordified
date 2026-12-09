@@ -10,13 +10,11 @@ python
 import
 json
 import
+os
+import
 shutil
 import
 tempfile
-from
-pathlib
-import
-Path
 from
 unittest
 import
@@ -55,21 +53,28 @@ import
 silence
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 example_dump
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 here
 "
@@ -84,7 +89,6 @@ example
 .
 zip
 "
-)
 )
 class
 FakeOutputHandler
@@ -394,9 +398,11 @@ tmpdir
         
 recording
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 tmpdir
 "
@@ -404,7 +410,6 @@ recording
 .
 zip
 "
-)
 )
         
 env
@@ -568,9 +573,11 @@ tmpdir
         
 recording
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 tmpdir
 "
@@ -578,7 +585,6 @@ recording
 .
 zip
 "
-)
 )
         
 env
@@ -1483,9 +1489,11 @@ tmpdir
         
 recording
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 tmpdir
 "
@@ -1493,7 +1501,6 @@ recording
 .
 zip
 "
-)
 )
         
 env

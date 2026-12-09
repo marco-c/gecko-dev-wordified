@@ -78,10 +78,6 @@ sys
 import
 time
 from
-pathlib
-import
-Path
-from
 subprocess
 import
 PIPE
@@ -149,9 +145,11 @@ TOOLTOOL_PATHS
 =
 [
     
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 mozharness_dir
 "
@@ -163,49 +161,47 @@ tooltool
 py
 "
 )
-)
     
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
-            
 mozbase_dir
-            
+        
 "
 .
 .
 "
-            
+        
 "
 .
 .
 "
-            
+        
 "
 python
 "
-            
+        
 "
 mozbuild
 "
-            
+        
 "
 mozbuild
 "
-            
+        
 "
 action
 "
-            
+        
 "
 tooltool
 .
 py
 "
-        
-)
     
 )
 ]
@@ -224,12 +220,13 @@ TOOLTOOL_PATHS
 append
 (
         
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
-                
 os
 .
 environ
@@ -238,32 +235,30 @@ environ
 MOZ_UPLOAD_DIR
 "
 ]
-                
+            
 "
 .
 .
 "
-                
+            
 "
 .
 .
 "
-                
+            
 "
 mozharness
 "
-                
+            
 "
 external_tools
 "
-                
+            
 "
 tooltool
 .
 py
 "
-            
-)
         
 )
     
@@ -608,13 +603,13 @@ TOOLTOOL_PATHS
 :
         
 if
-Path
-(
+os
+.
 path
-)
 .
 exists
 (
+path
 )
 :
             
@@ -989,24 +984,24 @@ variants
     
 path
 =
-Path
+os
+.
+path
+.
+abspath
 (
 path
-)
-.
-absolute
-(
 )
     
 dest_dir
 =
-Path
+os
+.
+path
+.
+abspath
 (
 dest_dir
-)
-.
-absolute
-(
 )
     
 suffix
@@ -1556,13 +1551,13 @@ manifest
 "
     
 if
-Path
-(
-local_dest
-)
+os
+.
+path
 .
 exists
 (
+local_dest
 )
 :
         
@@ -1659,13 +1654,13 @@ True
 )
             
 if
-Path
-(
-local_dest
-)
+os
+.
+path
 .
 exists
 (
+local_dest
 )
 :
                 
@@ -1691,13 +1686,13 @@ extract
 :
         
 return
-Path
-(
-local_dest
-)
+os
+.
+path
 .
 exists
 (
+local_dest
 )
     
 typ
@@ -1739,12 +1734,14 @@ False
 extract_archive
 (
 local_dest
-Path
+os
+.
+path
+.
+dirname
 (
 local_dest
 )
-.
-parent
 typ
 )
     

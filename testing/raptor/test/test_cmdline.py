@@ -3,10 +3,6 @@ os
 import
 sys
 from
-pathlib
-import
-Path
-from
 unittest
 import
 mock
@@ -30,24 +26,37 @@ raptor
 classes
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 raptor_dir
 =
-str
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+dirname
 (
 here
-.
-parent
-/
+)
 "
 raptor
 "
@@ -211,9 +220,11 @@ args
 .
 binary
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 filedir
 "
@@ -221,7 +232,6 @@ fake_binary
 .
 exe
 "
-)
 )
     
 verify_options
@@ -2292,12 +2302,13 @@ Files
 {
 }
             
-str
+os
+.
+path
+.
+join
 (
                 
-Path
-(
-                    
 "
 C
 :
@@ -2320,8 +2331,6 @@ chrome
 .
 exe
 "
-                
-)
             
 )
         
