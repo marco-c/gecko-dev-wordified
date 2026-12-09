@@ -3213,17 +3213,6 @@ mp3
 }
 #
 endif
-#
-ifdef
-MOZ_RAW
-{
-VIDEO_RAW
-"
-yuv
-"
-}
-#
-endif
 }
 ;
 /
