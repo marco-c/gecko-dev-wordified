@@ -69,15 +69,6 @@ h
 "
 #
 include
-<
-libdrm
-/
-drm_fourcc
-.
-h
->
-#
-include
 "
 mozilla
 /
@@ -998,7 +989,7 @@ formats
 >
 GetDRMFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 )
 ;
 }
@@ -1016,7 +1007,7 @@ widget
 :
 DRMFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 )
 ;
 }

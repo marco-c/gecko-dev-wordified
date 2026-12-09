@@ -66,6 +66,13 @@ h
 #
 include
 <
+gbm
+.
+h
+>
+#
+include
+<
 unistd
 .
 h
@@ -371,7 +378,7 @@ DMABufSurface
 :
 :
 SURFACE_RGBA
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 modifiers
 0
 fds
@@ -620,7 +627,7 @@ DMABufSurface
 :
 :
 SURFACE_YUV
-DRM_FORMAT_NV12
+VA_FOURCC_NV12
 modifiers
 0
 fds

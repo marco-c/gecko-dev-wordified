@@ -152,15 +152,6 @@ h
 #
 include
 <
-libdrm
-/
-drm_fourcc
-.
-h
->
-#
-include
-<
 algorithm
 >
 #
@@ -1112,7 +1103,7 @@ formats
 >
 GetFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 /
 *
 aScanoutFormat
@@ -1150,7 +1141,7 @@ formats
 >
 GetFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 /
 *
 aScanoutFormat
@@ -1191,7 +1182,7 @@ format
 new
 DRMFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 )
 ;
 }
@@ -1813,7 +1804,7 @@ aFormats
 >
 GetFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 /
 *
 aScanoutFormat
@@ -1860,7 +1851,7 @@ aFormats
 >
 GetFormat
 (
-DRM_FORMAT_ARGB8888
+GBM_FORMAT_ARGB8888
 /
 *
 aScanoutFormat
