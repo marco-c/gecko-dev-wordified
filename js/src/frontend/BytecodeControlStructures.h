@@ -843,11 +843,6 @@ JSOp
 :
 :
 Goto
-/
-JSOp
-:
-:
-JumpIfTrue
 head
 /
 /
@@ -1008,8 +1003,6 @@ emitLoopEnd
 BytecodeEmitter
 *
 bce
-JSOp
-op
 TryNoteKind
 tryNoteKind
 )

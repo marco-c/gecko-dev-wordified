@@ -581,8 +581,6 @@ emitLoopEnd
 BytecodeEmitter
 *
 bce
-JSOp
-op
 TryNoteKind
 tryNoteKind
 )
@@ -598,7 +596,10 @@ bce
 >
 emitJumpNoFallthrough
 (
-op
+JSOp
+:
+:
+Goto
 &
 jump
 )
