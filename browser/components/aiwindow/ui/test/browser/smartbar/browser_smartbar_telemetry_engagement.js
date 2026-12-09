@@ -218,6 +218,11 @@ await
 submitSmartbar
 (
 browser
+{
+action
+:
+null
+}
 )
 ;
 const

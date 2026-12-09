@@ -185,6 +185,11 @@ await
 submitSmartbar
 (
 browser
+{
+action
+:
+null
+}
 )
 ;
 const
@@ -377,6 +382,9 @@ browser
 useButton
 :
 true
+action
+:
+null
 }
 )
 ;
@@ -502,6 +510,9 @@ browser
 useButton
 :
 true
+action
+:
+null
 }
 )
 ;
@@ -763,6 +774,9 @@ browser
 useButton
 :
 true
+action
+:
+null
 }
 )
 ;

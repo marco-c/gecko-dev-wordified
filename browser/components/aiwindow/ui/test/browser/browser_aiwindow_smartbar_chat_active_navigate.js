@@ -597,6 +597,11 @@ await
 submitSmartbar
 (
 browser
+{
+action
+:
+null
+}
 )
 ;
 const
@@ -910,6 +915,11 @@ await
 submitSmartbar
 (
 browser
+{
+action
+:
+null
+}
 )
 ;
 const
@@ -1297,6 +1307,11 @@ await
 submitSmartbar
 (
 browser
+{
+action
+:
+null
+}
 )
 ;
 const
