@@ -927,6 +927,16 @@ clamp
 "
 }
 ;
+[
+Exposed
+=
+(
+Window
+Worker
+PaintWorklet
+LayoutWorklet
+)
+]
 partial
 namespace
 CSS

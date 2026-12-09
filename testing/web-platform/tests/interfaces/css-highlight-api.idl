@@ -112,6 +112,11 @@ type
 ;
 }
 ;
+[
+Exposed
+=
+Window
+]
 partial
 namespace
 CSS

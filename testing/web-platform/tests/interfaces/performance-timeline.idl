@@ -101,13 +101,6 @@ PerformanceEntry
 {
 readonly
 attribute
-unsigned
-long
-long
-id
-;
-readonly
-attribute
 DOMString
 name
 ;

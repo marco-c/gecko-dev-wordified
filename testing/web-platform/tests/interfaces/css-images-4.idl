@@ -58,6 +58,11 @@ images
 4
 /
 )
+[
+Exposed
+=
+Window
+]
 partial
 namespace
 CSS

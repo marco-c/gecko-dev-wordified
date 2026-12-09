@@ -90,6 +90,11 @@ initialValue
 ;
 }
 ;
+[
+Exposed
+=
+Window
+]
 partial
 namespace
 CSS

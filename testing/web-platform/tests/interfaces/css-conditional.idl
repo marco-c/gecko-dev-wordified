@@ -134,6 +134,11 @@ matches
 ;
 }
 ;
+[
+Exposed
+=
+Window
+]
 partial
 namespace
 CSS
