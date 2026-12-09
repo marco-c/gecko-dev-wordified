@@ -420,6 +420,9 @@ unwrap
 cancel_jobs_by_name
 (
 name
+&
+[
+]
 )
 .
 unwrap
@@ -4892,3 +4895,16 @@ by
 macro
 }
 }
+#
+[
+path
+=
+"
+cleanup_tests
+.
+rs
+"
+]
+mod
+cleanup_tests
+;

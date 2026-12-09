@@ -3456,6 +3456,9 @@ guid_win
 lazy_static
 "
 "
+log
+"
+"
 rand
 "
 "
