@@ -838,6 +838,16 @@ props
 .
 invokeGetter
 (
+this
+.
+props
+.
+targetFront
+this
+.
+props
+.
+frame
 item
 receiverGrip
 .

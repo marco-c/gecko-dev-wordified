@@ -608,6 +608,7 @@ generatedAstScopes
 frame
 .
 this
+frame
 )
 ;
 }
@@ -635,6 +636,7 @@ content
 originalRanges
 originalAstScopes
 generatedAstBindings
+frame
 thunkArgs
 )
 ;
@@ -693,6 +695,7 @@ content
 originalRanges
 originalAstScopes
 generatedAstBindings
+frame
 thunkArgs
 )
 {
@@ -808,6 +811,7 @@ name
 binding
 originalRanges
 generatedAstBindings
+frame
 thunkArgs
 )
 ;
@@ -2150,6 +2154,7 @@ name
 originalBinding
 originalRanges
 generatedAstBindings
+frame
 thunkArgs
 )
 {
@@ -2492,6 +2497,7 @@ genContent
 await
 findGeneratedImportReference
 (
+frame
 applicableBindings
 )
 ;
@@ -2810,6 +2816,7 @@ findGeneratedImportDeclaration
 (
 applicableDeclBindings
 importName
+frame
 )
 ;
 }

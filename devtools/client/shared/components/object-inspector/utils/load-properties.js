@@ -151,7 +151,8 @@ loadItemProperties
 item
 client
 loadedProperties
-threadActorID
+targetFront
+selectedFrame
 options
 =
 {
@@ -231,12 +232,8 @@ client
 createObjectFront
 (
 value
-client
-.
-getFrontByID
-(
-threadActorID
-)
+targetFront
+selectedFrame
 )
 ;
 }
