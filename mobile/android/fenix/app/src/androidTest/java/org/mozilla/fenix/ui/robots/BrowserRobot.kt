@@ -56,17 +56,6 @@ MPL
 .
 *
 /
-file
-:
-Suppress
-(
-"
-TooManyFunctions
-"
-"
-TooGenericExceptionCaught
-"
-)
 package
 org
 .
