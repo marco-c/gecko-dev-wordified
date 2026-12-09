@@ -2477,6 +2477,17 @@ FailureMode
 :
 :
 Infallible
+&
+&
+sig
+.
+failureMode
+!
+=
+FailureMode
+:
+:
+FailOnInstanceFlag
 ToABIType
 (
 sig
