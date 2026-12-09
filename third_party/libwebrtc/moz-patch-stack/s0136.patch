@@ -910,10 +910,10 @@ flexfec_receive_stream_impl
 .
 cc
 index
-63d1b5d589
+a317541492
 .
 .
-445811a1de
+2686dbc201
 100644
 -
 -
@@ -936,10 +936,10 @@ flexfec_receive_stream_impl
 .
 cc
 -
-124
+132
 6
 +
-124
+132
 10
 FlexfecReceiveStreamImpl
 :
@@ -955,9 +955,7 @@ rtcp_mode
 .
 remote_ssrc
 =
-config
-.
-remote_ssrc
+remote_ssrc_
 }
 [
 packet_router

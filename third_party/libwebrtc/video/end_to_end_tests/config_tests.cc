@@ -829,7 +829,10 @@ negotiation
 ;
 EXPECT_EQ
 (
-0U
+std
+:
+:
+nullopt
 default_receive_config
 .
 remote_ssrc

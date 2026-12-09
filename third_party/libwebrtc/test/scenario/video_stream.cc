@@ -4335,6 +4335,7 @@ receiver_
 >
 ssrc_media_types_
 [
+*
 flexfec
 .
 remote_ssrc
