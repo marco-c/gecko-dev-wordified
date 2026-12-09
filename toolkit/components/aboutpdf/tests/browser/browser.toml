@@ -35,6 +35,13 @@ js
 ]
 [
 "
+browser_aboutPDF_defaultInfoBar_nimbus
+.
+js
+"
+]
+[
+"
 browser_aboutPDF_features
 .
 js
