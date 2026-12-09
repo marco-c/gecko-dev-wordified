@@ -335,13 +335,6 @@ MaybeRestoreFormAssociatedCustomElementState
 (
 )
 ;
-void
-InhibitRestoration
-(
-bool
-aShouldInhibit
-)
-;
 protected
 :
 virtual
