@@ -823,6 +823,7 @@ const
 f
 "
 (
+(
 li
 t4
 1
@@ -843,10 +844,13 @@ t4
 -
 2
 zext
+\
+\
 .
 w
 t4
 t4
+)
 )
 add
 t5
@@ -984,6 +988,7 @@ const
 f
 "
 (
+(
 li
 t4
 1
@@ -998,6 +1003,7 @@ bseti
 t4
 zero
 31
+)
 )
 add
 t5
