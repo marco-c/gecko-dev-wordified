@@ -146,11 +146,6 @@ certs
 =
 >
 {
-var
-port
-=
-5349
-;
 certs
 .
 forEach
@@ -178,6 +173,8 @@ rememberValidityOverride
 certDescription
 .
 hostname
+certDescription
+.
 port
 {
 }
