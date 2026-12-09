@@ -103,6 +103,8 @@ dependencies
 build
 -
 fetch
+-
+toolchain
 task
 -
 defaults
@@ -210,6 +212,12 @@ xz
 extract
 :
 true
+toolchain
+:
+-
+linux64
+-
+geckodriver
 worker
 -
 type
@@ -320,6 +328,12 @@ zip
 extract
 :
 true
+toolchain
+:
+-
+win64
+-
+geckodriver
 worker
 -
 type
@@ -387,6 +401,12 @@ dmg
 extract
 :
 false
+toolchain
+:
+-
+macosx64
+-
+geckodriver
 worker
 -
 type
