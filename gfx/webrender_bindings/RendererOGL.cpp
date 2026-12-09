@@ -758,10 +758,15 @@ RenderTextureHost
 *
 texture
 =
-renderer
+RenderThread
+:
+:
+Get
+(
+)
 -
 >
-GetRenderTexture
+GetRenderTextureForUnlock
 (
 aId
 )

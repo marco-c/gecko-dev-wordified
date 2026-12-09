@@ -389,12 +389,9 @@ from
 ctx
 )
 .
-delete_textures
+delete_texture_in_context
 (
-&
-[
 tex
-]
 )
 ;
 }
