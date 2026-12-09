@@ -237,7 +237,7 @@ override
 ;
 /
 /
-SframeEncryptorInterface
+SframeMediaEncryptorInterface
 implementation
 .
 RTCError
@@ -257,11 +257,6 @@ key_material
 )
 override
 ;
-/
-/
-SframeMediaEncryptorInterface
-implementation
-.
 RTCErrorOr
 <
 size_t

@@ -14259,6 +14259,16 @@ modules
 /
 sframe
 :
+sframe_encryptor_handle
+"
+"
+.
+.
+/
+modules
+/
+sframe
+:
 synchronized_sframe_encryptor
 "
 "

@@ -570,6 +570,11 @@ sframe_encryptor_decryptor_unittest
 "
 sframe
 :
+sframe_encryptor_handle_unittest
+"
+"
+sframe
+:
 synchronized_sframe_encryptor_unittest
 "
 "
