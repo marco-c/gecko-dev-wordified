@@ -219,6 +219,16 @@ mailmap
 -
 .
 uncrustify
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

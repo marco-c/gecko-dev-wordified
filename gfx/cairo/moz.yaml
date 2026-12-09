@@ -317,6 +317,16 @@ subprojects
 test
 -
 util
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

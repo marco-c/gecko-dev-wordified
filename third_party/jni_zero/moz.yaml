@@ -112,8 +112,6 @@ tracking
 commit
 skip
 -
-vendoring
--
 steps
 :
 -

@@ -205,6 +205,16 @@ RLBoxWOFF2Sandbox
 sources
 .
 mozbuild
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

@@ -153,6 +153,16 @@ src
 sources
 .
 mozbuild
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

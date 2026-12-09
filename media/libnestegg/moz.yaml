@@ -94,8 +94,6 @@ media
 libnestegg
 skip
 -
-vendoring
--
 steps
 :
 -

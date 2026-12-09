@@ -105,8 +105,6 @@ tracking
 commit
 skip
 -
-vendoring
--
 steps
 :
 -
@@ -148,6 +146,16 @@ include
 parakeet_capi
 .
 h
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

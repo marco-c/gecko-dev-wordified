@@ -137,8 +137,6 @@ hosting
 github
 skip
 -
-vendoring
--
 steps
 :
 -

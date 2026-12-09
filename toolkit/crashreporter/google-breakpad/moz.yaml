@@ -136,8 +136,6 @@ hosting
 googlesource
 skip
 -
-vendoring
--
 steps
 :
 -

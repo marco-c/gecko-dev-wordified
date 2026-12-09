@@ -79,6 +79,16 @@ github
 tracking
 :
 commit
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

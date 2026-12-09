@@ -241,6 +241,16 @@ wasm2c
 README
 .
 md
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

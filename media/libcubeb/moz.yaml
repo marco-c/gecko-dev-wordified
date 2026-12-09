@@ -94,6 +94,16 @@ directory
 media
 /
 libcubeb
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -
@@ -163,8 +173,6 @@ delete
 .
 patch
 skip
--
-vendoring
 -
 steps
 :

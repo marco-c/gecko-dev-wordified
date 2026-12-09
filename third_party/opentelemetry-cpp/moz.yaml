@@ -683,6 +683,16 @@ mozbuild
 -
 third_party
 /
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

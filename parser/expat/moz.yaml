@@ -265,6 +265,16 @@ lib
 moz_xmltok
 .
 c
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

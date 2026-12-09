@@ -129,6 +129,16 @@ build
 wasiclang
 .
 sh
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

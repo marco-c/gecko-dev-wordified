@@ -108,6 +108,16 @@ demo
 modes
 .
 h
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

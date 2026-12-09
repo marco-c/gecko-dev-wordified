@@ -261,8 +261,6 @@ yaml
 sets
 skip
 -
-vendoring
--
 steps
 so
 a

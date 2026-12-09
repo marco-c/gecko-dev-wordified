@@ -128,6 +128,16 @@ RLBoxWOFF2Host
 RLBoxWOFF2Types
 .
 *
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -

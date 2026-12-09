@@ -241,8 +241,6 @@ taken
 .
 skip
 -
-vendoring
--
 steps
 :
 -

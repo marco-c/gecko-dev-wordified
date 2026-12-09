@@ -300,8 +300,6 @@ libyuv
 /
 skip
 -
-vendoring
--
 steps
 :
 [
@@ -326,6 +324,16 @@ vpython
 .
 *
 "
+stages
+:
+-
+name
+:
+fetch
+-
+name
+:
+patches
 patches
 :
 -
