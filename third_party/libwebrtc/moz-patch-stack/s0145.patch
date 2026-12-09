@@ -234,10 +234,10 @@ libaom_av1_encoder
 .
 cc
 index
-8a2a9306ba
+f2b434c2af
 .
 .
-c1c8449453
+a766571229
 100644
 -
 -
@@ -272,10 +272,10 @@ libaom_av1_encoder
 .
 cc
 -
-823
+913
 6
 +
-823
+913
 12
 int32_t
 LibaomAv1Encoder
