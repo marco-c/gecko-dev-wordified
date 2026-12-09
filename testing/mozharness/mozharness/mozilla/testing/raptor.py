@@ -204,11 +204,7 @@ TestingMixin
 testing_config_options
 scripts_path
 =
-os
-.
-path
-.
-abspath
+str
 (
 pathlib
 .
@@ -222,6 +218,10 @@ __file__
 parent
 .
 parent
+.
+absolute
+(
+)
 )
 external_tools_path
 =
@@ -239,11 +239,7 @@ external_tools
 )
 here
 =
-os
-.
-path
-.
-abspath
+str
 (
 pathlib
 .
@@ -253,6 +249,10 @@ __file__
 )
 .
 parent
+.
+absolute
+(
+)
 )
 RaptorErrorList
 =
@@ -7446,11 +7446,9 @@ path
 normpath
 (
             
-os
+pathlib
 .
-path
-.
-abspath
+Path
 (
 os
 .
@@ -7460,6 +7458,10 @@ environ
 MOZ_FETCHES_DIR
 "
 ]
+)
+.
+absolute
+(
 )
         
 )
@@ -10100,28 +10102,30 @@ self
 return
 [
             
-os
-.
-path
-.
-abspath
+str
 (
                 
 pathlib
 .
 Path
 (
-                    
 self
 .
 raptor_path
-"
+)
 .
+parent
 .
-"
+absolute
+(
+)
+                
+/
 "
 config
 "
+                
+/
 "
 requirements
 -
@@ -10129,8 +10133,6 @@ raptor
 .
 txt
 "
-                
-)
             
 )
         

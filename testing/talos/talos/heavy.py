@@ -614,21 +614,18 @@ profiles
     
 profiles_dir
 =
-os
-.
-path
-.
-abspath
-(
-profiles_dir
-)
-    
-if
-not
 Path
 (
 profiles_dir
 )
+.
+absolute
+(
+)
+    
+if
+not
+profiles_dir
 .
 exists
 (
@@ -644,11 +641,9 @@ profiles_dir
     
 target
 =
-Path
-(
 profiles_dir
+/
 name
-)
     
 url
 =
@@ -658,14 +653,12 @@ name
     
 cache_dir
 =
-Path
-(
 profiles_dir
+/
 "
 .
 cache
 "
-)
     
 if
 not

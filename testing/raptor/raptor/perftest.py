@@ -121,19 +121,16 @@ via
 mach
 here
 =
-os
-.
-path
-.
-abspath
-(
 Path
 (
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 paths
 =
 [
@@ -147,10 +144,7 @@ paths
     
 if
 not
-Path
-(
 path
-)
 .
 exists
 (
@@ -179,7 +173,10 @@ path
 insert
 (
 0
+str
+(
 path
+)
 )
 from
 addon_utils
@@ -3493,13 +3490,11 @@ profiles
 return
 str
 (
-Path
-(
 here
+/
 "
 profile_data
 "
-)
 )
     
 property
@@ -3581,7 +3576,10 @@ else
                 
 artifact_dir
 =
+str
+(
 here
+)
         
 elif
 os
@@ -5058,16 +5056,15 @@ playback
         
 playback_dir
 =
-Path
-(
 here
+/
 "
 tooltool
 -
 manifests
 "
+/
 manifests_subdir
-)
         
 playback_manifest
 =

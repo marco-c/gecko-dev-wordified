@@ -117,19 +117,16 @@ TalosError
 run_in_debug_mode
 here
 =
-os
-.
-path
-.
-abspath
-(
 Path
 (
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 LOG
 =
 get_proxy_logger
@@ -515,13 +512,11 @@ profiles
 return
 str
 (
-Path
-(
 here
+/
 "
 profile_data
 "
-)
 )
     
 def
@@ -1931,20 +1926,17 @@ remove
                     
 _ccov_path
 =
-os
-.
-path
-.
-abspath
+Path
 (
 _ccov_env
 )
+.
+absolute
+(
+)
                     
 if
-Path
-(
 _ccov_path
-)
 .
 exists
 (

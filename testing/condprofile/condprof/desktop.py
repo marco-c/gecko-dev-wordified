@@ -55,8 +55,6 @@ MPL
 .
 import
 contextlib
-import
-os
 from
 pathlib
 import
@@ -352,13 +350,16 @@ self
 .
 firefox
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 binary
+)
+.
+absolute
+(
+)
 )
             
 if

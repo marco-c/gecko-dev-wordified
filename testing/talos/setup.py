@@ -53,8 +53,6 @@ MPL
 0
 /
 .
-import
-os
 from
 pathlib
 import
@@ -71,14 +69,11 @@ here
 =
 Path
 (
-os
-.
-path
-.
-abspath
-(
 __file__
 )
+.
+absolute
+(
 )
 .
 parent
