@@ -143,9 +143,6 @@ FinalCycleCollectingIsupportsChecker
 h
 "
 #
-ifdef
-TARGET_IS_WINDOWS
-#
 include
 "
 EmptyBasesChecker
@@ -166,8 +163,6 @@ FopenUsageChecker
 .
 h
 "
-#
-endif
 #
 include
 "

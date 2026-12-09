@@ -134,6 +134,9 @@ addMatcher
 (
 callExpr
 (
+isTargetingWindows
+(
+)
 isFirstParty
 (
 )

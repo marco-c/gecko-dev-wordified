@@ -234,9 +234,6 @@ known
 live
 "
 )
-#
-ifdef
-TARGET_IS_WINDOWS
 CHECK
 (
 EmptyBasesChecker
@@ -266,8 +263,6 @@ fopen
 usage
 "
 )
-#
-endif
 CHECK
 (
 MustOverrideChecker
