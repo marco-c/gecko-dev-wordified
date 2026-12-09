@@ -56,15 +56,6 @@ MPL
 .
 *
 /
-file
-:
-OptIn
-(
-ExperimentalAndroidComponentsApi
-:
-:
-class
-)
 package
 org
 .

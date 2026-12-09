@@ -89,12 +89,6 @@ mozilla
 .
 components
 .
-ExperimentalAndroidComponentsApi
-import
-mozilla
-.
-components
-.
 concept
 .
 engine
@@ -1839,10 +1833,6 @@ grant
 OptIn
 (
 ExperimentalGeckoViewApi
-:
-:
-class
-ExperimentalAndroidComponentsApi
 :
 :
 class
