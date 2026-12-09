@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-306
+352
 *
 pdfjsBuild
 =
-99b87c5d5
+ea8857447
 *
 /
 export
@@ -7385,6 +7385,7 @@ data
 ;
 }
 }
+;
 /
 *
 *

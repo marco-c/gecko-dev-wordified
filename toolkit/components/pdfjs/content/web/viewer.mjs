@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-306
+352
 *
 pdfjsBuild
 =
-99b87c5d5
+ea8857447
 *
 /
 ;
@@ -5340,6 +5340,7 @@ value
 }
 }
 ;
+;
 /
 /
 .
@@ -5435,15 +5436,15 @@ const
 INTERNAL_EVT
 =
 "
-c639b429
+42a464d2
 -
-c0f5
+6e7a
 -
-4a18
+42eb
 -
-ab3c
+9e3e
 -
-ff407d4a5610
+fd429cdeb5ef
 "
 ;
 const
@@ -7652,6 +7653,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -8403,6 +8405,7 @@ data
 }
 }
 ;
+;
 /
 /
 .
@@ -8706,6 +8709,7 @@ isModified
 }
 }
 ;
+;
 /
 /
 .
@@ -8836,6 +8840,7 @@ _event
 {
 }
 }
+;
 ;
 /
 /
@@ -9119,6 +9124,7 @@ initializedPromise
 ;
 }
 }
+;
 ;
 /
 /
@@ -13141,6 +13147,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -16628,6 +16635,7 @@ dialog
 }
 }
 ;
+;
 /
 /
 .
@@ -18419,6 +18427,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -19187,6 +19196,7 @@ internalOpt
 ;
 }
 }
+;
 ;
 /
 /
@@ -20659,6 +20669,7 @@ caretX
 }
 }
 ;
+;
 /
 /
 .
@@ -21648,6 +21659,7 @@ null
 ;
 }
 }
+;
 ;
 /
 /
@@ -28183,6 +28195,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -28831,6 +28844,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -29247,6 +29261,7 @@ dialog
 }
 }
 }
+;
 ;
 /
 /
@@ -29743,6 +29758,7 @@ reason
 ;
 }
 }
+;
 ;
 /
 /
@@ -30399,6 +30415,7 @@ nearest
 }
 }
 ;
+;
 /
 /
 .
@@ -30955,6 +30972,7 @@ true
 ;
 }
 }
+;
 ;
 /
 /
@@ -31596,6 +31614,7 @@ remove
 }
 }
 ;
+;
 /
 /
 .
@@ -32216,6 +32235,7 @@ container
 ;
 }
 }
+;
 ;
 /
 /
@@ -33929,6 +33949,7 @@ no
 }
 }
 ;
+;
 /
 /
 .
@@ -34239,6 +34260,7 @@ return
 NormalizeWithNFKC
 ;
 }
+;
 ;
 /
 /
@@ -40235,6 +40257,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -41275,6 +41298,7 @@ wrapContainers
 }
 }
 }
+;
 ;
 /
 /
@@ -44112,6 +44136,7 @@ true
 ;
 }
 ;
+;
 /
 /
 .
@@ -45079,6 +45104,7 @@ _pdfDocument
 ;
 }
 }
+;
 ;
 /
 /
@@ -46702,6 +46728,7 @@ promise
 ;
 }
 }
+;
 ;
 /
 /
@@ -48582,6 +48609,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -48822,6 +48850,7 @@ true
 }
 }
 ;
+;
 /
 /
 .
@@ -49015,6 +49044,7 @@ div
 ;
 }
 }
+;
 ;
 /
 /
@@ -49446,6 +49476,7 @@ pdfDocument
 pagesOverview
 printContainer
 printResolution
+optionalContentConfigPromise
 printAnnotationStoragePromise
 =
 null
@@ -49483,6 +49514,9 @@ this
 .
 _optionalContentConfigPromise
 =
+optionalContentConfigPromise
+|
+|
 pdfDocument
 .
 getOptionalContentConfig
@@ -49861,6 +49895,7 @@ params
 }
 }
 ;
+;
 /
 /
 .
@@ -49960,6 +49995,7 @@ draw
 ;
 }
 }
+;
 ;
 /
 /
@@ -50630,6 +50666,7 @@ true
 ;
 }
 }
+;
 ;
 /
 /
@@ -53595,6 +53632,7 @@ resolve
 }
 }
 ;
+;
 /
 /
 .
@@ -53843,6 +53881,7 @@ requestId
 ;
 }
 }
+;
 ;
 /
 /
@@ -54998,6 +55037,7 @@ null
 ;
 }
 }
+;
 ;
 /
 /
@@ -57560,6 +57600,7 @@ getPageL10nArgs
 ;
 }
 }
+;
 ;
 /
 /
@@ -67760,6 +67801,7 @@ space
 }
 }
 ;
+;
 /
 /
 .
@@ -68296,6 +68338,7 @@ false
 ;
 }
 }
+;
 ;
 /
 /
@@ -69570,6 +69613,7 @@ true
 }
 }
 ;
+;
 /
 /
 .
@@ -70689,6 +70733,7 @@ null
 ;
 }
 }
+;
 ;
 /
 /
@@ -71939,6 +71984,7 @@ renderError
 }
 }
 ;
+;
 /
 /
 .
@@ -72130,6 +72176,7 @@ drawLayer
 ;
 }
 }
+;
 ;
 /
 /
@@ -73462,6 +73509,7 @@ renderingPromise
 ;
 }
 }
+;
 ;
 /
 /
@@ -76590,6 +76638,7 @@ element
 }
 }
 ;
+;
 /
 /
 .
@@ -77657,6 +77706,7 @@ id
 ;
 }
 }
+;
 ;
 /
 /
@@ -79011,6 +79061,7 @@ matches
 }
 }
 ;
+;
 /
 /
 .
@@ -79258,6 +79309,14 @@ pdfPage
 .
 streamTextContent
 (
+{
+includeTextLayerFonts
+:
+true
+.
+.
+.
+(
 textContentParams
 |
 |
@@ -79265,6 +79324,8 @@ textContentParams
 enableNormalization
 :
 false
+}
+)
 }
 )
 images
@@ -80182,6 +80243,7 @@ signal
 ;
 }
 }
+;
 ;
 /
 /
@@ -85269,6 +85331,7 @@ null
 }
 }
 ;
+;
 /
 /
 .
@@ -85820,7 +85883,7 @@ viewerVersion
 .
 0
 .
-306
+352
 "
 ;
 if
@@ -91595,48 +91658,6 @@ true
 ;
 }
 #
-refreshLocation
-(
-)
-{
-if
-(
-!
-this
-.
-#
-staleLocation
-)
-{
-return
-;
-}
-const
-{
-first
-}
-=
-this
-.
-_getVisiblePages
-(
-)
-;
-if
-(
-first
-)
-{
-this
-.
-_updateLocation
-(
-first
-)
-;
-}
-}
-#
 setScaleUpdatePages
 (
 newScale
@@ -91743,6 +91764,43 @@ clearSelection
 (
 )
 ;
+if
+(
+!
+noScroll
+&
+&
+this
+.
+#
+staleLocation
+)
+{
+const
+{
+first
+}
+=
+this
+.
+_getVisiblePages
+(
+)
+;
+if
+(
+first
+)
+{
+this
+.
+_updateLocation
+(
+first
+)
+;
+}
+}
 this
 .
 viewer
@@ -91852,13 +91910,6 @@ if
 noScroll
 )
 {
-this
-.
-#
-refreshLocation
-(
-)
-;
 let
 page
 =
@@ -97267,6 +97318,7 @@ update
 }
 }
 ;
+;
 /
 /
 .
@@ -98434,6 +98486,7 @@ open
 }
 }
 }
+;
 ;
 /
 /
@@ -104358,6 +104411,7 @@ remove
 }
 }
 ;
+;
 /
 /
 .
@@ -107870,6 +107924,7 @@ verified
 }
 }
 ;
+;
 /
 /
 .
@@ -109601,6 +109656,7 @@ loading
 }
 }
 ;
+;
 /
 /
 .
@@ -109927,6 +109983,7 @@ values
 ;
 }
 }
+;
 ;
 /
 /
@@ -111907,6 +111964,7 @@ px
 ;
 }
 }
+;
 ;
 /
 /
@@ -121078,6 +121136,25 @@ get
 printResolution
 "
 )
+optionalContentConfigPromise
+:
+this
+.
+pdfViewer
+.
+optionalContentConfigPromise
+.
+then
+(
+config
+=
+>
+config
+.
+getPrintConfig
+(
+)
+)
 printAnnotationStoragePromise
 :
 this
@@ -122960,6 +123037,13 @@ extractPages
 pageInfos
 copyLevels
 {
+printToPDF
+:
+this
+.
+externalServices
+.
+printToPDF
 flatten
 intent
 }
@@ -123078,6 +123162,15 @@ extractPages
 (
 pageInfos
 copyLevels
+{
+printToPDF
+:
+this
+.
+externalServices
+.
+printToPDF
+}
 )
 ;
 if
@@ -126443,6 +126536,7 @@ preventDefault
 }
 }
 ;
+;
 /
 /
 .
@@ -128712,6 +128806,7 @@ true
 )
 ;
 }
+;
 export
 {
 PDFViewerApplication
