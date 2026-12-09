@@ -149,6 +149,16 @@ modules
 /
 sframe
 :
+sframe_decryption_config
+"
+"
+.
+.
+/
+modules
+/
+sframe
+:
 sframe_encryption_config
 "
 ]
