@@ -4416,10 +4416,6 @@ isSwipeToolbarToSwitchTabsEnabled
 isTabStripEnabled
 &
 &
-!
-shouldShowTabGroupsStrip
-&
-&
 enableHomepageAsNewTab
 }
 Suppress
