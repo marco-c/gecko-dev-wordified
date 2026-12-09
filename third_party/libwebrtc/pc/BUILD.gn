@@ -22368,6 +22368,14 @@ create_modular_peer_connection_factory
 /
 api
 :
+dtls_transport_interface
+"
+"
+.
+.
+/
+api
+:
 enable_media_with_defaults
 "
 "
