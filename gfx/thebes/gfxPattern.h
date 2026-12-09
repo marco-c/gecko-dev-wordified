@@ -112,11 +112,6 @@ nsTArray
 .
 h
 "
-typedef
-struct
-_cairo_pattern
-cairo_pattern_t
-;
 class
 gfxPattern
 final

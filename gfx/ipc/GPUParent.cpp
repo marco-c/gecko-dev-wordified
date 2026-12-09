@@ -169,13 +169,6 @@ h
 #
 include
 "
-cairo
-.
-h
-"
-#
-include
-"
 gfxConfig
 .
 h
@@ -5801,10 +5794,6 @@ SkGraphics
 :
 :
 PurgeFontCache
-(
-)
-;
-cairo_debug_reset_static_data
 (
 )
 ;

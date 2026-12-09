@@ -65,12 +65,13 @@ mozilla_gfx_NativeFontResourceFreeType_h
 #
 include
 <
-cairo
--
-ft
+ft2build
 .
 h
 >
+#
+include
+FT_FREETYPE_H
 #
 include
 "
