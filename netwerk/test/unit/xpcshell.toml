@@ -495,6 +495,13 @@ js
 ]
 [
 "
+test_ai_protocol
+.
+js
+"
+]
+[
+"
 test_alt
 -
 data_closeWithStatus
@@ -3577,6 +3584,13 @@ js
 [
 "
 test_dictionary_compression_dcb
+.
+js
+"
+]
+[
+"
+test_dictionary_match_dest
 .
 js
 "
