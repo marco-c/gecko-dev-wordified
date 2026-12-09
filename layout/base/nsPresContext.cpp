@@ -2202,10 +2202,7 @@ Warning
 {
 mTextPerf
 =
-std
-:
-:
-make_unique
+MakeRefPtr
 <
 gfxTextPerfMetrics
 >

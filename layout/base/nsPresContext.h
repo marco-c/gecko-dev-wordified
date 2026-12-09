@@ -7436,10 +7436,7 @@ mTransactions
 text
 performance
 metrics
-mozilla
-:
-:
-UniquePtr
+RefPtr
 <
 gfxTextPerfMetrics
 >
