@@ -1296,7 +1296,10 @@ profiler
 active
 )
 >
-image
+.
+toolbarbutton
+-
+icon
 {
 transform
 :
@@ -1318,7 +1321,10 @@ profiler
 -
 active
 >
-image
+.
+toolbarbutton
+-
+icon
 {
 fill
 :
@@ -1386,7 +1392,10 @@ active
 :
 hover
 >
-image
+.
+toolbarbutton
+-
+icon
 {
 background
 -
