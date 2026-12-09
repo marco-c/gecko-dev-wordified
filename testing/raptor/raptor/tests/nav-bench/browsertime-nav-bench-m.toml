@@ -11,7 +11,7 @@ SpeedIndex
 "
 alert_threshold
 =
-5
+3
 .
 0
 apps
@@ -791,11 +791,13 @@ byTime
 ]
 ]
 [
+"
 nav
 -
 bench
 -
 m
+"
 ]
 #
 Same
@@ -837,6 +839,7 @@ accessibility
 tree
 .
 [
+"
 nav
 -
 bench
@@ -844,6 +847,7 @@ bench
 m
 -
 a11y
+"
 ]
 #
 A
