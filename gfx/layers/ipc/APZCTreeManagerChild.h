@@ -80,6 +80,17 @@ mozilla
 /
 layers
 /
+GeckoContentControllerTypes
+.
+h
+"
+#
+include
+"
+mozilla
+/
+layers
+/
 IAPZCTreeManager
 .
 h
