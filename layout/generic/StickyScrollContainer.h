@@ -316,7 +316,6 @@ a
 sticky
 position
 element
-static
 void
 ComputeStickyOffsets
 (
@@ -324,6 +323,7 @@ nsIFrame
 *
 aFrame
 )
+const
 ;
 /
 *
@@ -900,14 +900,6 @@ aScrollPosition
 nsIFrame
 *
 aSubtreeRoot
-)
-;
-void
-ScrollPositionDidChange
-(
-const
-nsPoint
-&
 )
 ;
 ~
