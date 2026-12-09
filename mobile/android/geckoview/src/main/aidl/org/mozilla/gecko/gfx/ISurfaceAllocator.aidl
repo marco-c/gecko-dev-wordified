@@ -121,6 +121,17 @@ handle
 )
 ;
 void
+releaseImageReaderSurface
+(
+in
+long
+handle
+in
+boolean
+graceful
+)
+;
+void
 maybeRenderImageReaderFirstFrame
 (
 in
