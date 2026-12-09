@@ -85,8 +85,6 @@ compact
 in
 small
 windows
-under
-nova
 based
 on
 the
