@@ -3665,6 +3665,14 @@ status
         
 self
 .
+outputHandler
+.
+end_running_suite
+(
+)
+        
+self
+.
 cleanup
 (
 profile
