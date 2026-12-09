@@ -2450,6 +2450,13 @@ js
 ]
 [
 "
+test_worker_connector_rpc
+.
+js
+"
+]
+[
+"
 test_xpcshell_debugging
 .
 js
