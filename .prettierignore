@@ -10199,17 +10199,6 @@ windowcreator
 /
 test
 /
-file_form_state
-.
-html
-toolkit
-/
-components
-/
-windowcreator
-/
-test
-/
 test_window_open_position_constraint
 .
 html
