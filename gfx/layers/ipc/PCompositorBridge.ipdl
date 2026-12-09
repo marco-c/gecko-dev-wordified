@@ -74,10 +74,6 @@ PAPZ
 ;
 include
 protocol
-PAPZCTreeManager
-;
-include
-protocol
 PBrowser
 ;
 include
@@ -816,9 +812,6 @@ PCompositorManager
 manages
 PAPZ
 ;
-manages
-PAPZCTreeManager
-;
 /
 /
 A
@@ -1040,13 +1033,6 @@ true
 .
 async
 PAPZ
-(
-LayersId
-layersId
-)
-;
-async
-PAPZCTreeManager
 (
 LayersId
 layersId
