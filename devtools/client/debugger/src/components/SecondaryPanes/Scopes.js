@@ -1449,6 +1449,14 @@ createElement
 (
 ObjectInspector
 {
+targetFront
+:
+selectedFrame
+.
+targetFront
+frame
+:
+selectedFrame
 roots
 :
 scopes
@@ -1478,9 +1486,6 @@ true
 dimTopLevelWindow
 :
 true
-frame
-:
-selectedFrame
 mayUseCustomFormatter
 :
 true

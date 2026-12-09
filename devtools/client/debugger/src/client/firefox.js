@@ -1765,9 +1765,9 @@ pause
 await
 createPause
 (
-threadFront
+resource
 .
-actorID
+targetFront
 resource
 )
 ;
