@@ -474,11 +474,9 @@ components
 /
 preferences
 /
-config
+settings
 /
 permissions
--
-data
 .
 mjs
 -
