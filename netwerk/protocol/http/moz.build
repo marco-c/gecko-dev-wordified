@@ -841,6 +841,11 @@ TRRServiceChannel
 cpp
 "
 "
+TunnelSetupTransaction
+.
+cpp
+"
+"
 WebTransportCertificateVerifier
 .
 cpp
@@ -1494,6 +1499,11 @@ h
 "
 "
 TRRServiceChannel
+.
+h
+"
+"
+TunnelSetupTransaction
 .
 h
 "
