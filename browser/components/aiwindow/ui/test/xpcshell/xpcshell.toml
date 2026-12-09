@@ -61,6 +61,13 @@ js
 ]
 [
 "
+test_AITabUtils
+.
+js
+"
+]
+[
+"
 test_AgentPageDetector
 .
 js
@@ -153,6 +160,13 @@ js
 [
 "
 test_MonitorUIUtils
+.
+js
+"
+]
+[
+"
+test_SmartWindowAvailability
 .
 js
 "
