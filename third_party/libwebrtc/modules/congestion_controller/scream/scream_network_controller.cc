@@ -1821,12 +1821,12 @@ Get
 ?
 default_pacing_window_
 :
-TimeDelta
-:
-:
-Millis
+params_
+.
+burst_size
+.
+Get
 (
-10
 )
 ;
 bool
