@@ -15531,6 +15531,17 @@ aResources
 aSc
 aManager
 aItem
+-
+>
+Frame
+(
+)
+aItem
+-
+>
+BackfaceIsHidden
+(
+)
 inner
 /
 *

@@ -12148,9 +12148,11 @@ layers
 RenderRootStateManager
 *
 aManager
-nsDisplayItem
+nsIFrame
 *
-aItem
+aFrame
+bool
+aBackfaceHidden
 nsRect
 &
 aBounds
@@ -12182,7 +12184,8 @@ this
 aResources
 aSc
 aManager
-aItem
+aFrame
+aBackfaceHidden
 aBounds
 )
 ;
@@ -12222,7 +12225,8 @@ Reinitialize
 aResources
 aSc
 aManager
-aItem
+aFrame
+aBackfaceHidden
 aBounds
 )
 ;

@@ -1745,7 +1745,10 @@ aBuilder
 aResources
 aSc
 aManager
-this
+mFrame
+BackfaceIsHidden
+(
+)
 bounds
 )
 ;
