@@ -15178,6 +15178,14 @@ DontCare
 ;
 self
 .
+device
+.
+set_default_render_state
+(
+)
+;
+self
+.
 shaders
 .
 borrow_mut

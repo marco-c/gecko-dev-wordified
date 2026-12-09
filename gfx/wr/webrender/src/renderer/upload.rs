@@ -3820,6 +3820,14 @@ DontCare
 ;
 renderer
 .
+device
+.
+set_default_render_state
+(
+)
+;
+renderer
+.
 shaders
 .
 borrow_mut
