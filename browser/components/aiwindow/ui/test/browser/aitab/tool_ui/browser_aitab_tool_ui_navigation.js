@@ -72,7 +72,7 @@ async
 const
 {
 win
-mockEngine
+engine
 }
 =
 context
@@ -84,7 +84,7 @@ await
 startAITabGeneration
 (
 win
-mockEngine
+engine
 )
 ;
 generationRequest
@@ -119,11 +119,11 @@ STATE_CHOOSE
 const
 conversation
 =
-AIWindow
-.
-getActiveConversation
+getChatConversation
 (
-win
+chatTab
+.
+linkedBrowser
 )
 ;
 const
@@ -574,6 +574,11 @@ BrowserTestUtils
 removeTab
 (
 pageTab
+{
+skipSessionStore
+:
+true
+}
 )
 ;
 const
