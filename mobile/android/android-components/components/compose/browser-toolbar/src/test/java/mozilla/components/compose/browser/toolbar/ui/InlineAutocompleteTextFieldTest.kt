@@ -4451,8 +4451,6 @@ contextual
 menu
 THEN
 all
-except
-autofill
 are
 made
 available
@@ -4585,7 +4583,7 @@ onAutofillRequested
 =
 eq
 (
-null
+autofillAction
 )
 )
 }
