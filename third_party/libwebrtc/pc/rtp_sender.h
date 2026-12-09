@@ -1404,6 +1404,13 @@ GetParameters
 const
 override
 ;
+RtpParameters
+GetParametersReadOnly
+(
+)
+const
+override
+;
 RTCError
 SetParameters
 (

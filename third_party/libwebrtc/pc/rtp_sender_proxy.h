@@ -367,6 +367,11 @@ PROXY_CONSTMETHOD0
 RtpParameters
 GetParameters
 )
+PROXY_CONSTMETHOD0
+(
+RtpParameters
+GetParametersReadOnly
+)
 PROXY_METHOD1
 (
 RTCError
