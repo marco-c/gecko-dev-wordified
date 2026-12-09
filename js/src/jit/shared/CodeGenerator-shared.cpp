@@ -467,6 +467,17 @@ enableProfilingInstrumentation
 )
 ;
 }
+#
+ifdef
+JS_CODEGEN_X64
+masm
+.
+allowTagPool
+(
+)
+;
+#
+endif
 if
 (
 gen
