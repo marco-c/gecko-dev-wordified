@@ -12281,7 +12281,6 @@ if
 (
 IsThemed
 (
-disp
 )
 )
 {
@@ -12431,7 +12430,6 @@ if
 (
 IsThemed
 (
-disp
 )
 )
 {
@@ -19483,7 +19481,6 @@ if
 (
 IsThemed
 (
-disp
 )
 &
 &
@@ -49466,7 +49463,6 @@ aFrame
 >
 IsThemed
 (
-disp
 )
 )
 {
@@ -53789,7 +53785,6 @@ if
 (
 IsThemed
 (
-disp
 )
 )
 {

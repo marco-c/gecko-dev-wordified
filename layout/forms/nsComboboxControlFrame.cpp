@@ -483,7 +483,6 @@ return
 !
 IsThemed
 (
-disp
 )
 |
 |

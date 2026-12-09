@@ -5384,12 +5384,6 @@ mFrame
 >
 IsThemed
 (
-mFrame
--
->
-StyleDisplay
-(
-)
 )
 )
 "
