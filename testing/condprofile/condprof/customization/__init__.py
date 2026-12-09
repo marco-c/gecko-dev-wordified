@@ -57,6 +57,10 @@ import
 json
 import
 os
+from
+pathlib
+import
+Path
 HERE
 =
 os
@@ -99,14 +103,13 @@ json
 continue
         
 yield
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 HERE
 f
+)
 )
 def
 find_customization
@@ -154,14 +157,13 @@ relative
         
 rpath
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 HERE
 path_or_name
+)
 )
         
 if

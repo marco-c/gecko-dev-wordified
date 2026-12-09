@@ -68,6 +68,10 @@ tempfile
 import
 time
 from
+pathlib
+import
+Path
+from
 subprocess
 import
 PIPE
@@ -222,13 +226,11 @@ True
 }
 DEFAULT_CUSTOMIZATION
 =
-os
-.
-path
-.
-join
+str
 (
     
+Path
+(
 os
 .
 path
@@ -245,6 +247,7 @@ default
 .
 json
 "
+)
 )
 STRUCTLOG_PAD_SIZE
 =
@@ -1306,15 +1309,14 @@ None
     
 fetches_target
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 fetches
 mozfetches_subdir
 target
+)
 )
     
 if
@@ -2039,14 +2041,13 @@ continue
             
 app
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 mount
 f
+)
 )
             
 shutil
@@ -2698,11 +2699,9 @@ self
 .
 profile
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tempfile
 .
@@ -2712,6 +2711,7 @@ mkdtemp
 "
 profile
 "
+)
 )
         
 else

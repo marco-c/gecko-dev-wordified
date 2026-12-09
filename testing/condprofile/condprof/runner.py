@@ -71,6 +71,10 @@ import
 os
 import
 shutil
+from
+pathlib
+import
+Path
 import
 mozversion
 from
@@ -291,11 +295,9 @@ dmg
             
 target
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -311,6 +313,7 @@ firefox
 app
 "
 )
+)
             
 extract_from_dmg
 (
@@ -320,11 +323,9 @@ target
             
 firefox
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 target
 "
@@ -336,6 +337,7 @@ MacOS
 "
 firefox
 "
+)
 )
         
 self
@@ -544,11 +546,9 @@ environ
                     
 target
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -561,6 +561,7 @@ MOZ_FETCHES_DIR
 self
 .
 firefox
+)
 )
                     
 if

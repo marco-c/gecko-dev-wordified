@@ -57,17 +57,20 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozharness
 external_tools_path
 =
-os
-.
-path
-.
-join
+str
 (
     
+Path
+(
+        
 os
 .
 path
@@ -92,10 +95,12 @@ __file__
 )
 )
 )
-    
+        
 "
 external_tools
 "
+    
+)
 )
 config
 =
@@ -127,11 +132,9 @@ executable
 hg
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -147,6 +150,7 @@ Mercurial
 "
 hg
 "
+)
 )
     
 }

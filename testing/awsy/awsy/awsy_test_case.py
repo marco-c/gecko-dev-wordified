@@ -71,6 +71,10 @@ import
 tempfile
 import
 time
+from
+pathlib
+import
+Path
 import
 mozlog
 .
@@ -424,16 +428,15 @@ glob
 .
 glob
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
 _resultsDir
 patt
+)
 )
 )
 :
@@ -695,11 +698,7 @@ perf_blob
             
 perf_file
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -819,7 +818,7 @@ environ
 :
                 
 for
-file
+name
 in
 os
 .
@@ -833,16 +832,15 @@ _resultsDir
                     
 file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
 _resultsDir
-file
+name
+)
 )
                     
 if
@@ -933,7 +931,7 @@ tmpdir
 )
         
 for
-f
+name
 in
 fnmatch
 .
@@ -954,14 +952,13 @@ gz
             
 f
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tmpdir
-f
+name
+)
 )
             
 #
@@ -1331,16 +1328,15 @@ gz
         
 checkpoint_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
 _resultsDir
 checkpoint_file
+)
 )
         
 #
@@ -2141,11 +2137,7 @@ os
 .
 remove
 (
-os
-.
-path
-.
-join
+Path
 (
 tmpdir
 f

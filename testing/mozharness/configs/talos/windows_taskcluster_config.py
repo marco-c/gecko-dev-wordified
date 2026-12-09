@@ -59,6 +59,10 @@ import
 socket
 import
 sys
+from
+pathlib
+import
+Path
 PYTHON
 =
 sys
@@ -66,11 +70,9 @@ sys
 executable
 VENV_PATH
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -80,6 +82,7 @@ getcwd
 "
 venv
 "
+)
 )
 config
 =
@@ -125,11 +128,9 @@ PYTHON
 hg
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -145,6 +146,7 @@ Mercurial
 "
 hg
 "
+)
 )
     
 }

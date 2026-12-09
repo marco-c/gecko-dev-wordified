@@ -71,6 +71,10 @@ collections
 abc
 import
 Iterable
+from
+pathlib
+import
+Path
 import
 yaml
 from
@@ -141,11 +145,7 @@ mozharness
     
 TOOLTOOL_PATH
 =
-os
-.
-path
-.
-join
+Path
 (
 external_tools_path
 "
@@ -1329,7 +1329,7 @@ to
 write
 yaml
 file
-exeption
+exception
 :
 {
 e

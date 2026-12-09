@@ -59,6 +59,10 @@ import
 socket
 import
 sys
+from
+pathlib
+import
+Path
 PYTHON
 =
 sys
@@ -66,11 +70,9 @@ sys
 executable
 VENV_PATH
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -79,9 +81,11 @@ getcwd
 )
 "
 build
-/
+"
+"
 venv
 "
+)
 )
 PYWIN32
 =
@@ -183,11 +187,9 @@ py
 hg
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -203,6 +205,7 @@ Mercurial
 "
 hg
 "
+)
 )
     
 }
@@ -281,11 +284,9 @@ tests
 tooltool_cache
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 c
@@ -299,6 +300,7 @@ build
 "
 tooltool_cache
 "
+)
 )
     
 "

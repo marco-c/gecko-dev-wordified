@@ -60,6 +60,10 @@ os
 import
 random
 from
+pathlib
+import
+Path
+from
 arsenic
 .
 errors
@@ -417,11 +421,7 @@ filename
         
 path
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .

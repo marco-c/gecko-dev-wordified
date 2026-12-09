@@ -79,6 +79,10 @@ from
 datetime
 import
 datetime
+from
+pathlib
+import
+Path
 #
 XXX
 we
@@ -119,11 +123,9 @@ self
 .
 location
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 archives_dir
 "
@@ -131,6 +133,7 @@ changelog
 .
 json
 "
+)
 )
         
 if
@@ -370,11 +373,9 @@ self
 .
 location
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 archives_dir
 "
@@ -382,6 +383,7 @@ changelog
 .
 json
 "
+)
 )
         
 #

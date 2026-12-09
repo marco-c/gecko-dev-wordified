@@ -394,14 +394,13 @@ iteration
 )
     
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder_name
 profile_name
+)
 )
 def
 _profile_archive_paths
@@ -532,15 +531,14 @@ name
             
 path_in_zip
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder_name
 alias
 profile_name
+)
 )
             
 dedup_index
@@ -555,13 +553,11 @@ used_archive_paths
                 
 path_in_zip
 =
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
 folder_name
 f
 "
@@ -574,6 +570,7 @@ dedup_index
 }
 "
 profile_name
+)
                 
 )
                 
@@ -1099,11 +1096,7 @@ None
             
 profiling_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 topdir
 "
@@ -1205,14 +1198,13 @@ main
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 result_dir
 filename
+)
 )
                 
 elif
@@ -1235,14 +1227,13 @@ cold
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 result_dir
 filename
+)
 )
                 
 elif
@@ -1265,14 +1256,13 @@ warm
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 result_dir
 filename
+)
 )
                 
 if
@@ -1659,14 +1649,13 @@ append
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 results_dir
 rel_profile_path
+)
 )
                                 
 "
@@ -1773,16 +1762,15 @@ append
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
 temp_profile_dir
 profile
+)
 )
                     
 "

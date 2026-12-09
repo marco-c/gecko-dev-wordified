@@ -57,6 +57,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 VENV_PATH
 =
 f
@@ -212,32 +216,33 @@ sys
 .
 executable
                 
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
+                        
 os
 .
 getcwd
 (
 )
-                    
+                        
 "
 mozharness
 "
-                    
+                        
 "
 external_tools
 "
-                    
+                        
 "
 macosx_resolution_refreshrate
 .
 py
 "
+                    
+)
                 
 )
                 
@@ -299,32 +304,33 @@ sys
 .
 executable
                 
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
+                        
 os
 .
 getcwd
 (
 )
-                    
+                        
 "
 mozharness
 "
-                    
+                        
 "
 external_tools
 "
-                    
+                        
 "
 macosx_resolution_refreshrate
 .
 py
 "
+                    
+)
                 
 )
                 

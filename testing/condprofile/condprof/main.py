@@ -73,6 +73,10 @@ import
 sys
 import
 traceback
+from
+pathlib
+import
+Path
 #
 easier
 than
@@ -96,11 +100,9 @@ path
 .
 append
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -114,6 +116,7 @@ __file__
 .
 .
 "
+)
 )
 )
 from

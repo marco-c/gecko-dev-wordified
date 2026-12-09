@@ -2527,11 +2527,9 @@ else
                     
 utility_path
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 obj_dir
 "

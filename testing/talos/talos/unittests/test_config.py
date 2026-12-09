@@ -438,7 +438,7 @@ tpmozafterpaint
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -446,7 +446,7 @@ firstpaint
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -454,7 +454,7 @@ userready
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -462,7 +462,7 @@ fnbpaint
 "
 :
 "
-overriden
+overridden
 "
     
 }
@@ -562,7 +562,7 @@ value
 nulls
 still
 get
-overriden
+overridden
         
 test_instance
 =
@@ -608,7 +608,7 @@ tpmozafterpaint
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -621,7 +621,7 @@ firstpaint
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -634,7 +634,7 @@ userready
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -647,7 +647,7 @@ fnbpaint
 =
 =
 "
-overriden
+overridden
 "
     
 mock
@@ -2755,7 +2755,7 @@ True
 #
 default
 values
-overriden
+overridden
         
 config
 =
@@ -3267,7 +3267,7 @@ this
 isn
 '
 t
-overriden
+overridden
         
 #
 assert
@@ -4676,13 +4676,13 @@ tabswitch
 urlfile
 "
 :
-os
-.
-path
-.
-join
+str
 (
                 
+pathlib
+.
+Path
+(
 "
 {
 talos
@@ -4696,6 +4696,7 @@ tp5o
 .
 html
 "
+)
             
 )
             

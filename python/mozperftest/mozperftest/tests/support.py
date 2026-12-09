@@ -1,8 +1,6 @@
 import
 contextlib
 import
-os
-import
 shutil
 import
 subprocess
@@ -84,11 +82,9 @@ resolve
 )
 EXAMPLE_TESTS_DIR
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 HERE
 "
@@ -98,13 +94,12 @@ data
 samples
 "
 )
+)
 EXAMPLE_TEST
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 EXAMPLE_TESTS_DIR
 "
@@ -113,13 +108,12 @@ perftest_example
 js
 "
 )
+)
 EXAMPLE_DYNAMIC_TEST
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 EXAMPLE_TESTS_DIR
 "
@@ -127,6 +121,7 @@ perftest_example_dynamic
 .
 js
 "
+)
 )
 EXAMPLE_XPCSHELL_TEST
 =
@@ -322,14 +317,13 @@ mkdtemp
     
 path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tempdir
 name
+)
 )
     
 if

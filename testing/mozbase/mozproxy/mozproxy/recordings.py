@@ -64,6 +64,10 @@ datetime
 import
 datetime
 from
+pathlib
+import
+Path
+from
 shutil
 import
 copyfile
@@ -215,11 +219,7 @@ self
 .
 _tempdir
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -837,15 +837,12 @@ file_name
 :
         
 return
-os
-.
-path
-.
-join
+str
 (
 self
 .
 _tempdir
+/
 file_name
 )
     

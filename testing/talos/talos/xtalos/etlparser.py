@@ -77,6 +77,10 @@ subprocess
 import
 sys
 from
+pathlib
+import
+Path
+from
 talos
 .
 xtalos
@@ -529,11 +533,7 @@ blobber
         
 mud_filename
 =
-os
-.
-path
-.
-join
+Path
 (
 mud
 filename
@@ -3366,11 +3366,7 @@ path
 .
 exists
 (
-os
-.
-path
-.
-join
+Path
 (
 dirname
 "
@@ -3384,11 +3380,7 @@ json
         
 allowlist_path
 =
-os
-.
-path
-.
-join
+Path
 (
 dirname
 "
@@ -3405,11 +3397,7 @@ path
 .
 exists
 (
-os
-.
-path
-.
-join
+Path
 (
 dirname
 "
@@ -3425,11 +3413,7 @@ path
 exists
 (
         
-os
-.
-path
-.
-join
+Path
 (
 dirname
 "
@@ -3447,11 +3431,7 @@ json
         
 allowlist_path
 =
-os
-.
-path
-.
-join
+Path
 (
 dirname
 "

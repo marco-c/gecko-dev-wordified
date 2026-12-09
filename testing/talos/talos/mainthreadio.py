@@ -58,6 +58,10 @@ os
 import
 re
 from
+pathlib
+import
+Path
+from
 talos
 import
 allowlist
@@ -389,11 +393,7 @@ TUPLE_FILENAME_INDEX
 2
 ALLOWLIST_FILENAME
 =
-os
-.
-path
-.
-join
+Path
 (
 SCRIPT_DIR
 "

@@ -1,11 +1,13 @@
 import
 contextlib
 import
-os
-import
 shutil
 import
 tempfile
+from
+pathlib
+import
+Path
 #
 This
 helper
@@ -90,11 +92,9 @@ platform
 "
     
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dest_dir
 "
@@ -103,4 +103,5 @@ MacOS
 "
 firefox
 "
+)
 )

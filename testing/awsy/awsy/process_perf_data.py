@@ -72,6 +72,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 AWSY_PATH
 =
 os
@@ -1080,11 +1084,9 @@ glob
 .
 glob
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 data_path
 "
@@ -1093,6 +1095,7 @@ memory
 report
 *
 "
+)
 )
 )
 checkpoints
@@ -1111,11 +1114,9 @@ checkpoints
         
 memory_report_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 data_path
 checkpoint
@@ -1124,6 +1125,7 @@ checkpoint
 path
 "
 ]
+)
 )
         
 name_filter

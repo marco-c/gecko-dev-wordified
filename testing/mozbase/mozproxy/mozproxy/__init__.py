@@ -57,6 +57,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 def
 path_join
 (
@@ -67,11 +71,7 @@ args
     
 path
 =
-os
-.
-path
-.
-join
+Path
 (
 *
 args

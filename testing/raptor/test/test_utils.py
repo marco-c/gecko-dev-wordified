@@ -5,6 +5,10 @@ sys
 import
 tempfile
 from
+pathlib
+import
+Path
+from
 unittest
 .
 mock
@@ -49,11 +53,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -66,6 +68,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -571,11 +574,7 @@ mock_info
     
 yml_file
 =
-os
-.
-path
-.
-join
+Path
 (
 tempfile
 .
