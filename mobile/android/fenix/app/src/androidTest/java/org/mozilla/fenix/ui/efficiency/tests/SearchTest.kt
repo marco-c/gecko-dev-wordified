@@ -1584,6 +1584,13 @@ SearchBarSelectors
 .
 TOOLBAR_IN_EDIT_MODE
 )
+.
+mozWaitUntilAbsent
+(
+SearchBarSelectors
+.
+TOOLBAR_IN_EDIT_MODE
+)
 on
 .
 browserPage
