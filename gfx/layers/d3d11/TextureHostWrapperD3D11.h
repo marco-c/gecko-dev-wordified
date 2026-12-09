@@ -701,17 +701,6 @@ NeedsDeferredDeletion
 const
 override
 ;
-TextureHostWrapperD3D11
-*
-AsTextureHostWrapperD3D11
-(
-)
-override
-{
-return
-this
-;
-}
 DXGITextureHostD3D11
 *
 AsDXGITextureHostD3D11
