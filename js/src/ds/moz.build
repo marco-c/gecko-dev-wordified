@@ -207,11 +207,6 @@ Nestable
 h
 "
 "
-OffsetsRange
-.
-h
-"
-"
 PriorityQueue
 .
 h
@@ -233,11 +228,6 @@ h
 "
 "
 TraceableFifo
-.
-h
-"
-"
-TypedIndex
 .
 h
 "
