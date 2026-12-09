@@ -5478,7 +5478,8 @@ browser_menu_add_to_tab_group
 "
 >
 Agregar
-al
+a
+un
 grupo
 <
 /
@@ -29646,6 +29647,7 @@ move_last_tab_and_delete_group_confirmation_dialog_body
 Esta
 pesta
 a
+se
 mover
 al
 grupo
