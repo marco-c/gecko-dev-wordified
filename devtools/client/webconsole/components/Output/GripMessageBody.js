@@ -314,6 +314,13 @@ GripMessageBody
 propTypes
 =
 {
+targetFront
+:
+PropTypes
+.
+object
+.
+isRequired
 grip
 :
 PropTypes
@@ -414,6 +421,7 @@ props
 {
 const
 {
+targetFront
 grip
 userProvidedStyle
 serviceContainer
@@ -590,6 +598,7 @@ styleObject
 return
 getObjectInspector
 (
+targetFront
 grip
 serviceContainer
 objectInspectorProps

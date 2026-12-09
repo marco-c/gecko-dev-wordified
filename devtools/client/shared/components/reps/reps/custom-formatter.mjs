@@ -232,6 +232,11 @@ createElement
 PropTypes
 .
 func
+targetFront
+:
+PropTypes
+.
+object
 frame
 :
 PropTypes
@@ -1499,6 +1504,11 @@ SHORT
 MODE
 .
 TINY
+targetFront
+:
+props
+.
+targetFront
 roots
 :
 [
