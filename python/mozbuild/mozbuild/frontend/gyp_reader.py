@@ -893,6 +893,19 @@ gyp_dir_attrs
 .
 no_unified
     
+if
+gyp_dir_attrs
+.
+root_targets
+:
+        
+selected
+=
+flat_list
+    
+else
+:
+        
 #
 Process
 all
@@ -906,7 +919,7 @@ and
 its
 dependencies
 .
-    
+        
 #
 The
 path
@@ -923,7 +936,7 @@ while
 the
 frontend
 code
-    
+        
 #
 gives
 us
@@ -934,13 +947,9 @@ forward
 slash
 separator
 .
-    
-for
-target
-in
-sorted
-(
         
+selected
+=
 gyp
 .
 common
@@ -962,6 +971,12 @@ sep
 )
 )
     
+for
+target
+in
+sorted
+(
+selected
 )
 :
         
@@ -3834,7 +3849,9 @@ path
 root_targets
 "
 :
-None
+gyp_dir_attrs
+.
+root_targets
         
 }
         
