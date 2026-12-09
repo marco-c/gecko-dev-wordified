@@ -842,6 +842,16 @@ aOutput
 )
 const
 ;
+ItemResult
+GetItemWithParams
+(
+const
+nsACString
+&
+aKey
+)
+const
+;
 InnerListResult
 GetInnerList
 (
