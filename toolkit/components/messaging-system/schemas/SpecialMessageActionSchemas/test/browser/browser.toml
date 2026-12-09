@@ -464,13 +464,6 @@ js
 ]
 [
 "
-browser_sma_set_sidebar_chat_provider
-.
-js
-"
-]
-[
-"
 browser_sma_show_firefox_accounts
 .
 js
@@ -507,13 +500,6 @@ js
 [
 "
 browser_sma_summarize_page
-.
-js
-"
-]
-[
-"
-browser_sma_suppress_chat_sidebar
 .
 js
 "
