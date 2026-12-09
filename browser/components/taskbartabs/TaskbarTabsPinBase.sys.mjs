@@ -81,7 +81,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 TaskbarTabs
