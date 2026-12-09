@@ -148,15 +148,6 @@ app_name
 "
 android
 :
-roundIcon
-=
-"
-mipmap
-/
-ic_launcher_round
-"
-android
-:
 supportsRtl
 =
 "
