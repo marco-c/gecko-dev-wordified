@@ -481,6 +481,8 @@ browser
 =
 >
 {
+try
+{
 await
 SpecialPowers
 .
@@ -553,12 +555,16 @@ taskFn
 browser
 )
 ;
+}
+finally
+{
 sandbox
 .
 restore
 (
 )
 ;
+}
 }
 )
 ;
