@@ -1263,7 +1263,7 @@ optimized
 /
 /
 see
-MaxDynamicSlotsToOptimize
+MaxDynamicSlotsForJitAlloc
 .
 function
 dynamicSlots
