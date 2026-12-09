@@ -492,6 +492,13 @@ js
 ]
 [
 "
+test_BackupService_staleRecoveryFolder
+.
+js
+"
+]
+[
+"
 test_BackupService_takeMeasurements
 .
 js
