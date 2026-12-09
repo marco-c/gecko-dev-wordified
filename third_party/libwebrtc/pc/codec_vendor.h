@@ -613,6 +613,8 @@ const
 Codec
 >
 codecs_from_offer
+bool
+sframe_negotiated
 PayloadTypeSuggester
 &
 pt_suggester

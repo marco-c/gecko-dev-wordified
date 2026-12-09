@@ -4120,6 +4120,13 @@ offer_result
 value
 (
 )
+/
+*
+sframe_negotiated
+=
+*
+/
+false
 pt_suggester_
 )
 ;
