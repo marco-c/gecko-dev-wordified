@@ -31,6 +31,11 @@ zero
 #
 include
 <
+algorithm
+>
+#
+include
+<
 string
 >
 #
