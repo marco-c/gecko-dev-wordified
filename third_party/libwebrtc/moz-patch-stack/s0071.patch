@@ -152,10 +152,10 @@ shared_screencast_stream
 .
 cc
 index
-cb282156d9
+dd4340a599
 .
 .
-1355bf413c
+dd7bd99706
 100644
 -
 -
@@ -283,10 +283,10 @@ kBytesPerPixel
 4
 ;
 -
-440
+446
 7
 +
-447
+453
 7
 void
 SharedScreenCastStreamPrivate

@@ -251,6 +251,7 @@ PipeWireVersion
 &
 other
 )
+const
 ;
 std
 :
