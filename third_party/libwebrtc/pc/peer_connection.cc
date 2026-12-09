@@ -14135,6 +14135,10 @@ connection_state_
 =
 new_state
 ;
+ClearStatsCache
+(
+)
+;
 if
 (
 tracer_
