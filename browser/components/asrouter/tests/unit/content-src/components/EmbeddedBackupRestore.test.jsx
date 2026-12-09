@@ -130,7 +130,7 @@ multipleBackupsFound
 false
 backupFileToRestore
 :
-null
+false
 }
 )
 }
