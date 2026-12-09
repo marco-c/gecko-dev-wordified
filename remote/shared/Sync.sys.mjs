@@ -1789,10 +1789,7 @@ removeEventListener
 (
 eventName
 listener
-{
 capture
-mozSystemGroup
-}
 )
 ;
 timer
