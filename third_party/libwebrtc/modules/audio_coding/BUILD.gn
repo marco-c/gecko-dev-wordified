@@ -3610,6 +3610,17 @@ common_audio_cc
 .
 .
 /
+common_audio
+:
+min_max_operations
+"
+"
+.
+.
+/
+.
+.
+/
 rtc_base
 :
 buffer

@@ -134,6 +134,17 @@ spl_inl
 .
 h
 "
+#
+include
+"
+common_audio
+/
+signal_processing
+/
+min_max_operations
+.
+h
+"
 namespace
 webrtc
 {
