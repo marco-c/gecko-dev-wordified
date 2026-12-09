@@ -205,7 +205,7 @@ API
 /
 data
 class
-NoSuggestionsAPI
+NoSuggestionsApi
 (
 val
 givePrompt
@@ -760,7 +760,7 @@ userHasDismissedNoSuggestionsMessage
 )
 State
 .
-NoSuggestionsAPI
+NoSuggestionsApi
 (
 givePrompt
 )
