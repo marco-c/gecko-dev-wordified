@@ -122,10 +122,10 @@ video_stream_encoder
 .
 cc
 index
-f86a7d8fad
+14811e917b
 .
 .
-f9835dfb52
+50ff9dd547
 100644
 -
 -
@@ -154,7 +154,7 @@ cc
 849
 11
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 AddAdaptationResource
@@ -353,7 +353,7 @@ kCpu
 1722
 7
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 TraceFrameDropStart
@@ -437,7 +437,7 @@ true
 1731
 7
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 TraceFrameDropEnd
@@ -517,13 +517,13 @@ false
 ;
 }
 -
-2191
+2193
 8
 +
-2187
+2189
 8
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncodeVideoFrame

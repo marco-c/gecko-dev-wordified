@@ -4141,7 +4141,7 @@ GetOptional
 /
 /
 namespace
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 PreparedFramesProcessor
@@ -4149,7 +4149,7 @@ PreparedFramesProcessor
 :
 PreparedFramesProcessor
 (
-VideoStreamEncoder
+VideoStreamEncoderImpl
 *
 parent
 )
@@ -4161,7 +4161,7 @@ parent
 {
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 PreparedFramesProcessor
@@ -4184,7 +4184,7 @@ nullptr
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 PreparedFramesProcessor
@@ -4218,7 +4218,7 @@ frame_identifier
 ;
 }
 }
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderRateSettings
@@ -4242,7 +4242,7 @@ Zero
 )
 {
 }
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderRateSettings
@@ -4275,7 +4275,7 @@ encoder_target
 {
 }
 bool
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderRateSettings
@@ -4310,7 +4310,7 @@ encoder_target
 ;
 }
 bool
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderRateSettings
@@ -4339,7 +4339,7 @@ rhs
 ;
 }
 class
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 DegradationPreferenceManager
@@ -4557,10 +4557,10 @@ sequence_checker_
 ;
 }
 ;
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
-VideoStreamEncoder
+VideoStreamEncoderImpl
 (
 const
 Environment
@@ -5235,11 +5235,11 @@ constraint
 )
 ;
 }
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ~
-VideoStreamEncoder
+VideoStreamEncoderImpl
 (
 )
 {
@@ -5355,7 +5355,7 @@ release
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 Stop
@@ -5625,7 +5625,7 @@ kForever
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SetFecControllerOverride
@@ -5683,7 +5683,7 @@ fec_controller_override_
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 AddAdaptationResource
@@ -5841,7 +5841,7 @@ kCpu
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SetSource
@@ -5959,7 +5959,7 @@ GetEncoderInfo
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SetSink
@@ -6017,7 +6017,7 @@ sink
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SetStartBitrate
@@ -6099,7 +6099,7 @@ start_bitrate_bps
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ConfigureEncoder
@@ -6125,7 +6125,7 @@ nullptr
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ConfigureEncoder
@@ -6879,7 +6879,7 @@ it
 in
 /
 /
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncodeVideoFrame
@@ -6892,7 +6892,7 @@ encoder_info_
 info
 .
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ReconfigureEncoder
@@ -10883,7 +10883,7 @@ clear
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 RequestEncoderSwitch
@@ -11054,7 +11054,7 @@ true
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnEncoderSettingsChanged
@@ -11155,7 +11155,7 @@ numberOfSimulcastStreams
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnFrame
@@ -11820,7 +11820,7 @@ dropped_frame_encoder_block_count_
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnDiscardedFrame
@@ -11843,7 +11843,7 @@ kSource
 ;
 }
 bool
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderPaused
@@ -11935,7 +11935,7 @@ Zero
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 TraceFrameDropStart
@@ -11990,7 +11990,7 @@ true
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 TraceFrameDropEnd
@@ -12044,11 +12044,11 @@ encoder_paused_and_dropped_frame_
 false
 ;
 }
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncoderRateSettings
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 UpdateBitrateAllocation
@@ -12314,7 +12314,7 @@ new_rate_settings
 ;
 }
 uint32_t
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 GetInputFramerateFps
@@ -12419,7 +12419,7 @@ input_fps
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SetEncoderRates
@@ -12803,7 +12803,7 @@ GetEncoderInfo
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 MaybePrepareVideoFrame
@@ -13036,7 +13036,7 @@ frame_id
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnFramePrepared
@@ -13186,7 +13186,7 @@ pop_front
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 MaybeEncodeVideoFrame
@@ -14041,7 +14041,7 @@ time_when_posted_us
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 EncodeVideoFrame
@@ -15438,7 +15438,7 @@ kVideoFrameDelta
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 RequestRefreshFrame
@@ -15478,7 +15478,7 @@ RequestRefreshFrame
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 SendKeyFrame
@@ -15791,7 +15791,7 @@ kVideoFrameKey
 }
 }
 EncodedImage
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 AugmentEncodedImage
@@ -16062,7 +16062,7 @@ EncodedImageCallback
 :
 :
 Result
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnEncodedImage
@@ -16998,7 +16998,7 @@ result
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnFrameDropped
@@ -17116,7 +17116,7 @@ kEncoder
 ;
 }
 DataRate
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 UpdateTargetBitrate
@@ -17333,7 +17333,7 @@ updated_target_bitrate
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnBitrateUpdated
@@ -17835,7 +17835,7 @@ RequestRefreshFrame
 }
 }
 bool
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 DropDueToSize
@@ -18017,7 +18017,7 @@ false
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 OnVideoSourceRestrictionsUpdated
@@ -18323,7 +18323,7 @@ PushSourceSinkSettings
 ;
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 RunPostEncode
@@ -18612,7 +18612,7 @@ temporal_index
 }
 }
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ReleaseEncoder
@@ -18671,7 +18671,7 @@ RTC_RUN_ON
 encoder_queue_
 )
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ProcessDroppedFrame
@@ -18941,7 +18941,7 @@ std
 :
 make_unique
 <
-VideoStreamEncoder
+VideoStreamEncoderImpl
 >
 (
 env

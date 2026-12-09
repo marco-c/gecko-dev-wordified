@@ -121,10 +121,10 @@ video_stream_encoder
 .
 cc
 index
-a249cb3e52
+faaea15b66
 .
 .
-58a14e1a79
+8339ec1c5f
 100644
 -
 -
@@ -153,7 +153,7 @@ cc
 1494
 7
 void
-VideoStreamEncoder
+VideoStreamEncoderImpl
 :
 :
 ReconfigureEncoder
