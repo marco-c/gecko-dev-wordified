@@ -47,6 +47,8 @@ from
 .
 /
 head
+-
+common
 .
 js
 *

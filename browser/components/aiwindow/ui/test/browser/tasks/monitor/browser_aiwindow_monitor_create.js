@@ -109,6 +109,8 @@ test
 /
 browser
 /
+smartbar
+/
 test_context_url_page
 .
 html

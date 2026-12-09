@@ -1298,6 +1298,8 @@ test
 /
 browser
 /
+security
+/
 browser_security_chat
 .
 js
