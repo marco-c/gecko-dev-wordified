@@ -58,10 +58,10 @@ MPL
 /
 #
 ifndef
-frontend_TypedIndex_h
+ds_TypedIndex_h
 #
 define
-frontend_TypedIndex_h
+ds_TypedIndex_h
 #
 include
 <
@@ -88,9 +88,6 @@ h
 namespace
 js
 {
-namespace
-frontend
-{
 /
 /
 TypedIndex
@@ -112,7 +109,6 @@ typesafe
 index
 for
 various
-stencil
 arrays
 .
 template
@@ -204,11 +200,6 @@ default
 ;
 }
 ;
-}
-/
-/
-namespace
-frontend
 }
 /
 /
