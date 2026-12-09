@@ -872,7 +872,7 @@ JS
 ArrayBufferOrView
 :
 :
-fromObject
+unwrap
 (
 buffer
 .
@@ -941,7 +941,7 @@ JS
 ArrayBufferOrView
 :
 :
-fromObject
+unwrap
 (
 JS_GetArrayBufferViewBuffer
 (
@@ -4476,9 +4476,11 @@ if
 (
 aCodec
 .
-Find
+EqualsLiteral
 (
 "
+pcm
+-
 f32
 "
 )
