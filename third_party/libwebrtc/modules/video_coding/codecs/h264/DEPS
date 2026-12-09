@@ -15,6 +15,12 @@ openh264
 "
 "
 +
+third_party
+/
+openh264rs
+"
+"
++
 media
 /
 base
