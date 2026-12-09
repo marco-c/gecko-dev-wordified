@@ -3675,14 +3675,14 @@ complete
 stopping
 them
 to
-worker_tasks
+tasks
 .
 void
 StopTransceivers
 (
 ScopedOperationsBatcher
 &
-worker_tasks
+tasks
 )
 RTC_RUN_ON
 (
