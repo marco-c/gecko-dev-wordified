@@ -102,7 +102,7 @@ SmartWindowRequestResponseTelemetry
 =
 >
 {
-useRequestResponseTelemetry
+setupRequestResponseTelemetry
 (
 )
 ;

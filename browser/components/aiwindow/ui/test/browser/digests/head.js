@@ -44,8 +44,6 @@ from
 .
 /
 head
--
-common
 .
 js
 *
@@ -60,9 +58,10 @@ new
 URL
 (
 "
+.
+.
+/
 head
--
-common
 .
 js
 "
