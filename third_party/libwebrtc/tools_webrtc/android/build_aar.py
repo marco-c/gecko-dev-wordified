@@ -435,16 +435,30 @@ help
 Build
 dir
 .
-By
-default
-will
-create
-and
-use
-temporary
-dir
+Must
+be
+a
+direct
+subdirectory
+of
+%
+s
 .
 '
+        
+'
+Defaults
+to
+%
+%
+(
+default
+)
+s
+.
+'
+%
+SRC_DIR
 )
     
 parser
@@ -2022,7 +2036,6 @@ INFO
 )
     
 if
-not
 pathlib
 .
 Path
@@ -2032,7 +2045,12 @@ args
 build_dir
 )
 .
-is_relative_to
+parent
+!
+=
+pathlib
+.
+Path
 (
 SRC_DIR
 )
@@ -2050,11 +2068,15 @@ build
 dir
 must
 be
-under
+a
+direct
+subdirectory
+of
 %
 s
 .
 '
+                      
 SRC_DIR
 )
         
