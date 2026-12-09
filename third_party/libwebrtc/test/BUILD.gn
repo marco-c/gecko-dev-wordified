@@ -12538,6 +12538,16 @@ api
 /
 video
 :
+video_codec_constants
+"
+"
+.
+.
+/
+api
+/
+video
+:
 video_frame
 "
 "
