@@ -5616,7 +5616,7 @@ this_chunk
                     
 ]
 )
-                
+            
 if
 c
 .
@@ -5626,8 +5626,15 @@ get
 timeout_factor
 "
 )
+and
+suite_category
+=
+=
+"
+xpcshell
+"
 :
-                    
+                
 base_cmd
 .
 extend
