@@ -512,6 +512,12 @@ ResolutionMode
 :
 :
 ByIp
+/
+*
+connection_attempt_delay_ms_override
+*
+/
+0
 )
 NS_OK
 )

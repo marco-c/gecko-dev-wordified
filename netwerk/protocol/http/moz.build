@@ -531,6 +531,11 @@ HappyEyeballsConnectionAttempt
 cpp
 "
 "
+HappyEyeballsConnMgrDelegate
+.
+cpp
+"
+"
 HappyEyeballsTransaction
 .
 cpp
