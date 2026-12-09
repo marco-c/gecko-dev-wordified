@@ -1368,7 +1368,7 @@ Object
 assign
 (
 {
-action
+menuAction
 :
 "
 settings
@@ -1426,7 +1426,7 @@ Object
 assign
 (
 {
-action
+menuAction
 :
 "
 snooze
@@ -2480,7 +2480,7 @@ arguments
 parsedArgumentString
 (
 {
-action
+menuAction
 :
 "
 settings
