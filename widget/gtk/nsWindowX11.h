@@ -165,6 +165,12 @@ UpdateNativePointerBarriers
 (
 )
 ;
+Bounds
+ComputeBounds
+(
+)
+override
+;
 protected
 :
 virtual
@@ -197,6 +203,12 @@ workspaceID
 ;
 void
 OnMapNative
+(
+)
+override
+;
+bool
+IsFullscreenSupported
 (
 )
 override
