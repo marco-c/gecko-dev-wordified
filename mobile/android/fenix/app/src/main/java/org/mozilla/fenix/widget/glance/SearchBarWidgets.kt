@@ -1668,6 +1668,10 @@ modifier
 =
 GlanceModifier
 .
+defaultWeight
+(
+)
+.
 height
 (
 compactSearchPillHeight
