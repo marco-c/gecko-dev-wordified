@@ -57,7 +57,7 @@ uses
 actions
 /
 checkout
-v2
+v6
 -
 name
 :

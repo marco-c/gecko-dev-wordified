@@ -30,7 +30,7 @@ uses
 actions
 /
 checkout
-v2
+v6
 -
 name
 :
@@ -67,7 +67,7 @@ uses
 actions
 /
 checkout
-v2
+v6
 -
 name
 :
