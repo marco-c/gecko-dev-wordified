@@ -1311,13 +1311,10 @@ zip
 "
         
 if
-os
-.
-path
+record_file
 .
 exists
 (
-record_file
 )
 :
             

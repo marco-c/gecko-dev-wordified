@@ -1427,13 +1427,10 @@ browsertime
                 
 if
 not
-os
-.
-path
+btime_cache
 .
 exists
 (
-btime_cache
 )
 or
 not
@@ -1474,14 +1471,11 @@ install
 it
                 
 if
-not
-os
-.
-path
-.
-exists
 (
                     
+not
+Path
+(
 self
 .
 config
@@ -1490,15 +1484,15 @@ config
 browsertime_browsertimejs
 "
 ]
-                
 )
-or
-not
-os
-.
-path
 .
 exists
+(
+)
+                    
+or
+not
+Path
 (
 self
 .
@@ -1508,6 +1502,12 @@ config
 browsertime_vismet_script
 "
 ]
+)
+.
+exists
+(
+)
+                
 )
 :
                     
@@ -2265,13 +2265,10 @@ node_exe
         
 if
 not
-os
-.
-path
+cache_path
 .
 exists
 (
-cache_path
 )
 :
             
@@ -2346,13 +2343,10 @@ node_name
         
 if
 not
-os
-.
-path
+node_exe
 .
 exists
 (
-node_exe
 )
 :
             
@@ -2400,23 +2394,13 @@ toolchain_job
         
 )
         
-if
-not
-os
-.
-path
-.
-exists
-(
 cache_path
-)
-:
-            
-os
 .
-makedirs
+mkdir
 (
-cache_path
+parents
+=
+True
 exist_ok
 =
 True

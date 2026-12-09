@@ -147,13 +147,13 @@ paths
     
 if
 not
-os
-.
+Path
+(
 path
+)
 .
 exists
 (
-path
 )
 :
         
@@ -2733,13 +2733,13 @@ cond_prof_target_dir
         
 if
 not
-os
-.
-path
+Path
+(
+cond_prof_target_dir
+)
 .
 exists
 (
-cond_prof_target_dir
 )
 :
             
@@ -4736,13 +4736,13 @@ _dirs_to_remove
             
 if
 not
-os
-.
-path
+Path
+(
+dir_to_rm
+)
 .
 exists
 (
-dir_to_rm
 )
 :
                 

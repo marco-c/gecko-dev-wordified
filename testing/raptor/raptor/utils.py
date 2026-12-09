@@ -1188,13 +1188,13 @@ is
 None
 or
 not
-os
-.
-path
+Path
+(
+profile_zip_path
+)
 .
 exists
 (
-profile_zip_path
 )
 :
         

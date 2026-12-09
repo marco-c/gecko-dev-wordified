@@ -137,15 +137,15 @@ json
 )
         
 if
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 location
+)
+.
+exists
+(
 )
 :
             

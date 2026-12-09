@@ -2302,13 +2302,13 @@ return
     
 if
 not
-os
-.
-path
+Path
+(
+filename
+)
 .
 exists
 (
-filename
 )
 :
         
@@ -3358,11 +3358,6 @@ __file__
 parent
     
 if
-os
-.
-path
-.
-exists
 (
 dirname
 /
@@ -3371,6 +3366,10 @@ xperf_allowlist
 .
 json
 "
+)
+.
+exists
+(
 )
 :
         
@@ -3385,11 +3384,6 @@ json
 "
     
 elif
-os
-.
-path
-.
-exists
 (
 dirname
 /
@@ -3397,12 +3391,11 @@ dirname
 xtalos
 "
 )
-and
-os
-.
-path
 .
 exists
+(
+)
+and
 (
         
 dirname
@@ -3417,6 +3410,10 @@ xperf_allowlist
 json
 "
     
+)
+.
+exists
+(
 )
 :
         
@@ -3499,11 +3496,7 @@ approot
 :
         
 if
-os
-.
-path
-.
-exists
+Path
 (
 f
 "
@@ -3516,6 +3509,10 @@ dependentlibs
 .
 list
 "
+)
+.
+exists
+(
 )
 :
             
@@ -4722,11 +4719,7 @@ given
     
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 args
 [
@@ -4734,6 +4727,10 @@ args
 xperf_path
 "
 ]
+)
+.
+exists
+(
 )
 :
         

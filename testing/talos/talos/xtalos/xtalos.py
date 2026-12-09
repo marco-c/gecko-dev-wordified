@@ -59,6 +59,10 @@ import
 json
 import
 os
+from
+pathlib
+import
+Path
 DEBUG_CRITICAL
 =
 0
@@ -1025,15 +1029,15 @@ xperf_path
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 options
 .
 xperf_path
+)
+.
+exists
+(
 )
 :
             

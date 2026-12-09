@@ -608,13 +608,13 @@ TOOLTOOL_PATHS
 :
         
 if
-os
-.
+Path
+(
 path
+)
 .
 exists
 (
-path
 )
 :
             
@@ -1556,13 +1556,13 @@ manifest
 "
     
 if
-os
-.
-path
+Path
+(
+local_dest
+)
 .
 exists
 (
-local_dest
 )
 :
         
@@ -1659,13 +1659,13 @@ True
 )
             
 if
-os
-.
-path
+Path
+(
+local_dest
+)
 .
 exists
 (
-local_dest
 )
 :
                 
@@ -1691,13 +1691,13 @@ extract
 :
         
 return
-os
-.
-path
+Path
+(
+local_dest
+)
 .
 exists
 (
-local_dest
 )
     
 typ

@@ -1085,13 +1085,13 @@ path
                 
 if
 not
-os
-.
+Path
+(
 path
+)
 .
 exists
 (
-path
 )
 :
                     
@@ -1163,13 +1163,10 @@ json
 "
                 
 if
-os
-.
-path
+proto
 .
 exists
 (
-proto
 )
 :
                     

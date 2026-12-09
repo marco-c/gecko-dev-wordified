@@ -5734,13 +5734,10 @@ adb
 )
         
 if
-os
-.
-path
+adb_path
 .
 exists
 (
-adb_path
 )
 :
             

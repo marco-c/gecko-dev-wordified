@@ -691,11 +691,7 @@ zip
 )
             
 if
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
@@ -707,6 +703,10 @@ get
 recording_file
 "
 )
+)
+.
+exists
+(
 )
 :
                 
@@ -1621,13 +1621,13 @@ continue
             
 if
 not
-os
-.
-path
+Path
+(
+normalized
+)
 .
 exists
 (
-normalized
 )
 :
                 
@@ -1986,15 +1986,15 @@ bin
 exists
         
 if
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 mitmdump_path
+)
+.
+exists
+(
 )
 :
             
@@ -2051,23 +2051,19 @@ dir
 "
 )
             
-if
-not
-os
-.
-path
-.
-exists
+Path
 (
 download_path
 )
-:
-                
-os
 .
-makedirs
+mkdir
 (
-download_path
+parents
+=
+True
+exist_ok
+=
+True
 )
             
 LOG
@@ -2429,13 +2425,13 @@ continue
             
 if
 not
-os
-.
-path
+Path
+(
+playback_file
+)
 .
 exists
 (
-playback_file
 )
 :
                 
@@ -2595,27 +2591,21 @@ tooltool
 "
 "
         
-if
-not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 mozproxy_dir
 )
-:
-            
-os
 .
-makedirs
+mkdir
 (
-self
-.
-mozproxy_dir
+parents
+=
+True
+exist_ok
+=
+True
 )
         
 self
@@ -5418,13 +5408,13 @@ end_time
 :
             
 if
-os
-.
-path
+Path
+(
+cert_path
+)
 .
 exists
 (
-cert_path
 )
 :
                 
