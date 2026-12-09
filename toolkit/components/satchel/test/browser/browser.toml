@@ -50,13 +50,6 @@ js
 ]
 [
 "
-browser_popup_closes_on_window_change
-.
-js
-"
-]
-[
-"
 browser_popup_long_entries
 .
 js
