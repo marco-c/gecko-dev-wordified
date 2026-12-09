@@ -402,8 +402,12 @@ CAMERA
 )
 cameraPreference
 .
-performClick
+onPreferenceClickListener
+?
+.
+onPreferenceClick
 (
+cameraPreference
 )
 verify
 (

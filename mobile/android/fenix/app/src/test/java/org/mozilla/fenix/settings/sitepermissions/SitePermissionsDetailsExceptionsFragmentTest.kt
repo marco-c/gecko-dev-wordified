@@ -813,8 +813,12 @@ summary
 )
 preference
 .
-performClick
+onPreferenceClickListener
+?
+.
+onPreferenceClick
 (
+preference
 )
 verify
 {
@@ -914,8 +918,12 @@ summary
 )
 preference
 .
-performClick
+onPreferenceClickListener
+?
+.
+onPreferenceClick
 (
+preference
 )
 verify
 {
