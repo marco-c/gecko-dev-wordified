@@ -3340,7 +3340,6 @@ Speedometer
 3
 |
 Fenix
-Geckoview
 |
 Simpleperf
 |
