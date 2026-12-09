@@ -3099,9 +3099,12 @@ throwable
 >
 onError
 (
-extension
+GeckoWebExtensionException
 .
-id
+describeUpdateError
+(
+throwable
+)
 GeckoWebExtensionException
 (
 throwable
