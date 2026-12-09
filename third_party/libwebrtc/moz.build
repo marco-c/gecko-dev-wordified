@@ -2027,6 +2027,16 @@ libwebrtc
 /
 common_audio
 /
+min_max_operations_gn
+"
+"
+/
+third_party
+/
+libwebrtc
+/
+common_audio
+/
 sinc_resampler_gn
 "
 "
