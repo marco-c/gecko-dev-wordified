@@ -1458,6 +1458,9 @@ MediaSourceInterface
 :
 :
 kInitializing
+&
+&
+media_channel_configured_
 )
 {
 if
@@ -1488,6 +1491,10 @@ move
 (
 ssrc
 )
+;
+media_channel_configured_
+=
+true
 ;
 source_
 -
