@@ -759,6 +759,26 @@ IntentReceiverActivity
 "
             
 )
+            
+self
+.
+launcher_activity
+=
+"
+org
+.
+mozilla
+.
+fenix
+/
+org
+.
+mozilla
+.
+fenix
+.
+App
+"
         
 elif
 self
@@ -793,6 +813,34 @@ apps
 chrome
 .
 IntentDispatcher
+"
+            
+)
+            
+self
+.
+launcher_activity
+=
+(
+                
+"
+com
+.
+android
+.
+chrome
+/
+com
+.
+google
+.
+android
+.
+apps
+.
+chrome
+.
+Main
 "
             
 )
@@ -842,9 +890,20 @@ VIEW
 d
 "
         
+#
+The
+intent
+that
+tapping
+the
+launcher
+icon
+sends
+.
+        
 self
 .
-view_intent_command
+launcher_intent_command
 =
 (
             
@@ -861,7 +920,7 @@ n
 {
 self
 .
-package_and_activity
+launcher_activity
 }
 -
 a
@@ -875,7 +934,16 @@ intent
 .
 action
 .
-VIEW
+MAIN
+-
+c
+android
+.
+intent
+.
+category
+.
+LAUNCHER
 "
         
 )
@@ -2128,7 +2196,7 @@ homeview_startup
             
 self
 .
-open_browser_with_view_intent
+open_browser_with_launcher_intent
 (
 )
         
@@ -2898,7 +2966,7 @@ sleep
 )
     
 def
-open_browser_with_view_intent
+open_browser_with_launcher_intent
 (
 self
 )
@@ -2912,7 +2980,7 @@ shell
 (
 self
 .
-view_intent_command
+launcher_intent_command
 )
         
 time
