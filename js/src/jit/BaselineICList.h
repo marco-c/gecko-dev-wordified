@@ -225,6 +225,11 @@ ToPropertyKey
 \
 _
 (
+CloneObject
+)
+\
+_
+(
 Rest
 )
 \

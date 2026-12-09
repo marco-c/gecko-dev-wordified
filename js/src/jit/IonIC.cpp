@@ -616,6 +616,12 @@ case
 CacheKind
 :
 :
+CloneObject
+:
+case
+CacheKind
+:
+:
 Lambda
 :
 case

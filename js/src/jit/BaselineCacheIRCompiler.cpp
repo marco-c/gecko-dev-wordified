@@ -11796,6 +11796,12 @@ case
 CacheKind
 :
 :
+CloneObject
+:
+case
+CacheKind
+:
+:
 GetIterator
 :
 case
