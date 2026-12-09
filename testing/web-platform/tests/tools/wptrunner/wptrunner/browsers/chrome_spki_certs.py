@@ -32,11 +32,9 @@ pem
 WPT_FINGERPRINT
 =
 '
-WXjEgm6G9rSgRQQVGbD5q
-+
-zOszPmv3ZBSfaIAMv
-+
-bY8
+QmZDY3z5duiCARsIIj5WSN1
+/
+kBwrabrSFMuYZUdVEEE
 =
 '
 #
