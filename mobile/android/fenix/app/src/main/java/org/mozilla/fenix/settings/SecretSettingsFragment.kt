@@ -2343,13 +2343,6 @@ pref_key_open_links_in_video_sharing_feature_enabled
 .
 apply
 {
-isVisible
-=
-Config
-.
-channel
-.
-isDebug
 isChecked
 =
 settings
