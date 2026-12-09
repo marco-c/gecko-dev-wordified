@@ -357,12 +357,6 @@ mDescriptor
 ;
 RefPtr
 <
-GLTextureSource
->
-mTextureSource
-;
-RefPtr
-<
 DMABufSurface
 >
 mSurface

@@ -2534,13 +2534,6 @@ cpp
 "
 ipc
 /
-CompositorBench
-.
-cpp
-"
-"
-ipc
-/
 CompositorBridgeChild
 .
 cpp
