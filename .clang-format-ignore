@@ -854,12 +854,6 @@ angle
 *
 gfx
 /
-cairo
-/
-.
-*
-gfx
-/
 graphite2
 /
 .
@@ -1458,6 +1452,12 @@ conversion
 double
 -
 conversion
+/
+.
+*
+mfbt
+/
+zmij
 /
 .
 *

@@ -3307,16 +3307,6 @@ WebGL
 headers
 "
 /
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
-"
-/
 layout
 /
 base

@@ -204,16 +204,6 @@ canvas
 /
 gfx
 /
-cairo
-/
-cairo
-/
-src
-"
-"
-/
-gfx
-/
 layers
 /
 d3d11

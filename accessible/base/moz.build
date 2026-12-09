@@ -523,16 +523,6 @@ accessible
 /
 atk
 "
-"
-/
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
 ]
 elif
 CONFIG

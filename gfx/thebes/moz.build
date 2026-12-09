@@ -1231,16 +1231,6 @@ xml
 "
 "
 /
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
-"
-/
 image
 /
 encoders
@@ -1299,7 +1289,7 @@ CXXFLAGS
 CONFIG
 [
 "
-CAIRO_FT_CFLAGS
+FT2_CFLAGS
 "
 ]
 if

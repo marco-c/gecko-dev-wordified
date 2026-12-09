@@ -372,16 +372,6 @@ ipc
 "
 "
 /
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
-"
-/
 ipc
 /
 glue

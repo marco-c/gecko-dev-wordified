@@ -610,10 +610,6 @@ checkout
 /
 gfx
 /
-cairo
-/
-gfx
-/
 graphite2
 /
 gfx
@@ -623,10 +619,6 @@ harfbuzz
 gfx
 /
 ots
-/
-gfx
-/
-pixman
 /
 gfx
 /
@@ -1175,6 +1167,10 @@ double
 -
 conversion
 /
+mfbt
+/
+zmij
+/
 mobile
 /
 android
@@ -1693,14 +1689,6 @@ toolkit
 components
 /
 ml
-/
-vendor
-/
-toolkit
-/
-components
-/
-normandy
 /
 vendor
 /

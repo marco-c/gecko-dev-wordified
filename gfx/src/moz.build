@@ -438,16 +438,6 @@ for
 ContentChild
 .
 h
-"
-/
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
 ]
 FINAL_LIBRARY
 =

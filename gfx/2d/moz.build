@@ -1245,7 +1245,7 @@ CXXFLAGS
 CONFIG
 [
 "
-CAIRO_FT_CFLAGS
+FT2_CFLAGS
 "
 ]
 LOCAL_INCLUDES
@@ -1261,16 +1261,6 @@ LOCAL_INCLUDES
 +
 =
 [
-"
-/
-gfx
-/
-cairo
-/
-cairo
-/
-src
-"
 "
 /
 third_party
