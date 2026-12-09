@@ -4892,6 +4892,9 @@ searchbar
 "
 newtab_searchbar
 "
+"
+private_newtab_searchbar
+"
 ]
 /
 *

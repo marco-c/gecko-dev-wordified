@@ -620,6 +620,9 @@ supportedSAPs
 newtab_searchbar
 "
 "
+private_newtab_searchbar
+"
+"
 searchbar
 "
 "
@@ -660,6 +663,9 @@ supportedSAPs
 [
 "
 newtab_searchbar
+"
+"
+private_newtab_searchbar
 "
 "
 smartbar
@@ -738,6 +744,9 @@ supportedSAPs
 [
 "
 newtab_searchbar
+"
+"
+private_newtab_searchbar
 "
 "
 searchbar
@@ -860,6 +869,9 @@ supportedSAPs
 newtab_searchbar
 "
 "
+private_newtab_searchbar
+"
+"
 searchbar
 "
 "
@@ -903,6 +915,9 @@ supportedSAPs
 [
 "
 newtab_searchbar
+"
+"
+private_newtab_searchbar
 "
 "
 smartbar
@@ -1178,6 +1193,9 @@ supportedSAPs
 newtab_searchbar
 "
 "
+private_newtab_searchbar
+"
+"
 searchbar
 "
 "
@@ -1370,6 +1388,9 @@ supportedSAPs
 newtab_searchbar
 "
 "
+private_newtab_searchbar
+"
+"
 searchbar
 "
 "
@@ -1490,6 +1511,9 @@ supportedSAPs
 newtab_searchbar
 "
 "
+private_newtab_searchbar
+"
+"
 searchbar
 "
 "
@@ -1566,6 +1590,9 @@ supportedSAPs
 [
 "
 newtab_searchbar
+"
+"
+private_newtab_searchbar
 "
 "
 searchbar

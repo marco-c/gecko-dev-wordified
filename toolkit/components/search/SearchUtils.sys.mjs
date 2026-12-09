@@ -187,7 +187,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 SearchUtils
@@ -1445,6 +1445,11 @@ text_selection
 context
 "
 newtab_searchbar
+:
+"
+newtab
+"
+private_newtab_searchbar
 :
 "
 newtab

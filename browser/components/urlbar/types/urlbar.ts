@@ -296,8 +296,13 @@ UrlbarTelemetrySapName
 type
 UrlbarSapName
 =
+|
 "
 newtab_searchbar
+"
+|
+"
+private_newtab_searchbar
 "
 |
 "

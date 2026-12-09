@@ -9955,6 +9955,11 @@ case
 newtab_searchbar
 "
 :
+case
+"
+private_newtab_searchbar
+"
+:
 {
 /
 /

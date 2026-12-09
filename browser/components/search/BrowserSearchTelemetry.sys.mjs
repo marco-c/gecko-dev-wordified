@@ -653,6 +653,15 @@ newtab
 -
 searchbar
 "
+private_newtab_searchbar
+:
+"
+private
+-
+newtab
+-
+searchbar
+"
 searchbar
 :
 "
@@ -2111,6 +2120,11 @@ break
 case
 "
 errorpage
+"
+:
+case
+"
+private_newtab_searchbar
 "
 :
 case
