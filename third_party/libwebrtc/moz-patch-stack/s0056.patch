@@ -349,10 +349,10 @@ frame_buffer
 .
 cc
 index
-8c6cca0558
+3727a9633a
 .
 .
-95ec152f66
+387ebcf0b1
 100644
 -
 -
@@ -669,10 +669,10 @@ size
 )
 ;
 -
-283
+282
 6
 +
-301
+300
 7
 void
 FrameBuffer
