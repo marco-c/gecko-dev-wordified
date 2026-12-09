@@ -85,6 +85,15 @@ include
 "
 mozilla
 /
+Array
+.
+h
+"
+#
+include
+"
+mozilla
+/
 Maybe
 .
 h
@@ -547,9 +556,10 @@ stats
 using
 SSLTokensCacheCertHash
 =
-CopyableTArray
+Array
 <
 uint8_t
+32
 >
 ;
 /
