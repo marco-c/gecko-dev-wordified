@@ -166,14 +166,16 @@ _echConfig
         
 self
 .
-_isMochitest
+_mochitestHttpPort
 =
 options
-[
+.
+get
+(
 "
-isMochitest
+mochitestHttpPort
 "
-]
+)
         
 self
 .
@@ -462,7 +464,10 @@ try
 if
 self
 .
-_isMochitest
+_mochitestHttpPort
+is
+not
+None
 :
                 
 self
@@ -474,9 +479,12 @@ MOZ_HTTP3_MOCHITEST
 "
 ]
 =
-"
-1
-"
+str
+(
+self
+.
+_mochitestHttpPort
+)
             
 if
 self
@@ -2054,16 +2062,6 @@ ports
 +
 )
 "
-        
-options
-[
-"
-dstServerPort
-"
-]
-=
--
-1
         
 options
 [
