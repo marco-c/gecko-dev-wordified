@@ -127,14 +127,6 @@ compose
 .
 material3
 .
-Surface
-import
-androidx
-.
-compose
-.
-material3
-.
 Text
 import
 androidx
@@ -696,8 +688,6 @@ null
 )
 FirefoxTheme
 {
-Surface
-{
 NimbusExperiments
 (
 experiments
@@ -752,6 +742,5 @@ onExperimentClick
 {
 }
 )
-}
 }
 }

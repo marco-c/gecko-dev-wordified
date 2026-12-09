@@ -253,9 +253,6 @@ clickSettingsButton
 }
 .
 openExperimentsMenu
-(
-composeTestRule
-)
 {
 verifyExperimentEnrolled
 (
@@ -335,9 +332,6 @@ clickSettingsButton
 }
 .
 openExperimentsMenu
-(
-composeTestRule
-)
 {
 verifyExperimentEnrolled
 (
@@ -367,9 +361,6 @@ clickSettingsButton
 }
 .
 openExperimentsMenu
-(
-composeTestRule
-)
 {
 verifyExperimentExists
 (
@@ -403,9 +394,6 @@ clickSettingsButton
 }
 .
 openExperimentsMenu
-(
-composeTestRule
-)
 {
 verifyExperimentExists
 (
