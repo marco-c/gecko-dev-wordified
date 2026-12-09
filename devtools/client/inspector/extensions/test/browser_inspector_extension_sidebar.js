@@ -740,6 +740,9 @@ sidebar
 .
 setExpressionResult
 (
+toolbox
+.
+target
 evalResult
 "
 Expected
@@ -812,6 +815,9 @@ sidebar
 .
 setExpressionResult
 (
+toolbox
+.
+target
 evalResult
 )
 ;
@@ -1266,6 +1272,9 @@ sidebar
 .
 setExpressionResult
 (
+toolbox
+.
+target
 evalResult
 )
 ;
@@ -1389,6 +1398,9 @@ sidebar
 .
 setExpressionResult
 (
+toolbox
+.
+target
 evalResult
 )
 ;
@@ -1553,6 +1565,9 @@ sidebar
 .
 setExpressionResult
 (
+toolbox
+.
+target
 evalResult
 )
 ;

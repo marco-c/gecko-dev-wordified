@@ -467,6 +467,7 @@ const
 {
 iframeURL
 object
+targetFront
 expressionResult
 rootTitle
 viewMode
@@ -529,6 +530,7 @@ sidebarContentEl
 ExpressionResultView
 (
 {
+targetFront
 expressionResult
 rootTitle
 serviceContainer

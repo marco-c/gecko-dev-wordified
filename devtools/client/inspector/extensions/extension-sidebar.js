@@ -1069,6 +1069,7 @@ sidebar
 /
 setExpressionResult
 (
+targetFront
 expressionResult
 rootTitle
 )
@@ -1110,6 +1111,7 @@ updateExpressionResultView
 this
 .
 id
+targetFront
 expressionResult
 rootTitle
 )

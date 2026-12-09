@@ -167,6 +167,7 @@ EXTENSION_SIDEBAR_EXPRESSION_RESULT_VIEW_UPDATE
 sidebar
 {
 sidebarId
+targetFront
 expressionResult
 rootTitle
 }
@@ -217,6 +218,7 @@ grip
 -
 view
 "
+targetFront
 expressionResult
 rootTitle
 }
