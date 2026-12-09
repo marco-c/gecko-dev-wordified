@@ -44187,7 +44187,7 @@ operand_size
 {
 /
 /
-Uint32_t
+uint32_t
 x1
 =
 0x00FF00FF
@@ -44424,14 +44424,14 @@ else
 {
 /
 /
-uinx24_t
+uint64_t
 x1
 =
 0x0000FFFF0000FFFFl
 ;
 /
 /
-uinx24_t
+uint64_t
 x1
 =
 0x00FF00FF00FF00FFl
