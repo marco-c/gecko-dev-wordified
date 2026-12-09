@@ -7274,7 +7274,7 @@ flow
 )
 ;
 }
-MOZ_ASSERT
+MOZ_RELEASE_ASSERT
 (
 !
 kidStatus
@@ -7283,7 +7283,7 @@ IsInlineBreakBefore
 (
 )
 "
-ShouldAvoidBreakInside
+CanBreakBefore
 should
 prevent
 this

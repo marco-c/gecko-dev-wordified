@@ -66558,8 +66558,13 @@ itemStartRow
 0
 &
 &
-!
-isTopOfPage
+CanBreakBefore
+(
+*
+aGridRI
+.
+mReflowInput
+)
 )
 |
 |
