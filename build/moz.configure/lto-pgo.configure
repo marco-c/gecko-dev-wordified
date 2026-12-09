@@ -915,12 +915,6 @@ target_is_windows
 pgo_temporal
 orderfile_path
 )
-imports
-(
-"
-multiprocessing
-"
-)
 def
 pgo_flags
 (
