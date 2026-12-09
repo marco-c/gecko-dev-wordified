@@ -431,6 +431,16 @@ mozilla
 .
 fenix
 .
+messaging
+.
+NoOpMessageController
+import
+org
+.
+mozilla
+.
+fenix
+.
 theme
 .
 FirefoxTheme
@@ -2129,6 +2139,9 @@ onLocationClicked
 isLocationSelectionEnabled
 =
 isLocationSelectionEnabled
+messageController
+=
+NoOpMessageController
 )
 }
 }
