@@ -1794,16 +1794,6 @@ kNumMediaPackets
 media_packets
 )
 ;
-std
-:
-:
-list
-<
-Packet
-*
->
-fec_packets
-=
 EncodeFec
 (
 media_packets

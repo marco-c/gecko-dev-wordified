@@ -1210,17 +1210,6 @@ std
 :
 :
 string
-modifier
-=
-"
-_api_call_duration
-"
-;
-const
-std
-:
-:
-string
 sample_rate_name
 =
 "

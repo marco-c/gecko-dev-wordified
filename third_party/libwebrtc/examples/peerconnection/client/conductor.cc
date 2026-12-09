@@ -2656,12 +2656,6 @@ std
 string
 type_str
 ;
-std
-:
-:
-string
-json_object
-;
 webrtc
 :
 :

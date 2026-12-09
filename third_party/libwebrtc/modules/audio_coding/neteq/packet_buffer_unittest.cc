@@ -2452,9 +2452,6 @@ start_ts
 ts_increment
 )
 ;
-PacketList
-list
-;
 const
 int
 payload_len
