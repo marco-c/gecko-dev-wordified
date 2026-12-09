@@ -1871,6 +1871,7 @@ CodeKind
 :
 :
 Baseline
+localTracingSlots_
 )
 ;
 if
@@ -1890,14 +1891,6 @@ return
 nullptr
 ;
 }
-newStubCode
--
->
-setLocalTracingSlots
-(
-localTracingSlots_
-)
-;
 return
 newStubCode
 ;

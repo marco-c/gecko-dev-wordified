@@ -4332,6 +4332,7 @@ CodeKind
 :
 :
 Ion
+localTracingSlots_
 )
 )
 ;
@@ -4352,14 +4353,6 @@ return
 nullptr
 ;
 }
-newStubCode
--
->
-setLocalTracingSlots
-(
-localTracingSlots_
-)
-;
 for
 (
 CodeOffset

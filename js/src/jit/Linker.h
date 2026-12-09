@@ -244,6 +244,10 @@ JSContext
 cx
 CodeKind
 kind
+uint8_t
+localTracingSlots
+=
+0
 )
 ;
 }
