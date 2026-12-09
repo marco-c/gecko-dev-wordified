@@ -439,9 +439,6 @@ override
 bool
 ShouldRoundXOffset
 (
-cairo_t
-*
-aCairo
 )
 const
 override

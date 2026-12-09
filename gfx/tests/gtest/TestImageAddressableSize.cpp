@@ -902,7 +902,7 @@ SRGB
 BackendType
 :
 :
-CAIRO
+SKIA
 LayersBackend
 :
 :
