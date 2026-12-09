@@ -30366,7 +30366,7 @@ RTC_DCHECK_DISALLOW_THREAD_BLOCKING_CALLS
 check
 .
 auto
-worker_thread
+network_thread
 =
 Thread
 :
@@ -30375,7 +30375,7 @@ Create
 (
 )
 ;
-worker_thread
+network_thread
 -
 >
 Start
@@ -30390,7 +30390,7 @@ FakePeerConnectionForStats
 >
 (
 env_
-worker_thread
+network_thread
 .
 get
 (
@@ -30496,7 +30496,7 @@ signaling_thread
 pc_
 -
 >
-worker_thread
+network_thread
 (
 )
 "
@@ -30534,17 +30534,17 @@ nullptr
 ;
 {
 ScopedOperationsBatcher
-worker_tasks
+network_tasks
 (
 pc_
 -
 >
-worker_thread
+network_thread
 (
 )
 )
 ;
-worker_tasks
+network_tasks
 .
 Add
 (
@@ -30583,7 +30583,7 @@ get
 }
 )
 ;
-worker_tasks
+network_tasks
 .
 AddWithFinalizer
 (

@@ -1451,16 +1451,6 @@ const
 =
 0
 ;
-virtual
-Thread
-*
-worker_thread
-(
-)
-const
-=
-0
-;
 /
 /
 Returns
