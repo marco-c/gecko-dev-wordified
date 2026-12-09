@@ -6987,6 +6987,9 @@ visit_date
 '
 unixepoch
 '
+'
+localtime
+'
 )
 AS
 INTEGER
@@ -7268,6 +7271,9 @@ visit_date
 1e6
 '
 unixepoch
+'
+'
+localtime
 '
 )
 AS
@@ -7565,6 +7571,9 @@ visit_date
 '
 unixepoch
 '
+'
+localtime
+'
 )
 AS
 INTEGER
@@ -7846,6 +7855,9 @@ visit_date
 1e6
 '
 unixepoch
+'
+'
+localtime
 '
 )
 AS
