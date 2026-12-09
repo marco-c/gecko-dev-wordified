@@ -116,7 +116,7 @@ chromium_revision
 '
 :
 '
-9c3f6012eb86a4b18f94fca5973e34078ae20692
+efba6c57cc5f2d33885a85cc010d665b363c8db9
 '
 #
 Fetch
@@ -410,7 +410,7 @@ siso_version
 '
 git_revision
 :
-59d84e3b054313652b74928f5a9c550f4a951723
+3025be9c477069426f08b8235e9545d5b20afd0f
 '
 #
 CPython
@@ -608,7 +608,7 @@ chromium
 src
 /
 build
-35789112790c8911d7597974e932f12435011cb5
+48443f81d68794672fdffb69e50830c3b58450d2
 '
 '
 src
@@ -728,7 +728,7 @@ chromium
 src
 /
 ios
-b00c076e02b95b402b4c0facb4333a5187e37e7f
+717ae557775189aac3e6b2ac6c4e2208ec6d0d00
 '
 '
 condition
@@ -760,7 +760,7 @@ chromium
 src
 /
 testing
-deb714af5f952f89dde981c98d578cb80beba042
+f450d57a6386853eda64bec71fbbc3d2b8886ed3
 '
 '
 src
@@ -784,7 +784,7 @@ chromium
 src
 /
 third_party
-4082f533560411a56aed1767d314adccd6c56b3c
+b225adebf5cd655759d5f1261ad0c4f3836ccfa9
 '
 '
 src
@@ -2985,7 +2985,7 @@ compiler
 rt
 .
 git
-1de801eb15788ba70f4d82c0ac049b920bbbc418
+bdd89d6424ce9a2104cd442636724424b5be638a
 '
 '
 src
@@ -3106,7 +3106,7 @@ project
 libc
 .
 git
-9818db3835156dd5aa1091a61efe7144dec5dbad
+5322e135ddf99db94652b3f1010e349722efe53a
 '
 '
 src
@@ -4011,7 +4011,7 @@ com
 catapult
 .
 git
-0ee81160e4e1b49d26814768d7782554e95c56fa
+219a4a4ea8d5e0f36272eb1d39052d32343fb58b
 '
 '
 src
@@ -4371,7 +4371,7 @@ harfbuzz
 harfbuzz
 .
 git
-9baef4fc09866ad3ec65ccead2091bc9787c6a1d
+8aef2337b5fd3b9fc53d33b32db95ebf422d1e6c
 '
 '
 src
@@ -5955,7 +5955,7 @@ chromium
 src
 /
 tools
-7dd973e97cd1e9eed782ee54c87405249d678593
+e28a12eca73665dcfa71ee54aed7110433a63a16
 '
 '
 src
