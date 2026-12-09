@@ -75,7 +75,7 @@ nimbus
 .
 messaging
 .
-Message
+MessageAction
 import
 org
 .
@@ -280,14 +280,17 @@ override
 fun
 onMessagePressed
 (
-message
+id
 :
-Message
+String
 actionName
 :
 MessageController
 .
 ActionName
+messageAction
+:
+MessageAction
 )
 {
 appStore
@@ -296,8 +299,6 @@ dispatch
 (
 MessageClicked
 (
-message
-.
 id
 actionName
 .

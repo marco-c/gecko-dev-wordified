@@ -2403,6 +2403,16 @@ messageController
 onMessagePressed
 (
 it
+.
+id
+MessageController
+.
+ActionName
+.
+PRIMARY_BUTTON
+it
+.
+messageAction
 )
 }
 onDismiss
