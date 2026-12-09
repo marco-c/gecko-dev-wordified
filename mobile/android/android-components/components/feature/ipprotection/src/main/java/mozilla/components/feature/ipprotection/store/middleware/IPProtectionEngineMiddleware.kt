@@ -729,6 +729,12 @@ IPProtectionAction
 .
 AccountAction
 .
+RequestAuthentication
+is
+IPProtectionAction
+.
+AccountAction
+.
 AccountReadyForEnrollment
 is
 IPProtectionAction

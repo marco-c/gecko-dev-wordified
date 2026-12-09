@@ -2899,6 +2899,13 @@ components
 backgroundServices
 .
 syncConfig
+ipProtection
+=
+components
+.
+ipProtection
+.
+feature
 coroutineScope
 =
 lifecycleScope

@@ -440,6 +440,12 @@ IPProtectionAction
 .
 AccountAction
 .
+RequestAuthentication
+is
+IPProtectionAction
+.
+AccountAction
+.
 AccountManagerStateChanged
 is
 IPProtectionAction
