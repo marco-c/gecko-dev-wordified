@@ -18329,6 +18329,14 @@ rtc_media_tests_utils
 /
 p2p
 :
+dtls_transport
+"
+"
+.
+.
+/
+p2p
+:
 dtls_transport_internal
 "
 "
