@@ -485,6 +485,10 @@ condition
 fuzzy_if_condition
 )
 :
+#
+noqa
+:
+PLR0912
         
 "
 "
@@ -1308,6 +1312,11 @@ condition
 fuzzy_if_condition
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

@@ -2651,6 +2651,11 @@ args
 oskey
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "
@@ -2707,7 +2712,7 @@ want
 the
 ability
 to
-eiter
+either
 :
         
 -
@@ -2829,7 +2834,7 @@ the
 list
 of
 all
-availble
+available
 tests
     
 and
@@ -3134,7 +3139,7 @@ name
 provided
 on
 the
-commmand
+command
 line
     
 if
@@ -3352,7 +3357,7 @@ the
 TOML
 can
 be
-overriden
+overridden
 when
 debug
 -

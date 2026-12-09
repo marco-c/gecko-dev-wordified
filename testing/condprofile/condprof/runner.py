@@ -66,25 +66,13 @@ creation
 "
 "
 import
+asyncio
+import
 os
 import
 shutil
 import
-asyncio
-import
 mozversion
-from
-condprof
-.
-creator
-import
-ProfileCreator
-from
-condprof
-.
-desktop
-import
-DesktopEnv
 from
 condprof
 .
@@ -100,6 +88,32 @@ Changelog
 from
 condprof
 .
+client
+import
+ProfileNotFoundError
+read_changelog
+from
+condprof
+.
+creator
+import
+ProfileCreator
+from
+condprof
+.
+customization
+import
+find_customization
+get_customizations
+from
+condprof
+.
+desktop
+import
+DesktopEnv
+from
+condprof
+.
 scenarii
 import
 scenarii
@@ -108,23 +122,9 @@ condprof
 .
 util
 import
-logger
-get_current_platform
 extract_from_dmg
-from
-condprof
-.
-customization
-import
-get_customizations
-find_customization
-from
-condprof
-.
-client
-import
-read_changelog
-ProfileNotFoundError
+get_current_platform
+logger
 class
 Runner
 :
@@ -422,7 +422,7 @@ None
 :
                 
 raise
-IOError
+OSError
 (
 f
 "
@@ -458,7 +458,7 @@ scenarii
 :
             
 raise
-IOError
+OSError
 (
 f
 "
@@ -595,7 +595,7 @@ firefox
 :
                 
 raise
-IOError
+OSError
 (
 f
 "
@@ -719,7 +719,7 @@ geckodriver
 :
             
 raise
-IOError
+OSError
 (
 f
 "
@@ -1279,6 +1279,10 @@ archive
 def
 run
 (
+#
+noqa
+:
+PLR0913
     
 archive
     

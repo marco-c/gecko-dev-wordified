@@ -261,6 +261,10 @@ results
 def
 __init__
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -2571,7 +2575,7 @@ files
 if
 running
 a
-profling
+profiling
 job
         
 if
@@ -3921,6 +3925,10 @@ tags
 def
 parse_browsertime_json
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -6387,6 +6395,11 @@ tests
 test_names
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

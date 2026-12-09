@@ -2575,6 +2575,11 @@ False
 def
 etlparser
 (
+#
+noqa
+:
+PLR0912
+PLR0913
     
 xperf_path
     

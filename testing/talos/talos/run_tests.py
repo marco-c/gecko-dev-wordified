@@ -771,6 +771,11 @@ config
 browser_config
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "
@@ -2444,7 +2449,7 @@ prefs
 for
 pageloader
 test
-setings
+settings
 (
 doesn
 '
@@ -3710,7 +3715,8 @@ compare
 the
 subtests
 against
-eachother
+each
+other
 (
 base
 vs
@@ -4301,7 +4307,7 @@ to
 fake
 '
 three
-seprate
+separate
 test
 results
 .

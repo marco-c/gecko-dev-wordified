@@ -2768,6 +2768,10 @@ BUGZILLA_DISABLE
 def
 __init__
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -4445,6 +4449,11 @@ abs_path
 def
 run
 (
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
         
@@ -6677,6 +6686,11 @@ label
 def
 get_failures
 (
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
         
@@ -10118,6 +10132,10 @@ updateinfo
 def
 generate_bugzilla_comment
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -11362,6 +11380,12 @@ manifest
 def
 skip_failure
 (
+#
+noqa
+:
+PLR0912
+PLR0913
+PLR0915
         
 self
         

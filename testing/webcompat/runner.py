@@ -75,6 +75,10 @@ geckoview_example
 def
 run
 (
+#
+noqa
+:
+PLR0913
     
 logger
     

@@ -1985,6 +1985,11 @@ setup_argument_parser
 def
 run_mochitest_general
 (
+#
+noqa
+:
+PLR0912
+PLR0915
     
 command_context
 flavor

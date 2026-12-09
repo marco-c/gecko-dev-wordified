@@ -2163,6 +2163,10 @@ browserEnv
 def
 runApp
 (
+#
+noqa
+:
+PLR0913
         
 self
         

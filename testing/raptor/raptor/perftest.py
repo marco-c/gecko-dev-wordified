@@ -360,6 +360,10 @@ browsertime
 def
 __init__
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -1797,7 +1801,7 @@ asyncio
 The
 following
 import
-patchs
+patches
 an
 issue
 with

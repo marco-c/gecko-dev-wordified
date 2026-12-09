@@ -4410,7 +4410,7 @@ Unit
 unit
 }
 not
-suported
+supported
 "
 )
         
@@ -12030,7 +12030,8 @@ be
 available
                     
 #
-everytime
+every
+time
 ;
 the
 raptor
@@ -13953,7 +13954,7 @@ new
 combined
 result
 with
-intial
+initial
 cycle
 replicates
 "
@@ -14851,6 +14852,11 @@ self
 test_names
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "
