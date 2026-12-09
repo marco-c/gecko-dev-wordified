@@ -3643,10 +3643,16 @@ self
 .
 check_for_crashes
 (
+            
 symbolsPath
 rpm
 .
-last_test_seen
+test_in_flight
+or
+options
+.
+suite
+        
 )
         
 if
