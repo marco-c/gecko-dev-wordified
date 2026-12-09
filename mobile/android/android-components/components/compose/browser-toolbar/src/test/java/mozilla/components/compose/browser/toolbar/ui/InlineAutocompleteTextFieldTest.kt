@@ -2696,7 +2696,7 @@ text
 /
 /
 Each
-gesture
+branch
 is
 covered
 along
