@@ -1346,13 +1346,6 @@ rememberUpdatedState
 suggestion
 )
 val
-currentUseSuggestion
-by
-rememberUpdatedState
-(
-useSuggestion
-)
-val
 currentOnUrlEdit
 by
 rememberUpdatedState
@@ -1953,7 +1946,7 @@ suggestion
 suggestionText
 shouldUseSuggestion
 =
-currentUseSuggestion
+useSuggestion
 )
 if
 (
@@ -2181,7 +2174,7 @@ suggestion
 suggestionText
 shouldUseSuggestion
 =
-currentUseSuggestion
+useSuggestion
 )
 )
 {
@@ -2394,7 +2387,7 @@ currentSuggestion
 shouldUseSuggestion
 =
 {
-currentUseSuggestion
+useSuggestion
 }
 onSuggestionVisibilityChangeRequest
 =
@@ -2425,7 +2418,7 @@ currentSuggestion
 shouldUseSuggestion
 =
 {
-currentUseSuggestion
+useSuggestion
 }
 textColor
 =
