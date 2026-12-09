@@ -41,7 +41,7 @@ source
 .
 firefox
 .
-com
+dev
 .
 The
 documentation

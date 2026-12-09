@@ -121,7 +121,7 @@ source
 .
 firefox
 .
-com
+dev
 /
 docs
 /

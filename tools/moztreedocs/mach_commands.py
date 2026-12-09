@@ -239,7 +239,7 @@ source
 .
 firefox
 .
-com
+dev
 /
 "
 #
