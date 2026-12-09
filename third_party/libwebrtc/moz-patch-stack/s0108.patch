@@ -136,10 +136,10 @@ call
 .
 h
 index
-01aaa4d215
+daa099f09b
 .
 .
-aa6028352c
+988211194d
 100644
 -
 -
@@ -250,11 +250,6 @@ optional
 int64_t
 >
 ccfb_messages_sent
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -264,11 +259,6 @@ optional
 int64_t
 >
 ccfb_messages_received
-=
-std
-:
-:
-nullopt
 ;
 flat_map
 <

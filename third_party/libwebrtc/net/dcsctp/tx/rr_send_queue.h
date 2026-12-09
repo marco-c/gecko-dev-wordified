@@ -1823,11 +1823,6 @@ optional
 MID
 >
 mid
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -1837,11 +1832,6 @@ optional
 SSN
 >
 ssn
-=
-std
-:
-:
-nullopt
 ;
 /
 /

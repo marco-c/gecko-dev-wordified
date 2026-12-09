@@ -889,11 +889,6 @@ optional
 Timestamp
 >
 last_captured_frame_time_
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -903,11 +898,6 @@ optional
 Timestamp
 >
 last_encoded_frame_time_
-=
-std
-:
-:
-nullopt
 ;
 std
 :

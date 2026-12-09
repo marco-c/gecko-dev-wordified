@@ -595,11 +595,6 @@ optional
 Frame
 >
 prev_frame_
-=
-std
-:
-:
-nullopt
 ;
 TimeSeries
 time_series_

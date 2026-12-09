@@ -3676,11 +3676,6 @@ optional
 VideoResolution
 >
 default_resolution_
-=
-std
-:
-:
-nullopt
 ;
 std
 :

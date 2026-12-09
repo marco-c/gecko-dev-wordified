@@ -2910,11 +2910,6 @@ optional
 StreamId
 >
 sid
-=
-std
-:
-:
-nullopt
 ;
 if
 (

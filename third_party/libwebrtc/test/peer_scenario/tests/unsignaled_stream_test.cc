@@ -1400,11 +1400,6 @@ optional
 RtpHeaderExtensionId
 >
 mid_header_extension_id
-=
-std
-:
-:
-nullopt
 ;
 signaling
 .

@@ -4435,11 +4435,6 @@ optional
 int
 >
 rms_error_override
-=
-std
-:
-:
-nullopt
 ;
 if
 (

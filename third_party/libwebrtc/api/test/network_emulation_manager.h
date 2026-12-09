@@ -538,11 +538,6 @@ std
 string
 >
 name
-=
-std
-:
-:
-nullopt
 ;
 IpAddressFamily
 generated_ip_family

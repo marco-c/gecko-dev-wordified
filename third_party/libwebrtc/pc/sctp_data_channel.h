@@ -2324,11 +2324,6 @@ RTC_GUARDED_BY
 (
 network_thread_
 )
-=
-std
-:
-:
-nullopt
 ;
 const
 int

@@ -394,11 +394,6 @@ optional
 DurationMs
 >
 lifetime
-=
-std
-:
-:
-nullopt
 ;
 /
 /
@@ -435,11 +430,6 @@ optional
 size_t
 >
 max_retransmissions
-=
-std
-:
-:
-nullopt
 ;
 /
 /

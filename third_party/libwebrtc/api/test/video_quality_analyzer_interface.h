@@ -581,11 +581,6 @@ optional
 int32_t
 >
 decode_time_ms
-=
-std
-:
-:
-nullopt
 ;
 /
 /
@@ -601,11 +596,6 @@ optional
 uint8_t
 >
 qp
-=
-std
-:
-:
-nullopt
 ;
 }
 ;

@@ -1799,11 +1799,6 @@ optional
 TimeDelta
 >
 time_between_captured_frames
-=
-std
-:
-:
-nullopt
 ;
 if
 (
@@ -2894,11 +2889,6 @@ optional
 TimeDelta
 >
 time_between_encoded_frames
-=
-std
-:
-:
-nullopt
 ;
 if
 (

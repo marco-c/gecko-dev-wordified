@@ -1473,11 +1473,6 @@ optional
 int
 >
 resolution_adaptations
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -1487,11 +1482,6 @@ optional
 int
 >
 num_framerate_reductions
-=
-std
-:
-:
-nullopt
 ;
 }
 ;
