@@ -1565,7 +1565,7 @@ os
 "
 linux
 "
-condprof
+os_integration
 =
 False
 )
@@ -1608,7 +1608,7 @@ os
 "
 linux
 "
-condprof
+os_integration
 =
 True
 )
@@ -1648,7 +1648,7 @@ os
 "
 mac
 "
-condprof
+os_integration
 =
 False
 )
@@ -1702,7 +1702,7 @@ os
 "
 android
 "
-condprof
+os_integration
 =
 False
 )
