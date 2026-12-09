@@ -1348,6 +1348,13 @@ CreateFlexfecStreams
 (
 )
 ;
+void
+MaybeSetPreferredRtcpCcAckType
+(
+bool
+has_transport_sequence_number
+)
+;
 /
 /
 Receiver
