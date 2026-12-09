@@ -273,7 +273,6 @@ aSurface
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

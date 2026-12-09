@@ -328,7 +328,6 @@ aColorRange
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

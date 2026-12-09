@@ -448,7 +448,6 @@ aCompositable
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
@@ -486,7 +485,6 @@ aRecycleAllocator
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

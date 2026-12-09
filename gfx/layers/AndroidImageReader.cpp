@@ -3216,7 +3216,6 @@ aHasAlpha
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

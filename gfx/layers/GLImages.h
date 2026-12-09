@@ -190,7 +190,6 @@ aFormat
 :
 Image
 (
-nullptr
 aFormat
 )
 {

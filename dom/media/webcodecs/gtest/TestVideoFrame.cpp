@@ -332,7 +332,6 @@ true
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

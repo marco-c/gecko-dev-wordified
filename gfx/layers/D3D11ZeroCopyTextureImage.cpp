@@ -320,7 +320,6 @@ aColorDepth
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
