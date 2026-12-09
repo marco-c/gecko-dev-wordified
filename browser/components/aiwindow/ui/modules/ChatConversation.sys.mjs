@@ -3055,6 +3055,13 @@ memoriesApplied
 }
 if
 (
+replyMessage
+.
+memoriesApplied
+.
+length
+|
+|
 memoriesApplied
 .
 length
