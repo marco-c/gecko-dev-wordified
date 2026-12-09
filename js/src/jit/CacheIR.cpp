@@ -38636,11 +38636,12 @@ oldSharedShape
 uint32_t
 numNewSlots
 =
-holder
--
->
-numDynamicSlots
+NativeObject
+:
+:
+calculateDynamicSlots
 (
+newShape
 )
 ;
 if
