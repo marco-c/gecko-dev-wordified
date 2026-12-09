@@ -3802,6 +3802,32 @@ persistent_test_window
 =
 test_window
         
+#
+Window
+switching
+alone
+may
+not
+focus
+the
+native
+content
+view
+.
+        
+protocol
+.
+cdp
+.
+execute_cdp_command
+(
+"
+Page
+.
+bringToFront
+"
+)
+        
 return
 test_window
     
