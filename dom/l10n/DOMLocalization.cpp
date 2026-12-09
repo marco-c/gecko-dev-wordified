@@ -3270,7 +3270,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 primaryLocale
 )

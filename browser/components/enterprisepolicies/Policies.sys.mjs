@@ -21114,7 +21114,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 lazy
 .

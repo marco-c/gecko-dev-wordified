@@ -21840,7 +21840,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 localeStr
 )

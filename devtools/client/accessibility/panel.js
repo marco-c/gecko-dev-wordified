@@ -815,7 +815,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 const
 generator

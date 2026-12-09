@@ -579,7 +579,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 client_id
 :
 await

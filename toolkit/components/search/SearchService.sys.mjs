@@ -20499,7 +20499,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 region
 :
 lazy

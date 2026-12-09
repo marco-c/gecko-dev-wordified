@@ -203,7 +203,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 RFPHelper
@@ -1304,7 +1304,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 .
 substr
 (

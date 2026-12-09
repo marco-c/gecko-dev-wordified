@@ -14388,7 +14388,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 let

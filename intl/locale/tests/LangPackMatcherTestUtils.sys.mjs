@@ -499,7 +499,7 @@ stub
 (
 mockable
 "
-getAppLocaleAsBCP47
+getAppLocale
 "
 )
 .

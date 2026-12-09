@@ -217,7 +217,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 AddonSearchEngine
@@ -1735,7 +1735,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 [
 .
 .

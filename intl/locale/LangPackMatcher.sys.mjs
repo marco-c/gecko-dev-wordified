@@ -1799,7 +1799,7 @@ string
 }
 *
 /
-getAppLocaleAsBCP47
+getAppLocale
 (
 )
 {
@@ -1808,7 +1808,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 /
@@ -2266,7 +2266,7 @@ appLocaleRaw
 =
 mockable
 .
-getAppLocaleAsBCP47
+getAppLocale
 (
 )
 ;

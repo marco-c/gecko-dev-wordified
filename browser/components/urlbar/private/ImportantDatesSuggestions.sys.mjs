@@ -632,7 +632,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 {
 year
 :
@@ -710,7 +710,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 {
 weekday
 :

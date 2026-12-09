@@ -10711,7 +10711,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 de
 "
@@ -11106,7 +11106,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 de
 "

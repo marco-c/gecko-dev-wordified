@@ -2550,7 +2550,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 Glean
 .
 intl

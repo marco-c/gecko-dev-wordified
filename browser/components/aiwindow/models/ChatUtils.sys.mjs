@@ -1263,7 +1263,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 const
 timezone

@@ -9095,7 +9095,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 newLocale
 "
 App

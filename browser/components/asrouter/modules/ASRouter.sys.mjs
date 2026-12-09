@@ -5328,7 +5328,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 return
 localeMap
@@ -5504,7 +5504,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 ;
 this
@@ -7696,7 +7696,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 if
 (

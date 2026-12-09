@@ -494,15 +494,6 @@ lastUpdateTime
 TIMER_NAME
 }
 ;
-/
-/
-Use
-the
-same
-update
-interval
-as
-normandy
 const
 RUN_INTERVAL_PREF
 =
@@ -6420,7 +6411,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 async
@@ -7668,7 +7659,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ]
 missingL10nIds
 )

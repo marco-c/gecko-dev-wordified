@@ -476,7 +476,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 value
 :
 "

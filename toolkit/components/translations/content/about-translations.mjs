@@ -102,7 +102,7 @@ features
 /
 *
 global
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 AT_getSupportedLanguages
 AT_log
 AT_getScriptDirection
@@ -10886,7 +10886,7 @@ targetSectionTextArea
 {
 languageTag
 :
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 (
 )
 }
@@ -11731,7 +11731,7 @@ sourceSectionTextArea
 {
 languageTag
 :
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 (
 )
 removeLangAttribute
@@ -11830,7 +11830,7 @@ targetSectionTextArea
 {
 languageTag
 :
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 (
 )
 removeLangAttribute

@@ -6395,7 +6395,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 regionalPrefs
 :
 Services
@@ -6529,10 +6529,15 @@ done
 {
 if
 (
-!
 AppConstants
 .
-MOZ_NORMANDY
+MOZ_BUILD_APP
+!
+=
+=
+"
+browser
+"
 )
 {
 done
@@ -6569,7 +6574,7 @@ mjs
 /
 /
 Get
-Normandy
+Nimbus
 data
 in
 parallel

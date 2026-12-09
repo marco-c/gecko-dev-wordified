@@ -1192,7 +1192,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 .
 startsWith
 (
@@ -2977,7 +2977,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 )
 )

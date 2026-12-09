@@ -4196,7 +4196,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 by
 urlFormatter
 .
@@ -4209,7 +4209,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 if
 (

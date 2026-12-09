@@ -1202,7 +1202,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 Assert
 .

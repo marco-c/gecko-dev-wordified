@@ -2447,7 +2447,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 timezone
 :
 Intl

@@ -1800,7 +1800,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 assistant_limitations
 :
 assistantLimitations

@@ -1467,7 +1467,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 const
 language

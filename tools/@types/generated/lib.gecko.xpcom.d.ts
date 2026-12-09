@@ -93457,7 +93457,7 @@ binding_to
 (
 idl
 attribute
-XPIDL_mozILocaleService_appLocalesAsBCP47
+XPIDL_mozILocaleService_appLocales
 )
 -
 -
@@ -93465,7 +93465,7 @@ XPIDL_mozILocaleService_appLocalesAsBCP47
 *
 /
 readonly
-appLocalesAsBCP47
+appLocales
 :
 string
 [
@@ -93576,7 +93576,7 @@ binding_to
 (
 idl
 attribute
-XPIDL_mozILocaleService_appLocaleAsBCP47
+XPIDL_mozILocaleService_appLocale
 )
 -
 -
@@ -93584,7 +93584,7 @@ XPIDL_mozILocaleService_appLocaleAsBCP47
 *
 /
 readonly
-appLocaleAsBCP47
+appLocale
 :
 string
 ;

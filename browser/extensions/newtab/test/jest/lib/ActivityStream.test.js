@@ -2730,7 +2730,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -3102,7 +3102,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -3177,7 +3177,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -3390,7 +3390,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 ja
@@ -3455,7 +3455,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -3518,7 +3518,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -3613,7 +3613,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -4019,7 +4019,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 cs
@@ -4508,7 +4508,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -4895,7 +4895,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -5165,7 +5165,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -5438,7 +5438,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -5850,7 +5850,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -5977,7 +5977,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -6374,7 +6374,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 locale
 ;
@@ -6469,7 +6469,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 locale
 ;
@@ -6530,7 +6530,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -6690,7 +6690,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 de
@@ -7034,7 +7034,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -7498,7 +7498,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -7788,7 +7788,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 de
@@ -9075,7 +9075,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -9177,7 +9177,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -9388,7 +9388,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -9447,7 +9447,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -9510,7 +9510,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 fr
@@ -9574,7 +9574,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 fr
@@ -9694,7 +9694,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -9796,7 +9796,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -10007,7 +10007,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -10066,7 +10066,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -10129,7 +10129,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 fr
@@ -10193,7 +10193,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 fr
@@ -10281,7 +10281,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -10666,7 +10666,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -10748,7 +10748,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -10815,7 +10815,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -10939,7 +10939,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 no
@@ -11121,7 +11121,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -11222,7 +11222,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -11286,7 +11286,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -11389,7 +11389,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 es
@@ -11491,7 +11491,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 es
@@ -11605,7 +11605,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -11721,7 +11721,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 es
@@ -11819,7 +11819,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 EN
@@ -11919,7 +11919,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 de
@@ -12025,7 +12025,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 "
@@ -12085,7 +12085,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 es
@@ -12314,7 +12314,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 es
@@ -12453,7 +12453,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -12571,7 +12571,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -12728,7 +12728,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 pl
@@ -12825,7 +12825,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -12926,7 +12926,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 pl
@@ -13023,7 +13023,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 pl
@@ -13137,7 +13137,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 de
@@ -13431,7 +13431,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -13561,7 +13561,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en
@@ -13719,7 +13719,7 @@ services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 =
 "
 en

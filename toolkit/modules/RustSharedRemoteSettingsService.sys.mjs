@@ -407,7 +407,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 os
 :
 AppConstants
@@ -921,7 +921,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 if
 (

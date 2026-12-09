@@ -938,7 +938,7 @@ use
 LocaleService
 :
 :
-GetAppLocaleAsBCP47
+GetAppLocale
 .
 *
 /
@@ -980,7 +980,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 reqLocale
 )
@@ -1655,7 +1655,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocale
 )
@@ -1813,7 +1813,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocale
 )
@@ -2033,7 +2033,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocale
 )

@@ -24688,7 +24688,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ]
 ;
 }
@@ -26328,7 +26328,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 Array
 .
 from

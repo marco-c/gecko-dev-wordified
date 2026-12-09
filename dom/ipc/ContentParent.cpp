@@ -18503,7 +18503,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 xpcomInit
 .
@@ -26634,7 +26634,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 appLocales
 )

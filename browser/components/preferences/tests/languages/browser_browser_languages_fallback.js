@@ -1770,7 +1770,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 [
 "
 es
@@ -2097,7 +2097,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 [
 "
 es

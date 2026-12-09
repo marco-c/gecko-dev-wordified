@@ -1767,13 +1767,13 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 exists
 "
 )
@@ -1798,7 +1798,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 "
 }
@@ -1849,7 +1849,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 .
 substr
 (
@@ -1873,7 +1873,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ]
 )
 [
@@ -1883,7 +1883,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 currentLanguageCode
 should

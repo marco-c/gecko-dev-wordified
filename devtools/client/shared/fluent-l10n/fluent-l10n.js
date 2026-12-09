@@ -197,10 +197,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
-[
-0
-]
+appLocale
 ;
 document
 .
@@ -251,7 +248,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 const
 generator

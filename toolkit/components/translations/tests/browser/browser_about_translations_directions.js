@@ -360,7 +360,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 value
 :
 "
@@ -640,7 +640,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 value
 :
 "

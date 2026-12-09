@@ -2679,7 +2679,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 pageText
 :
 request
@@ -3512,7 +3512,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 fields
 :
 JSON

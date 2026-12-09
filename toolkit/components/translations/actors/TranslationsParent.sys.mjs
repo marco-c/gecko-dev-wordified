@@ -12472,7 +12472,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 !
 =
 =
@@ -12486,7 +12486,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 .
 startsWith
 (
@@ -12605,7 +12605,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 .
 baseName
@@ -12978,7 +12978,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 .
 .
 .
@@ -16933,7 +16933,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 for
 (
@@ -17292,7 +17292,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 {
 type
 :
@@ -22268,7 +22268,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 /
 *
 deletePivots
@@ -24233,7 +24233,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 includePivotRecords
 )
 ;

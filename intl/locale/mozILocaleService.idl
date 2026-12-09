@@ -517,7 +517,7 @@ Array
 <
 ACString
 >
-appLocalesAsBCP47
+appLocales
 ;
 /
 *
@@ -841,7 +841,7 @@ ID
 *
 Where
 possible
-appLocalesAsBCP47
+appLocales
 should
 be
 preferred
@@ -902,7 +902,7 @@ HK
 readonly
 attribute
 ACString
-appLocaleAsBCP47
+appLocale
 ;
 /
 *

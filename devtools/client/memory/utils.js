@@ -253,7 +253,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 options
 )
 ;

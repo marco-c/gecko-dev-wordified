@@ -342,8 +342,9 @@ application
 *
 Components
 like
-Normandy
-RecipeRunner
+Nimbus
+and
+ASRouter
 use
 this
 as
@@ -1297,7 +1298,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 static

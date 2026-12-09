@@ -738,7 +738,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 timeoutMs
 :
 7000

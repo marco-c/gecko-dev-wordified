@@ -2647,7 +2647,7 @@ is
 opened
 populate
 with
-appLocalesAsBCP47
+appLocales
 .
 let
 selectedLocales
@@ -2659,7 +2659,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 let
 selectedLocaleSet

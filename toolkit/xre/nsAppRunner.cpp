@@ -41315,7 +41315,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 userAgentLocale
 )

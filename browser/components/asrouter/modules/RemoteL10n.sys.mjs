@@ -986,13 +986,13 @@ cfr
 )
 {
 const
+{
 appLocale
+}
 =
 Services
 .
 locale
-.
-appLocaleAsBCP47
 ;
 let
 cfrIndexedFileSource

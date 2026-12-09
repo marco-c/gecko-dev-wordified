@@ -930,7 +930,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 locale
 "
 App
@@ -1080,7 +1080,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 requestedLocales
 [
 0

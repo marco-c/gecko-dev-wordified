@@ -824,7 +824,7 @@ newLocales
 {
 const
 {
-appLocalesAsBCP47
+appLocales
 }
 =
 Services
@@ -833,7 +833,7 @@ locale
 ;
 if
 (
-appLocalesAsBCP47
+appLocales
 .
 join
 (
@@ -910,7 +910,7 @@ intl
 .
 getScriptDirection
 (
-appLocalesAsBCP47
+appLocales
 [
 0
 ]
@@ -1549,7 +1549,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 get
@@ -2086,7 +2086,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ]
 ;
 }
@@ -2418,7 +2418,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ]
 ;
 for
@@ -3791,7 +3791,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 let
 regionalPrefsLocales

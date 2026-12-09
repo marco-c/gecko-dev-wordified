@@ -157,7 +157,7 @@ Services
 .
 local
 .
-appLocaleAsBCP47
+appLocale
 .
 Looks
 like

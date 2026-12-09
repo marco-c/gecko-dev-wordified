@@ -1977,7 +1977,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 for
 {

@@ -542,7 +542,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 [
 LOC_NO_COVERAGE
 LOC_COVERAGE

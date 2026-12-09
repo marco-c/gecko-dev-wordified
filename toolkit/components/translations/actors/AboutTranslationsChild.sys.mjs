@@ -918,7 +918,7 @@ AT_log
 AT_logError
 "
 "
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 "
 "
 AT_getSupportedLanguages
@@ -1204,7 +1204,7 @@ Locale
 }
 *
 /
-AT_getAppLocaleAsBCP47
+AT_getAppLocale
 (
 )
 {
@@ -1213,7 +1213,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 /
