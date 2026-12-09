@@ -95,6 +95,14 @@ runners
 .
 AndroidJUnit4
 import
+java
+.
+util
+.
+regex
+.
+Pattern
+import
 mozilla
 .
 components
@@ -240,7 +248,7 @@ URLStringUtils
 .
 flags
 =
-URLStringUtils
+Pattern
 .
 UNICODE_CHARACTER_CLASS
 }
