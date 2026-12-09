@@ -9470,9 +9470,6 @@ FinishAndStoreOverflow
 (
 &
 aDesiredSize
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 }
@@ -10757,9 +10754,6 @@ FinishAndStoreOverflow
 (
 &
 aDesiredSize
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 }

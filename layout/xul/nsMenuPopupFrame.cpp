@@ -4039,9 +4039,6 @@ FinishAndStoreOverflow
 (
 &
 aDesiredSize
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 }

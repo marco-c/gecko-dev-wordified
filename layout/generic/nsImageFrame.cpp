@@ -11263,9 +11263,6 @@ FinishAndStoreOverflow
 (
 &
 aMetrics
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 /

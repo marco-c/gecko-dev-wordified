@@ -13124,9 +13124,6 @@ FinishAndStoreOverflow
 (
 &
 aMetrics
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 return
@@ -17112,9 +17109,6 @@ FinishAndStoreOverflow
 (
 &
 aMetrics
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 aStatus

@@ -81934,10 +81934,6 @@ OverflowAreas
 aOverflowAreas
 nsSize
 aNewSize
-const
-nsStyleDisplay
-*
-aStyleDisplay
 )
 {
 MOZ_ASSERT
@@ -81967,9 +81963,8 @@ nsStyleDisplay
 *
 disp
 =
-StyleDisplayWithOptionalParam
+StyleDisplay
 (
-aStyleDisplay
 )
 ;
 bool
