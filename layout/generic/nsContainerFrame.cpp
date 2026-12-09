@@ -17915,9 +17915,6 @@ if
 (
 IsAbsolutelyPositioned
 (
-aReflowInput
-.
-mStyleDisplay
 )
 )
 {

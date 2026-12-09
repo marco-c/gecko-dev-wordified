@@ -11122,10 +11122,6 @@ bool
 ShouldBreakBetween
 (
 const
-nsStyleDisplay
-*
-aDisplay
-const
 mozilla
 :
 :
@@ -36181,12 +36177,6 @@ inline
 bool
 IsAbsolutelyPositioned
 (
-const
-nsStyleDisplay
-*
-aStyleDisplay
-=
-nullptr
 )
 const
 ;

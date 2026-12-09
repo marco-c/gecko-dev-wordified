@@ -4523,10 +4523,6 @@ aMaybeContainingBlock
 nsIFrame
 *
 aFrame
-const
-nsStyleDisplay
-*
-aStyleDisplay
 )
 {
 /
@@ -4548,7 +4544,6 @@ aFrame
 >
 IsAbsolutelyPositioned
 (
-aStyleDisplay
 )
 &
 &
@@ -4640,7 +4635,6 @@ mCBReflowInput
 >
 mFrame
 mFrame
-mStyleDisplay
 )
 &
 &
@@ -4881,10 +4875,6 @@ mFrame
 >
 IsAbsolutelyPositioned
 (
-rs
--
->
-mStyleDisplay
 )
 )
 {
@@ -7395,7 +7385,6 @@ mFrame
 >
 IsAbsolutelyPositioned
 (
-mStyleDisplay
 )
 )
 {
@@ -13173,7 +13162,6 @@ mFrame
 >
 IsAbsolutelyPositioned
 (
-mStyleDisplay
 )
 "
 InitAbsoluteConstraints
@@ -15412,10 +15400,6 @@ mFrame
 >
 IsAbsolutelyPositioned
 (
-ri
--
->
-mStyleDisplay
 )
 )
 {
@@ -17623,7 +17607,6 @@ mFrame
 >
 IsAbsolutelyPositioned
 (
-mStyleDisplay
 )
 &
 &
