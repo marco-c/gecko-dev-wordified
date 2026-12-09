@@ -91,6 +91,13 @@ js
 ]
 [
 "
+browser_smartwindow_incomplete_response
+.
+js
+"
+]
+[
+"
 browser_smartwindow_request_response_flow_telemetry
 .
 js

@@ -4293,6 +4293,9 @@ receiveResponse
 streamModelResponse
 (
 )
+{
+signal
+}
 )
 ;
 fullResponseText
