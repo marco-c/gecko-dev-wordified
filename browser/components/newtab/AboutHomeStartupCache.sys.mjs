@@ -432,11 +432,6 @@ CACHE_VERSION_META_KEY
 "
 version
 "
-LOG_NAME
-:
-"
-AboutHomeStartupCache
-"
 /
 /
 These
@@ -1024,9 +1019,9 @@ createInstance
 {
 logModule
 :
-this
-.
-LOG_NAME
+"
+AboutHomeStartupCache
+"
 maxLogLevelPref
 :
 this
@@ -1338,7 +1333,7 @@ loadContextInfo
 default
 ;
 let
-storage
+cacheStorage
 =
 Services
 .
@@ -1351,7 +1346,7 @@ lci
 ;
 try
 {
-storage
+cacheStorage
 .
 asyncOpenURI
 (
