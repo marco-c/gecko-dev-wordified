@@ -5594,6 +5594,9 @@ callback
 observer
 )
 ;
+return
+true
+;
 }
 )
 ;

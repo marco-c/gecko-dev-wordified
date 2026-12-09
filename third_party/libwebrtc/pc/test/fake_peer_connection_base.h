@@ -2165,7 +2165,7 @@ return
 nullptr
 ;
 }
-void
+bool
 RunWithObserver
 (
 absl
@@ -2191,6 +2191,9 @@ RTC_DCHECK_NOTREACHED
 (
 )
 ;
+return
+true
+;
 }
 PeerConnectionInterface
 :
@@ -2211,7 +2214,7 @@ IceConnectionState
 kIceConnectionNew
 ;
 }
-void
+bool
 SetIceConnectionState
 (
 PeerConnectionInterface
@@ -2222,6 +2225,9 @@ new_state
 )
 override
 {
+return
+true
+;
 }
 void
 NoteUsageEvent
