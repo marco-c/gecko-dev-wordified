@@ -5184,8 +5184,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 EXPECT_TRUE
@@ -5299,8 +5297,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 EXPECT_TRUE
@@ -6176,7 +6172,6 @@ move
 (
 callback
 )
-nullptr
 )
 ;
 VideoSenderParameters
@@ -7258,8 +7253,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -8672,8 +8665,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -8914,8 +8905,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -9234,8 +9223,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -9513,8 +9500,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -11661,8 +11646,6 @@ rate_allocator_factory
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 VideoSenderParameters
@@ -12814,8 +12797,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -14016,8 +13997,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -22433,8 +22412,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -29288,8 +29265,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -29392,8 +29367,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -33664,8 +33637,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -34067,8 +34038,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -34288,8 +34257,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_
@@ -46361,8 +46328,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 send_channel
@@ -46460,8 +46425,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 send_channel
@@ -46744,8 +46707,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 send_channel
@@ -80446,8 +80407,6 @@ mock_rate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 receive_channel_

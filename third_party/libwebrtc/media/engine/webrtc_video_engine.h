@@ -937,6 +937,11 @@ VideoMediaSendChannelInterface
 :
 EncoderSwitchRequestCallback
 video_encoder_switch_request_callback
+=
+VideoMediaSendChannelInterface
+:
+:
+DefaultEncoderSwitchRequestCallback
 absl
 :
 :
@@ -947,6 +952,8 @@ void
 )
 >
 parameters_changed_callback
+=
+nullptr
 )
 override
 ;
@@ -1390,6 +1397,11 @@ VideoMediaSendChannelInterface
 :
 EncoderSwitchRequestCallback
 video_encoder_switch_request_callback
+=
+VideoMediaSendChannelInterface
+:
+:
+DefaultEncoderSwitchRequestCallback
 absl
 :
 :
@@ -3506,6 +3518,7 @@ encoder
 switch
 request
 .
+const
 VideoMediaSendChannelInterface
 :
 :
