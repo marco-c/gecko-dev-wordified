@@ -5079,6 +5079,9 @@ true
 abortOnError
 =
 false
+checkTestSources
+=
+true
 }
 }
 project
