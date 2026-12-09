@@ -858,6 +858,12 @@ RUST_TARGET
 "
 :
 _as_str
+    
+"
+WINCHECKSEC
+"
+:
+_as_str
 }
 #
 Serialized

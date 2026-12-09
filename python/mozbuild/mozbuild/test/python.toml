@@ -37,15 +37,6 @@ py
 "
 action
 /
-test_dumpsymbols
-.
-py
-"
-]
-[
-"
-action
-/
 test_fat_aar
 .
 py
