@@ -2066,10 +2066,13 @@ injected
         
 #
 page
-it
-will
-be
-loaded
+restores
+the
+original
+document
+from
+the
+bfcache
 .
         
 self
@@ -2121,6 +2124,31 @@ get_url
 target_page
 )
         
+self
+.
+marionette
+.
+find_element
+(
+By
+.
+ID
+"
+forward
+"
+)
+        
+with
+self
+.
+assertRaises
+(
+errors
+.
+NoSuchElementException
+)
+:
+            
 self
 .
 marionette
