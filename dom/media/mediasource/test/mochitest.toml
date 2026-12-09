@@ -90,6 +90,11 @@ split_gop_across_fragments
 mp4
 "
 "
+vp9_one_frame_per_fragment
+.
+mp4
+"
+"
 bipbop
 /
 bipbop_300
@@ -3300,6 +3305,13 @@ html
 [
 "
 test_WMFUnmatchedAudioDataTime
+.
+html
+"
+]
+[
+"
+test_WaitingForDataBeforeSeekTarget_mp4
 .
 html
 "
