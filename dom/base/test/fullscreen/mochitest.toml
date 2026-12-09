@@ -12,6 +12,11 @@ files
 =
 [
 "
+dummy_page
+.
+html
+"
+"
 file_fullscreen
 -
 api
@@ -511,6 +516,13 @@ mac
 #
 Bug
 1928559
+]
+[
+"
+test_fullscreen_iframe_multiple_pagehide
+.
+html
+"
 ]
 [
 "
