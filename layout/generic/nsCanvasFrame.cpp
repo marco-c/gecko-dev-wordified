@@ -3085,6 +3085,14 @@ overflow
 ;
 }
 }
+const
+nsSize
+oldSize
+=
+GetSize
+(
+)
+;
 /
 /
 Set
@@ -4564,6 +4572,10 @@ aPresContext
 aDesiredSize
 aReflowInput
 aStatus
+Some
+(
+oldSize
+)
 )
 ;
 NS_FRAME_TRACE_REFLOW_OUT
