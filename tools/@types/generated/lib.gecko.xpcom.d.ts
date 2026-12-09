@@ -93482,7 +93482,7 @@ binding_to
 (
 idl
 attribute
-XPIDL_mozILocaleService_regionalPrefsLocales
+XPIDL_mozILocaleService_regionalPrefsLocale
 )
 -
 -
@@ -93490,11 +93490,9 @@ XPIDL_mozILocaleService_regionalPrefsLocales
 *
 /
 readonly
-regionalPrefsLocales
+regionalPrefsLocale
 :
 string
-[
-]
 ;
 /
 *

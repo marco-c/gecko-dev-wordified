@@ -6402,7 +6402,7 @@ Services
 .
 locale
 .
-regionalPrefsLocales
+regionalPrefsLocale
 defaultLocale
 :
 Services

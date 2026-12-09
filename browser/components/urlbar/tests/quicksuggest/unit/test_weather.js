@@ -1351,7 +1351,7 @@ used
 because
 /
 /
-regionalPrefsLocales
+regionalPrefsLocale
 will
 prefer
 the
@@ -1472,7 +1472,7 @@ used
 because
 /
 /
-regionalPrefsLocales
+regionalPrefsLocale
 will
 prefer
 the
@@ -1633,11 +1633,11 @@ Services
 .
 locale
 .
-regionalPrefsLocales
+regionalPrefsLocale
 .
 By
 default
-regionalPrefsLocales
+regionalPrefsLocale
 *
 prefers
 the
@@ -1934,10 +1934,7 @@ Services
 .
 locale
 .
-regionalPrefsLocales
-[
-0
-]
+regionalPrefsLocale
 ;
 Services
 .

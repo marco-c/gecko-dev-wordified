@@ -3647,7 +3647,7 @@ true
 type
 :
 "
-array
+string
 "
 }
 defaultLocale
@@ -3755,7 +3755,13 @@ required
 :
 AppConstants
 .
-MOZ_NORMANDY
+MOZ_BUILD_APP
+=
+=
+=
+"
+browser
+"
 properties
 :
 {
