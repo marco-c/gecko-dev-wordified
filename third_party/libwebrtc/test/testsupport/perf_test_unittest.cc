@@ -159,7 +159,10 @@ h
 "
 #
 if
-WEBRTC_ENABLE_PROTOBUF
+defined
+(
+WEBRTC_USE_CATAPULT_HISTOGRAMS
+)
 #
 include
 "
@@ -477,7 +480,10 @@ GetPerfResults
 }
 #
 if
-WEBRTC_ENABLE_PROTOBUF
+defined
+(
+WEBRTC_USE_CATAPULT_HISTOGRAMS
+)
 TEST_F
 (
 PerfTest
@@ -1608,7 +1614,10 @@ GetCapturedStdout
 endif
 /
 /
-WEBRTC_ENABLE_PROTOBUF
+defined
+(
+WEBRTC_USE_CATAPULT_HISTOGRAMS
+)
 #
 if
 GTEST_HAS_DEATH_TEST

@@ -5367,7 +5367,7 @@ h265_profile_tier_level_unittest
 }
 if
 (
-rtc_enable_protobuf
+rtc_use_catapult_histograms
 )
 {
 tests
@@ -5383,6 +5383,17 @@ metrics
 :
 chrome_perf_dashboard_metrics_exporter_test
 "
+]
+}
+if
+(
+rtc_enable_protobuf
+)
+{
+tests
++
+=
+[
 "
 api
 /
