@@ -28380,13 +28380,6 @@ aFrame
 >
 GetContainingBlock
 (
-0
-aFrame
--
->
-StyleDisplay
-(
-)
 )
 ;
 const

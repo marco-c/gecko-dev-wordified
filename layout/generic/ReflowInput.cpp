@@ -4649,8 +4649,6 @@ mFrame
 >
 GetContainingBlock
 (
-0
-mStyleDisplay
 )
 )
 {
