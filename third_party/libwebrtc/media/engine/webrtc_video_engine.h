@@ -4422,6 +4422,15 @@ FrameDecryptorInterface
 frame_decryptor
 )
 ;
+void
+UpdateSframeOptions
+(
+const
+SframeReceiveOptions
+&
+options
+)
+;
 bool
 SetBaseMinimumPlayoutDelayMs
 (
