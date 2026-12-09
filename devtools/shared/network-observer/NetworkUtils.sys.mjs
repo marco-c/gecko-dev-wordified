@@ -1551,6 +1551,16 @@ Ci
 .
 nsIContentPolicy
 .
+TYPE_INTERNAL_IMAGESET_PRELOAD
+|
+|
+type
+=
+=
+Ci
+.
+nsIContentPolicy
+.
 TYPE_INTERNAL_STYLESHEET_PRELOAD
 |
 |

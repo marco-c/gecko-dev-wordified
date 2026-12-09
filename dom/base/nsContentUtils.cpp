@@ -75185,6 +75185,15 @@ aType
 nsIContentPolicy
 :
 :
+TYPE_INTERNAL_IMAGESET_PRELOAD
+|
+|
+aType
+=
+=
+nsIContentPolicy
+:
+:
 TYPE_INTERNAL_STYLESHEET_PRELOAD
 |
 |

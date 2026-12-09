@@ -87036,7 +87036,7 @@ aIsImgSet
 nsIContentPolicy
 :
 :
-TYPE_IMAGESET
+TYPE_INTERNAL_IMAGESET_PRELOAD
 :
 nsIContentPolicy
 :

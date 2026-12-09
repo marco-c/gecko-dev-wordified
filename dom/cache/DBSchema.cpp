@@ -3604,6 +3604,15 @@ TYPE_INTERNAL_SPECULATION_RULES
 =
 =
 67
+&
+&
+nsIContentPolicy
+:
+:
+TYPE_INTERNAL_IMAGESET_PRELOAD
+=
+=
+68
 "
 nsContentPolicyType
 values

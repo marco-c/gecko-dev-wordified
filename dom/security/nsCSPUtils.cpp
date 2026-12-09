@@ -2155,6 +2155,12 @@ case
 nsIContentPolicy
 :
 :
+TYPE_INTERNAL_IMAGESET_PRELOAD
+:
+case
+nsIContentPolicy
+:
+:
 TYPE_INTERNAL_IMAGE_FAVICON
 :
 case
