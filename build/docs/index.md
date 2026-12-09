@@ -87,6 +87,7 @@ gn
 >
 telemetry
 sccache
+sccache
 -
 dist
 test_certificates
