@@ -3970,7 +3970,13 @@ override
 void
 SetDepacketizerToDecoderFrameTransformer
 (
+std
+:
+:
+optional
+<
 uint32_t
+>
 ssrc
 scoped_refptr
 <

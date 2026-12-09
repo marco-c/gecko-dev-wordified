@@ -2001,11 +2001,6 @@ voice_channel
 SetDepacketizerToDecoderFrameTransformer
 (
 signaled_ssrc_
-.
-value_or
-(
-0
-)
 frame_transformer_
 )
 ;
