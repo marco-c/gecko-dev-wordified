@@ -31,10 +31,10 @@ titlesonly
 maxdepth
 :
 2
-Topic
+Component
 Guides
 <
-topic
+component
 -
 guides
 /
