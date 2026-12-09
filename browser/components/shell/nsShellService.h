@@ -263,6 +263,12 @@ promise
 with
 the
 result
+or
+rejects
+it
+with
+the
+error
 .
 *
 *
