@@ -290,6 +290,13 @@ js
 ]
 [
 "
+browser_bug585785
+.
+js
+"
+]
+[
+"
 browser_bug_1387976_restore_lazy_tab_browser_muted_state
 .
 js
@@ -1947,6 +1954,13 @@ vertical
 -
 tabs
 "
+[
+"
+browser_reload_closes_permission_popup
+.
+js
+"
+]
 [
 "
 browser_reload_deleted_file
