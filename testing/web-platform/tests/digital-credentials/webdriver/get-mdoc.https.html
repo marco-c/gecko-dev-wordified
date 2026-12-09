@@ -194,7 +194,7 @@ mdoc
 "
 {
 "
-value
+response
 "
 :
 responseData
@@ -281,7 +281,7 @@ result
 .
 data
 .
-value
+response
 responseData
 )
 ;
@@ -321,6 +321,11 @@ complexData
 =
 {
 "
+response
+"
+:
+{
+"
 a
 "
 :
@@ -343,6 +348,7 @@ d
 "
 :
 4
+}
 }
 }
 ;
@@ -444,6 +450,8 @@ result
 .
 data
 .
+response
+.
 a
 1
 )
@@ -453,6 +461,8 @@ assert_array_equals
 result
 .
 data
+.
+response
 .
 b
 [
@@ -466,6 +476,8 @@ assert_equals
 result
 .
 data
+.
+response
 .
 c
 .
