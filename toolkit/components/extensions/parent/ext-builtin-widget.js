@@ -447,6 +447,13 @@ name
 extension
 .
 name
+description
+:
+extension
+.
+manifest
+.
+description
 src
 :
 options
