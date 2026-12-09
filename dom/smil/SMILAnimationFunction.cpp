@@ -4817,7 +4817,6 @@ scaledSimpleProgress
 +
 kFloatingPointFudgeFactor
 <
-=
 1
 .
 0
