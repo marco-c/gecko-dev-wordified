@@ -8259,6 +8259,14 @@ settings
 .
 openLinksInExternalApp
 )
+openLinksInVideoSharing
+.
+set
+(
+settings
+.
+openLinksInVideoSharing
+)
 signedInSync
 .
 set
