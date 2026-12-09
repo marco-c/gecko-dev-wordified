@@ -741,11 +741,12 @@ userDisabled
 false
 )
 ;
-addonDir
-.
-remove
+manuallyUninstall
 (
-true
+tempdir
+"
+invalid_version
+"
 )
 ;
 /
