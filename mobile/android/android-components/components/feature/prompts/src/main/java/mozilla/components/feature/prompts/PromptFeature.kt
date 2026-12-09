@@ -3524,6 +3524,7 @@ store
 it
 onManageLogins
 customTabId
+onSelectLogin
 )
 }
 }

@@ -1881,7 +1881,7 @@ components
 .
 settings
 .
-shouldAutofillLogins
+shouldAutofillLoginsWithoutPrompt
 creditCardSecurityCodeEnabled
 =
 context
