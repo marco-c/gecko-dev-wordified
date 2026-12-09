@@ -31,6 +31,12 @@ for
 details
 .
 use
+crate
+:
+:
+ffi
+;
+use
 cubeb_core
 :
 :
@@ -45,9 +51,6 @@ Stream
 StreamParams
 StreamParamsRef
 }
-;
-use
-ffi
 ;
 use
 std

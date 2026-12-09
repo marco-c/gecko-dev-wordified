@@ -97,3 +97,12 @@ c_int
 -
 5
 ;
+pub
+const
+CUBEB_ERROR_PERMISSION_DENIED
+:
+c_int
+=
+-
+6
+;
