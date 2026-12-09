@@ -293,6 +293,16 @@ delay_based_congestion_control_
 (
 params_
 )
+is_application_limited_
+(
+params_
+.
+enable_alr
+.
+Get
+(
+)
+)
 {
 }
 void
@@ -474,6 +484,7 @@ max_allowed_ref_window
 (
 )
 <
+=
 ref_window_
 &
 &
