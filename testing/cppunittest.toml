@@ -469,6 +469,11 @@ TestIntegerRange
 ]
 [
 "
+TestIntrusiveRedBlackTree
+"
+]
+[
+"
 TestJSONWriter
 "
 ]

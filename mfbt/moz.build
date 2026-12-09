@@ -345,6 +345,11 @@ IntegerTypeTraits
 h
 "
 "
+IntrusiveRedBlackTree
+.
+h
+"
+"
 JSONWriter
 .
 h
