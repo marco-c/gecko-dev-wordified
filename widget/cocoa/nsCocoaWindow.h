@@ -2763,6 +2763,13 @@ HasPendingInputEvent
 )
 override
 ;
+uint32_t
+GetMaxTouchPoints
+(
+)
+const
+override
+;
 bool
 SendEventToNativeMenuSystem
 (
