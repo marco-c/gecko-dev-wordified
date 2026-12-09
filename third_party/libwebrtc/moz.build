@@ -971,16 +971,6 @@ libwebrtc
 /
 api
 /
-sframe_encryptor_interface_gn
-"
-"
-/
-third_party
-/
-libwebrtc
-/
-api
-/
 sframe_types_gn
 "
 "
