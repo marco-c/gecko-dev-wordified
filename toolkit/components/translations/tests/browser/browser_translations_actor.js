@@ -532,7 +532,7 @@ fromLang
 targetLanguage
 :
 toLang
-varient
+variant
 :
 undefined
 }
