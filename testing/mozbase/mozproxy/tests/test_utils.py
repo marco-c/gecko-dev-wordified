@@ -33,14 +33,12 @@ import
 tempdir
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 def
 urlretrieve
 (
@@ -71,9 +69,8 @@ shutil
 .
 copyfile
 (
-Path
-(
 here
+/
 "
 archive
 .
@@ -81,7 +78,6 @@ tar
 .
 gz
 "
-)
 local_dest
 )
         

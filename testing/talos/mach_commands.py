@@ -94,11 +94,9 @@ BinaryNotFoundException
 MozbuildObject
 HERE
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -108,6 +106,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 class
 TalosRunner

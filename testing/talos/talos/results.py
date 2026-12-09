@@ -3669,14 +3669,12 @@ path
 .
 realpath
 (
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 )
 )
         

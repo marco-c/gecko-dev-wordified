@@ -123,14 +123,12 @@ path
 .
 abspath
 (
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 )
 LOG
 =
@@ -641,13 +639,11 @@ LD_LIBRARY_PATH
 "
 ]
 =
-os
-.
-path
-.
-dirname
+str
 (
             
+Path
+(
 self
 .
 browser_config
@@ -656,6 +652,9 @@ browser_config
 browser_path
 "
 ]
+)
+.
+parent
         
 )
     
@@ -2364,14 +2363,9 @@ gcov_prefix
                     
 gcda_archive_dest
 =
-os
-.
-path
-.
-dirname
-(
 gcda_archive_file
-)
+.
+parent
                     
 #
 create

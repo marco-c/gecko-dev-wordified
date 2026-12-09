@@ -1963,28 +1963,24 @@ pathlib
 .
 Path
 (
-            
-os
-.
-path
-.
-dirname
-(
 __file__
 )
+.
+parent
+/
 "
 .
 .
 "
+/
 "
 .
 .
 "
+/
 "
 browsertime
 "
-        
-)
         
 if
 test
@@ -5945,17 +5941,9 @@ else
             
 base_dir
 =
-os
+pathlib
 .
-path
-.
-dirname
-(
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -5963,7 +5951,10 @@ getcwd
 (
 )
 )
-)
+.
+parent
+.
+parent
             
 pageload_subpath
 =
@@ -5979,13 +5970,9 @@ json
             
 PAGELOAD_SITES
 =
-pathlib
-.
-Path
-(
 base_dir
+/
 pageload_subpath
-)
         
 with
 open
@@ -8020,11 +8007,12 @@ browsertime_ffmpeg
             
 ffmpeg_dir
 =
-os
+str
+(
+                
+pathlib
 .
-path
-.
-dirname
+Path
 (
 os
 .
@@ -8036,6 +8024,10 @@ self
 .
 browsertime_ffmpeg
 )
+)
+.
+parent
+            
 )
             
 old_path

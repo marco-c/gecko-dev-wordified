@@ -6813,11 +6813,7 @@ raw_btresults
                 
 dirpath
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -6828,6 +6824,8 @@ abspath
 result_json_path
 )
 )
+.
+parent
                 
 _cold_path
 =

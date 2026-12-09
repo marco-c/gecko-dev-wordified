@@ -112,14 +112,14 @@ proxy
 )
 HERE
 =
-os
+pathlib
 .
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 class
 OutputHandler
 :
@@ -607,7 +607,7 @@ it
 s
 a
 zip
-fle
+file
 .
 "
         
@@ -906,7 +906,7 @@ cerutil
 Required
 to
 set
-certifcates
+certificates
 on
 android
         
@@ -1268,7 +1268,7 @@ to
 make
 it
 work
-localy
+locally
             
 binary
 =

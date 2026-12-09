@@ -63,14 +63,12 @@ path
 .
 abspath
 (
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 )
 example_dump
 =

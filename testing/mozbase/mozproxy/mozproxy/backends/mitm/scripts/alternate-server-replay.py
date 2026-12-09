@@ -1151,20 +1151,16 @@ proto
 =
 Path
 (
-os
-.
-path
-.
-dirname
-(
 path
 )
+.
+parent
+/
 "
 metadata
 .
 json
 "
-)
                 
 if
 os

@@ -78,6 +78,10 @@ urllib
 .
 parse
 from
+pathlib
+import
+Path
+from
 sys
 import
 stdout
@@ -114,11 +118,9 @@ interpolate
 )
 here
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -128,6 +130,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 class
 Timer
@@ -422,7 +427,7 @@ token
 "
 find
 all
-occurences
+occurrences
 in
 a
 string
