@@ -3342,8 +3342,6 @@ ffi_go_closure_SYSV_V
 :
 cfi_startproc
 BTI_C
-SIGN_LR_LINUX_ONLY
-PAC_CFI_WINDOW_SAVE
 stp
 x29
 x30
