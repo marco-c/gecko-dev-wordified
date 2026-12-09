@@ -2899,7 +2899,7 @@ accept
 heuristic
 used
 by
-AutocompleteInputConnection
+autocompleteInputConnection
 .
 /
 /
@@ -3539,7 +3539,7 @@ result
 /
 End
 of
-AutocompleteInputConnection
+autocompleteInputConnection
 specific
 tests
 Test
