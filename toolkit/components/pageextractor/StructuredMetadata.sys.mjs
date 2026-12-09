@@ -552,6 +552,16 @@ that
 matter
 .
 *
+StructuredMetadataReader
+has
+the
+tools
+to
+read
+the
+result
+.
+*
 *
 param
 {
