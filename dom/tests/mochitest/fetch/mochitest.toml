@@ -38,11 +38,6 @@ headers
 ^
 "
 "
-file_fetch_navigation_held
-.
-sjs
-"
-"
 test_fetch_basic
 .
 js
@@ -647,13 +642,6 @@ Bug
 [
 "
 test_fetch_csp_block
-.
-html
-"
-]
-[
-"
-test_fetch_navigation_abort
 .
 html
 "
