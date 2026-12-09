@@ -510,6 +510,17 @@ supports_ctap2
 )
 )
 ;
+assert
+!
+(
+!
+device
+.
+get_ctap2_failed
+(
+)
+)
+;
 assert_eq
 !
 (
