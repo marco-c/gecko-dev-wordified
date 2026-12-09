@@ -740,18 +740,6 @@ harmfuladdon
 enabled
 "
 }
-#
-ifdef
-ANDROID
-{
-"
-trackers
-"
-nullptr
-nullptr
-}
-#
-else
 {
 "
 trackers
@@ -773,8 +761,6 @@ pbmode
 enabled
 "
 }
-#
-endif
 }
 ;
 /
