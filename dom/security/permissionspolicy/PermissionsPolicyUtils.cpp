@@ -1703,6 +1703,8 @@ mDeclaredString
 mDefaultOrigin
 mSelfOrigin
 mSrcOrigin
+mEmbedderInheritedDeniedFeatureNames
+mEmbedderDeclaredString
 )
 ;
 }
