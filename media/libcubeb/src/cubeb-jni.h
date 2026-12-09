@@ -7,6 +7,13 @@ _CUBEB_JNI_H_
 #
 include
 <
+stdbool
+.
+h
+>
+#
+include
+<
 stdint
 .
 h
@@ -29,6 +36,11 @@ endif
 cubeb_jni
 *
 cubeb_jni_init
+(
+)
+;
+bool
+cubeb_jni_record_audio_permission_denied
 (
 )
 ;
