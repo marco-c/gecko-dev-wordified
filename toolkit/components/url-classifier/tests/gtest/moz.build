@@ -184,6 +184,11 @@ TestURLsAndHashing
 cpp
 "
 "
+TestV5FullHashCache
+.
+cpp
+"
+"
 TestVariableLengthPrefixSet
 .
 cpp
