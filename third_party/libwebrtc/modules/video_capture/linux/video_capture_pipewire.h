@@ -129,6 +129,11 @@ cstdint
 >
 #
 include
+<
+string
+>
+#
+include
 "
 api
 /
@@ -412,8 +417,11 @@ api_lock_
 =
 false
 ;
-int
-node_id_
+std
+:
+:
+string
+object_serial_
 RTC_GUARDED_BY
 (
 capture_checker_
@@ -421,7 +429,7 @@ capture_checker_
 ;
 /
 /
-node_id_
+object_serial_
 is
 only
 valid
