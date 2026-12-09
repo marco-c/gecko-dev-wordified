@@ -46499,7 +46499,7 @@ false
 code
 -
 >
-setHasBytecodeMap
+setHasBytecodeMapUnlocked
 (
 )
 ;

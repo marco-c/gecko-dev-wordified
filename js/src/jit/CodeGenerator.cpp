@@ -134118,7 +134118,7 @@ map
 code
 -
 >
-setHasBytecodeMap
+setHasBytecodeMapUnlocked
 (
 )
 ;
@@ -134233,7 +134233,7 @@ map
 code
 -
 >
-setHasBytecodeMap
+setHasBytecodeMapUnlocked
 (
 )
 ;
