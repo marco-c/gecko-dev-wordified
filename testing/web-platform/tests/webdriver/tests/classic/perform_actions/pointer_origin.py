@@ -7,20 +7,13 @@ MoveTargetOutOfBoundsException
 from
 tests
 .
-classic
-.
-perform_actions
-.
 support
 .
-mouse
+classic
+.
+helpers
 import
-(
-    
 get_inview_center
-    
-get_viewport_rect
-)
 def
 get_last_move_coordinates
 (
@@ -506,12 +499,6 @@ center
 get_inview_center
 (
 elem
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
@@ -643,12 +630,6 @@ center
 get_inview_center
 (
 elem
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
@@ -803,12 +784,6 @@ center
 get_inview_center
 (
 elem
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
@@ -939,12 +914,6 @@ center
 get_inview_center
 (
 elem
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
@@ -1205,12 +1174,6 @@ center
 get_inview_center
 (
 elem
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
