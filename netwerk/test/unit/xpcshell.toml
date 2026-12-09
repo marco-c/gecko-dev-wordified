@@ -495,13 +495,6 @@ js
 ]
 [
 "
-test_ai_protocol
-.
-js
-"
-]
-[
-"
 test_alt
 -
 data_closeWithStatus

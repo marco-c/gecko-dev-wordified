@@ -7,13 +7,6 @@ head
 "
 [
 "
-test_ai_chrome_subresources
-.
-js
-"
-]
-[
-"
 test_ipv6_host_literal
 .
 js
