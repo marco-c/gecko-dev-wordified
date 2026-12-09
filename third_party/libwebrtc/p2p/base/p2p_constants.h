@@ -261,14 +261,6 @@ CN_DATA
 [
 ]
 ;
-PLAN_B_ONLY
-extern
-const
-char
-CN_OTHER
-[
-]
-;
 extern
 const
 char
