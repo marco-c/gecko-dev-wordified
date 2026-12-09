@@ -240,11 +240,6 @@ PipelineId
 >
 mPipelineId
 ;
-bool
-mIsAsync
-=
-false
-;
 }
 ;
 }

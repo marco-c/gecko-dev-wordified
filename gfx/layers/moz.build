@@ -1255,11 +1255,6 @@ NativeLayerRemoteParent
 h
 "
 "
-OOPCanvasRenderer
-.
-h
-"
-"
 opengl
 /
 CompositingRenderTargetOGL

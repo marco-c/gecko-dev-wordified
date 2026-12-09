@@ -166,17 +166,6 @@ mozilla
 /
 layers
 /
-OOPCanvasRenderer
-.
-h
-"
-#
-include
-"
-mozilla
-/
-layers
-/
 TextureClient
 .
 h
