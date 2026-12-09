@@ -83,6 +83,9 @@ SECITEM_FreeArray
 "
 SECITEM_FreeItem
 "
+"
+SECITEM_ZfreeItem
+"
 ]
 enums
 =
@@ -207,9 +210,6 @@ SSL_GetNumImplementedCiphers
 SSL_GetPreliminaryChannelInfo
 "
 "
-SSL_GetResumptionTokenInfo
-"
-"
 SSL_ImportFD
 "
 "
@@ -312,6 +312,9 @@ d
 "
 "
 SSL_NumImplementedCiphers
+"
+"
+SSL_RESUMPTION_TOKEN_INFO_NO_PEER_CERT
 "
 "
 ssl_preinfo_

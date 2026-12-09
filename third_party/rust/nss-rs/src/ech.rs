@@ -102,10 +102,7 @@ c_uint
 ptr
 :
 :
-{
-addr_of_mut
 null_mut
-}
 }
 ;
 use
@@ -691,9 +688,10 @@ PK11_GenerateKeyPairWithOpFlags
 *
 slot
 CKM_EC_KEY_PAIR_GEN
-addr_of_mut
-!
 (
+&
+raw
+mut
 param_item
 )
 .
@@ -768,9 +766,10 @@ PK11_GenerateKeyPairWithOpFlags
 *
 slot
 CKM_EC_KEY_PAIR_GEN
-addr_of_mut
-!
 (
+&
+raw
+mut
 param_item
 )
 .

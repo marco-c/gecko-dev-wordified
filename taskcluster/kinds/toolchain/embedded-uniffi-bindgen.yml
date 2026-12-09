@@ -117,11 +117,6 @@ toolchain
 true
 run
 :
-clone
--
-with
-:
-hg
 script
 :
 build
@@ -238,14 +233,6 @@ build
 rust
 /
 hashbrown
-'
--
-'
-build
-/
-rust
-/
-toml
 '
 -
 '

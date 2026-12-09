@@ -141,7 +141,7 @@ secstatus_to_res
 nss_prelude
 :
 :
-SECITEM_FreeItem
+SECITEM_ZfreeItem
 util
 :
 :
@@ -276,6 +276,7 @@ allow
 non_snake_case
 non_upper_case_globals
 non_camel_case_types
+trivial_numeric_casts
 unsafe_op_in_unsafe_fn
 unused_qualifications
 clippy
@@ -1066,7 +1067,7 @@ here
 .
 unsafe
 {
-SECITEM_FreeItem
+SECITEM_ZfreeItem
 (
 key_item
 .
