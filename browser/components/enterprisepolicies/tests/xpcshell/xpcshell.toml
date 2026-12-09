@@ -244,6 +244,13 @@ js
 ]
 [
 "
+test_local_file_links
+.
+js
+"
+]
+[
+"
 test_local_network_access
 .
 js
