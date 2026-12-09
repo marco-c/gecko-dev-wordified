@@ -622,7 +622,7 @@ actions
 is
 BrowserDisplayToolbarAction
 .
-ToolbarCFRShown
+ToolbarCfrShown
 -
 >
 state
@@ -647,7 +647,7 @@ cfr
 is
 BrowserDisplayToolbarAction
 .
-ToolbarCFRDismissed
+ToolbarCfrDismissed
 -
 >
 state

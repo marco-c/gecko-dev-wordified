@@ -287,7 +287,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -301,7 +301,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -431,13 +431,13 @@ rounded
 *
 /
 class
-CFRPopupShape
+CfrPopupShape
 (
 private
 val
 indicatorDirection
 :
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 private
@@ -1208,7 +1208,7 @@ background
 (
 shape
 =
-CFRPopupShape
+CfrPopupShape
 (
 UP
 10
@@ -1371,7 +1371,7 @@ background
 (
 shape
 =
-CFRPopupShape
+CfrPopupShape
 (
 DOWN
 10

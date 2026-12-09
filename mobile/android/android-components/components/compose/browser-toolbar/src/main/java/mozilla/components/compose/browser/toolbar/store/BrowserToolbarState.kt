@@ -101,7 +101,7 @@ browser
 .
 toolbar
 .
-BrowserToolbarCFR
+BrowserToolbarCfr
 import
 mozilla
 .
@@ -758,7 +758,7 @@ cfr
 An
 optional
 [
-BrowserToolbarCFR
+BrowserToolbarCfr
 ]
 for
 the
@@ -862,7 +862,7 @@ null
 val
 cfr
 :
-BrowserToolbarCFR
+BrowserToolbarCfr
 ?
 =
 null

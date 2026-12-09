@@ -375,7 +375,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -389,7 +389,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -423,7 +423,7 @@ the
 popup
 .
 [
-CFRPopupShape
+CfrPopupShape
 ]
 with
 a
@@ -450,7 +450,7 @@ param
 popupBodyColors
 The
 [
-CFRPopupBackground
+CfrPopupBackground
 ]
 painted
 in
@@ -568,7 +568,7 @@ popup
 Defaults
 to
 [
-CFRPopup
+CfrPopup
 .
 DEFAULT_WIDTH
 ]
@@ -655,7 +655,7 @@ CFRPopupContent
 (
 popupBodyColors
 :
-CFRPopupBackground
+CfrPopupBackground
 showDismissButton
 :
 Boolean
@@ -664,7 +664,7 @@ dismissButtonColor
 Int
 indicatorDirection
 :
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 indicatorArrowStartOffset
@@ -682,7 +682,7 @@ popupWidth
 :
 Dp
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_WIDTH
 .
@@ -728,16 +728,16 @@ Unit
 val
 popupShape
 =
-CFRPopupShape
+CfrPopupShape
 (
 indicatorDirection
 indicatorArrowStartOffset
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_HEIGHT
 .
 dp
-CFRPopup
+CfrPopup
 .
 DEFAULT_CORNER_RADIUS
 .
@@ -752,7 +752,7 @@ popupBodyColors
 )
 {
 is
-CFRPopupBackground
+CfrPopupBackground
 .
 Gradient
 -
@@ -761,7 +761,7 @@ popupBodyColors
 .
 brush
 is
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 -
@@ -813,7 +813,7 @@ width
 (
 popupWidth
 +
-CFRPopup
+CfrPopup
 .
 DEFAULT_EXTRA_HORIZONTAL_PADDING
 .
@@ -889,7 +889,7 @@ indicatorDirection
 UP
 )
 {
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_HEIGHT
 .
@@ -912,7 +912,7 @@ indicatorDirection
 DOWN
 )
 {
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_HEIGHT
 .
@@ -1266,7 +1266,7 @@ CFRPopupContent
 (
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (
@@ -1305,7 +1305,7 @@ indicatorDirection
 DOWN
 indicatorArrowStartOffset
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_START_OFFSET
 .
@@ -1401,7 +1401,7 @@ CFRPopupContent
 (
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (
@@ -1440,7 +1440,7 @@ indicatorDirection
 UP
 indicatorArrowStartOffset
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_START_OFFSET
 .
@@ -1536,7 +1536,7 @@ CFRPopupContent
 (
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (
@@ -1575,7 +1575,7 @@ indicatorDirection
 UP
 indicatorArrowStartOffset
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_START_OFFSET
 .
@@ -1691,7 +1691,7 @@ CFRPopupContent
 (
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Gradient
 (
@@ -1722,7 +1722,7 @@ indicatorDirection
 UP
 indicatorArrowStartOffset
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_START_OFFSET
 .

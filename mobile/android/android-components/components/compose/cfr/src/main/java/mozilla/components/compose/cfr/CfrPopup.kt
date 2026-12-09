@@ -159,7 +159,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 import
@@ -171,7 +171,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 /
@@ -183,14 +183,14 @@ painted
 in
 the
 [
-CFRPopup
+CfrPopup
 ]
 .
 *
 /
 sealed
 interface
-CFRPopupBackground
+CfrPopupBackground
 {
 /
 *
@@ -231,7 +231,7 @@ Int
 >
 )
 :
-CFRPopupBackground
+CfrPopupBackground
 /
 *
 *
@@ -257,7 +257,7 @@ brush
 Brush
 )
 :
-CFRPopupBackground
+CfrPopupBackground
 }
 /
 *
@@ -272,7 +272,7 @@ behavior
 of
 a
 [
-CFRPopup
+CfrPopup
 ]
 .
 *
@@ -287,7 +287,7 @@ popup
 Defaults
 to
 [
-CFRPopup
+CfrPopup
 .
 DEFAULT_WIDTH
 ]
@@ -332,7 +332,7 @@ property
 popupBodyColors
 The
 [
-CFRPopupBackground
+CfrPopupBackground
 ]
 painted
 in
@@ -565,14 +565,14 @@ start
 *
 /
 class
-CFRPopupProperties
+CfrPopupProperties
 (
 val
 popupWidth
 :
 Dp
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_WIDTH
 .
@@ -588,9 +588,9 @@ BODY_TO_ANCHOR_CENTER
 val
 popupBodyColors
 :
-CFRPopupBackground
+CfrPopupBackground
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (
@@ -610,7 +610,7 @@ popupVerticalOffset
 :
 Dp
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_VERTICAL_OFFSET
 .
@@ -664,7 +664,7 @@ indicatorArrowStartOffset
 :
 Dp
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_START_OFFSET
 .
@@ -674,7 +674,7 @@ popupStartOffset
 :
 Dp
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_EXTRA_HORIZONTAL_PADDING
 .
@@ -721,7 +721,7 @@ also
 param
 properties
 [
-CFRPopupProperties
+CfrPopupProperties
 ]
 allowing
 to
@@ -811,7 +811,7 @@ text
 *
 /
 class
-CFRPopup
+CfrPopup
 (
 get
 :
@@ -828,7 +828,7 @@ internal
 val
 properties
 :
-CFRPopupProperties
+CfrPopupProperties
 get
 :
 VisibleForTesting
@@ -907,7 +907,7 @@ a
 facade
 for
 the
-CFRPopupFullScreenLayout
+CfrPopupFullscreenLayout
 composable
 offering
 a
@@ -921,7 +921,7 @@ popup
 :
 WeakReference
 <
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 >
 ?
 =
@@ -974,7 +974,7 @@ behavior
 set
 in
 [
-CFRPopupProperties
+CfrPopupProperties
 ]
 .
 *
@@ -1028,7 +1028,7 @@ calling
 /
 /
 the
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 #
 show
 method
@@ -1121,7 +1121,7 @@ isAttachedToWindow
 return
 post
 }
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 =
@@ -1408,7 +1408,7 @@ to
 its
 full
 [
-CFRPopupProperties
+CfrPopupProperties
 .
 popupWidth
 ]

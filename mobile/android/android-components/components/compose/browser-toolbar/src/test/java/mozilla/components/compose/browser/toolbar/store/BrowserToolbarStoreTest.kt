@@ -97,7 +97,7 @@ browser
 .
 toolbar
 .
-BrowserToolbarCFR
+BrowserToolbarCfr
 import
 mozilla
 .
@@ -2302,7 +2302,7 @@ cfr
 val
 cfr
 =
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 tag
 =
@@ -2327,7 +2327,7 @@ dispatch
 (
 BrowserDisplayToolbarAction
 .
-ToolbarCFRShown
+ToolbarCfrShown
 (
 cfr
 )
@@ -2367,7 +2367,7 @@ null
 val
 cfr
 =
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 tag
 =
@@ -2422,7 +2422,7 @@ dispatch
 (
 BrowserDisplayToolbarAction
 .
-ToolbarCFRDismissed
+ToolbarCfrDismissed
 (
 "
 test

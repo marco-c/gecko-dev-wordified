@@ -158,7 +158,7 @@ action
 /
 data
 class
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 val
 tag

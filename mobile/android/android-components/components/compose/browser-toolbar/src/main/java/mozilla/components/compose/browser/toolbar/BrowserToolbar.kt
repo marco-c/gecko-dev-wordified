@@ -522,7 +522,7 @@ param
 cfr
 The
 [
-BrowserToolbarCFR
+BrowserToolbarCfr
 ]
 to
 hold
@@ -622,7 +622,7 @@ store
 BrowserToolbarStore
 cfr
 :
-BrowserToolbarCFR
+BrowserToolbarCfr
 ?
 =
 null
@@ -973,7 +973,7 @@ dispatch
 (
 BrowserDisplayToolbarAction
 .
-ToolbarCFRDismissed
+ToolbarCfrDismissed
 (
 tag
 =
@@ -1015,7 +1015,7 @@ DisplayToolbarWithCFR
 (
 cfr
 :
-BrowserToolbarCFR
+BrowserToolbarCfr
 indicatorDirection
 :
 IndicatorDirection

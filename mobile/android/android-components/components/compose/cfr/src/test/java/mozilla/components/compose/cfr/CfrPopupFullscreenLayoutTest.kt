@@ -201,7 +201,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 import
@@ -332,7 +332,7 @@ AndroidJUnit4
 class
 )
 class
-CFRPopupFullscreenLayoutTest
+CfrPopupFullscreenLayoutTest
 {
 Test
 fun
@@ -383,7 +383,7 @@ popupView
 =
 spy
 (
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 =
@@ -525,7 +525,7 @@ popupView
 =
 spy
 (
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 =
@@ -675,7 +675,7 @@ popupView
 =
 spy
 (
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 mock
@@ -851,7 +851,7 @@ popupView
 =
 spy
 (
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 mock
@@ -1015,7 +1015,7 @@ WINDOW_SERVICE
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 mock
@@ -1158,7 +1158,7 @@ testContext
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 mock
@@ -1268,7 +1268,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1289,7 +1289,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -1381,7 +1381,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1402,7 +1402,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -1520,7 +1520,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1541,7 +1541,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -1649,7 +1649,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1670,7 +1670,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -1762,7 +1762,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1783,7 +1783,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -1901,7 +1901,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1922,7 +1922,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2055,7 +2055,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2076,7 +2076,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2202,7 +2202,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2223,7 +2223,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2339,7 +2339,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2360,7 +2360,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2486,7 +2486,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2507,7 +2507,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2623,7 +2623,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2644,7 +2644,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2770,7 +2770,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2791,7 +2791,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -2907,7 +2907,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -2928,7 +2928,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3054,7 +3054,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -3075,7 +3075,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3200,7 +3200,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -3216,7 +3216,7 @@ BODY_CENTERED_IN_SCREEN
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3327,7 +3327,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -3348,7 +3348,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3473,7 +3473,7 @@ x
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -3489,7 +3489,7 @@ BODY_CENTERED_IN_SCREEN
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3600,7 +3600,7 @@ testContext
 val
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -3621,7 +3621,7 @@ dp
 val
 popupView
 =
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 properties
@@ -3753,7 +3753,7 @@ popupView
 =
 spy
 (
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 anchor
 mock

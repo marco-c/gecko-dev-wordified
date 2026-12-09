@@ -359,7 +359,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -373,7 +373,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 IndicatorDirection
 .
@@ -387,7 +387,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
@@ -401,7 +401,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
@@ -415,7 +415,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
@@ -429,7 +429,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
@@ -443,7 +443,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
@@ -457,7 +457,7 @@ compose
 .
 cfr
 .
-CFRPopupShape
+CfrPopupShape
 .
 Companion
 import
@@ -662,7 +662,7 @@ also
 param
 properties
 [
-CFRPopupProperties
+CfrPopupProperties
 ]
 allowing
 to
@@ -784,7 +784,7 @@ View
 constructor
 internal
 class
-CFRPopupFullscreenLayout
+CfrPopupFullscreenLayout
 (
 private
 val
@@ -795,7 +795,7 @@ private
 val
 properties
 :
-CFRPopupProperties
+CfrPopupProperties
 private
 val
 onDismiss
@@ -1160,7 +1160,7 @@ set
 in
 *
 [
-CFRPopupProperties
+CfrPopupProperties
 ]
 .
 *
@@ -1297,7 +1297,7 @@ indicatorArrowHeight
 =
 Pixels
 (
-CFRPopup
+CfrPopup
 .
 DEFAULT_INDICATOR_HEIGHT
 .
@@ -1527,7 +1527,7 @@ toDp
 (
 2
 *
-CFRPopup
+CfrPopup
 .
 DEFAULT_HORIZONTAL_VIEWPORT_MARGIN_DP
 )
@@ -1861,7 +1861,7 @@ toPx
 +
 2
 *
-CFRPopup
+CfrPopup
 .
 DEFAULT_HORIZONTAL_VIEWPORT_MARGIN_DP
 .
@@ -2084,7 +2084,7 @@ popupPadding
 =
 Pixels
 (
-CFRPopup
+CfrPopup
 .
 DEFAULT_EXTRA_HORIZONTAL_PADDING
 .
@@ -2119,7 +2119,7 @@ toPx
 val
 viewportMargin
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_HORIZONTAL_VIEWPORT_MARGIN_DP
 .
@@ -2519,7 +2519,7 @@ popupPadding
 =
 Pixels
 (
-CFRPopup
+CfrPopup
 .
 DEFAULT_EXTRA_HORIZONTAL_PADDING
 .
@@ -2554,7 +2554,7 @@ toPx
 val
 viewportMargin
 =
-CFRPopup
+CfrPopup
 .
 DEFAULT_HORIZONTAL_VIEWPORT_MARGIN_DP
 .

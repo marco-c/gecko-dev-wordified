@@ -253,7 +253,7 @@ compose
 .
 cfr
 .
-CFRPopup
+CfrPopup
 import
 mozilla
 .
@@ -263,7 +263,7 @@ compose
 .
 cfr
 .
-CFRPopupBackground
+CfrPopupBackground
 import
 mozilla
 .
@@ -273,7 +273,7 @@ compose
 .
 cfr
 .
-CFRPopupProperties
+CfrPopupProperties
 import
 mozilla
 .
@@ -989,7 +989,7 @@ if
 showStartBrowsingCfr
 )
 {
-CFRPopup
+CfrPopup
 (
 anchor
 =
@@ -1008,7 +1008,7 @@ mozac_browser_toolbar_background
 )
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -1017,14 +1017,14 @@ popupWidth
 dp
 popupAlignment
 =
-CFRPopup
+CfrPopup
 .
 PopupAlignment
 .
 BODY_TO_ANCHOR_START
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (

@@ -85,7 +85,7 @@ browser
 .
 toolbar
 .
-BrowserToolbarCFR
+BrowserToolbarCfr
 import
 mozilla
 .
@@ -911,12 +911,12 @@ shown
 /
 data
 class
-ToolbarCFRShown
+ToolbarCfrShown
 (
 val
 cfr
 :
-BrowserToolbarCFR
+BrowserToolbarCfr
 )
 :
 BrowserDisplayToolbarAction
@@ -942,7 +942,7 @@ dismissed
 /
 data
 class
-ToolbarCFRDismissed
+ToolbarCfrDismissed
 (
 val
 tag

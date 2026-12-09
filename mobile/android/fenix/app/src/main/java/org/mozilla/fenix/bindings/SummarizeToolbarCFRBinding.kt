@@ -183,7 +183,7 @@ browser
 .
 toolbar
 .
-BrowserToolbarCFR
+BrowserToolbarCfr
 import
 mozilla
 .
@@ -718,11 +718,11 @@ dispatch
 (
 BrowserDisplayToolbarAction
 .
-ToolbarCFRShown
+ToolbarCfrShown
 (
 cfr
 =
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 tag
 =
@@ -931,7 +931,7 @@ action
 =
 BrowserDisplayToolbarAction
 .
-ToolbarCFRDismissed
+ToolbarCfrDismissed
 (
 shakeToSummarizeCfrTag
 )

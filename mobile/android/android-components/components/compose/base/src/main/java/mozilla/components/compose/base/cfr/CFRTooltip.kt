@@ -825,7 +825,7 @@ Create
 and
 remember
 [
-CFRPositionProvider
+CfrPositionProvider
 ]
 for
 [
@@ -875,7 +875,7 @@ Dp
 dp
 )
 :
-CFRPositionProvider
+CfrPositionProvider
 {
 val
 anchorSpacing
@@ -900,7 +900,7 @@ anchorSpacing
 indicatorDirection
 )
 {
-CFRPositionProviderImpl
+CfrPositionProviderImpl
 (
 indicatorDirection
 anchorSpacing
@@ -1168,7 +1168,7 @@ Modifier
 Modifier
 positionProvider
 :
-CFRPositionProvider
+CfrPositionProvider
 =
 rememberCFRPositionProvider
 (
@@ -1380,9 +1380,9 @@ Unit
 }
 colors
 :
-CFRColors
+CfrColors
 =
-CFRDefaults
+CfrDefaults
 .
 colors
 (
@@ -1402,7 +1402,7 @@ indicatorShape
 :
 Shape
 =
-CFRDefaults
+CfrDefaults
 .
 cfrIndicatorShape
 (
@@ -1412,7 +1412,7 @@ containerShape
 :
 Shape
 =
-CFRDefaults
+CfrDefaults
 .
 cfrShape
 (
@@ -1520,7 +1520,7 @@ containerShape
 indicatorShape
 )
 {
-CFRShape
+CfrShape
 (
 transformationMatrix
 containerShape
@@ -1541,7 +1541,7 @@ background
 )
 {
 is
-CFRBackground
+CfrBackground
 .
 Gradient
 -
@@ -1550,7 +1550,7 @@ background
 .
 brush
 is
-CFRBackground
+CfrBackground
 .
 Colors
 -
@@ -1614,7 +1614,7 @@ obtainPositionProvider
 (
 )
 as
-CFRPositionProvider
+CfrPositionProvider
 )
 .
 then
@@ -1701,7 +1701,7 @@ onDismiss
 Unit
 colors
 :
-CFRColors
+CfrColors
 text
 :
 Composable
@@ -1925,7 +1925,7 @@ LayoutCoordinates
 ?
 positionProvider
 :
-CFRPositionProvider
+CfrPositionProvider
 )
 :
 Modifier
@@ -2302,7 +2302,7 @@ return
 this
 as
 ?
-CFRPositionProviderImpl
+CfrPositionProviderImpl
 )
 ?
 .
@@ -2606,7 +2606,7 @@ transformationMatrix
 /
 private
 class
-CFRShape
+CfrShape
 (
 private
 val
@@ -2856,7 +2856,7 @@ anchor
 /
 sealed
 interface
-CFRPositionProvider
+CfrPositionProvider
 :
 PopupPositionProvider
 {
@@ -2896,7 +2896,7 @@ Int
 }
 private
 class
-CFRPositionProviderImpl
+CfrPositionProviderImpl
 (
 override
 val
@@ -2910,7 +2910,7 @@ cfrAnchorSpacing
 Int
 )
 :
-CFRPositionProvider
+CfrPositionProvider
 {
 override
 fun
@@ -3426,7 +3426,7 @@ CFR
 /
 sealed
 interface
-CFRBackground
+CfrBackground
 {
 /
 *
@@ -3467,7 +3467,7 @@ Color
 >
 )
 :
-CFRBackground
+CfrBackground
 /
 *
 *
@@ -3493,7 +3493,7 @@ brush
 Brush
 )
 :
-CFRBackground
+CfrBackground
 }
 /
 *
@@ -3512,7 +3512,7 @@ property
 background
 The
 [
-CFRBackground
+CfrBackground
 ]
 painted
 in
@@ -3555,12 +3555,12 @@ icon
 Immutable
 data
 class
-CFRColors
+CfrColors
 (
 val
 background
 :
-CFRBackground
+CfrBackground
 val
 contentColor
 :
@@ -3584,7 +3584,7 @@ CFRs
 *
 /
 object
-CFRDefaults
+CfrDefaults
 {
 /
 *
@@ -3665,9 +3665,9 @@ colors
 (
 background
 :
-CFRBackground
+CfrBackground
 =
-CFRBackground
+CfrBackground
 .
 Gradient
 (
@@ -3704,7 +3704,7 @@ Color
 White
 )
 =
-CFRColors
+CfrColors
 (
 background
 =

@@ -139,7 +139,7 @@ browser
 .
 toolbar
 .
-BrowserToolbarCFR
+BrowserToolbarCfr
 import
 mozilla
 .
@@ -155,7 +155,7 @@ store
 .
 BrowserDisplayToolbarAction
 .
-ToolbarCFRShown
+ToolbarCfrShown
 import
 mozilla
 .
@@ -401,7 +401,7 @@ advanceUntilIdle
 val
 expectedAddedCfr
 =
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 tag
 =
@@ -429,7 +429,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -652,7 +652,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -867,7 +867,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -1023,7 +1023,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -1198,7 +1198,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -1415,7 +1415,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -1453,7 +1453,7 @@ testDispatcher
 val
 existingCfr
 =
-BrowserToolbarCFR
+BrowserToolbarCfr
 (
 tag
 =
@@ -1555,7 +1555,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )
@@ -1708,7 +1708,7 @@ actions
 .
 filterIsInstance
 <
-ToolbarCFRShown
+ToolbarCfrShown
 >
 (
 )

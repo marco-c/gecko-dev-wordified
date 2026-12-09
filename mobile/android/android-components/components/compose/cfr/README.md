@@ -36,7 +36,7 @@ Compose
 #
 Usage
 kotlin
-CFRPopup
+CfrPopup
 (
 anchor
 =
@@ -45,7 +45,7 @@ View
 >
 properties
 =
-CFRPopupProperties
+CfrPopupProperties
 (
 popupWidth
 =
@@ -57,7 +57,7 @@ popupAlignment
 INDICATOR_CENTERED_IN_ANCHOR
 popupBodyColors
 =
-CFRPopupBackground
+CfrPopupBackground
 .
 Colors
 (
