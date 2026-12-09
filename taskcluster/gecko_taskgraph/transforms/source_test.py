@@ -535,9 +535,6 @@ environment
 variable
 to
 set
-on
-git
-only
 to
 the
 space
@@ -869,8 +866,7 @@ VENDOR_VERIFY_EXPECTED_FAIL
 Some
 libraries
 '
-update
--
+vendoring
 actions
 run
 a
@@ -2683,20 +2679,6 @@ None
         
 if
 name
-and
-config
-.
-params
-[
-"
-repository_type
-"
-]
-=
-=
-"
-git
-"
 :
             
 patterns

@@ -348,8 +348,7 @@ checkout
 Some
 libraries
 '
-update
--
+vendoring
 actions
 need
 tooling
