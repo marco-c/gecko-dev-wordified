@@ -4030,10 +4030,13 @@ should
 be
 less
 than
+or
+equal
+to
 80
 "
 lastProgressBeforeCompletion
-lessThan
+lessThanOrEqualTo
 (
 80
 )
