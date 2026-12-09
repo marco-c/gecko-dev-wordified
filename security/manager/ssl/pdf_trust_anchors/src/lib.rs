@@ -77,10 +77,6 @@ TRUST_ANCHORS
 ;
 fn
 trust_anchors_with_subject_from
-<
-'
-a
->
 (
 subject
 :
@@ -128,7 +124,6 @@ subject
 |
 r
 |
-&
 r
 .
 subject
