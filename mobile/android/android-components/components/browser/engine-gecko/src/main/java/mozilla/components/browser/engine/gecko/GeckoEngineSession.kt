@@ -10939,6 +10939,17 @@ GeckoTranslateSessionDelegate
 (
 this
 )
+if
+(
+defaultSettings
+?
+.
+pictureInPictureWindowAvailable
+=
+=
+true
+)
+{
 geckoSession
 .
 pictureInPictureDelegate
@@ -10946,6 +10957,7 @@ pictureInPictureDelegate
 createPictureInPictureDelegate
 (
 )
+}
 }
 companion
 object

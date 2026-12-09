@@ -26817,6 +26817,16 @@ assertTrue
 onResultCalled
 )
 }
+private
+val
+pictureInPictureSettings
+=
+DefaultSettings
+(
+pictureInPictureWindowAvailable
+=
+true
+)
 OptIn
 (
 ExperimentalGeckoViewApi
@@ -26856,6 +26866,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
@@ -26955,6 +26968,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
@@ -27055,6 +27071,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
@@ -27164,6 +27183,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
@@ -27275,6 +27297,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
@@ -27393,6 +27418,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 var
 isFinished
@@ -27522,6 +27550,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 var
 isFinished
@@ -27621,6 +27652,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 enteredSession
@@ -27699,6 +27733,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 enteredSession
@@ -27776,6 +27813,9 @@ contextId
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 settings
@@ -27849,6 +27889,9 @@ runtime
 geckoSessionProvider
 =
 geckoSessionProvider
+defaultSettings
+=
+pictureInPictureSettings
 )
 val
 delegate
