@@ -107,6 +107,9 @@ class
 ConnectionEntry
 ;
 class
+HttpConnectionBase
+;
+class
 ConnectionAttemptPool
 final
 {
@@ -177,6 +180,11 @@ abandon
 void
 CloseAllConnectionAttempts
 (
+HttpConnectionBase
+*
+aExcept
+=
+nullptr
 )
 ;
 /
