@@ -661,6 +661,11 @@ HttpTrafficAnalyzer
 cpp
 "
 "
+InnerConnectionAttempt
+.
+cpp
+"
+"
 InnerConnectionEstablisher
 .
 cpp
@@ -1369,6 +1374,11 @@ h
 "
 "
 HTTPSRecordResolver
+.
+h
+"
+"
+InnerConnectionAttempt
 .
 h
 "
