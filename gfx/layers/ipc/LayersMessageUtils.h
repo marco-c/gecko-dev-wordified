@@ -3498,9 +3498,6 @@ mCompositorUseANGLE
 mCompositorUseDComp
 mUseLayerCompositor
 mUseCompositorWnd
-mSupportsTextureBlitting
-mSupportsPartialUploads
-mSupportsComponentAlpha
 mSupportsD3D11NV12
 mSyncHandle
 )
@@ -3893,7 +3890,7 @@ WriteParam
 aWriter
 aParam
 .
-mSwipableDirectionsForTouch
+mWaitForTouchSwipableDirections
 )
 ;
 }
@@ -4015,7 +4012,7 @@ aReader
 aResult
 -
 >
-mSwipableDirectionsForTouch
+mWaitForTouchSwipableDirections
 )
 )
 ;
