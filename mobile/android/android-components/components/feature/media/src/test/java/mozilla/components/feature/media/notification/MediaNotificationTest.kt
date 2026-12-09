@@ -115,6 +115,14 @@ NotificationCompat
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 media3
 .
 common
@@ -1575,8 +1583,6 @@ create
 (
 tab
 mediaSession
-Bitmap
-.
 createBitmap
 (
 1

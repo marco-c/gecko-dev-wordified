@@ -81,6 +81,14 @@ drawable
 .
 BitmapDrawable
 import
+androidx
+.
+core
+.
+graphics
+.
+createBitmap
+import
 kotlinx
 .
 coroutines
@@ -1757,8 +1765,6 @@ runTest
 val
 icon
 =
-Bitmap
-.
 createBitmap
 (
 1

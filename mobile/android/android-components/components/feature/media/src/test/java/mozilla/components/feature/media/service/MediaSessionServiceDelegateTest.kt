@@ -131,6 +131,14 @@ NotificationManagerCompat
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 media3
 .
 common
@@ -3029,8 +3037,6 @@ notificationsDelegate
 val
 artwork
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -3257,8 +3263,6 @@ runTest
 val
 artwork
 =
-Bitmap
-.
 createBitmap
 (
 1

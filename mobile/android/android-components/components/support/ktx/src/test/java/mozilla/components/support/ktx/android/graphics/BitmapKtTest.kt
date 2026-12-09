@@ -99,6 +99,14 @@ get
 import
 androidx
 .
+core
+.
+graphics
+.
+set
+import
+androidx
+.
 test
 .
 ext
@@ -463,11 +471,11 @@ Color
 RED
 )
 subject
-.
-setPixel
-(
+[
 0
 1
+]
+=
 Color
 .
 rgb
@@ -475,7 +483,6 @@ rgb
 244
 0
 0
-)
 )
 assertFalse
 (

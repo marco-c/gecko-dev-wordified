@@ -87,6 +87,14 @@ Base64
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 test
 .
 ext
@@ -2285,8 +2293,6 @@ sampleSearchEngineDefinitionData
 val
 defaultIcon
 =
-Bitmap
-.
 createBitmap
 (
 7
@@ -2385,8 +2391,6 @@ sampleSearchEngineDefinitionData
 val
 defaultIcon
 =
-Bitmap
-.
 createBitmap
 (
 100
@@ -2486,8 +2490,6 @@ size
 val
 defaultIcon
 =
-Bitmap
-.
 createBitmap
 (
 100
@@ -2614,8 +2616,6 @@ size
 val
 defaultIcon
 =
-Bitmap
-.
 createBitmap
 (
 100

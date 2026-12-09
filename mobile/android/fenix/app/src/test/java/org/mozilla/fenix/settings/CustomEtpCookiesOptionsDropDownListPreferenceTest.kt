@@ -67,6 +67,14 @@ settings
 import
 androidx
 .
+core
+.
+content
+.
+edit
+import
+androidx
+.
 preference
 .
 Preference
@@ -493,9 +501,7 @@ testContext
 )
 .
 edit
-(
-)
-.
+{
 putString
 (
 "
@@ -503,10 +509,7 @@ test_cookie_behavior
 "
 value
 )
-.
-apply
-(
-)
+}
 PreferenceManager
 (
 testContext

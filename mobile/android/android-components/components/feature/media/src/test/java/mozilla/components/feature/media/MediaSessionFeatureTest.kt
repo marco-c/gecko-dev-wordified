@@ -91,6 +91,14 @@ Bitmap
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 test
 .
 ext
@@ -1493,8 +1501,6 @@ advanceUntilIdle
 val
 icon
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -1868,8 +1874,6 @@ advanceUntilIdle
 val
 icon
 =
-Bitmap
-.
 createBitmap
 (
 1

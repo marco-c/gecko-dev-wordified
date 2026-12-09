@@ -69,6 +69,14 @@ push
 import
 androidx
 .
+core
+.
+content
+.
+edit
+import
+androidx
+.
 lifecycle
 .
 Lifecycle
@@ -569,9 +577,7 @@ testContext
 )
 .
 edit
-(
-)
-.
+{
 putString
 (
 PREF_LAST_VERIFIED
@@ -594,7 +600,6 @@ totalCount
 }
 "
 )
-.
 putString
 (
 PREF_FXA_SCOPE
@@ -602,10 +607,7 @@ PREF_FXA_SCOPE
 12345
 "
 )
-.
-apply
-(
-)
+}
 assertTrue
 (
 preference

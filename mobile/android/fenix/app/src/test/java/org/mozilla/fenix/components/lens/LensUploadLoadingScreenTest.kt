@@ -205,6 +205,14 @@ performClick
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 test
 .
 core
@@ -527,8 +535,6 @@ pickedImage
 (
 )
 =
-Bitmap
-.
 createBitmap
 (
 30

@@ -99,6 +99,14 @@ speech
 .
 RecognizerIntent
 import
+androidx
+.
+core
+.
+graphics
+.
+createBitmap
+import
 mozilla
 .
 components
@@ -872,8 +880,6 @@ Engine
 "
 icon
 =
-Bitmap
-.
 createBitmap
 (
 1

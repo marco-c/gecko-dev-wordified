@@ -83,6 +83,14 @@ graphics
 .
 Rect
 import
+androidx
+.
+core
+.
+graphics
+.
+createBitmap
+import
 java
 .
 io
@@ -343,8 +351,6 @@ coerceAtLeast
 1
 )
 return
-Bitmap
-.
 createBitmap
 (
 SHADOW_WIDTH

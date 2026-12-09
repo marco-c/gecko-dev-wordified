@@ -97,6 +97,14 @@ widget
 .
 ImageView
 import
+androidx
+.
+core
+.
+graphics
+.
+createBitmap
+import
 io
 .
 mockk
@@ -538,8 +546,6 @@ any
 returns
 CompletableDeferred
 (
-Bitmap
-.
 createBitmap
 (
 10

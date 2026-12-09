@@ -117,6 +117,14 @@ DisplayMetrics
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 exifinterface
 .
 media
@@ -1278,8 +1286,6 @@ uploader
 .
 uploadImage
 (
-Bitmap
-.
 createBitmap
 (
 80
@@ -1479,8 +1485,6 @@ test
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 80
@@ -1982,8 +1986,6 @@ ByteArray
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 width

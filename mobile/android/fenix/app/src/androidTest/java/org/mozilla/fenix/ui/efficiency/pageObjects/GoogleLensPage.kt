@@ -111,6 +111,14 @@ junit4
 .
 AndroidComposeTestRule
 import
+androidx
+.
+core
+.
+graphics
+.
+createBitmap
+import
 org
 .
 mozilla
@@ -532,8 +540,6 @@ MediaStore
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 64

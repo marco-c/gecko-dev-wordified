@@ -102,6 +102,14 @@ OptIn
 import
 androidx
 .
+core
+.
+graphics
+.
+createBitmap
+import
+androidx
+.
 media3
 .
 common
@@ -1638,8 +1646,6 @@ runTest
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -1865,8 +1871,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -1963,8 +1967,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -1983,8 +1985,6 @@ drain
 val
 newIcon
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -2119,8 +2119,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -2157,8 +2155,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -2265,8 +2261,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -2346,8 +2340,6 @@ runTest
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -2429,8 +2421,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -2570,8 +2560,6 @@ tab
 content
 .
 url
-Bitmap
-.
 createBitmap
 (
 1
@@ -2623,8 +2611,6 @@ runTest
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -2732,8 +2718,6 @@ runTest
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -2977,8 +2961,6 @@ runTest
 val
 bitmapA
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -3224,8 +3206,6 @@ runTest
 val
 bitmapA
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -3422,8 +3402,6 @@ runTest
 val
 bitmapA
 =
-Bitmap
-.
 createBitmap
 (
 1
@@ -3552,8 +3530,6 @@ pendingB
 .
 complete
 (
-Bitmap
-.
 createBitmap
 (
 1
@@ -4228,8 +4204,6 @@ runTest
 val
 bitmap
 =
-Bitmap
-.
 createBitmap
 (
 1
