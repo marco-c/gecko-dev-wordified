@@ -1529,7 +1529,7 @@ nsIEventTarget
 gt
 ;
 +
-ResetMainThread
+SetThread
 (
 )
 +
