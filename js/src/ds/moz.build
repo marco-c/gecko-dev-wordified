@@ -207,6 +207,11 @@ Nestable
 h
 "
 "
+OffsetsRange
+.
+h
+"
+"
 PriorityQueue
 .
 h

@@ -4412,6 +4412,8 @@ wasm
 Component
 >
 component
+HandleObject
+importObj
 )
 ;
 wasm
