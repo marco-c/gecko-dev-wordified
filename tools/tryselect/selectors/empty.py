@@ -88,10 +88,6 @@ artifact
 "
         
 "
-browsertime
-"
-        
-"
 chemspill
 -
 prio
