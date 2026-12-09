@@ -1250,6 +1250,11 @@ mOutputStreamInfo
 bool
 mOutputStreamProvidesSample
 ;
+bool
+mOutputTimeIsEndTime
+=
+false
+;
 State
 mState
 =
