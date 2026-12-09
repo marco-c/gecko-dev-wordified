@@ -1039,6 +1039,13 @@ RPMGetHostForDisplay
 *
 "
 ]
+RPMGetShortDescriptionArgs
+:
+[
+"
+*
+"
+]
 RPMGetInnermostAsciiHost
 :
 [

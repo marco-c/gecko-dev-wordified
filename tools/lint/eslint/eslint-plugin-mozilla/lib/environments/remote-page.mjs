@@ -99,6 +99,11 @@ RPMGetHostForDisplay
 "
 readonly
 "
+RPMGetShortDescriptionArgs
+:
+"
+readonly
+"
 RPMGetInnermostAsciiHost
 :
 "
