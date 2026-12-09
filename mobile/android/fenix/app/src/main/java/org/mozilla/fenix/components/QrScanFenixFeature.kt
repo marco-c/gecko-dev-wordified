@@ -983,6 +983,13 @@ components
 settings
 .
 isUserPairingCampaignAttributed
+entrypoint
+=
+PairingLinkEntrypoint
+.
+URL_BAR_QR_SCANNER
+.
+telemetryId
 )
 )
 val
