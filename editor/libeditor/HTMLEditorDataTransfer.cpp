@@ -28406,15 +28406,8 @@ nsGkAtoms
 :
 body
 kNameSpaceID_XHTML
-{
-nsContentUtils
-:
-:
-FragmentParseFlag
-:
-:
-PreventScriptExecution
-}
+false
+true
 nsContentUtils
 :
 :
