@@ -283,6 +283,11 @@ onMessagePressed
 message
 :
 Message
+actionName
+:
+MessageController
+.
+ActionName
 )
 {
 appStore
@@ -294,6 +299,9 @@ MessageClicked
 message
 .
 id
+actionName
+.
+value
 )
 )
 }
@@ -618,6 +626,13 @@ dispatch
 MessageClicked
 (
 id
+MessageController
+.
+ActionName
+.
+PRIMARY_BUTTON
+.
+value
 )
 )
 }

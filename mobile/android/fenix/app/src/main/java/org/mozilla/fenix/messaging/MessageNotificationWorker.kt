@@ -1922,6 +1922,13 @@ messaging
 getIntentForMessage
 (
 message
+MessageController
+.
+ActionName
+.
+PRIMARY_BUTTON
+.
+value
 )
 if
 (

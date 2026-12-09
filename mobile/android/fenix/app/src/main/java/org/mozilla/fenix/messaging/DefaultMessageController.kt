@@ -222,6 +222,11 @@ onMessagePressed
 message
 :
 Message
+actionName
+:
+MessageController
+.
+ActionName
 )
 {
 val
@@ -232,6 +237,9 @@ messagingController
 getIntentForMessage
 (
 message
+actionName
+.
+value
 )
 processIntent
 (
@@ -246,6 +254,9 @@ MessageClicked
 message
 .
 id
+actionName
+.
+value
 )
 )
 }

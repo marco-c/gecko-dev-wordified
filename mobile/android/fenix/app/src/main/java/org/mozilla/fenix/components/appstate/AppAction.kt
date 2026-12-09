@@ -1921,6 +1921,15 @@ MessagingAction
 *
 Indicates
 the
+action
+with
+the
+given
+[
+actionName
+]
+of
+the
 message
 with
 the
@@ -1939,6 +1948,10 @@ MessageClicked
 (
 val
 id
+:
+String
+val
+actionName
 :
 String
 )

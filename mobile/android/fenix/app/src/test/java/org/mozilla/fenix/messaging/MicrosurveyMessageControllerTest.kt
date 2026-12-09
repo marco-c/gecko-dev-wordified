@@ -372,6 +372,11 @@ controller
 onMessagePressed
 (
 message
+MessageController
+.
+ActionName
+.
+LEARN_MORE_LINK
 )
 verify
 {
@@ -382,6 +387,9 @@ dispatch
 MessageClicked
 (
 ID
+"
+learn_more_link
+"
 )
 )
 }
@@ -698,6 +706,9 @@ dispatch
 MessageClicked
 (
 ID
+"
+primary_button
+"
 )
 )
 }

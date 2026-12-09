@@ -336,6 +336,9 @@ getIntentForMessageAction
 messageId
 :
 String
+actionName
+:
+String
 messageAction
 :
 MessageAction
@@ -344,6 +347,7 @@ MessageAction
 processMessageActionToUri
 (
 messageId
+actionName
 messageAction
 )
 ?
@@ -474,6 +478,9 @@ processMessageActionToUri
 messageId
 :
 String
+actionName
+:
+String
 messageAction
 :
 MessageAction
@@ -510,6 +517,7 @@ null
 sendClickedMessageTelemetry
 (
 messageId
+actionName
 uuid
 )
 return
@@ -594,6 +602,9 @@ sendClickedMessageTelemetry
 messageId
 :
 String
+actionName
+:
+String
 uuid
 :
 String
@@ -613,6 +624,9 @@ MessageClickedExtra
 messageKey
 =
 messageId
+actionName
+=
+actionName
 actionUuid
 =
 uuid

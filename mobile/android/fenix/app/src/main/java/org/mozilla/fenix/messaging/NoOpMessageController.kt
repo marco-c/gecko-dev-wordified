@@ -124,6 +124,11 @@ onMessagePressed
 message
 :
 Message
+actionName
+:
+MessageController
+.
+ActionName
 )
 =
 Unit

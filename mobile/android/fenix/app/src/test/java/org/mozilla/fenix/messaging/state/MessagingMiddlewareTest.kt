@@ -714,6 +714,9 @@ MessageClicked
 message
 .
 id
+"
+primary_button
+"
 )
 )
 testScheduler
@@ -810,6 +813,9 @@ unknown
 message
 -
 id
+"
+"
+primary_button
 "
 )
 )
@@ -1175,6 +1181,9 @@ MessageClicked
 message
 .
 id
+"
+primary_button
+"
 )
 )
 assertTrue
@@ -2381,6 +2390,9 @@ MessageClicked
 message
 .
 id
+"
+primary_button
+"
 )
 )
 testScheduler
