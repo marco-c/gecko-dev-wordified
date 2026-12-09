@@ -89,6 +89,17 @@ mozilla
 /
 dom
 /
+Document
+.
+h
+"
+#
+include
+"
+mozilla
+/
+dom
+/
 ECMACollectionMixin
 .
 h
@@ -118,9 +129,6 @@ dom
 {
 class
 AbstractRange
-;
-class
-Document
 ;
 class
 Highlight
