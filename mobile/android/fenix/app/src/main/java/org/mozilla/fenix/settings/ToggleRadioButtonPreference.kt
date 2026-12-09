@@ -79,6 +79,12 @@ AttributeSet
 import
 android
 .
+view
+.
+View
+import
+android
+.
 widget
 .
 ImageView
@@ -451,6 +457,8 @@ id
 .
 option_true
 )
+as
+View
 val
 optionFalseView
 =
@@ -464,6 +472,8 @@ id
 .
 option_false
 )
+as
+View
 val
 optionTrueRadio
 =
