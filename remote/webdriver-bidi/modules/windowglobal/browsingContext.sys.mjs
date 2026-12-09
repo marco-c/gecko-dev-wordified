@@ -535,6 +535,7 @@ contextNodes
 selector
 maxReturnedNodeCount
 returnedNodes
+lookup
 )
 {
 if
@@ -589,9 +590,7 @@ const
 role
 =
 await
-lazy
-.
-accessibility
+lookup
 .
 getComputedRole
 (
@@ -628,9 +627,7 @@ const
 name
 =
 await
-lazy
-.
-accessibility
+lookup
 .
 getAccessibleName
 (
@@ -718,6 +715,7 @@ childNodes
 selector
 maxReturnedNodeCount
 returnedNodes
+lookup
 )
 ;
 }
@@ -1167,6 +1165,14 @@ contextNodes
 selector
 maxReturnedNodeCount
 null
+new
+lazy
+.
+accessibility
+.
+AccessibleLookup
+(
+)
 )
 ;
 }
