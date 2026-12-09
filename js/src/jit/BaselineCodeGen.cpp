@@ -31090,6 +31090,7 @@ frame
 push
 (
 R0
+JSVAL_TYPE_BOOLEAN
 )
 ;
 return
@@ -36902,6 +36903,7 @@ frame
 push
 (
 R0
+JSVAL_TYPE_BOOLEAN
 )
 ;
 return
