@@ -730,6 +730,8 @@ public
 VideoStreamEncoderInterface
 private
 EncodedImageCallback
+private
+FecControllerOverride
 public
 VideoSourceRestrictionsListener
 {
@@ -1604,6 +1606,19 @@ is_end_of_temporal_unit
 )
 override
 ;
+/
+/
+Implements
+FecControllerOverride
+.
+void
+SetFecAllowed
+(
+bool
+fec_allowed
+)
+override
+;
 bool
 EncoderPaused
 (
@@ -2287,7 +2302,7 @@ FecControllerOverride
 fec_controller_override_
 RTC_GUARDED_BY
 (
-encoder_queue_
+worker_queue_
 )
 =
 nullptr
