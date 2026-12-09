@@ -455,9 +455,11 @@ doorhanger
 options
 -
 button
+-
+2
 =
 .
-title
+tooltiptext
 =
 Form
 autofill
