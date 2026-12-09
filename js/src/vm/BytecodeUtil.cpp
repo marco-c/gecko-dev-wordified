@@ -13556,6 +13556,12 @@ case
 JSOp
 :
 :
+CloneObject
+:
+case
+JSOp
+:
+:
 NewInit
 :
 case
@@ -13733,6 +13739,12 @@ JSOp
 :
 :
 Yield
+:
+case
+JSOp
+:
+:
+AwaitThenYield
 :
 /
 /

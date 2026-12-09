@@ -29021,6 +29021,14 @@ getInput
 (
 0
 )
+GET_UINT8
+(
+loc
+.
+toRawBytecode
+(
+)
+)
 )
 ;
 current
