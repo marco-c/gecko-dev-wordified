@@ -475,6 +475,8 @@ executable_path
 /
 "
 ]
+else
+:
 OS_LIBS
 +
 =
