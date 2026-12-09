@@ -3556,7 +3556,12 @@ to
 PHC
 .
 return
-RoundUpPow2
+std
+:
+:
+bit_ceil
+(
+Delay
 (
 std
 :
@@ -3571,6 +3576,7 @@ int64_t
 int64_t
 (
 0x80000000
+)
 )
 )
 )
