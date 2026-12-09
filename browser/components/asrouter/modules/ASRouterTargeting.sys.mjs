@@ -3036,6 +3036,7 @@ init
 const
 info
 =
+await
 bs
 .
 findBackupsInWellKnownLocations
