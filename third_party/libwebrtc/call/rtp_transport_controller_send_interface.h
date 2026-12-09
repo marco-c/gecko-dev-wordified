@@ -896,16 +896,6 @@ settings
 ;
 virtual
 void
-SetPacingFactor
-(
-float
-pacing_factor
-)
-=
-0
-;
-virtual
-void
 SetQueueTimeLimit
 (
 int

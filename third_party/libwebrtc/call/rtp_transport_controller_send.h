@@ -726,14 +726,6 @@ settings
 override
 ;
 void
-SetPacingFactor
-(
-float
-pacing_factor
-)
-override
-;
-void
 SetQueueTimeLimit
 (
 int
