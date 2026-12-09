@@ -1024,6 +1024,13 @@ xhtml
 ]
 [
 "
+test_menu_accesskey_non_ascii_layout
+.
+xhtml
+"
+]
+[
+"
 test_menu_activateitem
 .
 xhtml
