@@ -572,7 +572,7 @@ IntRect
 ATT_CONVOLVE_MATRIX_EDGE_MODE
 /
 /
-ConvolveMatrixEdgeMode
+EdgeMode
 ATT_CONVOLVE_MATRIX_KERNEL_UNIT_LENGTH
 /
 /
@@ -584,7 +584,7 @@ bool
 }
 ;
 enum
-ConvolveMatrixEdgeMode
+EdgeMode
 {
 EDGE_MODE_DUPLICATE
 =

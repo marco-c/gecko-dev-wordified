@@ -1038,7 +1038,7 @@ FormatHint
 aFormatHint
 =
 CAN_HANDLE_A8
-ConvolveMatrixEdgeMode
+EdgeMode
 aEdgeMode
 =
 EDGE_MODE_NONE
@@ -3119,7 +3119,7 @@ mTarget
 IntRect
 mRenderRect
 ;
-ConvolveMatrixEdgeMode
+EdgeMode
 mEdgeMode
 ;
 Size
