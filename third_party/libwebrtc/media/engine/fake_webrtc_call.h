@@ -2401,9 +2401,6 @@ Environment
 env
 TaskQueueBase
 *
-worker_thread
-TaskQueueBase
-*
 network_thread
 )
 ;
@@ -2956,14 +2953,6 @@ network_thread
 const
 override
 ;
-TaskQueueBase
-*
-worker_thread
-(
-)
-const
-override
-;
 void
 SignalChannelNetworkState
 (
@@ -3006,11 +2995,6 @@ TaskQueueBase
 *
 const
 network_thread_
-;
-TaskQueueBase
-*
-const
-worker_thread_
 ;
 :
 :

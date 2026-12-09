@@ -1428,11 +1428,6 @@ FakeMediaEngine
 fake_call_
 (
 env_
-worker_thread_
-.
-get
-(
-)
 network_thread_
 .
 get

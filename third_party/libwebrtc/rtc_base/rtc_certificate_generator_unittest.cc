@@ -215,7 +215,7 @@ Current
 (
 )
 )
-worker_thread_
+generation_queue_
 (
 Thread
 :
@@ -236,7 +236,7 @@ signaling_thread_
 ;
 RTC_CHECK
 (
-worker_thread_
+generation_queue_
 -
 >
 Start
@@ -252,7 +252,7 @@ new
 RTCCertificateGenerator
 (
 signaling_thread_
-worker_thread_
+generation_queue_
 .
 get
 (
@@ -399,7 +399,7 @@ unique_ptr
 <
 Thread
 >
-worker_thread_
+generation_queue_
 ;
 std
 :

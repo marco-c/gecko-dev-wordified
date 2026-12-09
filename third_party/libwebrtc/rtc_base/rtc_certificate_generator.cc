@@ -460,16 +460,16 @@ TaskQueueBase
 signaling_thread
 TaskQueueBase
 *
-worker_thread
+generation_queue
 )
 :
 signaling_thread_
 (
 signaling_thread
 )
-worker_thread_
+generation_queue_
 (
-worker_thread
+generation_queue
 )
 {
 RTC_DCHECK
@@ -479,7 +479,7 @@ signaling_thread_
 ;
 RTC_DCHECK
 (
-worker_thread_
+generation_queue_
 )
 ;
 }
@@ -525,7 +525,7 @@ RTC_DCHECK
 callback
 )
 ;
-worker_thread_
+generation_queue_
 -
 >
 PostTask

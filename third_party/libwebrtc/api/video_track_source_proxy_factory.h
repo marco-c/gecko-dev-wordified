@@ -158,7 +158,7 @@ and
 marshals
 calls
 to
-worker_thread
+network_thread
 and
 signaling_thread
 .
@@ -174,7 +174,7 @@ Thread
 signaling_thread
 Thread
 *
-worker_thread
+network_thread
 VideoTrackSourceInterface
 *
 source

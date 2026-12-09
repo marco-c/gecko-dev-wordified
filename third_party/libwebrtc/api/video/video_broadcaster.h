@@ -241,7 +241,7 @@ AddOrUpdateSink
 both
 on
 the
-worker
+network
 thread
 and
 on

@@ -2944,11 +2944,6 @@ get
 }
 CallConfig
 sender_config
-=
-CallConfig
-:
-:
-CreateWithJoinedWorkerAndNetworkQueue
 (
 send_env_
 network_task_queue
@@ -3009,9 +3004,6 @@ get
 }
 return
 CallConfig
-:
-:
-CreateWithJoinedWorkerAndNetworkQueue
 (
 recv_env_
 network_task_queue

@@ -141,7 +141,7 @@ Thread
 signaling_thread
 Thread
 *
-worker_thread
+network_thread
 VideoTrackSourceInterface
 *
 source
@@ -154,7 +154,7 @@ VideoTrackSourceProxy
 Create
 (
 signaling_thread
-worker_thread
+network_thread
 scoped_refptr
 <
 VideoTrackSourceInterface
