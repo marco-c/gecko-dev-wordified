@@ -305,7 +305,9 @@ components
 .
 compose
 .
-settings
+base
+.
+list
 .
 SwitchListItem
 import
