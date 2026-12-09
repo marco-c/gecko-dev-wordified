@@ -3387,6 +3387,10 @@ portal
 .
 "
 ;
+connection_lost_
+=
+true
+;
 /
 /
 If

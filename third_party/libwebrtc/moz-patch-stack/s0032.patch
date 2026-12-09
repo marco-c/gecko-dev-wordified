@@ -139,10 +139,10 @@ video_capture_impl
 .
 h
 index
-a0addc53c0
+b6a6790c05
 .
 .
-53666101e8
+5cd675dfc0
 100644
 -
 -
@@ -249,10 +249,10 @@ api_checker_
 )
 ;
 -
-107
+111
 8
 +
-111
+115
 6
 class
 RTC_EXPORT

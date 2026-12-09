@@ -130,10 +130,10 @@ video_capture_options
 .
 h
 index
-14fa4be252
+6a28734bc7
 .
 .
-7425f2c801
+a1b9df9e04
 100644
 -
 -
@@ -222,10 +222,10 @@ allow
 #
 endif
 -
-68
+73
 7
 +
-68
+73
 7
 class
 RTC_EXPORT
