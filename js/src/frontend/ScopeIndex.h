@@ -74,7 +74,7 @@ UINT32_MAX
 #
 include
 "
-frontend
+ds
 /
 TypedIndex
 .
@@ -93,9 +93,6 @@ class
 ScopeIndex
 :
 public
-frontend
-:
-:
 TypedIndex
 <
 Scope
@@ -109,9 +106,6 @@ constructors
 using
 Base
 =
-frontend
-:
-:
 TypedIndex
 <
 Scope
