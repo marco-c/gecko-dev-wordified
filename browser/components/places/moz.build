@@ -168,7 +168,7 @@ mjs
 "
 history
 /
-HistoryDateContainer
+HistoryDateRegistry
 .
 sys
 .
@@ -177,7 +177,7 @@ mjs
 "
 history
 /
-HistoryDateRegistry
+HistorySiteRegistry
 .
 sys
 .
