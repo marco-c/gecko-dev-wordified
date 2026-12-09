@@ -10424,6 +10424,16 @@ slow
 down
 builds
 .
+The
+objdir
+is
+also
+excluded
+from
+Time
+Machine
+backups
+.
         
 mkdir
 (
@@ -10431,6 +10441,9 @@ self
 .
 topobjdir
 not_indexed
+=
+True
+exclude_from_backup
 =
 True
 )
@@ -13822,6 +13835,16 @@ slow
 down
 builds
 .
+The
+objdir
+is
+also
+excluded
+from
+Time
+Machine
+backups
+.
         
 self
 .
@@ -13835,6 +13858,9 @@ self
 .
 topobjdir
 not_indexed
+=
+True
+exclude_from_backup
 =
 True
 )
