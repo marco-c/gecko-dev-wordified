@@ -12009,13 +12009,6 @@ false
 -
 name
 :
-WasmPrepareResume
-gen_boilerplate
-:
-false
--
-name
-:
 WasmResume
 gen_boilerplate
 :

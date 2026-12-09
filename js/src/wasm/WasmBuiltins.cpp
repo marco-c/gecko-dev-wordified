@@ -2150,11 +2150,12 @@ ContNew
 _RoN
 _FailOnNullPtr
 _ThrowReported
-3
+4
 {
 _PTR
 _RoN
 _PTR
+_I32
 _END
 }
 }
@@ -12223,7 +12224,7 @@ ContNew
 *
 abiType
 =
-Args_General3
+Args_General_GeneralGeneralGeneralInt32
 ;
 MOZ_ASSERT
 (
