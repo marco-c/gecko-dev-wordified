@@ -1305,7 +1305,7 @@ alt
 /
 >
 <
-ul
+div
 slot
 =
 "
@@ -1318,6 +1318,9 @@ tip
 -
 body
 "
+>
+<
+ul
 >
 <
 li
@@ -1364,7 +1367,11 @@ show
 li
 >
 <
-li
+/
+ul
+>
+<
+p
 data
 -
 l10n
@@ -1383,11 +1390,11 @@ edit
 >
 <
 /
-li
+p
 >
 <
 /
-ul
+div
 >
 <
 /

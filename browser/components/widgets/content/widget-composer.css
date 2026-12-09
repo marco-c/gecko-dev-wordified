@@ -706,6 +706,9 @@ tip
 -
 body
 {
+&
+ul
+{
 margin
 -
 block
@@ -727,6 +730,17 @@ space
 large
 )
 ;
+}
+&
+p
+{
+margin
+-
+block
+:
+0
+;
+}
 }
 .
 examples
