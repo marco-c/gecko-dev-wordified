@@ -138,6 +138,9 @@ aboutmemory
 aboutprocesses
 "
 "
+ai
+"
+"
 alerts
 "
 "
@@ -695,9 +698,6 @@ DIRS
 messaging
 -
 system
-"
-"
-normandy
 "
 ]
 if
