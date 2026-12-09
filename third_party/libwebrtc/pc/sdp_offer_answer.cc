@@ -8207,7 +8207,9 @@ MediaType
 AUDIO
 :
 return
-CN_AUDIO
+"
+audio
+"
 ;
 case
 MediaType
@@ -8216,7 +8218,9 @@ MediaType
 VIDEO
 :
 return
-CN_VIDEO
+"
+video
+"
 ;
 case
 MediaType
@@ -8225,7 +8229,9 @@ MediaType
 DATA
 :
 return
-CN_DATA
+"
+data
+"
 ;
 case
 MediaType
