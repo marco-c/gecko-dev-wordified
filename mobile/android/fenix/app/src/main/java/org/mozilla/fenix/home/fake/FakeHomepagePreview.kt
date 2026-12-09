@@ -826,9 +826,9 @@ override
 fun
 onMessageClosedClicked
 (
-message
+id
 :
-Message
+String
 )
 {
 /

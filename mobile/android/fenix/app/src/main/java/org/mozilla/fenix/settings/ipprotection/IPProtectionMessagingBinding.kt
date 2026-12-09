@@ -513,6 +513,8 @@ MessagingAction
 MessageDismissed
 (
 message
+.
+id
 )
 )
 }
@@ -561,6 +563,8 @@ MessagingAction
 MessageClicked
 (
 message
+.
+id
 )
 )
 return

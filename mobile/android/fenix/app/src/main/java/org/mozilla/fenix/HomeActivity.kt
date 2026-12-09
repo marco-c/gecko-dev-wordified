@@ -11195,6 +11195,8 @@ MessagingAction
 MessageClicked
 (
 nextMessage
+.
+id
 )
 )
 }
@@ -11216,6 +11218,8 @@ MessagingAction
 MessageDismissed
 (
 nextMessage
+.
+id
 )
 )
 }

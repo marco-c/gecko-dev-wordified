@@ -123,9 +123,12 @@ Message
 *
 Indicates
 the
-provided
-[
 message
+with
+the
+given
+[
+id
 ]
 was
 dismissed
@@ -138,8 +141,8 @@ user
 fun
 onMessageDismissed
 (
-message
+id
 :
-Message
+String
 )
 }

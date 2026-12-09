@@ -3084,7 +3084,11 @@ controller
 .
 handleMessageClosed
 (
+"
 message
+-
+id
+"
 )
 verify
 {
@@ -3101,7 +3105,11 @@ messageController
 .
 onMessageDismissed
 (
+"
 message
+-
+id
+"
 )
 }
 }

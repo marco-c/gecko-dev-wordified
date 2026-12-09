@@ -303,6 +303,8 @@ dispatch
 MessageClicked
 (
 message
+.
+id
 )
 )
 }
@@ -310,9 +312,9 @@ override
 fun
 onMessageDismissed
 (
-message
+id
 :
-Message
+String
 )
 {
 appStore
@@ -321,7 +323,7 @@ dispatch
 (
 MessageDismissed
 (
-message
+id
 )
 )
 }
