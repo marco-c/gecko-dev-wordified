@@ -639,6 +639,7 @@ double
 GetOutputTotalEnergy
 (
 )
+const
 {
 return
 output_audio_level_
@@ -652,6 +653,7 @@ double
 GetOutputTotalDuration
 (
 )
+const
 {
 return
 output_audio_level_

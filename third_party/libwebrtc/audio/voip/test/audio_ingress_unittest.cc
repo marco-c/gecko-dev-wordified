@@ -519,14 +519,6 @@ env_
 rtp_config
 )
 ;
-rtp_rtcp_
--
->
-SetSendingMediaStatus
-(
-false
-)
-;
 encoder_factory_
 =
 CreateBuiltinAudioEncoderFactory
