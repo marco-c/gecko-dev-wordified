@@ -473,7 +473,7 @@ rs
 rev
 =
 "
-076ecf68dbf20087d2fa8e9210a1965e341f66d0
+fea0321b47deec3d28a025336f379949d07b9945
 "
 optional
 =
@@ -531,7 +531,7 @@ version
 "
 0
 .
-34
+39
 "
 optional
 =
@@ -3585,6 +3585,15 @@ webrender_debugger
 webrender_bindings
 /
 debugger
+"
+]
+gecko_nightly
+=
+[
+"
+webrender_bindings
+/
+gecko_nightly
 "
 ]
 shell_windows

@@ -61,13 +61,9 @@ cubeb_core
 types
 pub
 use
-cubeb_core
+crate
 :
 :
-*
-;
-pub
-use
 ops
 :
 :
@@ -75,6 +71,9 @@ Ops
 ;
 pub
 use
+crate
+:
+:
 traits
 :
 :
@@ -82,4 +81,11 @@ traits
 ContextOps
 StreamOps
 }
+;
+pub
+use
+cubeb_core
+:
+:
+*
 ;
