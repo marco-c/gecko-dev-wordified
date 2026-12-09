@@ -1795,9 +1795,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
@@ -2576,9 +2574,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
@@ -2945,9 +2941,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
@@ -3446,9 +3440,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
@@ -3871,9 +3863,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
@@ -4247,9 +4237,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
