@@ -983,12 +983,6 @@ estimatedDurationsMs
 it
 ]
 }
-charactersIn
-=
-chunkCharacters
-:
-:
-get
 chunkDurationsBeforePlaylistMs
 =
 chunkDurationsBeforePlaylistMs
