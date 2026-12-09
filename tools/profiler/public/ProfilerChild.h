@@ -185,14 +185,6 @@ final
 :
 public
 PProfilerChild
-public
-mozilla
-:
-:
-ipc
-:
-:
-IShmemAllocator
 {
 NS_INLINE_DECL_THREADSAFE_REFCOUNTING
 (
@@ -518,10 +510,6 @@ aActorDestroyReason
 )
 override
 ;
-FORWARD_SHMEM_ALLOCATOR_TO
-(
-PProfilerChild
-)
 void
 SetupChunkManager
 (
