@@ -1374,15 +1374,6 @@ Create
 (
 )
 )
-worker_thread_
-(
-Thread
-:
-:
-Create
-(
-)
-)
 video_bitrate_allocator_factory_
 (
 CreateBuiltinVideoBitrateAllocatorFactory
@@ -1770,13 +1761,6 @@ Start
 (
 )
 ;
-worker_thread_
--
->
-Start
-(
-)
-;
 }
 ~
 RtpSenderReceiverTest
@@ -2092,7 +2076,7 @@ MockSetStreamsObserver
 (
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -2114,7 +2098,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2204,7 +2188,7 @@ CreateAudioRtpSenderWithNoTrack
 (
 )
 {
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -2226,7 +2210,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2528,7 +2512,7 @@ MockSetStreamsObserver
 (
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -2550,7 +2534,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2661,7 +2645,7 @@ CreateVideoRtpSenderWithNoTrack
 (
 )
 {
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -2683,7 +2667,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2800,7 +2784,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2957,7 +2941,7 @@ make_ref_counted
 AudioRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -2966,7 +2950,7 @@ kAudioTrackId
 streams
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -2999,7 +2983,7 @@ GetSetupForMediaChannel
 kAudioSsrc
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3072,7 +3056,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -3088,7 +3072,7 @@ enable_sframe_at_owner
 nullptr
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3121,7 +3105,7 @@ GetSetupForMediaChannel
 kVideoSsrc
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3266,7 +3250,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -3282,7 +3266,7 @@ enable_sframe_at_owner
 nullptr
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3315,7 +3299,7 @@ GetSetupForMediaChannel
 primary_ssrc
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3370,7 +3354,7 @@ audio_rtp_receiver_
 )
 return
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3418,7 +3402,7 @@ Stop
 (
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -3448,7 +3432,7 @@ VerifyVideoChannelNoOutput
 ;
 }
 void
-FlushWorker
+FlushNetwork
 (
 )
 {
@@ -3467,7 +3451,7 @@ task_queue
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 PostTask
@@ -4308,7 +4292,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -4635,7 +4619,7 @@ uint32_t
 ssrc
 )
 {
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -4832,16 +4816,16 @@ layer_count
 )
 {
 ScopedOperationsBatcher
-worker_tasks
+network_tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
 )
 )
 ;
-worker_tasks
+network_tasks
 .
 AddWithFinalizer
 (
@@ -4923,7 +4907,7 @@ false
 EXPECT_EQ
 (
 parameters
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -4995,16 +4979,6 @@ unique_ptr
 Thread
 >
 network_thread_
-;
-const
-std
-:
-:
-unique_ptr
-<
-Thread
->
-worker_thread_
 ;
 const
 Environment
@@ -5559,7 +5533,7 @@ set_enabled
 false
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -5599,7 +5573,7 @@ set_enabled
 true
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -5934,7 +5908,7 @@ SetVolume
 Wait
 for
 the
-worker
+network
 thread
 to
 apply
@@ -5942,7 +5916,7 @@ the
 volume
 change
 .
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -6005,7 +5979,7 @@ SetVolume
 8
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -6062,7 +6036,7 @@ set_enabled
 true
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -6121,7 +6095,7 @@ SetVolume
 9
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -7210,7 +7184,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -7342,7 +7316,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -7580,7 +7554,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -7750,7 +7724,7 @@ AddSendStream
 stream_params
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -7840,7 +7814,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -9194,7 +9168,7 @@ VideoEncoder
 >
 encoder
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -9465,7 +9439,7 @@ frame
 }
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 PostTask
@@ -9495,7 +9469,7 @@ Stop
 (
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -10423,81 +10397,6 @@ load
 )
 )
 ;
-worker_thread_
--
->
-BlockingCall
-(
-[
-&
-]
-{
-encoder
--
->
-OnReceivedTargetAudioBitrate
-(
-48000
-)
-;
-}
-)
-;
-EXPECT_EQ
-(
-48000
-last_allocated_bitrate
-.
-load
-(
-)
-)
-;
-worker_thread_
--
->
-BlockingCall
-(
-[
-&
-]
-{
-BitrateAllocationUpdate
-worker_update
-;
-worker_update
-.
-target_bitrate
-=
-DataRate
-:
-:
-BitsPerSec
-(
-96000
-)
-;
-encoder
--
->
-OnReceivedUplinkAllocation
-(
-worker_update
-)
-;
-}
-)
-;
-EXPECT_EQ
-(
-96000
-last_allocated_bitrate
-.
-load
-(
-)
-)
-;
 network_thread_
 -
 >
@@ -11277,7 +11176,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -11520,7 +11419,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -11761,7 +11660,7 @@ AddSendStream
 stream_params
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -11895,7 +11794,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -12126,7 +12025,7 @@ AddSendStream
 stream_params
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -12277,7 +12176,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -12446,7 +12345,7 @@ that
 was
 negotiated
 .
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -12545,7 +12444,7 @@ signaling
 thread
 before
 the
-worker
+network
 thread
 /
 /
@@ -12588,7 +12487,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -12710,7 +12609,7 @@ set_init_send_encodings
 init_encodings
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -12739,9 +12638,9 @@ AsVideoSendChannel
 ;
 {
 ScopedOperationsBatcher
-worker_tasks
+network_tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -12784,7 +12683,7 @@ size
 )
 )
 ;
-worker_tasks
+network_tasks
 .
 AddWithFinalizer
 (
@@ -12910,7 +12809,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13032,7 +12931,7 @@ set_init_send_encodings
 init_encodings
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -13063,7 +12962,7 @@ AsVideoSendChannel
 ScopedOperationsBatcher
 tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13085,7 +12984,7 @@ SetSsrcTask
 {
 EXPECT_TRUE
 (
-worker_thread_
+network_thread_
 -
 >
 IsCurrent
@@ -13250,7 +13149,7 @@ CreateVideoRtpSender
 ScopedOperationsBatcher
 tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13361,7 +13260,7 @@ CreateVideoRtpSender
 ScopedOperationsBatcher
 tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13478,7 +13377,7 @@ false
 ScopedOperationsBatcher
 tasks
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13745,7 +13644,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -13867,7 +13766,7 @@ set_init_send_encodings
 init_encodings
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -14006,7 +13905,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -14146,7 +14045,7 @@ set_init_send_encodings
 init_encodings
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -14288,7 +14187,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -14406,7 +14305,7 @@ ok
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -14535,7 +14434,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -15211,7 +15110,7 @@ error
 /
 /
 The
-worker
+network
 thread
 applies
 the
@@ -15266,7 +15165,7 @@ ok
 )
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -15292,7 +15191,7 @@ ok
 RtpParameters
 channel_params
 =
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -15503,7 +15402,7 @@ kVideoSsrc2
 video_rtp_sender_
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -15529,7 +15428,7 @@ ok
 RtpParameters
 channel_params
 =
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -17703,7 +17602,7 @@ CreateVideoRtpReceiverWithSimulcast
 RtpParameters
 params
 =
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -18845,7 +18744,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -18933,7 +18832,7 @@ id
 }
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -19654,7 +19553,7 @@ FakeFrameDecryptor
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -19744,7 +19643,7 @@ FakeFrameDecryptor
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -19998,7 +19897,7 @@ FakeFrameDecryptor
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -20088,7 +19987,7 @@ FakeFrameDecryptor
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -20320,7 +20219,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -20934,7 +20833,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -21024,7 +20923,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -21131,7 +21030,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -21258,7 +21157,7 @@ CreateTestEnvironment
 (
 )
 signaling_thread_
-worker_thread_
+network_thread_
 .
 get
 (
@@ -21516,7 +21415,7 @@ get
 nullptr
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -21682,7 +21581,7 @@ ok
 )
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -22019,7 +21918,7 @@ size
 )
 )
 ;
-worker_thread_
+network_thread_
 -
 >
 BlockingCall
@@ -22155,7 +22054,7 @@ key_set_while_busy
 =
 false
 ;
-worker_thread_
+network_thread_
 -
 >
 PostTask
@@ -22233,7 +22132,7 @@ Set
 (
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -22360,7 +22259,7 @@ ok
 )
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -22438,7 +22337,7 @@ make_ref_counted
 AudioRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -22524,7 +22423,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -22613,7 +22512,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -22679,7 +22578,7 @@ Thread
 Current
 (
 )
-worker_thread_
+network_thread_
 .
 get
 (
@@ -22789,7 +22688,7 @@ make_ref_counted
 AudioRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -22918,7 +22817,7 @@ make_ref_counted
 AudioRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23021,7 +22920,7 @@ make_ref_counted
 AudioRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23158,7 +23057,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23290,7 +23189,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23532,7 +23431,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23738,7 +23637,7 @@ ReceiverPushesSframeDecryptionConfigToMediaChannel
 FakeVideoMediaReceiveChannel
 channel
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23756,7 +23655,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23796,7 +23695,7 @@ OK
 ;
 SendTask
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23848,7 +23747,7 @@ ok
 )
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -23893,7 +23792,7 @@ nullptr
 ;
 SendTask
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23923,7 +23822,7 @@ ReceiverPushesSframeDecryptionConfigToNewMediaChannel
 FakeVideoMediaReceiveChannel
 channel
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23933,7 +23832,7 @@ get
 FakeVideoMediaReceiveChannel
 new_channel
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23951,7 +23850,7 @@ make_ref_counted
 VideoRtpReceiver
 >
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -23991,7 +23890,7 @@ OK
 ;
 SendTask
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -24043,7 +23942,7 @@ ok
 )
 )
 ;
-FlushWorker
+FlushNetwork
 (
 )
 ;
@@ -24062,7 +23961,7 @@ has_value
 ;
 SendTask
 (
-worker_thread_
+network_thread_
 .
 get
 (
@@ -24138,7 +24037,7 @@ error_reporter
 ;
 SendTask
 (
-worker_thread_
+network_thread_
 .
 get
 (
