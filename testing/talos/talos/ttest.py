@@ -634,7 +634,7 @@ cross
 -
 cycle
 )
-responsiveness
+xperf
 counters
         
 global_counters
@@ -1003,9 +1003,10 @@ timeout
 600
 )
 #
-10
-minutes
+basetest
 default
+is
+3600
             
 if
 setup

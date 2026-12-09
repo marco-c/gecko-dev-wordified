@@ -1021,17 +1021,22 @@ apps
 :
             
 #
-Ignore
-variants
-for
-non
+Only
+firefox
+geckoview
+fenix
+chrome
 -
-Firefox
-or
-non
+m
+and
+cstm
 -
-mobile
-applications
+car
+-
+m
+get
+variant
+tasks
 .
             
 if
@@ -2262,14 +2267,21 @@ else
 :
             
 #
-Use
-full
+Legacy
+raptor
+-
+tp6
 test
 name
-if
-running
-on
-webextension
+;
+all
+current
+raptor
+tests
+are
+browsertime
+-
+*
             
 test
 [

@@ -860,17 +860,16 @@ measure
 chrome
 and
 safari
-we
-just
-measure
-fcp
-and
-loadtime
-;
-skip
+don
+'
+t
+report
 fnbpaint
 and
 dcf
+;
+skip
+them
             
 and
 not

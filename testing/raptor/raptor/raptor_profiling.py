@@ -609,7 +609,7 @@ RaptorProfiling
 Superclass
 for
 handling
-profling
+profiling
 for
 Firefox
 and
@@ -1725,19 +1725,29 @@ else
 :
             
 #
-Raptor
+Legacy
+non
 -
-webext
-stores
-its
+browsertime
+path
+(
+browsertime
+is
+always
+used
+now
+)
+:
+            
+#
 profiles
-in
+are
+read
+from
 the
 self
 .
 temp_profile_dir
-            
-#
 directory
             
 for

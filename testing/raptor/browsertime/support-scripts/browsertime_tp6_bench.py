@@ -567,7 +567,7 @@ we
 use
 the
 url
-TLD
+domain
 combined
                 
 #
@@ -575,20 +575,20 @@ with
 the
 page
 title
+(
+limited
+to
+35
+characters
+)
 to
 differentiate
+                
+#
 pages
 with
 similar
 domains
-and
-                
-#
-limit
-it
-to
-35
-characters
                 
 page_url
 =

@@ -2593,16 +2593,7 @@ browsertime
 dependencies
 for
 Raptor
-pageload
 tests
-that
-have
-    
--
--
-browsertime
-extra
-option
 .
 "
 "

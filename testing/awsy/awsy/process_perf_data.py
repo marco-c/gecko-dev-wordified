@@ -1661,16 +1661,6 @@ exit
 1
 )
     
-#
-Determine
-which
-revisions
-we
-need
-to
-process
-.
-    
 data_path
 =
 args

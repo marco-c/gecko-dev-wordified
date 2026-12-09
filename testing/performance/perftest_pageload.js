@@ -209,8 +209,13 @@ Measures
 time
 to
 load
-mozilla
+the
 page
+given
+by
+browsertime
+.
+url
 "
 }
 ;

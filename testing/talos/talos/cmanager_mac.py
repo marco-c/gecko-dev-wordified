@@ -490,13 +490,13 @@ self
 )
         
 #
+only
 the
-last
+main
+browser
 process
 is
-the
-useful
-one
+sampled
         
 self
 .

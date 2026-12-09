@@ -912,16 +912,12 @@ PIPE
 )
         
 #
-Profiles
-are
-streamed
-directly
-from
-device
-and
-ready
+Give
+simpleperf
+time
 to
-use
+start
+recording
         
 time
 .

@@ -1533,8 +1533,13 @@ either
 .
             
 The
-comparison
+historical
 fields
+difference
+percentage
+and
+            
+exceeds_variance
 are
 None
 when

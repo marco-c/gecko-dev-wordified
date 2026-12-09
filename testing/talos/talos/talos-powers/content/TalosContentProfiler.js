@@ -1440,11 +1440,10 @@ non
 empty
 will
 set
-a
+an
+instant
 marker
 immediately
-after
-resuming
 .
 *
 param

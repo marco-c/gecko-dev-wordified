@@ -487,18 +487,14 @@ None
 for
 regular
 suites
-so
-the
-default
+which
+leaves
+them
         
+without
+a
 summary
-(
-mean
-of
-the
-subtests
-)
-applies
+value
 .
         
 Only
@@ -1731,7 +1727,7 @@ it
             
 #
 gets
-overrided
+overridden
 by
 something
 like

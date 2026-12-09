@@ -263,6 +263,18 @@ time
 .
     
 This
+is
+skipped
+for
+damp
+tests
+and
+in
+debug
+mode
+.
+    
+This
 class
 should
 be
@@ -2314,7 +2326,7 @@ copy
 the
 existing
 directory
-strucutre
+structure
 but
 put
 it
@@ -2327,7 +2339,7 @@ dir
 need
 to
 remove
-preceeding
+preceding
 '
 /
 '

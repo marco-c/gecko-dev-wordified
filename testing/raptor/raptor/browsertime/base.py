@@ -3228,15 +3228,16 @@ approach
 for
 perfstats
 as
-we
+they
             
 #
-want
-to
-enable
-them
-everywhere
-shortly
+are
+enabled
+per
+test
+through
+the
+manifest
 (
 bug
 1770152

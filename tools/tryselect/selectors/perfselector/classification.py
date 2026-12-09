@@ -1856,6 +1856,7 @@ value
                 
 #
 The
+default
 android
 and
 android
@@ -1883,6 +1884,17 @@ on
 other
 mobile
 platforms
+(
+perftest
+                
+#
+queries
+are
+not
+restricted
+to
+a55
+)
 .
                 
 "

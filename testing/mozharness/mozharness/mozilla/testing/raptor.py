@@ -5014,28 +5014,6 @@ activity
                 
 )
                 
-#
-We
-'
-d
-prefer
-to
-use
-parse_known_intermixed_args
-but
-that
-'
-s
-                
-#
-new
-in
-Python
-3
-.
-7
-.
-                
 known
 unknown
 =
@@ -8085,21 +8063,6 @@ self
 .
 run_local
 :
-            
-#
-When
-running
-locally
-we
-already
-set
-the
-Chromium
-binary
-above
-in
-init
-.
             
 #
 In
@@ -12030,8 +11993,7 @@ Needed
 to
 load
 unsigned
-Raptor
-WebExt
+webextensions
 on
 release
 builds

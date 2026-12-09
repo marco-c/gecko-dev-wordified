@@ -361,9 +361,14 @@ description
 Collect
 perfstats
 for
-the
-given
-site
+a
+fixed
+list
+of
+sites
+cold
+then
+warm
 "
 longDescription
 :

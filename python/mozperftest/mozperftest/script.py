@@ -738,9 +738,13 @@ Loads
 and
 parses
 a
-Browsertime
-test
+perftest
 script
+or
+an
+alert
+summary
+ID
 .
 "
 "
@@ -863,16 +867,11 @@ e
         
 #
 If
-the
-fields
-found
-don
-'
-t
-match
-our
-known
-ones
+a
+required
+field
+is
+missing
 then
 an
 error
@@ -1247,9 +1246,7 @@ names
 that
 are
 called
-but
-not
-declared
+directly
 .
                 
 -

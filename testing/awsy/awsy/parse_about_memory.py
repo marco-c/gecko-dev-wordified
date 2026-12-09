@@ -490,8 +490,6 @@ values
 This
 assertion
 fails
-on
-Beta
 while
 running
 TP6
@@ -503,14 +501,12 @@ process
 .
         
 #
-Disable
-this
-for
-now
-but
-only
+It
+is
+disabled
 on
-Beta
+all
+branches
 .
 See
 bug

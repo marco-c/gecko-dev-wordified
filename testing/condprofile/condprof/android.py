@@ -65,17 +65,17 @@ device
 "
 "
 import
+contextlib
+import
+logging
+import
 os
 import
 posixpath
 import
 tempfile
 import
-contextlib
-import
 time
-import
-logging
 import
 attr
 from
@@ -98,13 +98,13 @@ util
 import
 (
     
-write_yml_file
-    
-logger
-    
 DEFAULT_PREFS
     
 BaseEnv
+    
+logger
+    
+write_yml_file
 )
 #
 XXX
@@ -464,7 +464,7 @@ verbosity
 here
         
 #
-temporarely
+temporarily
         
 old_verbose
 =
@@ -976,16 +976,11 @@ to
 open
         
 #
-/
-sdcard
-/
-Download
-/
+the
+pushed
 profile
-/
-.
-.
-.
+under
+remote_test_root
 with
 raw
 paths
@@ -1088,15 +1083,12 @@ MANAGE_EXTERNAL_STORAGE
 so
 adb
 pull
+of
+the
+profile
         
 #
 works
-in
-the
-per
--
-app
-dir
 on
 OEM
 images
@@ -1655,7 +1647,7 @@ tmp_on_device
 :
             
 raise
-IOError
+OSError
 (
 f
 "

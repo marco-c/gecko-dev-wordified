@@ -76,13 +76,12 @@ by
 outputting
     
 them
-into
 through
 the
-StructuredLogger
-provided
-by
-lint
+logger
+given
+to
+run_perfdocs
 .
     
 "

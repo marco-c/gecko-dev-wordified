@@ -222,7 +222,7 @@ they
 #
 can
 be
-overrided
+overridden
 by
 user
 input
@@ -672,8 +672,11 @@ Gecko
 profiling
 data
 for
-one
-pagecycle
+all
+cycles
+of
+the
+test
 .
         
 "

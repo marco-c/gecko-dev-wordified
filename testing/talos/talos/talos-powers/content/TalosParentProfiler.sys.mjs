@@ -153,7 +153,7 @@ Whether
 or
 not
 this
-TalosContentProfiler
+TalosParentProfiler
 object
 has
 had

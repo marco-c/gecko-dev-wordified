@@ -1058,13 +1058,16 @@ help
 "
 :
 "
-Use
+Unused
+;
 talos
-config
-from
+always
+uses
+its
 talos
 .
 json
+config
 "
                 
 }
@@ -1183,16 +1186,7 @@ help
 "
 :
 "
-Testing
-32
-or
-64
-(
-for
-talos
-json
-plugins
-)
+Unused
 "
                 
 }

@@ -148,11 +148,7 @@ option
 /
 Returns
 back
-an
-array
-of
-repetition
-of
+the
 first
 argument
 .

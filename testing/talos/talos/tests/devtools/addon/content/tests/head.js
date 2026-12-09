@@ -473,9 +473,8 @@ Using
 the
 cache
 makes
-all
 the
-complicated
+custom
 tests
 much
 faster

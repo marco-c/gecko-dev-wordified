@@ -815,7 +815,7 @@ Marionette
 test
 entry
 that
-returns
+stores
 an
 array
 of

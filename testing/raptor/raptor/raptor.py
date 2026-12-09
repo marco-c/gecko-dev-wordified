@@ -1008,7 +1008,7 @@ dumped
 PERFHERDER_DATA
 for
 the
-successfull
+successful
 pages
 but
 we
@@ -1361,7 +1361,6 @@ running
 raptor
 locally
 with
-gecko
 profiling
 on
 use
@@ -1379,7 +1378,6 @@ automatically
 load
 the
 latest
-gecko
 profile
 in
 profiler

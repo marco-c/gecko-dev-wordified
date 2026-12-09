@@ -374,15 +374,12 @@ path
 If
 not
 provided
-"
-                
-"
 looks
 for
 it
 in
 the
-source
+obj
 tree
 .
 "
