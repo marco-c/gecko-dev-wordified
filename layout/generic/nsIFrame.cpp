@@ -7263,6 +7263,13 @@ StickyScrollContainer
 GetOrCreateForFrame
 (
 this
+StickyScrollContainer
+:
+:
+IncludeFixedPosCB
+:
+:
+Yes
 )
 )
 {
@@ -7416,6 +7423,13 @@ StickyScrollContainer
 GetForFrame
 (
 this
+StickyScrollContainer
+:
+:
+IncludeFixedPosCB
+:
+:
+Yes
 )
 )
 {
