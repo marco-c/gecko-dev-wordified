@@ -64,11 +64,6 @@ AntiTrackingOpenerHeuristics
 h
 "
 "
-AntiTrackingRedirectHeuristic
-.
-h
-"
-"
 DynamicFpiNavigationHeuristic
 .
 h
@@ -85,11 +80,6 @@ UNIFIED_SOURCES
 [
 "
 AntiTrackingOpenerHeuristics
-.
-cpp
-"
-"
-AntiTrackingRedirectHeuristic
 .
 cpp
 "

@@ -1684,12 +1684,6 @@ serviceWorkerTaintingSynthesized
 bool
 documentHasUserInteracted
 ;
-bool
-allowListFutureDocumentsCreatedFromThisRedirectChain
-;
-bool
-needForCheckingAntiTrackingHeuristic
-;
 nsString
 cspNonce
 ;
@@ -2267,9 +2261,6 @@ serviceWorkerTaintingSynthesized
 ;
 bool
 documentHasUserInteracted
-;
-bool
-allowListFutureDocumentsCreatedFromThisRedirectChain
 ;
 CookieJarSettingsArgs
 ?

@@ -484,13 +484,6 @@ js
 ]
 [
 "
-browser_AntiTrackingETPHeuristic
-.
-js
-"
-]
-[
-"
 browser_PBMCookieBehavior
 .
 js
