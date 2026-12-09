@@ -24618,6 +24618,12 @@ call_stats
 ;
 call_stats
 .
+ccfb_messages_sent
+=
+4
+;
+call_stats
+.
 ccfb_messages_received
 =
 5
@@ -24782,6 +24788,12 @@ SRTP_AES128_CM_HMAC_SHA1_80
 CCFB
 stats
 .
+expected_rtp_transport
+.
+ccfb_messages_sent
+=
+4
+;
 expected_rtp_transport
 .
 ccfb_messages_received

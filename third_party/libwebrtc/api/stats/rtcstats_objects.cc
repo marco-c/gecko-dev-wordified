@@ -2964,6 +2964,14 @@ ice_state
 AttributeInit
 (
 "
+ccfbMessagesSent
+"
+&
+ccfb_messages_sent
+)
+AttributeInit
+(
+"
 ccfbMessagesReceived
 "
 &
