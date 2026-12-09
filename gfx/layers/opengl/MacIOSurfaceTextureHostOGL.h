@@ -184,16 +184,6 @@ GetFormat
 const
 override
 ;
-gfx
-:
-:
-SurfaceFormat
-GetReadFormat
-(
-)
-const
-override
-;
 already_AddRefed
 <
 gfx
