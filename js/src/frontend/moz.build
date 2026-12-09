@@ -863,6 +863,11 @@ TryEmitter
 h
 "
 "
+TypedIndex
+.
+h
+"
+"
 UsedNameTracker
 .
 h
