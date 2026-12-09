@@ -16394,7 +16394,6 @@ aFrameType
 mComputeSizeFlags
 aBorder
 aPadding
-mStyleDisplay
 )
 ;
 /
@@ -16833,7 +16832,6 @@ aFrameType
 mComputeSizeFlags
 aBorder
 aPadding
-mStyleDisplay
 trimmedMarginSides
 )
 ;
@@ -18943,10 +18941,6 @@ LogicalMargin
 >
 &
 aPadding
-const
-nsStyleDisplay
-*
-aDisplay
 EnumSet
 <
 LogicalSide
@@ -19236,9 +19230,8 @@ disp
 mFrame
 -
 >
-StyleDisplayWithOptionalParam
+StyleDisplay
 (
-aDisplay
 )
 ;
 bool
