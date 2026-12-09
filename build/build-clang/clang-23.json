@@ -242,5 +242,14 @@ stack
 .
 patch
 "
+"
+force
+-
+full
+-
+lto_clang_23
+.
+patch
+"
 ]
 }
