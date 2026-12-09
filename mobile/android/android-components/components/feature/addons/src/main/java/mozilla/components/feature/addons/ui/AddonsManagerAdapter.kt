@@ -2681,7 +2681,15 @@ divider
 .
 setBackgroundColor
 (
+ContextCompat
+.
+getColor
+(
+divider
+.
+context
 it
+)
 )
 }
 dividerHeight

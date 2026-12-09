@@ -2156,7 +2156,13 @@ divider
 .
 setBackgroundColor
 (
+ContextCompat
+.
+getColor
+(
+testContext
 dividerColor
+)
 )
 verify
 (
