@@ -307,6 +307,10 @@ inClass_
 (
 false
 )
+inNestedClassBody_
+(
+false
+)
 localStrict
 (
 false
@@ -1069,6 +1073,15 @@ sc
 -
 >
 thisBinding
+(
+)
+;
+inNestedClassBody_
+=
+enclosing
+-
+>
+isInNestedClassBody
 (
 )
 ;
