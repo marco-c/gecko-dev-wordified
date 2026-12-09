@@ -78,6 +78,14 @@ width
 100
 %
 ;
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 promo
@@ -154,6 +162,7 @@ violet
 )
 )
 ;
+}
 }
 moz
 -
