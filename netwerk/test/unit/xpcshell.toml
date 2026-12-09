@@ -14933,17 +14933,6 @@ test_webtransport_simple
 js
 "
 ]
-run
--
-sequentially
-=
-[
-"
-true
-"
-]
-#
-http3server
 skip
 -
 if
