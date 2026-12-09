@@ -3777,10 +3777,6 @@ mozilla
 OverflowAreas
 &
 aOverflowAreas
-const
-nsStyleDisplay
-*
-aDisplay
 )
 const
 ;
