@@ -1937,16 +1937,6 @@ sent_packet
 /
 rtc_base
 /
-synchronization
-:
-mutex
-"
-"
-.
-.
-/
-rtc_base
-/
 system
 :
 no_unique_address
