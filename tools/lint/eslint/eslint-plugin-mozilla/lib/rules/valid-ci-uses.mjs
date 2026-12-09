@@ -739,7 +739,7 @@ nsISupports
 return
 interfaceHasProperty
 (
-interfaceName
+interfaceInfo
 .
 parent
 propertyName
