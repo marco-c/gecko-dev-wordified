@@ -83,6 +83,17 @@ h
 #
 include
 "
+mozilla
+/
+dom
+/
+WorkletGlobalScope
+.
+h
+"
+#
+include
+"
 nsRFPService
 .
 h
@@ -100,9 +111,6 @@ mozilla
 :
 dom
 {
-class
-WorkletGlobalScope
-;
 /
 /
 https
