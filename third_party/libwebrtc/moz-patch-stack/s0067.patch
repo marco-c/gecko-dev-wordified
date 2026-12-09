@@ -121,10 +121,10 @@ video_stream_encoder
 .
 cc
 index
-a4affe582d
+eccca2e239
 .
 .
-5f3c436ae2
+46e24f743d
 100644
 -
 -
@@ -147,10 +147,10 @@ video_stream_encoder
 .
 cc
 -
-1520
+1530
 7
 +
-1520
+1530
 7
 void
 VideoStreamEncoderImpl
