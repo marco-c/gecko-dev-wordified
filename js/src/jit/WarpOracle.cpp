@@ -6429,6 +6429,12 @@ JSOp
 :
 CreateSuppressedError
 :
+case
+JSOp
+:
+:
+CloneObject
+:
 /
 /
 Supported
