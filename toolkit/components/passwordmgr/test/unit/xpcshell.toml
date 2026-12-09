@@ -857,6 +857,13 @@ js
 ]
 [
 "
+test_storage_rust_invalid_login
+.
+js
+"
+]
+[
+"
 test_storage_rust_primary_password_shutdown
 .
 js
