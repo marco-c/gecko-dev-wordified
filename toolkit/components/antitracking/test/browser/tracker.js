@@ -61,9 +61,11 @@ test
 /
 browser
 /
-3rdPartyOpen
+3rdPartyOpenUI
 .
 html
+?
+messageme
 "
 )
 ;
