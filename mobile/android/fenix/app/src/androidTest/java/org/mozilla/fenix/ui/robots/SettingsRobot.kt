@@ -7324,6 +7324,9 @@ Transition
 fun
 openExperimentsMenu
 (
+composeTestRule
+:
+ComposeTestRule
 interact
 :
 SettingsSubMenuExperimentsRobot
@@ -7366,6 +7369,7 @@ click
 )
 SettingsSubMenuExperimentsRobot
 (
+composeTestRule
 )
 .
 interact
