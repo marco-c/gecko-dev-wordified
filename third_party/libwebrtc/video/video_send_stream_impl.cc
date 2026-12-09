@@ -2059,7 +2059,7 @@ return
 header_size
 ;
 }
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -2121,7 +2121,7 @@ kDiscardEncryptedExtension
 )
 {
 return
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -2131,7 +2131,7 @@ kVideoLayersAllocation
 ;
 }
 return
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -2273,7 +2273,7 @@ SendStatisticsProxy
 stats_proxy
 VideoStreamEncoderSettings
 encoder_settings
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -2358,7 +2358,7 @@ get
 )
 ;
 return
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 Create

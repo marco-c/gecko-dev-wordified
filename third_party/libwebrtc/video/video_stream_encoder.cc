@@ -18753,9 +18753,9 @@ std
 :
 unique_ptr
 <
-VideoStreamEncoderOwner
+VideoStreamEncoder
 >
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 Create
@@ -18818,7 +18818,7 @@ std
 :
 make_unique
 <
-VideoStreamEncoderOwner
+VideoStreamEncoder
 >
 (
 env
@@ -18877,10 +18877,10 @@ adaptation_injections_for_test
 )
 ;
 }
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
-VideoStreamEncoderOwner
+VideoStreamEncoder
 (
 const
 Environment
@@ -19001,11 +19001,11 @@ adaptation_injections_for_test
 )
 {
 }
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 ~
-VideoStreamEncoderOwner
+VideoStreamEncoder
 (
 )
 {
@@ -19017,7 +19017,7 @@ reset
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 AddAdaptationResource
@@ -19045,7 +19045,7 @@ resource
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 SetSource
@@ -19073,7 +19073,7 @@ degradation_preference
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 SetSink
@@ -19096,7 +19096,7 @@ rotation_applied
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 SetStartBitrate
@@ -19115,7 +19115,7 @@ start_bitrate_bps
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 SetFecControllerOverride
@@ -19135,7 +19135,7 @@ fec_controller_override
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 ConfigureEncoder
@@ -19163,7 +19163,7 @@ max_data_payload_length
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 ConfigureEncoder
@@ -19200,7 +19200,7 @@ callback
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 Stop
@@ -19216,7 +19216,7 @@ Stop
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 SendKeyFrame
@@ -19243,7 +19243,7 @@ layers
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 OnBitrateUpdated
@@ -19274,7 +19274,7 @@ cwnd_reduce_ratio
 ;
 }
 DataRate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 UpdateTargetBitrate
@@ -19297,7 +19297,7 @@ cwnd_reduce_ratio
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 OnFramePrepared
@@ -19316,7 +19316,7 @@ frame_identifier
 ;
 }
 void
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 OnVideoSourceRestrictionsUpdated
