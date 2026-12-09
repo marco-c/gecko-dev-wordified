@@ -533,6 +533,7 @@ SGX544MP
 Tegra
 AndroidEmulator
 GalliumLlvmpipe
+GalliumSoftpipe
 MicrosoftBasicRenderDriver
 SamsungXclipse
 Other
