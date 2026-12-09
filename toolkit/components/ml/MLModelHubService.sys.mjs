@@ -1732,7 +1732,7 @@ _getModelHub
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 {
 engineId

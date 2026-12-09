@@ -4928,7 +4928,7 @@ ModelHub
 .
 prototype
 "
-notifyModelDownloadComplete
+endDownloadSession
 "
 )
 .

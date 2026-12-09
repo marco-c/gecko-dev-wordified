@@ -195,9 +195,7 @@ mlEngineWorker
 .
 getModelFile
 (
-{
 url
-}
 )
 ;
 }
@@ -206,9 +204,7 @@ mlEngineWorker
 .
 getModelFile
 (
-{
 url
-}
 )
 .
 catch
@@ -295,11 +291,7 @@ mlEngineWorker
 .
 getModelFile
 (
-{
-url
-:
 url2
-}
 )
 .
 catch

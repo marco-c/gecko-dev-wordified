@@ -2835,7 +2835,7 @@ finally
 await
 hub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 {
 engineId

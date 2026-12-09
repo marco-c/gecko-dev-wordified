@@ -143,9 +143,7 @@ mlEngineWorker
 .
 getModelFile
 (
-{
 url
-}
 )
 ;
 return

@@ -388,7 +388,7 @@ session
 reported
 complete
 as
-notifyModelDownloadComplete
+endDownloadSession
 takes
 it
 .
@@ -14673,13 +14673,13 @@ ETag
 *
 *
 *
-Notify
-that
+End
+the
+download
+session
+for
 a
 model
-download
-is
-complete
 .
 *
 *
@@ -14796,7 +14796,7 @@ void
 *
 /
 async
-notifyModelDownloadComplete
+endDownloadSession
 (
 {
 engineId
@@ -14902,7 +14902,7 @@ Allows
 multiple
 calls
 to
-notifyModelDownloadComplete
+endDownloadSession
 to
 work
 as

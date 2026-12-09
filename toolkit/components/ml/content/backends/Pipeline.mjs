@@ -237,7 +237,7 @@ returns
 {
 Promise
 <
-object
+Backend
 >
 }
 A
