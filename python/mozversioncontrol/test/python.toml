@@ -15,6 +15,13 @@ py
 ]
 [
 "
+test_base_ref
+.
+py
+"
+]
+[
+"
 test_branch
 .
 py
