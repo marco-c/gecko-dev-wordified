@@ -26562,6 +26562,16 @@ mClipboardCopyTriggered
 true
 ;
 }
+bool
+IsRunningExecCommandByContent
+(
+)
+const
+{
+return
+mIsRunningExecCommandByContent
+;
+}
 /
 /
 This
