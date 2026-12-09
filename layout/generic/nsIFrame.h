@@ -33112,17 +33112,6 @@ context
 bool
 IsStackingContext
 (
-const
-nsStyleDisplay
-*
-const
-nsStyleEffects
-*
-)
-;
-bool
-IsStackingContext
-(
 )
 ;
 /
