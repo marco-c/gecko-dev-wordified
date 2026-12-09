@@ -103,6 +103,16 @@ AlertDialog
 import
 androidx
 .
+core
+.
+content
+.
+res
+.
+use
+import
+androidx
+.
 recyclerview
 .
 widget
@@ -778,7 +788,7 @@ array
 mozac_feature_prompts_default_colors
 )
 .
-let
+use
 {
 it
 .
@@ -901,7 +911,7 @@ array
 mozac_feature_prompts_default_colors
 )
 .
-let
+use
 {
 it
 .

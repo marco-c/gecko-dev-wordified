@@ -1031,6 +1031,10 @@ fetch
 (
 request
 )
+.
+close
+(
+)
 verify
 (
 geckoWebExecutor
@@ -1127,6 +1131,10 @@ createNewClient
 fetch
 (
 request
+)
+.
+close
+(
 )
 verify
 (
@@ -1408,6 +1416,10 @@ fetch
 (
 request
 )
+.
+close
+(
+)
 }
 Test
 override
@@ -1485,6 +1497,10 @@ createNewClient
 fetch
 (
 request
+)
+.
+close
+(
 )
 verify
 (
@@ -1577,6 +1593,10 @@ createNewClient
 fetch
 (
 request
+)
+.
+close
+(
 )
 verify
 (
@@ -1782,6 +1802,10 @@ fetch
 (
 request
 )
+.
+close
+(
+)
 val
 captor
 =
@@ -1895,6 +1919,10 @@ Request
 "
 "
 )
+)
+.
+close
+(
 )
 }
 Test
@@ -2036,6 +2064,10 @@ createNewClient
 fetch
 (
 request
+)
+.
+close
+(
 )
 val
 captor

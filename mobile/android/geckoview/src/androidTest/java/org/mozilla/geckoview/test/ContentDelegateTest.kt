@@ -2852,6 +2852,11 @@ releaseDisplay
 (
 display
 )
+texture
+.
+release
+(
+)
 }
 WithDisplay
 (

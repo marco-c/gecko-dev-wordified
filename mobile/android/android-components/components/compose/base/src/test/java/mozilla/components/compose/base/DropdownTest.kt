@@ -79,7 +79,7 @@ compose
 .
 runtime
 .
-mutableStateOf
+mutableIntStateOf
 import
 androidx
 .
@@ -533,7 +533,7 @@ changes
 var
 selectedIndex
 by
-mutableStateOf
+mutableIntStateOf
 (
 0
 )

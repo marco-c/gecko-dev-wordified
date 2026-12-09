@@ -7394,8 +7394,14 @@ testContext
 )
 workManager
 .
-enqueue
+enqueueUniquePeriodicWork
 (
+PlacesHistoryStorageWorker
+.
+UNIQUE_NAME
+ExistingPeriodicWorkPolicy
+.
+KEEP
 request
 )
 .

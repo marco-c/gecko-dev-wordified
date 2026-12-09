@@ -109,6 +109,13 @@ java
 .
 util
 .
+Locale
+;
+import
+java
+.
+util
+.
 concurrent
 .
 CompletableFuture
@@ -573,6 +580,9 @@ String
 .
 format
 (
+Locale
+.
+ROOT
 "
 %
 s

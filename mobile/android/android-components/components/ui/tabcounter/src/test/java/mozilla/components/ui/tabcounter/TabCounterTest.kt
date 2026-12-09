@@ -87,11 +87,13 @@ View
 import
 androidx
 .
-core
+appcompat
 .
 content
 .
-ContextCompat
+res
+.
+AppCompatResources
 import
 androidx
 .
@@ -276,7 +278,7 @@ zero
 val
 expectedIcon
 =
-ContextCompat
+AppCompatResources
 .
 getDrawable
 (
@@ -356,7 +358,7 @@ setCount
 val
 expectedIcon
 =
-ContextCompat
+AppCompatResources
 .
 getDrawable
 (
@@ -436,7 +438,7 @@ setCount
 val
 expectedIcon
 =
-ContextCompat
+AppCompatResources
 .
 getDrawable
 (
@@ -517,7 +519,7 @@ setCount
 val
 expectedIcon
 =
-ContextCompat
+AppCompatResources
 .
 getDrawable
 (

@@ -257,9 +257,6 @@ assertFalse
 (
 interceptorInvoked2
 )
-val
-response
-=
 client
 .
 fetch
@@ -281,6 +278,12 @@ org
 "
 )
 )
+.
+use
+{
+response
+-
+>
 assertTrue
 (
 fake
@@ -293,6 +296,7 @@ response
 .
 isSuccess
 )
+}
 assertTrue
 (
 interceptorInvoked1
@@ -554,9 +558,6 @@ c
 }
 }
 )
-val
-response
-=
 client
 .
 fetch
@@ -578,6 +579,12 @@ org
 "
 )
 )
+.
+use
+{
+response
+-
+>
 assertTrue
 (
 fake
@@ -613,6 +620,7 @@ response
 .
 url
 )
+}
 assertEquals
 (
 listOf
@@ -699,9 +707,6 @@ empty
 }
 }
 )
-val
-response
-=
 client
 .
 fetch
@@ -723,6 +728,12 @@ org
 "
 )
 )
+.
+use
+{
+response
+-
+>
 assertFalse
 (
 fake
@@ -742,6 +753,7 @@ response
 .
 status
 )
+}
 }
 }
 private

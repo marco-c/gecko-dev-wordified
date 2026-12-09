@@ -119,6 +119,12 @@ Log
 import
 androidx
 .
+annotation
+.
+RequiresApi
+import
+androidx
+.
 test
 .
 platform
@@ -1564,6 +1570,14 @@ publish
 (
 )
 }
+RequiresApi
+(
+Build
+.
+VERSION_CODES
+.
+Q
+)
 private
 fun
 createMediaStoreFile
