@@ -28,6 +28,15 @@ py
 "
 action
 /
+test_check_elfhack
+.
+py
+"
+]
+[
+"
+action
+/
 test_dumpsymbols
 .
 py
