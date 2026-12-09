@@ -2042,6 +2042,17 @@ timestamp
 .
 .
 /
+rtc_base
+:
+buffer
+"
+"
+.
+.
+/
+.
+.
+/
 system_wrappers
 "
 "
