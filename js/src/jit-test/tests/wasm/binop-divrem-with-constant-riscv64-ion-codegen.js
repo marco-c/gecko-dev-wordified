@@ -179,7 +179,7 @@ t4
 bne
 a0
 t4
-8
+12
 -
 >
 0x
@@ -187,6 +187,7 @@ t4
 HEX
 }
 +
+nop
 {
 WasmTrapIns
 }
@@ -1127,7 +1128,7 @@ t4
 bne
 a0
 t4
-8
+12
 -
 >
 0x
@@ -1135,6 +1136,7 @@ t4
 HEX
 }
 +
+nop
 {
 WasmTrapIns
 }
@@ -2048,7 +2050,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2056,12 +2058,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0x1
 j
-16
+20
 -
 >
 0x
@@ -2069,6 +2072,7 @@ j
 HEX
 }
 +
+nop
 negw
 a0
 a0
@@ -2089,7 +2093,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2097,12 +2101,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0x3
 j
-16
+20
 -
 >
 0x
@@ -2110,6 +2115,7 @@ j
 HEX
 }
 +
+nop
 negw
 a0
 a0
@@ -2130,7 +2136,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2138,12 +2144,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0xff
 j
-16
+20
 -
 >
 0x
@@ -2151,6 +2158,7 @@ j
 HEX
 }
 +
+nop
 negw
 a0
 a0
@@ -2172,9 +2180,9 @@ blt
 a0
 zero
 (
-12
+20
 |
-16
+24
 )
 -
 >
@@ -2183,6 +2191,7 @@ zero
 HEX
 }
 +
+nop
 (
 (
 zext
@@ -2207,9 +2216,9 @@ a0
 )
 j
 (
-16
-|
 20
+|
+24
 )
 -
 >
@@ -2218,6 +2227,7 @@ j
 HEX
 }
 +
+nop
 negw
 a0
 a0
@@ -2256,7 +2266,7 @@ expected
 blt
 a0
 zero
-16
+24
 -
 >
 0x
@@ -2264,6 +2274,7 @@ zero
 HEX
 }
 +
+nop
 slli
 a0
 a0
@@ -2273,7 +2284,7 @@ a0
 a0
 33
 j
-20
+24
 -
 >
 0x
@@ -2281,6 +2292,7 @@ j
 HEX
 }
 +
+nop
 negw
 a0
 a0
@@ -2691,7 +2703,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2699,12 +2711,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0x1
 j
-16
+20
 -
 >
 0x
@@ -2712,6 +2725,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -2732,7 +2746,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2740,12 +2754,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0x3
 j
-16
+20
 -
 >
 0x
@@ -2753,6 +2768,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -2773,7 +2789,7 @@ expected
 blt
 a0
 zero
-12
+20
 -
 >
 0x
@@ -2781,12 +2797,13 @@ zero
 HEX
 }
 +
+nop
 andi
 a0
 a0
 0xff
 j
-16
+20
 -
 >
 0x
@@ -2794,6 +2811,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -2815,9 +2833,9 @@ blt
 a0
 zero
 (
-12
+20
 |
-16
+24
 )
 -
 >
@@ -2826,6 +2844,7 @@ zero
 HEX
 }
 +
+nop
 (
 (
 zext
@@ -2850,9 +2869,9 @@ a0
 )
 j
 (
-16
-|
 20
+|
+24
 )
 -
 >
@@ -2861,6 +2880,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -2899,7 +2919,7 @@ expected
 blt
 a0
 zero
-16
+24
 -
 >
 0x
@@ -2907,6 +2927,7 @@ zero
 HEX
 }
 +
+nop
 slli
 a0
 a0
@@ -2916,7 +2937,7 @@ a0
 a0
 33
 j
-20
+24
 -
 >
 0x
@@ -2924,6 +2945,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -2949,9 +2971,9 @@ blt
 a0
 zero
 (
-12
+20
 |
-16
+24
 )
 -
 >
@@ -2960,6 +2982,7 @@ zero
 HEX
 }
 +
+nop
 (
 (
 zext
@@ -2984,9 +3007,9 @@ a0
 )
 j
 (
-16
-|
 20
+|
+24
 )
 -
 >
@@ -2995,6 +3018,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
@@ -3033,7 +3057,7 @@ expected
 blt
 a0
 zero
-16
+24
 -
 >
 0x
@@ -3041,6 +3065,7 @@ zero
 HEX
 }
 +
+nop
 slli
 a0
 a0
@@ -3050,7 +3075,7 @@ a0
 a0
 1
 j
-20
+24
 -
 >
 0x
@@ -3058,6 +3083,7 @@ j
 HEX
 }
 +
+nop
 neg
 a0
 a0
