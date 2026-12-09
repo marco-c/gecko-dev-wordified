@@ -3641,6 +3641,13 @@ js
 ]
 [
 "
+test_dictionary_built_in_root
+.
+js
+"
+]
+[
+"
 test_dictionary_compression_dcb
 .
 js
@@ -14723,6 +14730,13 @@ js
 [
 "
 test_trr_noPrefetch
+.
+js
+"
+]
+[
+"
+test_trr_ocsp
 .
 js
 "
