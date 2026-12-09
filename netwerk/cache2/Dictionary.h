@@ -1866,6 +1866,11 @@ ExtContentPolicyType
 :
 TYPE_INVALID
 ;
+bool
+mCreate
+=
+false
+;
 std
 :
 :
