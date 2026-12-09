@@ -4326,6 +4326,9 @@ StreamDestroyEvent
 )
 ;
 }
+#
+ifdef
+MOZ_WEBRTC
 TEST_WithTailDispatch
 (
 TestAudioTrackGraph
@@ -4857,6 +4860,11 @@ StreamDestroyEvent
 )
 ;
 }
+#
+endif
+/
+/
+MOZ_WEBRTC
 TEST_WithTailDispatch
 (
 TestAudioTrackGraph
