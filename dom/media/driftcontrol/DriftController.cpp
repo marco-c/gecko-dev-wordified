@@ -1670,7 +1670,7 @@ boundaries
 mDurationNearDesired
 +
 =
-mTargetClock
+targetDuration
 ;
 }
 ;
