@@ -463,6 +463,8 @@ third_party
 /
 jsoncpp
 /
+src
+/
 LICENSE
 '
 ]
