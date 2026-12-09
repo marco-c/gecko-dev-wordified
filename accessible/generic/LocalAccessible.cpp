@@ -6109,7 +6109,10 @@ fm
 SetFocus
 (
 element
-0
+nsIFocusManager
+:
+:
+FLAG_BYACCESSIBILITY
 )
 ;
 }
