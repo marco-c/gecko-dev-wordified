@@ -1119,6 +1119,14 @@ content
 tiles
 ?
 .
+legend
+|
+|
+content
+.
+tiles
+?
+.
 subtitle
 |
 |
