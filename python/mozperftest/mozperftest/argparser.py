@@ -72,19 +72,16 @@ import
 mozlog
 here
 =
-os
-.
-path
-.
-abspath
-(
 Path
 (
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 try
 :
     
@@ -112,7 +109,10 @@ from_environment
 (
 cwd
 =
+str
+(
 here
+)
 )
 except
 Exception

@@ -705,16 +705,19 @@ None
 :
         
 return
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 node_exe
 [
 0
 ]
+)
+.
+absolute
+(
+)
 )
     
 if
@@ -846,13 +849,13 @@ NODE_FAILURE_MSG
 )
     
 return
-os
-.
-path
-.
-abspath
+str
 (
 node_exe
+.
+absolute
+(
+)
 )
 def
 package_path

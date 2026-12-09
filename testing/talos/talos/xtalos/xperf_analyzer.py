@@ -6483,13 +6483,13 @@ self
 .
 xperf_path
 =
-os
-.
-path
-.
-abspath
+str
 (
 full
+.
+absolute
+(
+)
 )
                 
 return

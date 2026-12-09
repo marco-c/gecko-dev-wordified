@@ -70,15 +70,6 @@ str
     
 Path
 (
-        
-os
-.
-path
-.
-abspath
-(
-Path
-(
 mozharness
 .
 __file__
@@ -87,13 +78,14 @@ __file__
 parent
 .
 parent
+.
+absolute
+(
 )
-        
+/
 "
 external_tools
 "
-    
-)
 )
 config
 =
