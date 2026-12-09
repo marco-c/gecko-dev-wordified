@@ -1110,6 +1110,14 @@ marshal
 vectors
 (
 ffi_prep_cif_core
+or
+when
+built
+alongside
+ffi64
+.
+c
+ffi_prep_cif_machdep
 rejects
 them
 )
