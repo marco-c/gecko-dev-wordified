@@ -800,13 +800,12 @@ handshake
 completes
 .
 The
-creator
-of
-an
 inner
-/
-/
+-
 connection
+establisher
+/
+/
 has
 no
 transaction
@@ -814,7 +813,8 @@ of
 its
 own
 on
-it
+this
+connection
 to
 learn
 that
