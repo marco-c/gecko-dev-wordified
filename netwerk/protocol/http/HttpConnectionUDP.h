@@ -1113,11 +1113,6 @@ nsITimer
 >
 mForceSendTimer
 ;
-PRIntervalTime
-mLastRequestBytesSentTime
-=
-0
-;
 nsCOMPtr
 <
 nsIUDPSocket

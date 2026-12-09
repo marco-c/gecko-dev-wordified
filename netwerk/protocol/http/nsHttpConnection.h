@@ -2183,11 +2183,8 @@ mLastReadTime
 0
 }
 ;
-PRIntervalTime
+TimeStamp
 mLastWriteTime
-{
-0
-}
 ;
 /
 /

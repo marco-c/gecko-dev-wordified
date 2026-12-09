@@ -999,7 +999,7 @@ uint64_t
 )
 {
 }
-PRIntervalTime
+TimeStamp
 FakeConnection
 :
 :
@@ -1008,7 +1008,9 @@ LastWriteTime
 )
 {
 return
-0
+TimeStamp
+(
+)
 ;
 }
 /

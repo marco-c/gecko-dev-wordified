@@ -496,7 +496,7 @@ Do
 nothing
 .
 }
-PRIntervalTime
+TimeStamp
 ConnectionHandle
 :
 :

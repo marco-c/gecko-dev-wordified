@@ -3510,10 +3510,8 @@ mTotalBytesWritten
 total
 data
 read
-PRIntervalTime
+TimeStamp
 mLastWriteTime
-=
-0
 ;
 nsCString
 mServer
