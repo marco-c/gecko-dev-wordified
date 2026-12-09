@@ -227,7 +227,7 @@ compress_argv
 )
 :
     
-mode
+gnu_flags
 =
 (
 "
@@ -238,6 +238,13 @@ mode
 go
 -
 w
+"
+"
+-
+-
+sort
+=
+name
 "
 )
 if
@@ -260,7 +267,7 @@ c
 *
 _TAR_FLAGS
 *
-mode
+gnu_flags
 "
 -
 f
