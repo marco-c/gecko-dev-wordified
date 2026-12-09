@@ -2751,7 +2751,7 @@ menu
 -
 delete
 -
-separator
+separator2
 "
 ;
 }
@@ -2770,7 +2770,7 @@ menu
 -
 delete
 -
-bookmark
+bookmark2
 "
 ;
 }
@@ -2865,7 +2865,7 @@ menu
 -
 edit
 -
-bookmark
+bookmark2
 "
 )
 ;
@@ -3318,7 +3318,7 @@ menu
 -
 edit
 -
-bookmark
+bookmark2
 "
 )
 ;
@@ -9679,6 +9679,9 @@ sidebar
 bookmark
 -
 list
+search
+-
+results
 maxTabsLength
 =
 "
