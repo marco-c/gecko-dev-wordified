@@ -338,7 +338,10 @@ negotiation
 ;
 EXPECT_EQ
 (
-0U
+std
+:
+:
+nullopt
 config
 .
 ssrc
