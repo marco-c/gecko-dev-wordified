@@ -7445,6 +7445,14 @@ env_logger
 log
 "
 "
+mach2
+0
+.
+6
+.
+0
+"
+"
 minidump
 -
 writer
@@ -7474,6 +7482,11 @@ traits
 "
 "
 once_cell
+"
+"
+procfs
+-
+core
 "
 "
 rust_minidump_writer_linux
