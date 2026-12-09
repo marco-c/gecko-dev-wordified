@@ -75,6 +75,11 @@ smartblock_embed_test
 html
 "
 "
+smartblock_embed_createtweet_test
+.
+html
+"
+"
 smartblock_embed_link_container_test
 .
 html
@@ -324,6 +329,13 @@ opt
 #
 Bug
 1945222
+]
+[
+"
+browser_smartblockembeds_createtweet
+.
+js
+"
 ]
 [
 "

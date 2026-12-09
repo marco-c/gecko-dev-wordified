@@ -201,6 +201,9 @@ video
 tweet
 -
 embed
+amp
+-
+twitter
 iframe
 [
 src
@@ -269,6 +272,9 @@ com
 isTestShim
 :
 false
+stubTwitterWidgets
+:
+true
 }
 )
 ;

@@ -138,6 +138,9 @@ content
 isTestShim
 :
 true
+stubTwitterWidgets
+:
+true
 }
 )
 ;
