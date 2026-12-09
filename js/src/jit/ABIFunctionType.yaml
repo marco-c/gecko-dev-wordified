@@ -1386,6 +1386,16 @@ Float32
 General
 General
 ]
+-
+ret
+:
+General
+args
+:
+[
+General
+Int64
+]
 #
 Functions
 that
