@@ -1969,6 +1969,10 @@ self
 argv
 )
 :
+#
+noqa
+:
+PLR0915
         
 from
 mozversioncontrol

@@ -4952,6 +4952,11 @@ passthru
 generated_files
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 linkables
 =
@@ -9339,6 +9344,11 @@ self
 context
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

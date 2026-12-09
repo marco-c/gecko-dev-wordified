@@ -389,7 +389,7 @@ output
 XXX
 Make
 an
-arugment
+argument
 for
 exclusions
 from
@@ -650,7 +650,7 @@ keys
 are
 the
 metrics
-nane
+name
         
 if
 metrics
@@ -1361,6 +1361,10 @@ metadata
 def
 _build_blob
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -1982,7 +1986,7 @@ name
 of
 a
 predefined
-tranformer
+transformer
 a
 module
             

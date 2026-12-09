@@ -913,6 +913,10 @@ firefox
 def
 repackage_flatpak
 (
+#
+noqa
+:
+PLR0913
     
 log
     

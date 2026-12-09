@@ -5175,6 +5175,11 @@ force
 False
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 from
 mozbuild

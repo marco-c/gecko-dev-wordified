@@ -3180,6 +3180,10 @@ self
 obj
 )
 :
+#
+noqa
+:
+PLR0912
         
 self
 .
