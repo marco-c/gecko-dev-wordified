@@ -13463,14 +13463,6 @@ nsIFrame
 :
 Extend3DContext
 (
-const
-nsStyleDisplay
-*
-aStyleDisplay
-const
-nsStyleEffects
-*
-aStyleEffects
 mozilla
 :
 :
@@ -13498,9 +13490,8 @@ nsStyleDisplay
 *
 disp
 =
-StyleDisplayWithOptionalParam
+StyleDisplay
 (
-aStyleDisplay
 )
 ;
 if
@@ -13568,9 +13559,8 @@ nsStyleEffects
 *
 effects
 =
-StyleEffectsWithOptionalParam
+StyleEffects
 (
-aStyleEffects
 )
 ;
 if
@@ -23448,8 +23438,6 @@ extend3DContext
 =
 Extend3DContext
 (
-disp
-effects
 effectSetForOpacity
 )
 ;
@@ -83321,8 +83309,6 @@ if
 (
 Extend3DContext
 (
-disp
-effects
 )
 )
 {
