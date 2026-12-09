@@ -134255,6 +134255,12 @@ IonScript
 New
 (
 cx
+script
+-
+>
+jitScript
+(
+)
 compilationId
 graph
 .

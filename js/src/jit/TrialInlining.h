@@ -493,6 +493,13 @@ trace
 JSTracer
 *
 trc
+const
+gc
+:
+:
+AutoMarkingLock
+&
+lock
 )
 ;
 bool

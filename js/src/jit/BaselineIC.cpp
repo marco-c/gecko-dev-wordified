@@ -4115,6 +4115,13 @@ prev
 ICCacheIRStub
 *
 stub
+const
+gc
+:
+:
+AutoMarkingLock
+&
+lock
 )
 {
 /
@@ -4435,6 +4442,7 @@ stub
 toCacheIRStub
 (
 )
+lock
 )
 ;
 stub

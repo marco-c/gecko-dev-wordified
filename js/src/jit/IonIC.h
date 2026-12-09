@@ -1300,6 +1300,13 @@ trc
 IonScript
 *
 ionScript
+const
+gc
+:
+:
+AutoMarkingLock
+&
+lock
 )
 ;
 void

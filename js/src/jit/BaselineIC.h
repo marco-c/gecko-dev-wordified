@@ -2051,6 +2051,13 @@ prev
 ICCacheIRStub
 *
 stub
+const
+gc
+:
+:
+AutoMarkingLock
+&
+lock
 )
 ;
 void
