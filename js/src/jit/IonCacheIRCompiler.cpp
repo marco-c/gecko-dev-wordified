@@ -13685,13 +13685,10 @@ script
 (
 )
 code
-CacheKindNames
-[
-uint8_t
+CacheKindName
 (
 stubKind
 )
-]
 )
 ;
 /

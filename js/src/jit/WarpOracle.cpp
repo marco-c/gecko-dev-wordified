@@ -9371,13 +9371,10 @@ u
 %
 u
 "
-CacheIROpNames
-[
-size_t
+CacheIRCodeName
 (
 op
 )
-]
 CodeName
 (
 loc

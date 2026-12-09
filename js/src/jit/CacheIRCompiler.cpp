@@ -8948,9 +8948,7 @@ s
 ops
 :
 "
-CacheKindNames
-[
-uint8_t
+CacheKindName
 (
 stubInfo
 -
@@ -8959,7 +8957,6 @@ kind
 (
 )
 )
-]
 name
 )
 ;
