@@ -11202,10 +11202,15 @@ PRIMARY_BUTTON
 value
 messaging
 .
-getIntentForMessage
+getIntentForMessageAction
 (
 nextMessage
+.
+id
 actionName
+nextMessage
+.
+messageAction
 )
 ?
 .

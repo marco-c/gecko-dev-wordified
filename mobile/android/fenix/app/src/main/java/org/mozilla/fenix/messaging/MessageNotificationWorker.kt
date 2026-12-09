@@ -1919,9 +1919,11 @@ intent
 =
 messaging
 .
-getIntentForMessage
+getIntentForMessageAction
 (
 message
+.
+id
 MessageController
 .
 ActionName
@@ -1929,6 +1931,9 @@ ActionName
 PRIMARY_BUTTON
 .
 value
+message
+.
+messageAction
 )
 if
 (
