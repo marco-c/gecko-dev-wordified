@@ -346,6 +346,13 @@ test
 :
 test_support
 "
+"
+/
+/
+third_party
+/
+libyuv
+"
 ]
 }
 rtc_cc_test
