@@ -33,9 +33,6 @@ for
 details
 .
 use
-crate
-:
-:
 ffi
 ;
 #
@@ -175,9 +172,6 @@ SampleFormat
 Self
 {
 use
-crate
-:
-:
 SampleFormat
 :
 :
