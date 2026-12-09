@@ -316,6 +316,13 @@ js
 ]
 [
 "
+browser_privatebrowsing_about_urlbar
+.
+js
+"
+]
+[
+"
 browser_privatebrowsing_beacon
 .
 js

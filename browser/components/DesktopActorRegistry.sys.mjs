@@ -6313,6 +6313,11 @@ about
 :
 newtab
 "
+"
+about
+:
+privatebrowsing
+"
 ]
 /
 /
