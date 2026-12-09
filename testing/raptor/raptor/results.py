@@ -1713,10 +1713,26 @@ RAPTOR_TASK_LABEL
 )
 )
         
+project
+=
+os
+.
+environ
+.
+get
+(
+"
+RAPTOR_TASK_PROJECT
+"
+)
+        
+if
+not
+project
+:
+            
 repository
 =
-(
-            
 os
 .
 environ
@@ -1729,6 +1745,10 @@ GECKO_HEAD_REPOSITORY
 "
 "
 )
+            
+project
+=
+repository
 .
 rstrip
 (
@@ -1749,8 +1769,6 @@ rsplit
 1
 ]
         
-)
-        
 if
 (
             
@@ -1758,7 +1776,7 @@ not
 platform
             
 or
-repository
+project
 !
 =
 "
@@ -1803,7 +1821,7 @@ XtremeRegression
 platform
 revision_repository
 =
-repository
+project
 )
 .
 detect

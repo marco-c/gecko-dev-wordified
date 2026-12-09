@@ -1344,7 +1344,16 @@ the
 tested
 revision
 from
+RAPTOR_TASK_PROJECT
+or
+from
 GECKO_HEAD_REPOSITORY
+when
+it
+isn
+'
+t
+set
 .
 Other
 harnesses
