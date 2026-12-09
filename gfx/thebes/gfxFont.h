@@ -461,6 +461,16 @@ TextDrawTarget
 /
 namespace
 mozilla
+typedef
+struct
+_cairo
+cairo_t
+;
+typedef
+struct
+_cairo_scaled_font
+cairo_scaled_font_t
+;
 #
 define
 FONT_MAX_SIZE
@@ -11774,8 +11784,8 @@ aCh
 Work
 out
 whether
-we
-should
+cairo
+will
 snap
 inter
 -
@@ -11815,6 +11825,9 @@ virtual
 bool
 ShouldRoundXOffset
 (
+cairo_t
+*
+aCairo
 )
 const
 {
@@ -14055,6 +14068,7 @@ FONT_TYPE_GDI
 FONT_TYPE_FT2
 FONT_TYPE_MAC
 FONT_TYPE_OS2
+FONT_TYPE_CAIRO
 FONT_TYPE_FONTCONFIG
 }
 FontType

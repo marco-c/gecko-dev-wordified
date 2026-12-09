@@ -79,7 +79,7 @@ TestBugs
 )
 ;
 void
-Clip918671
+CairoClip918671
 (
 )
 ;

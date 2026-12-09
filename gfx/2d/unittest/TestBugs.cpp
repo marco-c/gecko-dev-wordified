@@ -98,7 +98,7 @@ TestBugs
 REGISTER_TEST
 (
 TestBugs
-Clip918671
+CairoClip918671
 )
 ;
 REGISTER_TEST
@@ -112,7 +112,7 @@ void
 TestBugs
 :
 :
-Clip918671
+CairoClip918671
 (
 )
 {
@@ -130,7 +130,7 @@ CreateDrawTarget
 BackendType
 :
 :
-SKIA
+CAIRO
 IntSize
 (
 100
@@ -156,7 +156,7 @@ CreateDrawTarget
 BackendType
 :
 :
-SKIA
+CAIRO
 IntSize
 (
 100
@@ -623,7 +623,7 @@ CreateDrawTarget
 BackendType
 :
 :
-SKIA
+CAIRO
 IntSize
 (
 500

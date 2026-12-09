@@ -394,6 +394,16 @@ return
 mUseFontSmoothing
 ;
 }
+cairo_font_face_t
+*
+CreateCairoFontFace
+(
+cairo_font_options_t
+*
+aFontOptions
+)
+override
+;
 private
 :
 friend
