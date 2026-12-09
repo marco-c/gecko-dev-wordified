@@ -6607,6 +6607,10 @@ rtp_transmission_manager
 "
 "
 :
+scoped_operations_batcher
+"
+"
+:
 session_description
 "
 "

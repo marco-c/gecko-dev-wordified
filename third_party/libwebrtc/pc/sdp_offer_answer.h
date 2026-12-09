@@ -4321,7 +4321,7 @@ ContentGroup
 bundle_groups_by_mid
 ScopedOperationsBatcher
 &
-worker_tasks
+network_tasks
 )
 ;
 /
