@@ -194,9 +194,6 @@ h
 struct
 PRLibrary
 ;
-class
-gfxASurface
-;
 namespace
 mozilla
 {
@@ -1077,14 +1074,6 @@ return
 mHasCreateContextAttribs
 ;
 }
-bool
-SupportsTextureFromPixmap
-(
-gfxASurface
-*
-aSurface
-)
-;
 bool
 SupportsVideoSync
 (

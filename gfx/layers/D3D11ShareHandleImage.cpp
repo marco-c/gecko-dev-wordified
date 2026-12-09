@@ -87,13 +87,6 @@ h
 #
 include
 "
-gfxImageSurface
-.
-h
-"
-#
-include
-"
 gfxWindowsPlatform
 .
 h

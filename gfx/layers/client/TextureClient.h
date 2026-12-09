@@ -435,9 +435,6 @@ pratom
 .
 h
 "
-class
-gfxImageSurface
-;
 struct
 ID3D11Device
 ;
@@ -4971,7 +4968,10 @@ TestTextureClientSurface
 (
 TextureClient
 *
-gfxImageSurface
+gfx
+:
+:
+DataSourceSurface
 *
 )
 ;

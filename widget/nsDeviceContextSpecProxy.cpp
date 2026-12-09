@@ -66,13 +66,6 @@ h
 #
 include
 "
-gfxASurface
-.
-h
-"
-#
-include
-"
 mozilla
 /
 RefPtr

@@ -329,13 +329,6 @@ h
 #
 include
 "
-gfxQuartzSurface
-.
-h
-"
-#
-include
-"
 gfxUtils
 .
 h
