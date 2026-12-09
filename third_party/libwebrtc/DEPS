@@ -116,7 +116,7 @@ chromium_revision
 '
 :
 '
-9cab2dfec8fcafd8d69e291ca6b00864a9e04215
+355002c69729971e458558f9fd76c40dcadb37d2
 '
 #
 Fetch
@@ -261,9 +261,9 @@ version
 :
 34
 .
-20261029
+20261118
 .
-4
+7
 .
 1
 '
@@ -608,7 +608,7 @@ chromium
 src
 /
 build
-569517f2180e806d404c3a35b80cf2d95f98b5db
+a2164427409ef421e28a1a91eac5e8c113bf02c4
 '
 '
 src
@@ -728,7 +728,7 @@ chromium
 src
 /
 ios
-65f9719fb0f4b6ef61b60b07d2c7bb6dea3bbc52
+73c249508d110a2e8d82deef5354d2d4a7292a17
 '
 '
 condition
@@ -760,7 +760,7 @@ chromium
 src
 /
 testing
-72e33922a095d36abaa538b4614f44d7644ce907
+7db8c1d32fe612431030b93ab73825e19015089d
 '
 '
 src
@@ -784,7 +784,7 @@ chromium
 src
 /
 third_party
-f422ae2537fdf7df479cd3c3e2177e0a37dbd791
+3fcfaca8e9dc51112216b5c16d3a1436d751dbe7
 '
 '
 src
@@ -3734,9 +3734,9 @@ version
 '
 :
 '
-wqecn
+oWjg39r3W
 -
-5yDD_McOUmzP4SK1V2nraSwmyxLeSrywmWXv0C
+IdPWuwNTEW4HnCnQJcbIY5PXtfHjHwdmcC
 '
 }
 ]
@@ -3848,7 +3848,13 @@ version
 '
 :
 '
-QDXhbhtPZ_WhtHWpDd_Lg4bMw86woaGBZFw2obo6TeoC
+p
+-
+yjt
+-
+QsIPMPF0_6rcJgmQAgFwvB6Eb
+-
+TkuljZuTyVAC
 '
 }
 ]
@@ -3960,7 +3966,7 @@ com
 boringssl
 .
 git
-ebd922adc708a48b0cccfcdf81e854a3fdc1b7b6
+df73c6a8872152d7ed6a8ed91bc9027b970f6f42
 '
 '
 src
@@ -3988,7 +3994,7 @@ breakpad
 breakpad
 .
 git
-d9901400606df699508f7cd3a20d00ece7aedab0
+350ff60e5e046754e332c22425f27a94720b6e8f
 '
 '
 src
@@ -4012,7 +4018,7 @@ com
 catapult
 .
 git
-6e8c156cb5743122a3bea59a0665384c52f7e00b
+6a342b1dcaad6ca32fd67d642fe68600a1e85969
 '
 '
 src
@@ -4189,7 +4195,7 @@ tools
 depot_tools
 .
 git
-fed8b43f48c4f4c2ac0c34aafbf0ec07a4e600cb
+40487ee6a1fa701d19c97011b1c770a589bcb396
 '
 '
 src
@@ -5088,9 +5094,7 @@ version
 '
 :
 '
-KONJL1FlbaajWlp8EaVhvWdfCn9vgR
--
-sXxgXdgB5UzwC
+HySY0uWxnnFPAy76yRKsyhRENtUIP9OMqCloO1FQErEC
 '
 }
 ]
@@ -5407,7 +5411,7 @@ git
 '
 +
 '
-28f372fdc9ee34d59588d070b7174389177cbad7
+f4982961d5e9d0452c141d3440b43fa123c4f48a
 '
 '
 src
@@ -5810,7 +5814,9 @@ version
 '
 :
 '
-vMXo8FE4TSWzj4RY5A3YdCPd9IGPuwQx6Md3WNquvOUC
+Rq20KakoysMf7EM9
+-
+XMfjX7bqfwxNbcbPb8xx09gvrwC
 '
 }
 ]
@@ -5956,7 +5962,7 @@ chromium
 src
 /
 tools
-be178b6ee9d1eee4320644f5966429f0041a0cc2
+88ec90c3e22d9238e43b94e2143b7dc0611f3b56
 '
 '
 src
@@ -6794,7 +6800,7 @@ version
 '
 :
 '
-IMKBqBkK9i70kO_pJLAWq9cDEur7ZFvNc_GDS3jHvAYC
+UqRyDqmggbpbxy1tCOmNSYzZSVOWOS8MFB38dcxD3UAC
 '
 }
 ]
@@ -7118,11 +7124,9 @@ version
 '
 :
 '
-VncpTu_wd6kAFU
+MuOXaBzUuOYD1xevv
 -
-1xzuPb4824nLLTxZV5AmZVGvM
--
-qQC
+_JEsL4DYH1bfDI5rIqhqjkvlAC
 '
 }
 ]
