@@ -112,7 +112,7 @@ client
 /
 locales
 /
-shared
+debugger
 .
 properties
 "
@@ -150,7 +150,7 @@ devtools
 /
 locale
 /
-shared
+debugger
 .
 properties
 "
