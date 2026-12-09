@@ -397,6 +397,8 @@ MessageAction
 (
 action
 =
+data
+.
 action
 actionParams
 =

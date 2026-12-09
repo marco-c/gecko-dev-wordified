@@ -1923,6 +1923,14 @@ getIntentForMessage
 (
 message
 )
+if
+(
+intent
+!
+=
+null
+)
+{
 intent
 .
 addFlags
@@ -1950,6 +1958,7 @@ startActivity
 (
 intent
 )
+}
 }
 }
 /
