@@ -121,7 +121,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 /
 /
 Extension
@@ -197,7 +197,7 @@ isNullOrEmpty
 |
 |
 !
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (

@@ -73,7 +73,7 @@ icons
 .
 decoder
 .
-ICOIconDecoder
+IcoIconDecoder
 import
 mozilla
 .
@@ -113,7 +113,7 @@ junit
 .
 Test
 class
-ICOIconDecoderTest
+IcoIconDecoderTest
 {
 Test
 fun
@@ -322,7 +322,7 @@ ico
 val
 decoder
 =
-ICOIconDecoder
+IcoIconDecoder
 (
 )
 val
@@ -382,7 +382,7 @@ ico
 val
 decoder
 =
-ICOIconDecoder
+IcoIconDecoder
 (
 )
 val

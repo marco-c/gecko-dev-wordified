@@ -211,7 +211,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -640,7 +640,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode
@@ -1079,7 +1079,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode
@@ -1349,7 +1349,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode
@@ -1529,7 +1529,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode
@@ -1862,7 +1862,7 @@ provider
 =
 TrendingSearchProvider
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 false
@@ -2221,7 +2221,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode
@@ -2510,7 +2510,7 @@ TrendingSearchProvider
 (
 fetchClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 privateMode

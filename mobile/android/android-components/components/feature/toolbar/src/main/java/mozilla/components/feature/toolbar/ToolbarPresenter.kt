@@ -205,7 +205,7 @@ toolbar
 .
 internal
 .
-URLRenderer
+UrlRenderer
 import
 mozilla
 .
@@ -247,11 +247,11 @@ update
 the
 toolbar
 whenever
-*
 the
 state
 of
 the
+*
 selected
 session
 .
@@ -309,7 +309,7 @@ internal
 var
 renderer
 =
-URLRenderer
+UrlRenderer
 (
 toolbar
 urlRenderConfiguration
@@ -323,7 +323,6 @@ CoroutineScope
 =
 null
 /
-*
 *
 *
 Start

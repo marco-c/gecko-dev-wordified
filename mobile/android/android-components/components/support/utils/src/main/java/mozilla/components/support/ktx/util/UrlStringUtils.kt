@@ -158,7 +158,7 @@ URLs
 *
 /
 object
-URLStringUtils
+UrlStringUtils
 {
 /
 *

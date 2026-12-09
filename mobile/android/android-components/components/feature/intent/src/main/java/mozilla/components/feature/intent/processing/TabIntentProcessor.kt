@@ -347,7 +347,7 @@ support
 .
 utils
 .
-WebURLFinder
+WebUrlFinder
 /
 *
 *
@@ -1202,7 +1202,7 @@ else
 val
 url
 =
-WebURLFinder
+WebUrlFinder
 (
 extraText
 )

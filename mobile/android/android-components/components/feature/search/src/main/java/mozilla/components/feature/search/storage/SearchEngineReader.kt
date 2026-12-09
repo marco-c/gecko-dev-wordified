@@ -195,7 +195,7 @@ icons
 .
 decoder
 .
-ICOIconDecoder
+IcoIconDecoder
 import
 mozilla
 .
@@ -2972,7 +2972,7 @@ icon
 "
 -
 >
-ICOIconDecoder
+IcoIconDecoder
 (
 )
 .

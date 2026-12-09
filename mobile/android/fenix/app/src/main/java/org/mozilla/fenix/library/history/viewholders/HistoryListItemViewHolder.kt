@@ -141,7 +141,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -591,7 +591,7 @@ History
 Regular
 -
 >
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (
@@ -605,7 +605,7 @@ History
 Metadata
 -
 >
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

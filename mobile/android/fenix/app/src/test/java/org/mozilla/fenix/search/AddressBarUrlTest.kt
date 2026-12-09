@@ -99,7 +99,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 import

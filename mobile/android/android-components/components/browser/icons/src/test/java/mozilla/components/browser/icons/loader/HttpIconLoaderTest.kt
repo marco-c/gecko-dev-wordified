@@ -177,7 +177,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -387,7 +387,7 @@ clients
 =
 listOf
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 OkHttpClient
@@ -1505,7 +1505,7 @@ clients
 =
 listOf
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 OkHttpClient
@@ -1710,7 +1710,7 @@ clients
 =
 listOf
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 OkHttpClient
@@ -1899,7 +1899,7 @@ clients
 =
 listOf
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 OkHttpClient
@@ -2085,7 +2085,7 @@ clients
 =
 listOf
 (
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 OkHttpClient

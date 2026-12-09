@@ -199,7 +199,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 /
 *
 *
@@ -531,7 +531,7 @@ title
 .
 ifBlank
 {
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

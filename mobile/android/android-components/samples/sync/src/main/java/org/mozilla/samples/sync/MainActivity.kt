@@ -377,7 +377,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -954,7 +954,7 @@ setClient
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }

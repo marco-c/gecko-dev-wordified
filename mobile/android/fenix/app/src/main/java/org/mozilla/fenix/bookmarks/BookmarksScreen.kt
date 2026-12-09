@@ -1023,7 +1023,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -2353,7 +2353,7 @@ item
 previewImageUrl
 description
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (
@@ -2934,7 +2934,7 @@ isSelected
 isSelected
 description
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

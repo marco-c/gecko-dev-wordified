@@ -231,7 +231,7 @@ addons
 .
 amo
 .
-AMOAddonsProvider
+AmoAddonsProvider
 import
 mozilla
 .
@@ -1853,7 +1853,7 @@ amoCollectionOverrideConfigured
 )
 )
 {
-AMOAddonsProvider
+AmoAddonsProvider
 (
 context
 core
@@ -1898,7 +1898,7 @@ isNotEmpty
 )
 )
 {
-AMOAddonsProvider
+AmoAddonsProvider
 (
 context
 core
@@ -1932,7 +1932,7 @@ to
 defaults
 else
 {
-AMOAddonsProvider
+AmoAddonsProvider
 (
 context
 core

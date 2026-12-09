@@ -211,7 +211,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -654,7 +654,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 )
@@ -1109,7 +1109,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -1534,7 +1534,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -1749,7 +1749,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 limit
@@ -2039,7 +2039,7 @@ searchEngine
 mock
 (
 )
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 )
@@ -2197,7 +2197,7 @@ searchEngine
 mock
 (
 )
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 icon
@@ -2528,7 +2528,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 )
@@ -2888,7 +2888,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -3179,7 +3179,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -3405,7 +3405,7 @@ searchEngine
 mock
 (
 )
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -3606,7 +3606,7 @@ searchEngine
 mock
 (
 )
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 engine
@@ -3807,7 +3807,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 mode
@@ -4074,7 +4074,7 @@ SearchSuggestionProvider
 (
 searchEngine
 useCase
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 filterExactMatch

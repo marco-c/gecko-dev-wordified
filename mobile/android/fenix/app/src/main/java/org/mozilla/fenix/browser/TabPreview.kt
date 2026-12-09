@@ -533,7 +533,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -3220,7 +3220,7 @@ components
 .
 publicSuffixList
 )
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

@@ -200,7 +200,7 @@ exist
 *
 /
 class
-ICOIconDecoder
+IcoIconDecoder
 :
 ImageDecoder
 {

@@ -427,7 +427,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -1626,7 +1626,7 @@ URL_SUGGESTION_FLAGS
 }
 )
 {
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 (
@@ -3794,7 +3794,7 @@ getUrl
 .
 let
 (
-URLStringUtils
+UrlStringUtils
 :
 :
 toLosslessEditableUrl

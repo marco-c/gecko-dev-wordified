@@ -317,7 +317,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -1382,7 +1382,7 @@ etc
 .
 *
 see
-URLStringUtils
+UrlStringUtils
 .
 toNormalizedURL
 *
@@ -1456,7 +1456,7 @@ testSearchEngineValidation
 val
 normalizedHttpsSearchURLStr
 =
-URLStringUtils
+UrlStringUtils
 .
 toNormalizedURL
 (

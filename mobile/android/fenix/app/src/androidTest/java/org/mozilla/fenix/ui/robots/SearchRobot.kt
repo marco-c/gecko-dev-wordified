@@ -519,7 +519,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 org
 .
@@ -5269,7 +5269,7 @@ showAddressBarInFocusMode
 true
 -
 >
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

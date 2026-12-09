@@ -449,7 +449,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -6067,7 +6067,7 @@ SearchFragmentAction
 .
 UpdateQuery
 (
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 (

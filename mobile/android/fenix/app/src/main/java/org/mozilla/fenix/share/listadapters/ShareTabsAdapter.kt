@@ -131,7 +131,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 org
 .
@@ -343,7 +343,7 @@ url
 .
 let
 {
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

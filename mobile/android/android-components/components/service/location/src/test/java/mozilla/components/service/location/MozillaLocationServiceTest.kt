@@ -199,7 +199,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -465,7 +465,7 @@ service
 MozillaLocationService
 (
 testContext
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 apiKey

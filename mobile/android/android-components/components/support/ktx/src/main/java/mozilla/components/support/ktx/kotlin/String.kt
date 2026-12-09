@@ -291,7 +291,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -705,7 +705,7 @@ MAX_VALID_PORT
 )
 {
 return
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (
@@ -1164,7 +1164,7 @@ isUrl
 (
 )
 =
-URLStringUtils
+UrlStringUtils
 .
 isURLLike
 (
@@ -1414,7 +1414,7 @@ https
 )
 )
 {
-URLStringUtils
+UrlStringUtils
 .
 toNormalizedURL
 (
@@ -1423,7 +1423,7 @@ s
 }
 else
 {
-URLStringUtils
+UrlStringUtils
 .
 encodeSpacesAfterAuthority
 (

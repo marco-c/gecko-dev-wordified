@@ -75,7 +75,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 /
 *
 *
@@ -132,7 +132,7 @@ canonicalUrl
 input
 =
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 (

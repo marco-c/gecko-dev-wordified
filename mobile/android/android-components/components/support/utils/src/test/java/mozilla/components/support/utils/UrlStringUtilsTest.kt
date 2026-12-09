@@ -113,7 +113,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -125,7 +125,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 isSearchTerm
 import
@@ -139,7 +139,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 isURLLike
 import
@@ -153,7 +153,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 import
@@ -167,7 +167,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 import
@@ -181,7 +181,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 toNormalizedURL
 import
@@ -236,7 +236,7 @@ AndroidJUnit4
 class
 )
 class
-URLStringUtilsTest
+UrlStringUtilsTest
 {
 Before
 fun
@@ -244,7 +244,7 @@ configurePatternFlags
 (
 )
 {
-URLStringUtils
+UrlStringUtils
 .
 flags
 =
@@ -2797,7 +2797,7 @@ stripUrlSchemeUrlWithHttps
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2830,7 +2830,7 @@ stripTrailingSlash
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2860,7 +2860,7 @@ stripUrlSchemeUrlWithHttpsAndTrailingSlash
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2894,7 +2894,7 @@ stripUrlSchemeUrlWithHttp
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2927,7 +2927,7 @@ stripUrlSubdomainUrlWithHttps
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2962,7 +2962,7 @@ stripUrlSubdomainUrlWithHttp
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -2997,7 +2997,7 @@ stripUrlSchemeUrlWithHttpsFollowedByHttp
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3038,7 +3038,7 @@ stripUrlSchemeUrlWithHttpFollowedByHttps
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3079,7 +3079,7 @@ stripUrlSchemeAndSubdomainUrlNoMatch
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3126,7 +3126,7 @@ toDisplayUrlDoesNotAddImplicitDirectionalMarks
 val
 testDisplayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3172,7 +3172,7 @@ assertEquals
 (
 "
 "
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3184,7 +3184,7 @@ assertEquals
 (
 "
 "
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -3201,7 +3201,7 @@ isHttpOrHttpsUrl
 {
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3211,7 +3211,7 @@ isHttpOrHttps
 )
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3221,7 +3221,7 @@ isHttpOrHttps
 )
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3234,7 +3234,7 @@ org
 )
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3251,7 +3251,7 @@ org
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3270,7 +3270,7 @@ org
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3287,7 +3287,7 @@ org
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 (
@@ -3315,7 +3315,7 @@ isValidSearchQueryUrl
 {
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3340,7 +3340,7 @@ s
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3365,7 +3365,7 @@ s
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3390,7 +3390,7 @@ s
 )
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3415,7 +3415,7 @@ s
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3436,7 +3436,7 @@ s
 )
 assertTrue
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -3457,7 +3457,7 @@ s
 )
 assertFalse
 (
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (
@@ -4159,7 +4159,7 @@ com
 %
 20file
 "
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -4266,7 +4266,7 @@ SPAN_INCLUSIVE_EXCLUSIVE
 val
 displayed
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

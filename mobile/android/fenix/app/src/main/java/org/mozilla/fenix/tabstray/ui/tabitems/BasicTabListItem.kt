@@ -209,7 +209,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -467,7 +467,7 @@ faviconShape
 faviconShape
 description
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

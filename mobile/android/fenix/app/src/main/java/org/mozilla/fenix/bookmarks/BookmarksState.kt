@@ -113,7 +113,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 internal
 sealed
 class
@@ -1224,7 +1224,7 @@ urlText
 :
 String
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessEditableUrl
 (

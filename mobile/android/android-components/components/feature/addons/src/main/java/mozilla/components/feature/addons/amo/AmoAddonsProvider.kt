@@ -674,7 +674,7 @@ operations
 *
 /
 class
-AMOAddonsProvider
+AmoAddonsProvider
 (
 private
 val
@@ -744,7 +744,7 @@ logger
 Logger
 (
 "
-AMOAddonsProvider
+AmoAddonsProvider
 "
 )
 private

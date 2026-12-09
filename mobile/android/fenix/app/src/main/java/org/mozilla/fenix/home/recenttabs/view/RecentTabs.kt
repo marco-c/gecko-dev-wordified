@@ -539,7 +539,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 org
 .
@@ -1112,7 +1112,7 @@ static100
 val
 displayUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

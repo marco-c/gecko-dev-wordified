@@ -167,7 +167,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -490,7 +490,7 @@ ConceptFetchHttpUploader
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }
@@ -760,7 +760,7 @@ ConceptFetchHttpUploader
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }
@@ -1302,7 +1302,7 @@ ConceptFetchHttpUploader
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }
@@ -1461,7 +1461,7 @@ ConceptFetchHttpUploader
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }
@@ -2086,7 +2086,7 @@ ConceptFetchHttpUploader
 (
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }

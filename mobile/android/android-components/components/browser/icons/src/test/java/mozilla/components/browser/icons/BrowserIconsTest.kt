@@ -211,7 +211,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -814,7 +814,7 @@ BrowserIcons
 testContext
 httpClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 memoryInfoProvider
@@ -959,7 +959,7 @@ context
 testContext
 httpClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 memoryInfoProvider
@@ -1229,7 +1229,7 @@ context
 testContext
 httpClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 memoryInfoProvider
@@ -1972,7 +1972,7 @@ BrowserIcons
 testContext
 httpClient
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 )

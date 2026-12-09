@@ -637,7 +637,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -4484,7 +4484,7 @@ urlFormatter
 url
 -
 >
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

@@ -183,7 +183,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -694,7 +694,7 @@ string
 search_add_error_empty_search
 )
 !
-URLStringUtils
+UrlStringUtils
 .
 isValidSearchQueryUrl
 (

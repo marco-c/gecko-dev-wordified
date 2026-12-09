@@ -441,7 +441,7 @@ addons
 .
 amo
 .
-AMOAddonsProvider
+AmoAddonsProvider
 import
 mozilla
 .
@@ -861,7 +861,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -1365,7 +1365,7 @@ Client
 by
 lazy
 {
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 }
@@ -1640,7 +1640,7 @@ addonsProvider
 by
 lazy
 {
-AMOAddonsProvider
+AmoAddonsProvider
 (
 applicationContext
 client

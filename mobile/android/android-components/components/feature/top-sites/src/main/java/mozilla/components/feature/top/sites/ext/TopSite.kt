@@ -103,7 +103,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 /
 *
 *
@@ -172,7 +172,7 @@ urls
 .
 if
 (
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (
@@ -182,7 +182,7 @@ url
 )
 =
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

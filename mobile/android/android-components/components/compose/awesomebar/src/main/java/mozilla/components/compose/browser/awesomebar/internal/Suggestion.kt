@@ -433,7 +433,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -909,7 +909,7 @@ true
 return
 title
 return
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (
@@ -967,7 +967,7 @@ description
 .
 let
 (
-URLStringUtils
+UrlStringUtils
 :
 :
 toLosslessDisplayUrl

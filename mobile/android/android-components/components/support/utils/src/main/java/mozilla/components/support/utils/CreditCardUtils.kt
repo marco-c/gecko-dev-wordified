@@ -207,7 +207,7 @@ lengths
 /
 data
 class
-CreditCardIIN
+CreditCardIin
 (
 val
 creditCardIssuerNetwork
@@ -721,7 +721,7 @@ creditCardIINs
 =
 listOf
 (
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -739,7 +739,7 @@ listOf
 15
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -757,7 +757,7 @@ listOf
 15
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -775,7 +775,7 @@ listOf
 16
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -812,7 +812,7 @@ of
 -
 19
 .
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -831,7 +831,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -850,7 +850,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -869,7 +869,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -888,7 +888,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -907,7 +907,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -926,7 +926,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -945,7 +945,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -964,7 +964,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -983,7 +983,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1002,7 +1002,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1020,7 +1020,7 @@ listOf
 16
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1038,7 +1038,7 @@ listOf
 16
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1056,7 +1056,7 @@ listOf
 16
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1075,7 +1075,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1094,7 +1094,7 @@ listOf
 19
 )
 )
-CreditCardIIN
+CreditCardIin
 (
 creditCardIssuerNetwork
 =
@@ -1135,7 +1135,7 @@ startRange
 Returns
 the
 [
-CreditCardIIN
+CreditCardIin
 ]
 for
 the
@@ -1187,7 +1187,7 @@ number
 return
 the
 [
-CreditCardIIN
+CreditCardIin
 ]
 for
 the
@@ -1221,7 +1221,7 @@ cardNumber
 String
 )
 :
-CreditCardIIN
+CreditCardIin
 ?
 {
 val
@@ -1437,7 +1437,7 @@ GENERIC
 Returns
 the
 [
-CreditCardIIN
+CreditCardIin
 ]
 for
 the
@@ -1451,7 +1451,7 @@ number
 return
 the
 [
-CreditCardIIN
+CreditCardIin
 ]
 for
 the

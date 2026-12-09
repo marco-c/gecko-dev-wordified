@@ -197,7 +197,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 .
 Companion
 .
@@ -217,7 +217,7 @@ Client
 *
 /
 class
-HttpURLConnectionClient
+HttpUrlConnectionClient
 :
 Client
 (

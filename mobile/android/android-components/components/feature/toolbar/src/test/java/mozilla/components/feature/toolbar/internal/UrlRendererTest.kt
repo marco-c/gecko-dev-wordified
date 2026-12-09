@@ -281,7 +281,7 @@ class
 ]
 )
 class
-URLRendererTest
+UrlRendererTest
 {
 private
 val
@@ -312,7 +312,7 @@ job
 val
 renderer
 =
-URLRenderer
+UrlRenderer
 (
 FakeToolbar
 (
@@ -3082,7 +3082,7 @@ url
 val
 renderer
 =
-URLRenderer
+UrlRenderer
 (
 toolbar
 getConfiguration
@@ -3403,7 +3403,7 @@ testUrl
 val
 renderer
 =
-URLRenderer
+UrlRenderer
 (
 toolbar
 getConfiguration

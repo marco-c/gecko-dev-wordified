@@ -355,7 +355,7 @@ icons
 .
 decoder
 .
-ICOIconDecoder
+IcoIconDecoder
 import
 mozilla
 .
@@ -1160,7 +1160,7 @@ listOf
 AndroidImageDecoder
 (
 )
-ICOIconDecoder
+IcoIconDecoder
 (
 )
 SvgIconDecoder

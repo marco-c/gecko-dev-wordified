@@ -579,7 +579,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -1000,7 +1000,7 @@ Text
 (
 text
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

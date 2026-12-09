@@ -196,7 +196,7 @@ java
 *
 /
 class
-WebURLFinder
+WebUrlFinder
 {
 private
 val
@@ -470,7 +470,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 See
 documentation

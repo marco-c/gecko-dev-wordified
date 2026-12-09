@@ -235,7 +235,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -423,7 +423,7 @@ tab
 url
 )
 {
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

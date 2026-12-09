@@ -381,7 +381,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 org
 .
@@ -939,7 +939,7 @@ isSelected
 }
 description
 =
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

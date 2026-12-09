@@ -165,7 +165,7 @@ fetch
 .
 httpurlconnection
 .
-HttpURLConnectionClient
+HttpUrlConnectionClient
 import
 mozilla
 .
@@ -376,7 +376,7 @@ queued
 val
 client
 :
-HttpURLConnectionClient
+HttpUrlConnectionClient
 =
 mock
 (
@@ -736,7 +736,7 @@ queued
 val
 client
 :
-HttpURLConnectionClient
+HttpUrlConnectionClient
 =
 mock
 (

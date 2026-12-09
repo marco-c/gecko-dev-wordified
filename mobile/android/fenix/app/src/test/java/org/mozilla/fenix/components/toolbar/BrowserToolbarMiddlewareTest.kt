@@ -1314,7 +1314,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -3664,7 +3664,7 @@ title
 null
 url
 =
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

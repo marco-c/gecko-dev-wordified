@@ -277,7 +277,7 @@ toolbar
 .
 internal
 .
-URLRenderer
+UrlRenderer
 import
 mozilla
 .
@@ -2759,7 +2759,7 @@ testDispatcher
 val
 renderer
 :
-URLRenderer
+UrlRenderer
 =
 mock
 (

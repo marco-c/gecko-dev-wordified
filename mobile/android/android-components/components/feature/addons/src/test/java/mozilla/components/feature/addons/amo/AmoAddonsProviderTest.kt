@@ -399,7 +399,7 @@ FetchResponseClose
 "
 )
 class
-AMOAddonsProviderTest
+AmoAddonsProviderTest
 {
 private
 val
@@ -448,7 +448,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -517,7 +517,7 @@ prepareClient
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -798,7 +798,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -1269,7 +1269,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -1399,7 +1399,7 @@ status
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -1455,7 +1455,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -1632,7 +1632,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2000,7 +2000,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2016,7 +2016,7 @@ cachingProvider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2104,7 +2104,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2230,7 +2230,7 @@ exists
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2345,7 +2345,7 @@ exists
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2516,7 +2516,7 @@ available
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2638,7 +2638,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2726,7 +2726,7 @@ provider
 =
 spy
 (
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -2965,7 +2965,7 @@ mockedResponse
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3120,7 +3120,7 @@ mockedResponse
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3233,7 +3233,7 @@ Bitmap
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3336,7 +3336,7 @@ status
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3405,7 +3405,7 @@ collection123
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3538,7 +3538,7 @@ collectionName
 "
 collection123
 "
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3637,7 +3637,7 @@ conservative
 true
 )
 )
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3736,7 +3736,7 @@ conservative
 true
 )
 )
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3835,7 +3835,7 @@ conservative
 true
 )
 )
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -3934,7 +3934,7 @@ conservative
 true
 )
 )
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -4033,7 +4033,7 @@ conservative
 true
 )
 )
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -4169,7 +4169,7 @@ collection123
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -4315,7 +4315,7 @@ prepareClient
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -4468,7 +4468,7 @@ collection
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -4940,7 +4940,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -5066,7 +5066,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -5150,7 +5150,7 @@ status
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -5223,7 +5223,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -5323,7 +5323,7 @@ emptyResults
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client
@@ -5407,7 +5407,7 @@ json
 val
 provider
 =
-AMOAddonsProvider
+AmoAddonsProvider
 (
 testContext
 client

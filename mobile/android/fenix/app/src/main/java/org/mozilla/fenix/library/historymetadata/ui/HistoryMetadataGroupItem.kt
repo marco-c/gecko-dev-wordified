@@ -221,7 +221,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -415,7 +415,7 @@ item
 url
 )
 {
-URLStringUtils
+UrlStringUtils
 .
 toLosslessDisplayUrl
 (

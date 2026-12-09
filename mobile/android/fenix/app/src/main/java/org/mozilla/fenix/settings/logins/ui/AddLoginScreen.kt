@@ -437,7 +437,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 isHttpOrHttps
 import
@@ -451,7 +451,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 .
 isValidHost
 import

@@ -315,7 +315,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -3086,7 +3086,7 @@ hideKeyboard
 val
 isUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 isURLLike
 (
@@ -3237,7 +3237,7 @@ else
 {
 if
 (
-URLStringUtils
+UrlStringUtils
 .
 isURLLike
 (
@@ -3412,7 +3412,7 @@ String
 val
 normalizedUrl
 =
-URLStringUtils
+UrlStringUtils
 .
 toNormalizedURL
 (

@@ -91,7 +91,7 @@ support
 .
 utils
 .
-WebURLFinder
+WebUrlFinder
 .
 Companion
 .
@@ -150,7 +150,7 @@ AndroidJUnit4
 class
 )
 class
-WebURLFinderTest
+WebUrlFinderTest
 {
 private
 fun
@@ -197,7 +197,7 @@ See
 the
 comment
 in
-WebURLFinder
+WebUrlFinder
 /
 /
 for
@@ -205,7 +205,7 @@ additional
 information
 .
 return
-WebURLFinder
+WebUrlFinder
 (
 string
 true
@@ -262,7 +262,7 @@ See
 the
 comment
 in
-WebURLFinder
+WebUrlFinder
 /
 /
 for
@@ -270,7 +270,7 @@ additional
 information
 .
 return
-WebURLFinder
+WebUrlFinder
 (
 strings
 true
@@ -1444,7 +1444,7 @@ of
 the
 regex
 from
-URLStringUtils
+UrlStringUtils
 /
 /
 so

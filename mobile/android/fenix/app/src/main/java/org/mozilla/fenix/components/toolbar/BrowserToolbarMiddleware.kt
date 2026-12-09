@@ -1187,7 +1187,7 @@ ktx
 .
 util
 .
-URLStringUtils
+UrlStringUtils
 import
 mozilla
 .
@@ -7097,7 +7097,7 @@ searchTerms
 }
 else
 {
-URLStringUtils
+UrlStringUtils
 .
 toDisplayUrl
 (

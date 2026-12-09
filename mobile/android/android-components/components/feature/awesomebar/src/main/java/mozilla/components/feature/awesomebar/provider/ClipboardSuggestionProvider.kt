@@ -181,7 +181,7 @@ support
 .
 utils
 .
-WebURLFinder
+WebUrlFinder
 import
 mozilla
 .
@@ -637,7 +637,7 @@ String
 val
 finder
 =
-WebURLFinder
+WebUrlFinder
 (
 text
 )
