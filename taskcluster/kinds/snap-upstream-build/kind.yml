@@ -1072,7 +1072,6 @@ description
 Build
 Firefox
 ESR
-128
 as
 a
 Snap
@@ -1120,7 +1119,7 @@ snap
 -
 build
 -
-core22
+core24
 }
 max
 -
@@ -1175,7 +1174,6 @@ description
 Build
 Firefox
 ESR
-128
 (
 debug
 )
@@ -1226,7 +1224,7 @@ snap
 -
 build
 -
-core22
+core24
 }
 max
 -
@@ -1317,6 +1315,12 @@ projects
 mozilla
 -
 central
+#
+Permanent
+failure
+bug
+2091939
+#
 -
 autoland
 index
@@ -1439,6 +1443,12 @@ projects
 mozilla
 -
 central
+#
+Permanent
+failure
+bug
+2091939
+#
 -
 autoland
 index
