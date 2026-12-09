@@ -40,7 +40,7 @@ androidx
 .
 annotation
 .
-AnyThread
+UiThread
 import
 androidx
 .
@@ -167,7 +167,7 @@ d
 toRegex
 (
 )
-AnyThread
+UiThread
 fun
 killAllContentProcesses
 (
@@ -431,7 +431,7 @@ to
 be
 "
 :
-tab_disable_art_image_0
+sandboxed_tab_disable_art_image_0
 "
 )
 .

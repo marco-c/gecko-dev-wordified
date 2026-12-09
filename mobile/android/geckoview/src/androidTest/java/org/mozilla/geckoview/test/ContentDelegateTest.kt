@@ -64,7 +64,7 @@ androidx
 .
 annotation
 .
-AnyThread
+UiThread
 import
 androidx
 .
@@ -2353,7 +2353,7 @@ waitForPageStop
 (
 )
 }
-AnyThread
+UiThread
 fun
 killAllContentProcesses
 (
