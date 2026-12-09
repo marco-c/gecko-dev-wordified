@@ -79,6 +79,10 @@ integration
 .
 yml
 -
+prompt
+.
+yml
+-
 unit
 .
 yml

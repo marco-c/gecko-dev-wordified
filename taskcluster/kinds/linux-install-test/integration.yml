@@ -83,6 +83,9 @@ install
 firefox
 .
 sh
+-
+-
+yes
 optimization
 :
 skip
@@ -188,6 +191,7 @@ release
 beta
 devedition
 nightly
+esr
 ]
 locales
 :
@@ -537,7 +541,6 @@ curl
 wget
 tar
 xz
-findutils
 docker
 -
 image
