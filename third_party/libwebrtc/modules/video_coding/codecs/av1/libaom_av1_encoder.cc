@@ -2341,7 +2341,7 @@ LibaomAv1Encoder
 "
 ;
 return
-result
+WEBRTC_VIDEO_CODEC_ERR_SIMULCAST_PARAMETERS_NOT_SUPPORTED
 ;
 }
 scalability_mode_
