@@ -437,6 +437,7 @@ cp
 {
 MOZ_FETCHES_DIR
 }
+"
 /
 clang
 -
@@ -448,8 +449,9 @@ lib
 /
 libLLVM
 .
+*
+.
 dylib
-"
 release
 /
 build
