@@ -18263,6 +18263,10 @@ WasmAnyRef
 .
 value
 )
+builtinFailed_
+(
+0
+)
 storeBuffer_
 (
 &
