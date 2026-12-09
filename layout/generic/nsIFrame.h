@@ -34531,14 +34531,6 @@ nsRect
 GetClipPropClipRect
 (
 const
-nsStyleDisplay
-*
-aDisp
-const
-nsStyleEffects
-*
-aEffects
-const
 nsSize
 &
 aSize
