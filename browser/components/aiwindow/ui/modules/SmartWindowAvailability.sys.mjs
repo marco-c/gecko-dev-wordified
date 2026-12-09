@@ -153,7 +153,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 SmartWindowAvailability
