@@ -433,6 +433,14 @@ OpenVRViveMapper
 h
 "
 ]
+DIRS
++
+=
+[
+"
+binding
+"
+]
 FINAL_LIBRARY
 =
 "
