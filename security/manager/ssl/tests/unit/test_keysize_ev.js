@@ -90,11 +90,6 @@ Ci
 nsIX509CertDB
 )
 ;
-const
-SERVER_PORT
-=
-8888
-;
 function
 getOCSPResponder
 (
@@ -113,7 +108,6 @@ slice
 return
 startOCSPResponder
 (
-SERVER_PORT
 "
 www
 .

@@ -271,11 +271,9 @@ goodOCSPResponse
 }
 )
 ;
-ocspResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+ocspResponder
 )
 ;
 /

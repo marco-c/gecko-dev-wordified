@@ -504,11 +504,9 @@ Error
 }
 )
 ;
-fakeOCSPResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+fakeOCSPResponder
 )
 ;
 /

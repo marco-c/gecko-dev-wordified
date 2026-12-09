@@ -132,11 +132,6 @@ called
 before
 getting
 nsIX509CertDB
-const
-SERVER_PORT
-=
-8888
-;
 function
 add_flush_cache
 (
@@ -310,7 +305,6 @@ responder
 =
 startOCSPResponder
 (
-SERVER_PORT
 "
 localhost
 "

@@ -133,11 +133,6 @@ Ci
 nsIX509CertDB
 )
 ;
-const
-SERVER_PORT
-=
-8888
-;
 function
 failingOCSPResponder
 (
@@ -146,7 +141,6 @@ failingOCSPResponder
 return
 getFailingHttpServer
 (
-SERVER_PORT
 [
 "
 www
@@ -169,7 +163,6 @@ expectedPaths
 return
 startOCSPResponder
 (
-SERVER_PORT
 "
 www
 .

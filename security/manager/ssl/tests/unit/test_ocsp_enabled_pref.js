@@ -88,11 +88,6 @@ Ci
 nsIX509CertDB
 )
 ;
-const
-SERVER_PORT
-=
-8888
-;
 function
 certFromFile
 (
@@ -141,7 +136,6 @@ getFailingOCSPResponder
 return
 getFailingHttpServer
 (
-SERVER_PORT
 [
 "
 www
@@ -163,7 +157,6 @@ expectedCertNames
 return
 startOCSPResponder
 (
-SERVER_PORT
 "
 www
 .

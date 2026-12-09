@@ -833,11 +833,9 @@ gOCSPRequestCount
 }
 )
 ;
-ocspResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+ocspResponder
 )
 ;
 add_tls_server_setup

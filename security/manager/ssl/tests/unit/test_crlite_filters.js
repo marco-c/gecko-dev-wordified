@@ -5336,11 +5336,9 @@ gOCSPRequestCount
 }
 )
 ;
-ocspResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+ocspResponder
 )
 ;
 registerCleanupFunction
