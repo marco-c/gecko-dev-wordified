@@ -295,6 +295,11 @@ test_connect_udp
 ;
 add_task
 (
+test_connect_udp_refused
+)
+;
+add_task
+(
 test_http_connect_fallback
 )
 ;
