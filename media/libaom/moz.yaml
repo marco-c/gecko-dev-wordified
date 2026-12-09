@@ -318,13 +318,3 @@ cwd
 yaml_dir
 }
 '
--
-name
-:
-patches
-patches
-:
--
-mmloadusi64
-.
-patch
