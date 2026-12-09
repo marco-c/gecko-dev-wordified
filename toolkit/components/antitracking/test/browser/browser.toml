@@ -80,17 +80,6 @@ opened_window_after_interaction
 true
 "
 "
-privacy
-.
-restrict3rdpartystorage
-.
-heuristic
-.
-window_open
-=
-false
-"
-"
 network
 .
 cookie

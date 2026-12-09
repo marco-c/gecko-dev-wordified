@@ -46,17 +46,6 @@ enabled
 false
 "
 "
-privacy
-.
-restrict3rdpartystorage
-.
-heuristic
-.
-window_open
-=
-false
-"
-"
 network
 .
 cookie
