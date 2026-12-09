@@ -145,11 +145,6 @@ h
 #
 include
 <
-algorithm
->
-#
-include
-<
 dlfcn
 .
 h
@@ -162,6 +157,11 @@ libdrm
 drm_fourcc
 .
 h
+>
+#
+include
+<
+algorithm
 >
 #
 include
