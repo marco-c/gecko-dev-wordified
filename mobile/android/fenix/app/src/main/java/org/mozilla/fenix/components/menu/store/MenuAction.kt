@@ -91,6 +91,18 @@ mozilla
 .
 components
 .
+compose
+.
+menu
+.
+store
+.
+MenuImpressionEvent
+import
+mozilla
+.
+components
+.
 feature
 .
 addons
@@ -894,6 +906,7 @@ OnSummarizationMenuExposed
 MenuAction
 (
 )
+MenuImpressionEvent
 /
 *
 *
@@ -924,6 +937,7 @@ OnTabGroupMenuItemExposed
 MenuAction
 (
 )
+MenuImpressionEvent
 /
 *
 *
