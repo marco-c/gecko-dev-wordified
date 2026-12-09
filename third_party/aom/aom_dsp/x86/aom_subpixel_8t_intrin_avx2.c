@@ -438,6 +438,9 @@ __clang__
 if
 !
 CONFIG_HIGHWAY
+&
+&
+HAVE_X86_ASM
 static
 inline
 void
@@ -9534,12 +9537,18 @@ endif
 /
 !
 CONFIG_HIGHWAY
+&
+&
+HAVE_X86_ASM
 #
 if
 HAVE_AVX2
 &
 &
 HAVE_SSSE3
+&
+&
+HAVE_X86_ASM
 #
 if
 !
@@ -9713,3 +9722,6 @@ HAVE_AVX2
 &
 &
 HAVE_SSSE3
+&
+&
+HAVE_X86_ASM

@@ -186,6 +186,9 @@ confusing
 typedef
 struct
 {
+int64_t
+model_rd
+;
 int
 drl_cost
 ;
@@ -197,6 +200,10 @@ full_mv_rate
 ;
 int
 full_mv_bestsme
+;
+unsigned
+int
+pred_sse
 ;
 int
 skip
