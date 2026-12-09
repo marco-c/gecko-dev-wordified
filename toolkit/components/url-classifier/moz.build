@@ -212,6 +212,11 @@ LookupCacheV4
 cpp
 "
 "
+LookupCacheV5
+.
+cpp
+"
+"
 nsCheckSummedOutputStream
 .
 cpp
@@ -569,6 +574,11 @@ h
 "
 "
 HashStore
+.
+h
+"
+"
+LookupCacheV5
 .
 h
 "

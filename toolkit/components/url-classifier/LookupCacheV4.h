@@ -85,7 +85,6 @@ TableUpdateV4
 ;
 class
 LookupCacheV4
-final
 :
 public
 LookupCache
@@ -291,8 +290,6 @@ GetMetadataSuffix
 )
 const
 ;
-private
-:
 ~
 LookupCacheV4
 (
@@ -300,6 +297,8 @@ LookupCacheV4
 =
 default
 ;
+private
+:
 virtual
 int
 Ver

@@ -1098,6 +1098,7 @@ clear
 expired
 entries
 .
+virtual
 void
 InvalidateExpiredCacheEntries
 (
@@ -1112,6 +1113,7 @@ from
 another
 LookupCache
 .
+virtual
 void
 CopyFullHashCache
 (
@@ -1132,6 +1134,7 @@ fullhash
 gethash
 response
 .
+virtual
 void
 ClearCache
 (
@@ -1202,6 +1205,7 @@ const
 ;
 #
 endif
+virtual
 void
 GetCacheInfo
 (
@@ -1549,6 +1553,7 @@ are
 output
 parameters
 .
+virtual
 nsresult
 CheckCache
 (
