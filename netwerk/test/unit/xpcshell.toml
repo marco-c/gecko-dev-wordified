@@ -3106,6 +3106,13 @@ js
 ]
 [
 "
+test_chunked_framing_telemetry
+.
+js
+"
+]
+[
+"
 test_chunked_responses
 .
 js
