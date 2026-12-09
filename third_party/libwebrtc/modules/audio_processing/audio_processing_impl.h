@@ -2787,6 +2787,8 @@ bool
 enforce_48_khz_max_internal_processing_rate
 bool
 fallback_to_generic_downmixing_with_stereo_aec
+bool
+use_adaptive_capture_downmixing
 )
 :
 multi_channel_render_support
@@ -2813,6 +2815,10 @@ fallback_to_generic_downmixing_with_stereo_aec
 (
 fallback_to_generic_downmixing_with_stereo_aec
 )
+use_adaptive_capture_downmixing
+(
+use_adaptive_capture_downmixing
+)
 {
 }
 bool
@@ -2832,6 +2838,9 @@ enforce_48_khz_max_internal_processing_rate
 ;
 bool
 fallback_to_generic_downmixing_with_stereo_aec
+;
+bool
+use_adaptive_capture_downmixing
 ;
 }
 constants_
