@@ -34,15 +34,6 @@ true
 "
 clipboard
 .
-readCustomFormatsFromClipboard
-.
-enabled
-=
-true
-"
-"
-clipboard
-.
 readCrossOriginCustomFormats
 .
 enabled

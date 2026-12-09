@@ -3012,14 +3012,6 @@ clipboard
 readCrossOriginCustomFormats
 .
 enabled
-and
-/
-/
-clipboard
-.
-readCustomFormatsFromClipboard
-.
-enabled
 .
 bool
 CanReadWebCustomFormats
