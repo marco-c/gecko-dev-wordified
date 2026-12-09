@@ -352,6 +352,17 @@ include
 "
 rtc_base
 /
+task_utils
+/
+repeating_task
+.
+h
+"
+#
+include
+"
+rtc_base
+/
 thread_annotations
 .
 h
@@ -777,6 +788,9 @@ unique_ptr
 PacketProcessor
 >
 packet_processor_
+;
+RepeatingTaskHandle
+packet_processor_task_
 ;
 }
 ;
