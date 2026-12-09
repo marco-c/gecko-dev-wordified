@@ -18950,7 +18950,7 @@ return
 true
 ;
 }
-bool
+void
 PreserveWrapper
 (
 JSContext
@@ -18964,7 +18964,6 @@ obj
 AutoUnsafeCallWithABI
 unsafe
 ;
-return
 cx
 -
 >

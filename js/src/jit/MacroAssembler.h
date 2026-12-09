@@ -42378,9 +42378,9 @@ preserveWrapper
 Register
 wrapper
 Register
-temp1
+scratch1
 Register
-temp2
+scratch2
 const
 LiveRegisterSet
 &

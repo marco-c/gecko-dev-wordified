@@ -4120,7 +4120,7 @@ obj
 ;
 #
 endif
-bool
+void
 PreserveWrapper
 (
 JSContext
