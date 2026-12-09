@@ -125,3 +125,10 @@ browser_resume_section_telemetry
 js
 "
 ]
+[
+"
+browser_smartwindow_resume_section
+.
+js
+"
+]

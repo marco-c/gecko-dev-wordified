@@ -127,6 +127,12 @@ use
 strict
 "
 ;
+/
+*
+global
+ContentTaskUtils
+*
+/
 const
 {
 PromiseTestUtils

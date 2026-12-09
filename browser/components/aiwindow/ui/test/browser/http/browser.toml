@@ -59,7 +59,11 @@ test
 /
 browser
 /
-head_smartwindow_request_response_telemetry
+telemetry
+/
+turn
+/
+head_request_response_telemetry
 .
 js
 "
