@@ -56,14 +56,6 @@ MPL
 .
 *
 /
-file
-:
-SuppressWarnings
-(
-"
-TopLevelPropertyNaming
-"
-)
 package
 mozilla
 .
@@ -97,10 +89,10 @@ an
 intentional
 omission
 of
-*
 a
 word
 sentence
+*
 or
 whole
 section

@@ -56,14 +56,6 @@ MPL
 .
 *
 /
-file
-:
-Suppress
-(
-"
-MatchingDeclarationName
-"
-)
 package
 mozilla
 .

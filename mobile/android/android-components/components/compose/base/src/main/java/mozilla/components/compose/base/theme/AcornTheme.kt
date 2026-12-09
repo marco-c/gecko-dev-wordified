@@ -56,14 +56,6 @@ MPL
 .
 *
 /
-file
-:
-Suppress
-(
-"
-MagicNumber
-"
-)
 package
 mozilla
 .

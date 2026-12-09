@@ -56,14 +56,6 @@ MPL
 .
 *
 /
-file
-:
-Suppress
-(
-"
-MatchingDeclarationName
-"
-)
 package
 mozilla
 .
@@ -103,7 +95,6 @@ reflect
 .
 KProperty
 /
-*
 *
 *
 Represents
@@ -767,7 +758,6 @@ boolean
 shared
 preference
 .
-*
 Optionally
 this
 will
@@ -775,6 +765,7 @@ persist
 the
 default
 value
+*
 if
 one
 is
@@ -868,7 +859,6 @@ boolean
 shared
 preference
 .
-*
 Optionally
 this
 will
@@ -876,6 +866,7 @@ persist
 the
 default
 value
+*
 if
 one
 is
@@ -1513,7 +1504,6 @@ string
 shared
 preference
 .
-*
 Optionally
 this
 will
@@ -1521,6 +1511,7 @@ persist
 the
 default
 value
+*
 if
 one
 is
@@ -1616,7 +1607,6 @@ string
 shared
 preference
 .
-*
 Optionally
 this
 will
@@ -1624,6 +1614,7 @@ persist
 the
 default
 value
+*
 if
 one
 is
