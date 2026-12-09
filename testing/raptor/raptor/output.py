@@ -102,6 +102,10 @@ collections
 abc
 import
 Iterable
+from
+pathlib
+import
+Path
 import
 filters
 from
@@ -1585,11 +1589,7 @@ json
             
 results_path
 =
-os
-.
-path
-.
-join
+Path
 (
                 
 os
@@ -1617,11 +1617,7 @@ json
             
 screenshot_path
 =
-os
-.
-path
-.
-join
+Path
 (
                 
 os
@@ -1652,43 +1648,31 @@ else
             
 results_path
 =
-os
+Path
 .
-path
-.
-join
-(
-os
-.
-getcwd
+cwd
 (
 )
+/
 "
 raptor
 .
 json
 "
-)
             
 screenshot_path
 =
-os
+Path
 .
-path
-.
-join
-(
-os
-.
-getcwd
+cwd
 (
 )
+/
 "
 screenshots
 .
 html
 "
-)
         
 success
 =
@@ -2747,13 +2731,10 @@ json
                 
 results_path
 =
-os
-.
-path
-.
-join
 (
                     
+Path
+(
 os
 .
 path
@@ -2769,7 +2750,9 @@ MOZ_UPLOAD_DIR
 "
 ]
 )
+)
                     
+/
 f
 "
 raptor
@@ -2788,17 +2771,12 @@ else
                 
 results_path
 =
-os
+Path
 .
-path
-.
-join
-(
-os
-.
-getcwd
+cwd
 (
 )
+/
 f
 "
 raptor
@@ -2809,7 +2787,6 @@ data_type
 .
 json
 "
-)
             
 #
 dump

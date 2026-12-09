@@ -77,11 +77,9 @@ __file__
 )
 __TESTS_DIR
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 os
 .
@@ -124,11 +122,9 @@ starting_dir
         
 file_path
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 starting_dir
 file_name

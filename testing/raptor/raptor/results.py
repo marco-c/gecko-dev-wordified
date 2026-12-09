@@ -3708,11 +3708,9 @@ self
 existing_results
         
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 results_root
 test
@@ -3721,6 +3719,7 @@ test
 name
 "
 ]
+)
 )
     
 def
@@ -3771,11 +3770,7 @@ test
         
 profiling_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -3808,7 +3803,10 @@ profiling_dir
 )
         
 return
+str
+(
 profiling_dir
+)
     
 def
 add
@@ -6074,14 +6072,13 @@ args
             
 path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 *
 args
+)
 )
             
 return
@@ -6614,13 +6611,10 @@ False
             
 bt_res_json
 =
-os
-.
-path
-.
-join
+str
 (
-                
+Path
+(
 self
 .
 result_dir_for_test
@@ -6632,7 +6626,7 @@ browsertime
 .
 json
 "
-            
+)
 )
             
 if
@@ -6837,11 +6831,9 @@ result_json_path
                 
 _cold_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dirpath
 "
@@ -6852,14 +6844,13 @@ browsertime
 json
 "
 )
+)
                 
 _warm_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dirpath
 "
@@ -6869,6 +6860,7 @@ browsertime
 .
 json
 "
+)
 )
                 
 self
@@ -7117,11 +7109,7 @@ well
                 
 bt_profiling_res_json
 =
-os
-.
-path
-.
-join
+Path
 (
                     
 self
@@ -8837,11 +8825,7 @@ browser_version
             
 jobs_file
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .

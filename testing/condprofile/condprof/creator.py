@@ -222,6 +222,10 @@ shutil
 import
 tempfile
 from
+pathlib
+import
+Path
+from
 arsenic
 import
 get_session
@@ -430,13 +434,10 @@ self
 .
 tmp_dir
 =
-os
-.
-path
-.
-join
+str
 (
-                    
+Path
+(
 os
 .
 environ
@@ -450,7 +451,7 @@ MOZ_UPLOAD_DIR
 "
 condprof
 "
-                
+)
 )
                 
 os
@@ -515,11 +516,9 @@ log
 "
         
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -529,6 +528,7 @@ self
 .
 tmp_dir
 filename
+)
 )
     
 async
@@ -892,11 +892,7 @@ shutil
 .
 rmtree
 (
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -916,11 +912,7 @@ shutil
 .
 rmtree
 (
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -993,16 +985,15 @@ metadata
             
 archive_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
 archive
 name
+)
 )
             
 dir
@@ -1147,11 +1138,7 @@ content
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 dir
 prefix

@@ -71,6 +71,10 @@ collections
 import
 deque
 from
+pathlib
+import
+Path
+from
 uuid
 import
 UUID
@@ -6459,11 +6463,7 @@ path_entries
             
 full
 =
-os
-.
-path
-.
-join
+Path
 (
 entry
 leaf_name
@@ -6565,11 +6565,9 @@ user
         
 merged
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 base
 "
@@ -6577,6 +6575,7 @@ merged
 .
 etl
 "
+)
 )
         
 xperf_cmd
@@ -6684,11 +6683,9 @@ leaf
             
 abs_csv_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 base
 f
@@ -6699,6 +6696,7 @@ leaf
 .
 csv
 "
+)
 )
         
 xperf_cmd

@@ -60,11 +60,13 @@ json
 import
 math
 import
-os
-import
 runpy
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozunit
 import
@@ -333,16 +335,15 @@ files
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 d
 "
 name
+)
 )
         
 for

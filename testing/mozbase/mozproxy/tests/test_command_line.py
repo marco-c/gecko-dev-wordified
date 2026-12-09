@@ -23,6 +23,10 @@ import
 threading
 import
 time
+from
+pathlib
+import
+Path
 import
 mozunit
 from
@@ -861,11 +865,9 @@ objdir
 +
 topobjdir
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -877,12 +879,11 @@ new_record
 zip
 "
 )
+)
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -893,6 +894,7 @@ new_record2
 .
 zip
 "
+)
 )
         
 ]
@@ -1126,11 +1128,9 @@ objdir
 +
 topobjdir
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -1141,6 +1141,7 @@ record
 .
 zip
 "
+)
 )
         
 ]
@@ -1302,11 +1303,7 @@ finally
         
 record_file
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -1410,11 +1407,9 @@ objdir
 +
 topobjdir
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -1431,6 +1426,7 @@ amazon
 .
 zip
 "
+)
 )
         
 ]
@@ -1637,11 +1633,9 @@ line
 error
 .
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -1658,6 +1652,7 @@ amazon
 .
 zip
 "
+)
 )
         
 ]

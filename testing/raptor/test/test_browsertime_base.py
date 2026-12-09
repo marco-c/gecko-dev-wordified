@@ -66,6 +66,10 @@ sys
 import
 types
 from
+pathlib
+import
+Path
+from
 types
 import
 SimpleNamespace
@@ -309,11 +313,9 @@ self
 .
 userjs
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -323,6 +325,7 @@ user
 .
 js
 "
+)
 )
         
 with
@@ -8614,11 +8617,9 @@ dump_screen
 assert_called_once_with
 (
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 /
@@ -8630,6 +8631,7 @@ dist
 "
 bin
 "
+)
 )
 bt_base
 .

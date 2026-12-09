@@ -4676,13 +4676,13 @@ tabswitch
 urlfile
 "
 :
-os
-.
-path
-.
-join
+str
 (
                 
+pathlib
+.
+Path
+(
 "
 {
 talos
@@ -4696,6 +4696,7 @@ tp5o
 .
 html
 "
+)
             
 )
             
@@ -13128,17 +13129,14 @@ symbols_path
 ]
 =
 =
-os
-.
-path
-.
-join
-(
-            
 str
 (
+            
+pathlib
+.
+Path
+(
 tmp_path
-)
 "
 dist
 "
@@ -13147,6 +13145,7 @@ crashreporter
 -
 symbols
 "
+)
         
 )
         

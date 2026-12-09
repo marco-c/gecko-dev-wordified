@@ -135,6 +135,10 @@ collections
 import
 defaultdict
 from
+pathlib
+import
+Path
+from
 urllib
 .
 parse
@@ -1145,11 +1149,7 @@ flows
                 
 proto
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .
@@ -1857,11 +1857,7 @@ path
 .
 normpath
 (
-os
-.
-path
-.
-join
+Path
 (
 ctx
 .

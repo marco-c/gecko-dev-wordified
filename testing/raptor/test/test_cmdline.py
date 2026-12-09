@@ -3,6 +3,10 @@ os
 import
 sys
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -43,11 +47,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -60,6 +62,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -220,11 +223,9 @@ args
 .
 binary
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 filedir
 "
@@ -232,6 +233,7 @@ fake_binary
 .
 exe
 "
+)
 )
     
 verify_options
@@ -2302,13 +2304,12 @@ Files
 {
 }
             
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
+                    
 "
 C
 :
@@ -2331,6 +2332,8 @@ chrome
 .
 exe
 "
+                
+)
             
 )
         
@@ -2922,11 +2925,9 @@ filedir
 :
     
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 filedir
 "
@@ -2934,6 +2935,7 @@ fake_binary
 .
 exe
 "
+)
 )
 def
 _parse

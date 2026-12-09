@@ -1,7 +1,9 @@
 import
 json
+from
+pathlib
 import
-os
+Path
 from
 mozharness
 .
@@ -919,11 +921,9 @@ argv
 "
         
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 scripts
@@ -933,6 +933,7 @@ raptor_ab_script
 .
 py
 "
+)
 )
 "
 -
@@ -1071,11 +1072,9 @@ command
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 scripts
@@ -1085,6 +1084,7 @@ raptor_script
 .
 py
 "
+)
 )
         
 "
@@ -1177,11 +1177,9 @@ log_dir
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 logs
@@ -1189,6 +1187,7 @@ logs
 "
 new
 "
+)
 )
     
 assert
@@ -1239,11 +1238,9 @@ argv
 "
         
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 scripts
@@ -1253,6 +1250,7 @@ raptor_ab_script
 .
 py
 "
+)
 )
 "
 -
@@ -1329,11 +1327,9 @@ recorded
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 scripts
@@ -1343,6 +1339,7 @@ raptor_script
 .
 py
 "
+)
 )
         
 "

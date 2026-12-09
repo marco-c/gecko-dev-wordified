@@ -351,13 +351,12 @@ symbols_path
 "
 ]
 =
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
+                    
 os
 .
 environ
@@ -374,6 +373,8 @@ crashreporter
 -
 symbols
 "
+                
+)
             
 )
         
@@ -465,11 +466,7 @@ self
 .
 profile_arcname
 =
-os
-.
-path
-.
-join
+Path
 (
             
 self
@@ -923,11 +920,9 @@ came
                 
 sym_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 sym_dir
 f
@@ -940,6 +935,7 @@ jslb
 .
 gz
 "
+)
 )
                 
 archived_path
@@ -1291,6 +1287,9 @@ RAPTOR_LATEST_PROFILE
 "
 ]
 =
+str
+(
 self
 .
 profile_arcname
+)

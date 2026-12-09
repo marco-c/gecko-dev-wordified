@@ -77,6 +77,10 @@ abc
 import
 MutableMapping
 from
+pathlib
+import
+Path
+from
 condprof
 .
 util
@@ -126,14 +130,13 @@ self
 .
 metadata_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 profile_dir
 METADATA_NAME
+)
 )
         
 logger

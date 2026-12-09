@@ -100,11 +100,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -117,6 +115,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -426,11 +425,9 @@ amazon
 cold
 "
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 amazon
@@ -451,6 +448,7 @@ json
 gz
 "
 )
+)
         
 )
         
@@ -477,11 +475,9 @@ pageload
 warm
 "
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 amazon
@@ -502,6 +498,7 @@ json
 gz
 "
 )
+)
         
 )
         
@@ -528,11 +525,9 @@ benchmark
 benchmark
 "
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 sp3
@@ -548,6 +543,7 @@ json
 .
 gz
 "
+)
 )
         
 )
@@ -575,11 +571,9 @@ scenario
 cold
 "
             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 sc
@@ -595,6 +589,7 @@ json
 .
 gz
 "
+)
 )
         
 )
@@ -746,11 +741,9 @@ json
 =
 (
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 t
@@ -768,6 +761,7 @@ cycle
 .
 json
 "
+)
 )
     
 )
@@ -891,11 +885,9 @@ None
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 t
@@ -914,12 +906,11 @@ cycle
 json
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 t
@@ -939,6 +930,7 @@ json
 .
 gz
 "
+)
 )
     
 ]
@@ -977,11 +969,9 @@ profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 r
@@ -1002,6 +992,7 @@ json
 gz
 "
 )
+)
 }
         
 {
@@ -1009,11 +1000,9 @@ gz
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 r
@@ -1034,6 +1023,7 @@ json
 gz
 "
 )
+)
 }
         
 {
@@ -1041,11 +1031,9 @@ gz
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 s
@@ -1066,6 +1054,7 @@ json
 gz
 "
 )
+)
 }
         
 {
@@ -1073,11 +1062,9 @@ gz
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 t
@@ -1097,6 +1084,7 @@ json
 .
 gz
 "
+)
 )
 }
     
@@ -1152,11 +1140,9 @@ profiles
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 "
@@ -1172,12 +1158,11 @@ json
 gz
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 "
@@ -1193,12 +1178,11 @@ json
 gz
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 "
@@ -1216,12 +1200,11 @@ json
 gz
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 "
@@ -1238,6 +1221,7 @@ json
 .
 gz
 "
+)
 )
     
 ]
@@ -1486,11 +1470,9 @@ tarfile
 .
 open
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -1498,6 +1480,7 @@ geckoProfileTest
 .
 tar
 "
+)
 )
 )
 as
@@ -1556,18 +1539,17 @@ collect_profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
+                    
 str
 (
 result_dir
 )
-                
+                    
 "
 pages
 /
@@ -1589,6 +1571,8 @@ json
 .
 gz
 "
+                
+)
             
 )
             
@@ -1776,11 +1760,9 @@ collect_profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 str
 (
@@ -1795,6 +1777,7 @@ json
 .
 gz
 "
+)
 )
 "
 type
@@ -1908,11 +1891,9 @@ collect_profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 str
 (
@@ -1928,6 +1909,7 @@ json
 .
 gz
 "
+)
 )
             
 "
@@ -2290,11 +2272,9 @@ collect_profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 root
 "
@@ -2306,6 +2286,7 @@ json
 .
 gz
 "
+)
 )
 "
 type
@@ -2321,11 +2302,9 @@ cold
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 root
 "
@@ -2337,6 +2316,7 @@ json
 .
 gz
 "
+)
 )
 "
 type
@@ -2352,11 +2332,9 @@ warm
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 root
 "
@@ -2368,6 +2346,7 @@ json
 .
 gz
 "
+)
 )
 "
 type
@@ -2771,11 +2750,9 @@ collect_profiles
 path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 profiler
 .
@@ -2787,6 +2764,7 @@ profile
 .
 json
 "
+)
 )
             
 "

@@ -77,6 +77,10 @@ import
 shutil
 import
 tempfile
+from
+pathlib
+import
+Path
 import
 mozfile
 import
@@ -376,11 +380,9 @@ self
 .
 _tmp_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -393,6 +395,7 @@ TASK_WORKDIR
 "
 temp
 "
+)
 )
         
 else
@@ -440,11 +443,9 @@ self
 .
 profile_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -452,6 +453,7 @@ _tmp_dir
 "
 profile
 "
+)
 )
         
 self
@@ -489,13 +491,11 @@ environ
 :
             
 return
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
 os
 .
 environ
@@ -510,20 +510,20 @@ testing
 "
 profiles
 "
+)
             
 )
         
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 profile_data
 "
+)
 )
     
 def
@@ -980,11 +980,7 @@ profiles
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -1022,11 +1018,7 @@ base_profiles
             
 path
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -1053,7 +1045,10 @@ profile
 .
 merge
 (
+str
+(
 path
+)
 interpolation
 =
 interpolation
@@ -1285,14 +1280,13 @@ webextensions_to_install
 .
 append
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 file
+)
 )
 )
         
@@ -2054,14 +2048,13 @@ _gcda_files_found
 append
 (
                                             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 root
 next_file
+)
 )
                                         
 )
@@ -2217,11 +2210,7 @@ later
                 
 gcda_archive_top
 =
-os
-.
-path
-.
-join
+Path
 (
                     
 gcov_prefix

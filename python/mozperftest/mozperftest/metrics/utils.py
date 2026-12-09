@@ -586,14 +586,15 @@ output
     
 path
 =
-os
+str
+(
+pathlib
 .
-path
-.
-join
+Path
 (
 path
 file
+)
 )
     
 with

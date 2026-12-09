@@ -12,6 +12,10 @@ import
 tempfile
 import
 unittest
+from
+pathlib
+import
+Path
 import
 responses
 from
@@ -43,11 +47,9 @@ RETRY_PAUSE
 0
 GECKODRIVER
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -63,13 +65,12 @@ fakegeckodriver
 py
 "
 )
+)
 FIREFOX
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -84,6 +85,7 @@ fakefirefox
 .
 py
 "
+)
 )
 CHANGELOG
 =
@@ -150,11 +152,7 @@ tgz
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 os
 .
@@ -355,11 +353,7 @@ status
         
 profile_tgz
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .
@@ -378,11 +372,7 @@ tgz
         
 profile
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .

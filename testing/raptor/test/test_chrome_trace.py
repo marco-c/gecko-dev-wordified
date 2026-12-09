@@ -64,6 +64,10 @@ tarfile
 import
 tempfile
 from
+pathlib
+import
+Path
+from
 unittest
 .
 mock
@@ -104,11 +108,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -121,6 +123,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -221,11 +224,7 @@ tarfile
 .
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -299,16 +298,15 @@ True
 browsertime_result_dir
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 result_dir
 "
 wikipedia
 "
+)
 )
         
 "

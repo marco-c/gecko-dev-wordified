@@ -1149,11 +1149,7 @@ output_dir
             
 full_path
 =
-os
-.
-path
-.
-join
+Path
 (
 output_dir
 recording_file
@@ -1675,11 +1671,7 @@ output_dir
         
 failure_log
 =
-os
-.
-path
-.
-join
+Path
 (
 output_dir
 "

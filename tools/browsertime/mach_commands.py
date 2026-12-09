@@ -265,6 +265,10 @@ from
 io
 import
 StringIO
+from
+pathlib
+import
+Path
 import
 mozpack
 .
@@ -600,11 +604,7 @@ state_dir
     
 cache_path
 =
-os
-.
-path
-.
-join
+Path
 (
 state_dir
 "
@@ -773,11 +773,7 @@ exe
         
 node_exe_path
 =
-os
-.
-path
-.
-join
+Path
 (
             
 state_dir
@@ -803,11 +799,7 @@ else
         
 node_exe_path
 =
-os
-.
-path
-.
-join
+Path
 (
             
 state_dir
@@ -834,11 +826,7 @@ bin
     
 node_exe
 =
-os
-.
-path
-.
-join
+Path
 (
 node_exe_path
 node_name
@@ -1783,11 +1771,7 @@ extraction
                 
 path
 =
-os
-.
-path
-.
-join
+Path
 (
 state_path
 (
@@ -1880,11 +1864,7 @@ dirs
                             
 loc_to_change
 =
-os
-.
-path
-.
-join
+Path
 (
 root
 edir
@@ -1921,11 +1901,7 @@ files
                             
 loc_to_change
 =
-os
-.
-path
-.
-join
+Path
 (
 root
 efile
@@ -2065,11 +2041,9 @@ new_upstream_url
         
 package_json_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 BROWSERTIME_ROOT
 "
@@ -2077,6 +2051,7 @@ package
 .
 json
 "
+)
 )
         
 command_context
@@ -3076,11 +3051,7 @@ path
 abspath
 (
         
-os
-.
-path
-.
-join
+Path
 (
 command_context
 .

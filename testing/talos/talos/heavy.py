@@ -79,6 +79,10 @@ email
 utils
 import
 parsedate
+from
+pathlib
+import
+Path
 import
 requests
 from
@@ -464,11 +468,7 @@ path
 .
 getmtime
 (
-os
-.
-path
-.
-join
+Path
 (
 root
 element
@@ -573,11 +573,7 @@ MOZ_LEGACY_HOME
             
 profiles_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .
@@ -603,11 +599,7 @@ else
             
 profiles_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 xdg_config_home
 (
@@ -652,11 +644,7 @@ profiles_dir
     
 target
 =
-os
-.
-path
-.
-join
+Path
 (
 profiles_dir
 name
@@ -670,11 +658,7 @@ name
     
 cache_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 profiles_dir
 "
@@ -704,13 +688,8 @@ cache_dir
     
 archive_file
 =
-os
-.
-path
-.
-join
-(
 cache_dir
+/
 f
 "
 today
@@ -721,7 +700,6 @@ name
 .
 tgz
 "
-)
     
 url
 last_modified
@@ -804,7 +782,10 @@ old
 )
             
 return
+str
+(
 target
+)
     
 LOG
 .
@@ -993,7 +974,10 @@ Extracting
 profile
 in
 {
+str
+(
 target
+)
 !
 r
 }
@@ -1135,4 +1119,7 @@ downloaded
 )
     
 return
+str
+(
 target
+)

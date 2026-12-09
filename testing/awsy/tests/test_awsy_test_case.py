@@ -62,6 +62,10 @@ sys
 import
 types
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -2226,16 +2230,10 @@ TabsOpen
     
 expected
 =
-os
-.
-path
-.
-join
-(
 str
 (
 results_dir
-)
+/
 "
 memory
 -
@@ -2552,11 +2550,9 @@ in
 "
         
 +
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 case
 .
@@ -2574,6 +2570,7 @@ json
 .
 gz
 "
+)
 )
     
 )

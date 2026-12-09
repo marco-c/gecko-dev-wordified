@@ -53,8 +53,10 @@ MPL
 0
 /
 .
+from
+pathlib
 import
-os
+Path
 from
 talos
 import
@@ -3137,11 +3139,9 @@ tabswitch
 urlfile
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 {
@@ -3156,6 +3156,7 @@ tp5o
 .
 html
 "
+)
 )
         
 "

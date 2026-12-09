@@ -1775,11 +1775,9 @@ perf_b
 make_perf_data
 (
 profiler
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 b
@@ -1787,6 +1785,7 @@ b
 "
 nested
 "
+)
 )
 )
     

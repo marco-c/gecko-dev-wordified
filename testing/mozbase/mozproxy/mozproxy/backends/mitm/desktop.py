@@ -74,6 +74,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozinfo
 from
@@ -349,13 +353,11 @@ try
     
 DEFAULT_CERT_PATH
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 os
 .
 getenv
@@ -377,6 +379,7 @@ cert
 .
 cer
 "
+)
     
 )
 except
@@ -385,13 +388,12 @@ Exception
     
 DEFAULT_CERT_PATH
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
+            
 os
 .
 getenv
@@ -400,7 +402,7 @@ getenv
 HOMEDRIVE
 "
 )
-        
+            
 os
 .
 getenv
@@ -409,12 +411,12 @@ getenv
 HOMEPATH
 "
 )
-        
+            
 "
 .
 mitmproxy
 "
-        
+            
 "
 mitmproxy
 -
@@ -424,6 +426,8 @@ cert
 .
 cer
 "
+        
+)
     
 )
 #
@@ -739,11 +743,9 @@ self
 .
 policies_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -756,6 +758,7 @@ policies_dir
 "
 Resources
 "
+)
 )
         
 #
@@ -777,11 +780,9 @@ self
 .
 policies_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -789,6 +790,7 @@ policies_dir
 "
 distribution
 "
+)
 )
         
 self
@@ -1044,11 +1046,7 @@ policies_content
         
 policies_file
 =
-os
-.
-path
-.
-join
+Path
 (
 location
 "
@@ -1101,11 +1099,7 @@ location
         
 policies_file
 =
-os
-.
-path
-.
-join
+Path
 (
 location
 "

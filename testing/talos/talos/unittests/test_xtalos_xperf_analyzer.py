@@ -4157,16 +4157,10 @@ capsys
     
 user
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 u
 .
@@ -4176,16 +4170,10 @@ etl
     
 kernel
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 k
 .
@@ -4195,16 +4183,10 @@ etl
     
 merged
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 merged
 .
@@ -4313,16 +4295,10 @@ merged
 o
 "
             
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 merged
 .
@@ -4482,7 +4458,10 @@ lambda
 p
 mode
 :
+str
+(
 p
+)
 =
 =
 expected

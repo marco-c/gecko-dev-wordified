@@ -59,6 +59,10 @@ import
 json
 import
 os
+from
+pathlib
+import
+Path
 import
 mozunit
 import
@@ -747,11 +751,9 @@ run
 firefox
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 target
 "
@@ -763,6 +765,7 @@ MacOS
 "
 firefox
 "
+)
 )
     
 assert
@@ -1210,11 +1213,9 @@ run
 =
 _runner
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 firefox
@@ -1222,6 +1223,7 @@ firefox
 "
 firefox
 "
+)
 )
 geckodriver
 None

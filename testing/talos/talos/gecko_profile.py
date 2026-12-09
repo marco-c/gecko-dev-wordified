@@ -71,6 +71,10 @@ import
 tempfile
 import
 zipfile
+from
+pathlib
+import
+Path
 import
 mozfile
 from
@@ -386,17 +390,16 @@ self
 .
 profile_arcname
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
+                
 self
 .
 upload_dir
-            
+                
 "
 profile_
 {
@@ -421,6 +424,8 @@ name
 "
 ]
 )
+)
+            
 )
         
 )
@@ -987,14 +992,13 @@ testname
                 
 profile_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 gecko_profile_dir
 profile_filename
+)
 )
                 
 archived_path
@@ -1006,11 +1010,9 @@ _save_gecko_profile
                     
 cycle
 profile_path
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 sym_dir
 f
@@ -1021,6 +1023,7 @@ index
 .
 json
 "
+)
 )
                 
 )
@@ -1122,13 +1125,12 @@ profile
                 
 path_in_zip
 =
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
+                        
 "
 profile_
 {
@@ -1146,8 +1148,12 @@ name
 "
 ]
 )
+                        
 testname
+                        
 cycle_name
+                    
+)
                 
 )
                 

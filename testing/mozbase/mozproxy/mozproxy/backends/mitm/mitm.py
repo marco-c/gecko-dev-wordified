@@ -67,6 +67,10 @@ import
 sys
 import
 time
+from
+pathlib
+import
+Path
 import
 mozinfo
 from
@@ -1125,11 +1129,9 @@ self
 .
 mozproxy_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -1140,6 +1142,7 @@ testing
 "
 mozproxy
 "
+)
 )
         
 LOG
@@ -1832,17 +1835,11 @@ path
 normpath
 (
             
-os
-.
-path
-.
-join
+Path
 (
-                
 self
 .
 mozproxy_dir
-                
 f
 "
 mitmdump
@@ -1858,7 +1855,6 @@ playback_version
 ]
 }
 "
-            
 )
         
 )
@@ -1874,11 +1870,7 @@ path
 normpath
 (
             
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -1905,19 +1897,18 @@ binaries
         
 manifest
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
+                
 here
-            
+                
 "
 manifests
 "
-            
+                
 f
 "
 mitmproxy
@@ -1945,6 +1936,8 @@ platform
 .
 manifest
 "
+            
+)
         
 )
         
@@ -2185,11 +2178,9 @@ manifest
                 
 zip_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -2200,6 +2191,7 @@ file
 filename
 "
 ]
+)
 )
                 
 LOG
@@ -2375,11 +2367,9 @@ provided
                 
 dest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -2391,6 +2381,7 @@ path
 basename
 (
 playback_file
+)
 )
 )
                 
@@ -3385,11 +3376,9 @@ extend
 scripts
 "
                     
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 mitm_folder
 "
@@ -3402,6 +3391,7 @@ deterministic
 .
 py
 "
+)
 )
                 
 ]
@@ -3857,11 +3847,7 @@ path
 normpath
 (
                         
-os
-.
-path
-.
-join
+Path
 (
 mitm_folder
 "
@@ -4048,11 +4034,7 @@ path
 normpath
 (
                         
-os
-.
-path
-.
-join
+Path
 (
 mitm_folder
 "
@@ -4222,13 +4204,8 @@ path
 normpath
 (
                         
-os
-.
-path
-.
-join
+Path
 (
-                            
 mitm_folder
 "
 scripts
@@ -4242,7 +4219,6 @@ replay
 .
 py
 "
-                        
 )
                     
 )
@@ -4398,11 +4374,9 @@ PATH
         
 mitmproxy_log_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -4412,6 +4386,7 @@ mitmproxy
 .
 log
 "
+)
 )
         
 LOG

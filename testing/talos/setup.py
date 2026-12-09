@@ -56,6 +56,10 @@ MPL
 import
 os
 from
+pathlib
+import
+Path
+from
 setuptools
 import
 find_packages
@@ -85,11 +89,7 @@ description
 =
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -119,11 +119,7 @@ version
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 here
 "

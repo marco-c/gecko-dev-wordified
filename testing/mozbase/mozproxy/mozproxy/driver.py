@@ -56,11 +56,13 @@ MPL
 import
 argparse
 import
-os
-import
 signal
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozinfo
 import
@@ -703,33 +705,39 @@ TOOLTOOL_PATHS
 append
 (
         
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
+                
 args
 .
 topsrcdir
+                
 "
 python
 "
+                
 "
 mozbuild
 "
+                
 "
 mozbuild
 "
+                
 "
 action
 "
+                
 "
 tooltool
 .
 py
 "
+            
+)
         
 )
     

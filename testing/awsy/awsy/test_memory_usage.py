@@ -57,6 +57,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozinfo
 import
@@ -312,11 +316,9 @@ self
         
 default_tp6_pages_manifest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 AWSY_PATH
 "
@@ -329,6 +331,7 @@ pages
 .
 yml
 "
+)
 )
         
 tp6_pages_manifest
@@ -481,11 +484,9 @@ pageset
         
 tp6_pageset_manifest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 AWSY_PATH
 "
@@ -495,6 +496,7 @@ pageset
 .
 manifest
 "
+)
 )
         
 config
