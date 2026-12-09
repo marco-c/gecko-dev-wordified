@@ -83,6 +83,16 @@ arcanist_non_utf8_binary
 .
 patch
 COPY
+arcanist_hg7_branchmap
+.
+patch
+/
+setup
+/
+arcanist_hg7_branchmap
+.
+patch
+COPY
 updatebot
 -
 version
