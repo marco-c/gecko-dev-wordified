@@ -2016,17 +2016,6 @@ event_log_factory_
 nullptr
 )
 {
-worker_thread
-(
-)
--
->
-BlockingCall
-(
-[
-&
-]
-{
 Environment
 env_for_rtc_event_log
 =
@@ -2047,9 +2036,6 @@ Create
 (
 env_for_rtc_event_log
 )
-)
-;
-}
 )
 ;
 }
