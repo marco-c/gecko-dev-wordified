@@ -372,8 +372,12 @@ aRequest
 bool
 CompleteRequest
 (
+const
+RefPtr
+<
 CaptureFrameRequest
-*
+>
+&
 aRequest
 )
 ;
