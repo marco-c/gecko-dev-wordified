@@ -2259,6 +2259,14 @@ transport_description
 .
 /
 api
+:
+candidate
+"
+"
+.
+.
+/
+api
 /
 units
 :
@@ -7930,6 +7938,10 @@ dtls_stun_piggyback_controller
 "
 :
 fake_port_allocator
+"
+"
+:
+ice_agent_interface
 "
 "
 :
