@@ -2740,6 +2740,11 @@ EntryStore
 (
 )
 {
+if
+(
+mEntryStore
+)
+{
 free
 (
 mEntryStore
@@ -2749,6 +2754,7 @@ mEntryStore
 =
 nullptr
 ;
+}
 }
 char
 *
