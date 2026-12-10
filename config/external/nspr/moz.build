@@ -88,6 +88,14 @@ CONFIG
 MOZ_FOLD_LIBS
 "
 ]
+and
+not
+CONFIG
+[
+"
+MOZ_NSS_STATIC
+"
+]
 :
 #
 When
