@@ -4313,6 +4313,7 @@ mut
 scene
 .
 prim_instances
+None
 )
 ;
 }
@@ -4451,6 +4452,7 @@ mut
 scene
 .
 prim_instances
+None
 )
 ;
 }
