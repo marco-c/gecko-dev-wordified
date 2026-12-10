@@ -53,6 +53,8 @@ MPL
 0
 /
 .
+import
+functools
 from
 collections
 import
@@ -61,12 +63,6 @@ from
 types
 import
 FunctionType
-from
-mozbuild
-.
-util
-import
-memoize
 from
 taskgraph
 import
@@ -179,7 +175,9 @@ False
     
 return
 True
-memoize
+functools
+.
+cache
 def
 read_taskcluster_yml
 (
@@ -213,7 +211,9 @@ load_yaml
 (
 filename
 )
-memoize
+functools
+.
+cache
 def
 hash_taskcluster_yml
 (
@@ -515,6 +515,8 @@ action
 symbol
 :
 str
+or
+callable
         
 Treeherder
 symbol
@@ -550,6 +552,24 @@ abbreviating
 the
 action
 title
+.
+A
+callable
+receives
+graph_config
+        
+and
+returns
+a
+JSON
+-
+e
+template
+rendered
+with
+the
+action
+input
 .
     
 description
@@ -1146,6 +1166,31 @@ a
 function
 "
         
+assert
+isinstance
+(
+symbol
+str
+)
+or
+callable
+(
+symbol
+)
+(
+            
+"
+symbol
+must
+be
+a
+string
+or
+callable
+"
+        
+)
+        
 #
 Allow
 for
@@ -1161,6 +1206,12 @@ symbol
 .
         
 if
+isinstance
+(
+symbol
+str
+)
+and
 "
 "
 not
@@ -1188,20 +1239,6 @@ between
 and
 25
 characters
-"
-        
-assert
-isinstance
-(
-symbol
-str
-)
-"
-symbol
-must
-be
-a
-string
 "
         
 assert
@@ -1547,6 +1584,16 @@ cb_name
 symbol
 "
 :
+symbol
+(
+graph_config
+)
+if
+callable
+(
+symbol
+)
+else
 symbol
             
 }

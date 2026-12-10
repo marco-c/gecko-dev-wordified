@@ -169,6 +169,13 @@ py
 ]
 [
 "
+test_transforms_raptor
+.
+py
+"
+]
+[
+"
 test_transforms_raptor_ab
 .
 py
@@ -233,6 +240,13 @@ py
 [
 "
 test_util_partials
+.
+py
+"
+]
+[
+"
+test_util_partners
 .
 py
 "

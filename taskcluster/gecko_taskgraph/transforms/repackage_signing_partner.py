@@ -129,7 +129,12 @@ util
 .
 partners
 import
+(
+    
 get_partner_config_by_kind
+    
+get_partner_treeherder
+)
 from
 gecko_taskgraph
 .
@@ -1068,6 +1073,20 @@ attributes
 "
 :
 attributes
+            
+"
+treeherder
+"
+:
+get_partner_treeherder
+(
+config
+job
+dep_job
+"
+rs
+"
+)
             
 "
 run
