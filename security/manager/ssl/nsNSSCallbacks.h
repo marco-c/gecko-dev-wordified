@@ -258,11 +258,12 @@ uint32_t
 aKeaGroup
 )
 ;
-nsCString
-getSignatureName
+const
+nsLiteralCString
+SignatureSchemeToName
 (
-uint32_t
-aSignatureScheme
+SSLSignatureScheme
+signatureScheme
 )
 ;
 #

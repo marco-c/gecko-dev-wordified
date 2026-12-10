@@ -520,8 +520,11 @@ mSignatureSchemeName
 .
 emplace
 (
-getSignatureName
+SignatureSchemeToName
 (
+(
+SSLSignatureScheme
+)
 aSignatureScheme
 )
 )
