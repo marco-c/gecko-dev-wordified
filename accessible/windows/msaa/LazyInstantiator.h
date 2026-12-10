@@ -616,7 +616,6 @@ override
 /
 /
 IRawElementProviderSimple
-virtual
 /
 *
 [
@@ -644,8 +643,8 @@ ProviderOptions
 *
 aProviderOptions
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetPatternProvider
@@ -675,8 +674,8 @@ IUnknown
 *
 aPatternProvider
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetPropertyValue
@@ -705,8 +704,8 @@ VARIANT
 *
 aPropertyValue
 )
+override
 ;
-virtual
 /
 *
 [
@@ -734,6 +733,7 @@ IRawElementProviderSimple
 *
 aRawElmProvider
 )
+override
 ;
 /
 *

@@ -133,7 +133,6 @@ sdnAccessible
 /
 IUnknown
 DECL_IUNKNOWN
-virtual
 /
 *
 [
@@ -221,8 +220,8 @@ __RPC_FAR
 *
 aNodeType
 )
+override
 ;
-virtual
 /
 *
 [
@@ -314,8 +313,8 @@ __RPC_FAR
 *
 aNumAttribs
 )
+override
 ;
-virtual
 /
 *
 [
@@ -392,8 +391,8 @@ __RPC_FAR
 *
 aAttribValues
 )
+override
 ;
-virtual
 /
 *
 [
@@ -477,8 +476,8 @@ __RPC_FAR
 *
 aNumStyleProperties
 )
+override
 ;
-virtual
 /
 *
 [
@@ -550,8 +549,8 @@ __RPC_FAR
 *
 aStyleValues
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 scrollTo
@@ -566,8 +565,8 @@ in
 boolean
 aScrollTopLeft
 )
+override
 ;
-virtual
 /
 *
 [
@@ -596,8 +595,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -626,8 +625,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -656,8 +655,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -686,8 +685,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -716,8 +715,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -755,8 +754,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 /
 *
 [
@@ -783,8 +782,8 @@ __RPC_FAR
 *
 aInnerHTML
 )
+override
 ;
-virtual
 /
 *
 [
@@ -816,8 +815,8 @@ __RPC_FAR
 *
 aLocalInterface
 )
+override
 ;
-virtual
 /
 *
 [
@@ -844,6 +843,7 @@ __RPC_FAR
 *
 aLanguage
 )
+override
 ;
 private
 :

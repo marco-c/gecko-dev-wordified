@@ -122,7 +122,6 @@ ia2AccessibleHypertext
 /
 /
 IAccessibleTableCell
-virtual
 /
 *
 [
@@ -147,8 +146,8 @@ IUnknown
 *
 table
 )
+override
 ;
-virtual
 /
 *
 [
@@ -172,8 +171,8 @@ long
 *
 nColumnsSpanned
 )
+override
 ;
-virtual
 /
 *
 [
@@ -214,8 +213,8 @@ long
 *
 nColumnHeaderCells
 )
+override
 ;
-virtual
 /
 *
 [
@@ -239,8 +238,8 @@ long
 *
 columnIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -264,8 +263,8 @@ long
 *
 nRowsSpanned
 )
+override
 ;
-virtual
 /
 *
 [
@@ -306,8 +305,8 @@ long
 *
 nRowHeaderCells
 )
+override
 ;
-virtual
 /
 *
 [
@@ -331,8 +330,8 @@ long
 *
 rowIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -396,8 +395,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 /
 *
 [
@@ -421,6 +420,7 @@ boolean
 *
 isSelected
 )
+override
 ;
 protected
 :

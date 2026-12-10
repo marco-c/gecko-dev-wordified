@@ -113,7 +113,6 @@ MsaaAccessible
 /
 /
 IAccessibleApplication
-virtual
 /
 *
 [
@@ -139,8 +138,8 @@ BSTR
 *
 name
 )
+override
 ;
-virtual
 /
 *
 [
@@ -166,8 +165,8 @@ BSTR
 *
 version
 )
+override
 ;
-virtual
 /
 *
 [
@@ -193,8 +192,8 @@ BSTR
 *
 name
 )
+override
 ;
-virtual
 /
 *
 [
@@ -220,6 +219,7 @@ BSTR
 *
 version
 )
+override
 ;
 protected
 :

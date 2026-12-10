@@ -153,7 +153,6 @@ get_description
 /
 /
 IAccessibleImage
-virtual
 /
 *
 [
@@ -179,8 +178,8 @@ BSTR
 *
 description
 )
+override
 ;
-virtual
 /
 *
 [
@@ -226,8 +225,8 @@ long
 *
 y
 )
+override
 ;
-virtual
 /
 *
 [
@@ -263,6 +262,7 @@ long
 *
 width
 )
+override
 ;
 protected
 :

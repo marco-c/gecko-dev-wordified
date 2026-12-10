@@ -194,7 +194,6 @@ ia2AccessibleText
 /
 /
 IAccessibleHypertext
-virtual
 /
 *
 [
@@ -220,8 +219,8 @@ long
 *
 hyperlinkCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -257,8 +256,8 @@ IAccessibleHyperlink
 *
 hyperlink
 )
+override
 ;
-virtual
 /
 *
 [
@@ -293,11 +292,11 @@ long
 *
 hyperlinkIndex
 )
+override
 ;
 /
 /
 IAccessibleHypertext2
-virtual
 /
 *
 [
@@ -338,6 +337,7 @@ long
 *
 nHyperlinks
 )
+override
 ;
 protected
 :

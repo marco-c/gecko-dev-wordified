@@ -143,7 +143,6 @@ DECL_IUNKNOWN
 /
 /
 IEnumVariant
-virtual
 /
 *
 [
@@ -191,8 +190,8 @@ ULONG
 *
 aCountFetched
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Skip
@@ -207,15 +206,15 @@ in
 ULONG
 aCount
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Reset
 (
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Clone
@@ -232,6 +231,7 @@ IEnumVARIANT
 *
 aEnumVaraint
 )
+override
 ;
 private
 :
@@ -286,8 +286,9 @@ virtual
 ChildrenEnumVariant
 (
 )
-{
-}
+=
+default
+;
 protected
 :
 RefPtr

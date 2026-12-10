@@ -136,7 +136,6 @@ DECL_IUNKNOWN
 /
 /
 ITextProvider
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetSelection
@@ -157,8 +156,8 @@ SAFEARRAY
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetVisibleRanges
@@ -179,8 +178,8 @@ SAFEARRAY
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromChild
@@ -212,8 +211,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromPoint
@@ -244,8 +243,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 /
 *
 [
@@ -273,8 +272,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 /
 *
 [
@@ -302,11 +301,11 @@ SupportedTextSelection
 *
 aRetVal
 )
+override
 ;
 /
 /
 ITextProvider2
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromAnnotation
@@ -338,8 +337,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetCaretRange
@@ -371,6 +370,7 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
 private
 :

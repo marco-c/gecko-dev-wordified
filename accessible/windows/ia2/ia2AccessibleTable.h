@@ -131,7 +131,6 @@ ia2AccessibleHypertext
 /
 /
 IAccessibleTable
-virtual
 /
 *
 [
@@ -176,8 +175,8 @@ IUnknown
 *
 accessible
 )
+override
 ;
-virtual
 /
 *
 [
@@ -204,8 +203,8 @@ IUnknown
 *
 accessible
 )
+override
 ;
-virtual
 /
 *
 [
@@ -249,8 +248,8 @@ long
 *
 childIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -285,8 +284,8 @@ BSTR
 *
 description
 )
+override
 ;
-virtual
 /
 *
 [
@@ -330,8 +329,8 @@ long
 *
 nColumnsSpanned
 )
+override
 ;
-virtual
 /
 *
 [
@@ -368,8 +367,8 @@ long
 *
 startingRowIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -404,8 +403,8 @@ long
 *
 columnIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -431,8 +430,8 @@ long
 *
 columnCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -458,8 +457,8 @@ long
 *
 rowCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -485,8 +484,8 @@ long
 *
 childCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -512,8 +511,8 @@ long
 *
 columnCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -539,8 +538,8 @@ long
 *
 rowCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -575,8 +574,8 @@ BSTR
 *
 description
 )
+override
 ;
-virtual
 /
 *
 [
@@ -620,8 +619,8 @@ long
 *
 nRowsSpanned
 )
+override
 ;
-virtual
 /
 *
 [
@@ -658,8 +657,8 @@ long
 *
 startingColumnIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -694,8 +693,8 @@ long
 *
 rowIndex
 )
+override
 ;
-virtual
 /
 *
 [
@@ -753,8 +752,8 @@ long
 *
 nChildren
 )
+override
 ;
-virtual
 /
 *
 [
@@ -812,8 +811,8 @@ long
 *
 nColumns
 )
+override
 ;
-virtual
 /
 *
 [
@@ -871,8 +870,8 @@ long
 *
 nRows
 )
+override
 ;
-virtual
 /
 *
 [
@@ -899,8 +898,8 @@ IUnknown
 *
 accessible
 )
+override
 ;
-virtual
 /
 *
 [
@@ -935,8 +934,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 /
 *
 [
@@ -971,8 +970,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1016,8 +1015,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 selectRow
@@ -1032,8 +1031,8 @@ in
 long
 row
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 selectColumn
@@ -1048,8 +1047,8 @@ in
 long
 column
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 unselectRow
@@ -1064,8 +1063,8 @@ in
 long
 row
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 unselectColumn
@@ -1080,8 +1079,8 @@ in
 long
 column
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1156,8 +1155,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1183,11 +1182,11 @@ IA2TableModelChange
 *
 modelChange
 )
+override
 ;
 /
 /
 IAccessibleTable2
-virtual
 /
 *
 [
@@ -1230,8 +1229,8 @@ IUnknown
 *
 cell
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1255,8 +1254,8 @@ long
 *
 cellCount
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1297,8 +1296,8 @@ long
 *
 nSelectedCells
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1338,8 +1337,8 @@ long
 *
 nColumns
 )
+override
 ;
-virtual
 /
 *
 [
@@ -1379,6 +1378,7 @@ long
 *
 nRows
 )
+override
 ;
 protected
 :

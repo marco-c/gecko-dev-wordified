@@ -116,13 +116,13 @@ aMsaa
 ServiceProvider
 (
 )
-{
-}
+=
+default
+;
 DECL_IUNKNOWN
 /
 /
 IServiceProvider
-virtual
 HRESULT
 STDMETHODCALLTYPE
 QueryService
@@ -136,6 +136,7 @@ void
 *
 aInstancePtr
 )
+override
 ;
 private
 :
