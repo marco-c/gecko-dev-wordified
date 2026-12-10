@@ -1272,18 +1272,16 @@ build_marker
 try
 :
         
+from
+mozsystemmonitor
+.
+basemonitor
 import
-psutil
+process_create_time
         
 created
 =
-psutil
-.
-Process
-(
-)
-.
-create_time
+process_create_time
 (
 )
     
