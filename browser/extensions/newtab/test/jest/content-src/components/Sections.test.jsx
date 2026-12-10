@@ -173,7 +173,6 @@ connected
 /
 child
 (
-CollapsibleSection
 Card
 TopSites
 all
