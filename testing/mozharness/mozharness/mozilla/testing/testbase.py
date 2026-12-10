@@ -5828,13 +5828,25 @@ cmd
             
 )
             
+with
+resource_marker
+(
+"
+pre
+test
+command
+"
+name
+)
+:
+                
 self
 .
 run_command
 (
-                
+                    
 cmd
-                
+                    
 cwd
 =
 dirs
@@ -5843,11 +5855,11 @@ dirs
 abs_work_dir
 "
 ]
-                
+                    
 error_list
 =
 BaseErrorList
-                
+                    
 halt_on_failure
 =
 suite
@@ -5856,7 +5868,7 @@ suite
 halt_on_failure
 "
 ]
-                
+                    
 fatal_exit_code
 =
 suite
@@ -5868,7 +5880,7 @@ fatal_exit_code
 "
 3
 )
-            
+                
 )
     
 def
