@@ -144,6 +144,13 @@ standalone
 ]
 [
 "
+browser_datetime_field_order
+.
+js
+"
+]
+[
+"
 browser_datetime_showPicker
 .
 js
