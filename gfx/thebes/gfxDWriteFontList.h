@@ -2253,7 +2253,6 @@ return
 mForceGDIClassicMaxFontSize
 ;
 }
-virtual
 void
 AddSizeOfExcludingThis
 (
@@ -2267,8 +2266,8 @@ FontListSizes
 aSizes
 )
 const
+override
 ;
-virtual
 void
 AddSizeOfIncludingThis
 (
@@ -2282,6 +2281,7 @@ FontListSizes
 aSizes
 )
 const
+override
 ;
 protected
 :
@@ -2398,11 +2398,11 @@ MOZ_REQUIRES
 mLock
 )
 ;
-virtual
 bool
 UsesSystemFallback
 (
 )
+override
 {
 return
 true
@@ -2594,7 +2594,6 @@ nsCString
 >
 mHardcodedSubstitutions
 ;
-virtual
 already_AddRefed
 <
 FontInfoData
@@ -2602,6 +2601,7 @@ FontInfoData
 CreateFontInfoData
 (
 )
+override
 ;
 gfxFloat
 mForceGDIClassicMaxFontSize
