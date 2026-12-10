@@ -558,6 +558,13 @@ toml
 "
 test
 /
+mochitest_hw_ffvpx_d3d11
+.
+toml
+"
+"
+test
+/
 mochitest_media_engine
 .
 toml
