@@ -1348,7 +1348,7 @@ ok
 (
 desc
 .
-value
+textContent
 .
 includes
 (
@@ -1363,7 +1363,7 @@ Label
 {
 desc
 .
-value
+textContent
 }
 '
 should

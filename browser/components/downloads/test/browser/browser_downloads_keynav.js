@@ -940,6 +940,8 @@ buttonIndex
 querySelector
 (
 "
+moz
+-
 button
 "
 )

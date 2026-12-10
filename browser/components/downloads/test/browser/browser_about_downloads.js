@@ -120,7 +120,7 @@ true
 ;
 BrowserTestUtils
 .
-loadURIString
+startLoadingURIString
 (
 browser
 "
@@ -268,14 +268,14 @@ test
 (
 desc
 .
-value
+textContent
 )
 Label
 '
 {
 desc
 .
-value
+textContent
 }
 '
 should
