@@ -1612,6 +1612,13 @@ getRectWithScreenLocation
 (
 )
 }
+excludedLayoutRect
+=
+{
+tabGroupsStripScreenBounds
+(
+)
+}
 store
 =
 components
