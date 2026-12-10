@@ -33955,8 +33955,6 @@ name
 sync_send_tab_empty_state_title
 "
 >
-\
-'
 <
 /
 string
@@ -34040,8 +34038,6 @@ name
 sync_send_tab_empty_state_link
 "
 >
-\
-'
 <
 /
 string
@@ -34070,8 +34066,6 @@ name
 sync_send_tab_error_connection_title
 "
 >
-\
-'
 <
 /
 string
