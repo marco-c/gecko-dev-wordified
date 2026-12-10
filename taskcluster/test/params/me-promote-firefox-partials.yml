@@ -46,6 +46,12 @@ do_not_optimize
 dontbuild
 :
 false
+enable_always_target
+:
+-
+docker
+-
+image
 existing_tasks
 :
 build
