@@ -142,6 +142,13 @@ js
 ]
 [
 "
+test_asynclarge
+.
+js
+"
+]
+[
+"
 test_asyncremove
 .
 js
