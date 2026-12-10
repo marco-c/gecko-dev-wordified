@@ -177,3 +177,15 @@ Tabbrowser
 _findTabToBlurTo
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
+#
+#
+TabProgressListener
+{
+js
+:
+autoclass
+}
+TabProgressListener
+:
+members
+:
