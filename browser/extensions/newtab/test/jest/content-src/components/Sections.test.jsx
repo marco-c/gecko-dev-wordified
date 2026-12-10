@@ -1321,6 +1321,13 @@ rows
 maxRows
 :
 4
+contextMenuOptions
+:
+[
+"
+CheckBookmark
+"
+]
 Prefs
 :
 {
@@ -2355,6 +2362,13 @@ guid
 shouldSendImpressionStats
 :
 true
+contextMenuOptions
+:
+[
+"
+CheckBookmark
+"
+]
 document
 :
 {

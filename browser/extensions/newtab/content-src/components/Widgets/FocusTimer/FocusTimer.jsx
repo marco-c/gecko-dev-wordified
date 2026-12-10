@@ -282,15 +282,6 @@ timer_toggle_break
 }
 ;
 const
-PREF_NOVA_ENABLED
-=
-"
-nova
-.
-enabled
-"
-;
-const
 PREF_FOCUS_TIMER_SIZE
 =
 "
@@ -1255,7 +1246,7 @@ cleanup
 (
 remove
 -
-pref
+conditional
 )
 :
 Remove
@@ -1274,10 +1265,7 @@ ships
 const
 novaEnabled
 =
-prefs
-[
-PREF_NOVA_ENABLED
-]
+true
 ;
 const
 isSmallSize
