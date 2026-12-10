@@ -1590,16 +1590,16 @@ directory
         
 print
 (
+f
 "
 Automatically
 clobbering
-%
-s
-"
-%
+{
 self
 .
 topobjdir
+}
+"
 file
 =
 fh
