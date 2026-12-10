@@ -1247,12 +1247,6 @@ isHTML
 !
 source
 .
-isNonFrameTargetInlineSource
-&
-&
-!
-source
-.
 isStyleSheet
 )
 ;

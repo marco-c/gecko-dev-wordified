@@ -260,11 +260,6 @@ treeSources
 =
 [
 "
-index
-.
-html
-"
-"
 script
 .
 js
@@ -989,11 +984,6 @@ const
 treeSources
 =
 [
-"
-index
-.
-html
-"
 "
 script
 .

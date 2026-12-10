@@ -274,11 +274,11 @@ selectors
 getSourceCount
 (
 )
-3
+2
 "
 There
 are
-3
+2
 sources
 before
 pretty
@@ -346,11 +346,11 @@ selectors
 getSourceCount
 (
 )
-4
+3
 "
 There
 are
-four
+three
 sources
 after
 pretty
@@ -544,7 +544,7 @@ selectors
 getSourceCount
 (
 )
-4
+3
 "
 There
 are

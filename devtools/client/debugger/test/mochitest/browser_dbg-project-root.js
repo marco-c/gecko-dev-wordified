@@ -269,11 +269,6 @@ script
 js
 "
 "
-index
-.
-html
-"
-"
 sub
 -
 folder
@@ -910,11 +905,6 @@ const
 ALL_PAGE2_SCRIPTS
 =
 [
-"
-index2
-.
-html
-"
 "
 script
 .

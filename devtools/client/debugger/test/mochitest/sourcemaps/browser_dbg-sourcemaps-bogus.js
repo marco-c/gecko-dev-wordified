@@ -291,10 +291,10 @@ selectors
 getSourceCount
 (
 )
-5
+4
 "
 Only
-5
+4
 source
 exists
 "

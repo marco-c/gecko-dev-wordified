@@ -4038,11 +4038,6 @@ if
 selectedSource
 .
 isHTML
-|
-|
-selectedSource
-.
-isNonFrameTargetInlineSource
 )
 {
 mode
