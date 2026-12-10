@@ -84,6 +84,12 @@ textwrap
 import
 TextWrapper
 from
+mach
+.
+util
+import
+resource_marker
+from
 mozfile
 .
 mozfile
@@ -1602,6 +1608,19 @@ fh
 try
 :
             
+with
+resource_marker
+(
+"
+BuildSetup
+"
+"
+auto
+clobber
+"
+)
+:
+                
 self
 .
 remove_objdir
