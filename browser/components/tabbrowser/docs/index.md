@@ -69,6 +69,7 @@ maxdepth
 :
 1
 gbrowser
+api
 opening
 -
 tabs
@@ -86,7 +87,6 @@ tabs
 between
 -
 windows
-api
 tab
 -
 events
