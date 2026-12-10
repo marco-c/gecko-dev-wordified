@@ -143,6 +143,14 @@ python
 /
 jsmin
 "
+    
+"
+third_party
+/
+python
+/
+packaging
+"
 )
 sys
 .
