@@ -10090,14 +10090,6 @@ _
 DebugCommand
 :
 :
-SimulateLongSceneBuild
-(
-_
-)
-|
-DebugCommand
-:
-:
 SetBatchingLookback
 (
 _
