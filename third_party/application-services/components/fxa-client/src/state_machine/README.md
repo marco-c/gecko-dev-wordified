@@ -315,6 +315,10 @@ fires
 on_auth_issues
 (
 )
+/
+on_disconnected
+(
+)
 if
 applicable
 .

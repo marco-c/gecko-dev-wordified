@@ -134,14 +134,6 @@ sync15
 implementation
 libs
 .
-androidx
-.
-core
-.
-ktx
-implementation
-libs
-.
 mozilla
 .
 glean

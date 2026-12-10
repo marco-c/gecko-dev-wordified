@@ -914,6 +914,11 @@ conflictSlug
 extra
 .
 conflictSlug
+language
+=
+extra
+.
+language
 )
 )
 }
@@ -3381,6 +3386,11 @@ branch
 event
 .
 branchSlug
+language
+=
+event
+.
+language
 )
 )
 Glean

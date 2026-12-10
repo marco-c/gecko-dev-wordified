@@ -80,6 +80,7 @@ fxa_creds
 {
 get_default_fxa_config
 CliFxa
+CREDENTIALS_FILENAME
 SYNC_SCOPE
 }
 ;
@@ -206,13 +207,7 @@ c
 '
 default_value
 =
-"
-.
-/
-credentials
-.
-json
-"
+CREDENTIALS_FILENAME
 )
 ]
 /
@@ -221,9 +216,8 @@ json
 Path
 to
 credentials
-.
 json
-.
+file
 pub
 creds_file
 :
@@ -626,10 +620,10 @@ ensure_initialized
 (
 )
 ;
-viaduct_hyper
+viaduct_backend_rust
 :
 :
-viaduct_init_backend_hyper
+viaduct_init_backend_rust
 (
 )
 ;

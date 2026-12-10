@@ -1533,7 +1533,7 @@ arm64
 "
 cp
 -
-r
+R
 "
 COMMON
 "
@@ -1602,7 +1602,7 @@ simulator
 "
 cp
 -
-r
+R
 "
 COMMON
 "

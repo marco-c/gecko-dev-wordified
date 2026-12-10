@@ -83,6 +83,7 @@ fxa_creds
 {
 get_default_fxa_config
 CliFxa
+CREDENTIALS_FILENAME
 SYNC_SCOPE
 }
 ;
@@ -2781,10 +2782,10 @@ init_trace_logging
 (
 )
 ;
-viaduct_hyper
+viaduct_backend_rust
 :
 :
-viaduct_init_backend_hyper
+viaduct_init_backend_rust
 (
 )
 ;
@@ -3011,13 +3012,7 @@ credentials
 .
 default_value
 (
-"
-.
-/
-credentials
-.
-json
-"
+CREDENTIALS_FILENAME
 )
 .
 default_value_if

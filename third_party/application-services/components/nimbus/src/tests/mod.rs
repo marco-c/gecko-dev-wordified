@@ -111,6 +111,9 @@ mod
 test_gecko_prefs
 ;
 mod
+test_localization
+;
+mod
 test_nimbus
 ;
 mod

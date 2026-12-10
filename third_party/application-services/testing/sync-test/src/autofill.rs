@@ -1078,6 +1078,9 @@ to_string
 cc_cvv
 :
 None
+cc_label
+:
+None
 cc_exp_month
 :
 3
@@ -1135,6 +1138,9 @@ to_string
 (
 )
 cc_cvv
+:
+None
+cc_label
 :
 None
 cc_exp_month
@@ -1431,6 +1437,9 @@ to_string
 (
 )
 cc_cvv
+:
+None
+cc_label
 :
 None
 cc_exp_month
@@ -2050,6 +2059,9 @@ to_string
 cc_cvv
 :
 None
+cc_label
+:
+None
 cc_exp_month
 :
 10
@@ -2392,6 +2404,9 @@ clone
 (
 )
 cc_cvv
+:
+None
+cc_label
 :
 None
 cc_exp_month

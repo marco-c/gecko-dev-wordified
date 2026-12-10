@@ -355,6 +355,12 @@ string
 >
 feature_ids
 ;
+string
+?
+language
+=
+null
+;
 }
 ;
 enum
@@ -546,6 +552,12 @@ slug
 string
 ?
 status
+;
+string
+?
+language
+=
+null
 ;
 sequence
 <
@@ -824,6 +836,9 @@ UniFFICallbackError
 "
 "
 RegexError
+"
+"
+LocalizationError
 "
 }
 ;

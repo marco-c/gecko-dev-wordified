@@ -237,6 +237,14 @@ source
 "
 )
 ]
+.
+.
+Default
+:
+:
+default
+(
+)
 }
 )
 ]
@@ -622,10 +630,6 @@ FeatureManifest
 >
 FeatureManifest
 {
-let
-mut
-fm
-=
 FeatureManifest
 {
 enum_defs
@@ -666,10 +670,8 @@ default
 (
 )
 }
-;
-fm
 .
-add_feature
+with_feature
 (
 FeatureDef
 {
@@ -694,8 +696,6 @@ default
 )
 }
 )
-;
-fm
 }
 fn
 map_from

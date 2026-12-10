@@ -785,4 +785,11 @@ mozbuild
 -
 rustlib
 "
+"
+viaduct
+/
+mozbuild
+-
+rustlib
+"
 ]

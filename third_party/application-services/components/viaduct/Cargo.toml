@@ -364,3 +364,15 @@ dep
 rusqlite
 "
 ]
+#
+Set
+when
+building
+via
+mozbuild
+mozbuild
+-
+rustlib
+=
+[
+]

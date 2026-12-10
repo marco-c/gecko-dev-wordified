@@ -235,7 +235,7 @@ rust
 docs
 cp
 -
-rf
+Rf
 target
 /
 doc

@@ -227,6 +227,9 @@ mod
 sync
 ;
 mod
+sync_ids
+;
+mod
 sync_multiple
 ;
 mod
@@ -290,6 +293,13 @@ state
 :
 :
 GlobalState
+;
+pub
+use
+state
+:
+:
+persisted_enabled_engines
 ;
 pub
 use
