@@ -24315,6 +24315,9 @@ chars
 len
 )
 NullHandleValue
+JSONParseOptions
+(
+)
 vp
 )
 ;
@@ -24385,6 +24388,9 @@ chars
 len
 )
 NullHandleValue
+JSONParseOptions
+(
+)
 vp
 )
 ;
@@ -24434,6 +24440,9 @@ chars
 len
 )
 reviver
+JSONParseOptions
+(
+)
 vp
 )
 ;
@@ -24508,6 +24517,9 @@ latin1Range
 (
 )
 reviver
+JSONParseOptions
+(
+)
 vp
 )
 :
@@ -24520,6 +24532,9 @@ twoByteRange
 (
 )
 reviver
+JSONParseOptions
+(
+)
 vp
 )
 ;
