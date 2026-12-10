@@ -469,13 +469,6 @@ vec
 !
 [
 "
-ALPHA_TARGET
-"
-.
-to_string
-(
-)
-"
 COLOR_TARGET
 "
 .
