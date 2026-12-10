@@ -356,6 +356,13 @@ sys
 mjs
 "
 "
+UrlbarProviderSearchModeUrl
+.
+sys
+.
+mjs
+"
+"
 UrlbarProviderSearchSuggestions
 .
 sys
