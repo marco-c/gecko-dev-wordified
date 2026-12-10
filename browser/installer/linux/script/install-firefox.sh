@@ -3388,6 +3388,7 @@ _keyring
 }
 are
 interpolated
+-
 safe
 because
 both
@@ -4586,6 +4587,7 @@ a
 #
 hardcoded
 fingerprint
+-
 packages
 are
 verified
@@ -4800,6 +4802,7 @@ apt
 One
 attempt
 only
+-
 retry
 would
 exit
