@@ -2611,9 +2611,6 @@ Destroy
 (
 )
 {
-#
-ifdef
-MOZ_DIAGNOSTIC_ASSERT_ENABLED
 if
 (
 mDestroyed
@@ -2673,9 +2670,9 @@ Id
 this
 )
 ;
+return
+;
 }
-#
-endif
 mDestroyed
 =
 true
