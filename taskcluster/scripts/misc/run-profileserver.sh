@@ -202,9 +202,11 @@ extended
 -
 corpus
 /
-tar
 -
-acvf
+-
+profdata
+-
+archive
 UPLOAD_PATH
 /
 profdata
@@ -212,11 +214,3 @@ profdata
 tar
 .
 xz
-merged
-.
-profdata
-en
--
-US
-.
-log
