@@ -126,6 +126,11 @@ if
 source
 .
 isOriginal
+|
+|
+source
+.
+isHTML
 )
 {
 return
