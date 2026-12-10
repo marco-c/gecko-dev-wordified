@@ -2679,6 +2679,32 @@ pid
         
 )
         
+#
+There
+is
+no
+proc
+to
+give
+testTimeout
+:
+kill
+(
+)
+doesn
+'
+t
+use
+one
+.
+        
+self
+.
+startTimeoutTimer
+(
+None
+)
+        
 if
 self
 .
