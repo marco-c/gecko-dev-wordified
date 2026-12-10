@@ -145,6 +145,7 @@ base
 script
 import
 PostScriptRun
+resource_marker
 from
 mozharness
 .
@@ -4770,10 +4771,23 @@ cmd
 )
 )
         
+with
+resource_marker
+(
+"
+artifact
+-
+toolchain
+"
+manifest_src
+)
+:
+            
 self
 .
 run_command
 (
+                
 cmd
 cwd
 =
@@ -4789,6 +4803,7 @@ True
 env
 =
 env
+            
 )
     
 def
@@ -9136,6 +9151,37 @@ suites
 append
 (
 build_metrics
+)
+        
+elif
+"
+MOZ_AUTOMATION
+"
+in
+os
+.
+environ
+:
+            
+self
+.
+error
+(
+"
+No
+build
+times
+recorded
+for
+Perfherder
+"
+)
+            
+self
+.
+record_status
+(
+TBPL_FAILURE
 )
         
 perfherder_data

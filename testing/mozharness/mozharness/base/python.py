@@ -521,7 +521,6 @@ full_command
 def
 pip_install_marker
 (
-script
 args
 )
 :
@@ -546,7 +545,6 @@ install
 return
 resource_marker
 (
-script
 name
 "
 "
@@ -2982,7 +2980,6 @@ of
 with
 pip_install_marker
 (
-self
 pip_command_args
 )
 :
@@ -3987,7 +3984,6 @@ else
 with
 resource_marker
 (
-self
 "
 virtualenv
 "
@@ -4537,7 +4533,6 @@ wheel_args
 with
 pip_install_marker
 (
-self
 wheel_args
 )
 :
