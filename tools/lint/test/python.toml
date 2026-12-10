@@ -272,6 +272,13 @@ py
 ]
 [
 "
+test_install_script_ascii
+.
+py
+"
+]
+[
+"
 test_license_declarations
 .
 py
