@@ -1,21 +1,5 @@
 /
 *
-vim
-:
-sw
-=
-2
-ts
-=
-2
-sts
-=
-2
-expandtab
-filetype
-=
-javascript
-*
 This
 Source
 Code
@@ -3050,6 +3034,8 @@ minutes
 and
 -
 seconds
+-
+3
 "
 *
 args
@@ -3121,7 +3107,7 @@ some
 -
 time
 -
-2
+3
 "
 }
 ;
@@ -3150,7 +3136,7 @@ in
 -
 seconds
 -
-2
+3
 "
 args
 :
@@ -3217,7 +3203,7 @@ and
 -
 seconds
 -
-2
+3
 "
 }
 :
@@ -3240,7 +3226,7 @@ in
 -
 minutes
 -
-2
+3
 "
 }
 ;
@@ -3301,7 +3287,7 @@ and
 -
 minutes
 -
-2
+3
 "
 }
 ;
