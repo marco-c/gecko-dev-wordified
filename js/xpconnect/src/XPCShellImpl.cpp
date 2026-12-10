@@ -6445,9 +6445,8 @@ gInFile
 =
 stdin
 ;
-NS_LogInit
-(
-)
+ScopedLogging
+log
 ;
 mozilla
 :
@@ -8987,10 +8986,6 @@ causes
 failures
 .
 profiler_shutdown
-(
-)
-;
-NS_LogTerm
 (
 )
 ;
