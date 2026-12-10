@@ -72,6 +72,13 @@ gbrowser
 opening
 -
 tabs
+tabs
+-
+opened
+-
+by
+-
+content
 moving
 -
 tabs
