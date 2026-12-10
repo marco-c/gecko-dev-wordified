@@ -54171,7 +54171,7 @@ saved
 credit
 cards
 a
-nickname
+label
 .
 Set
 through
@@ -54182,7 +54182,7 @@ Nimbus
 feature
 creditcards
 -
-nickname
+label
 .
 pref
 (
@@ -54193,7 +54193,7 @@ formautofill
 .
 creditCards
 .
-nickname
+label
 .
 enabled
 "

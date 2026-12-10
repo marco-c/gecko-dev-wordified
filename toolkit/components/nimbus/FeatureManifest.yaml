@@ -14063,11 +14063,11 @@ cvv
 supported
 creditcards
 -
-nickname
+label
 :
 description
 :
-Nicknames
+Labels
 for
 saved
 credit
@@ -14099,7 +14099,7 @@ saved
 credit
 card
 a
-nickname
+label
 which
 is
 shown
@@ -14125,7 +14125,7 @@ formautofill
 .
 creditCards
 .
-nickname
+label
 .
 enabled
 autofill
