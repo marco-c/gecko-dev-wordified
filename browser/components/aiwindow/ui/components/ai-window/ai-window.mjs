@@ -13364,7 +13364,6 @@ const
 {
 value
 action
-command
 contextMentions
 =
 [
@@ -13469,7 +13468,6 @@ AgentUI
 tryHandleCommand
 (
 {
-command
 value
 contextPageUrl
 conversation

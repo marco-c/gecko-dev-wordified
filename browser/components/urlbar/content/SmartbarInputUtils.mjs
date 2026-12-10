@@ -129,6 +129,7 @@ import
 {
 AGENT_COMMAND_ITEMS
 getAgentCommandKeyword
+isAgentCommandItemAvailable
 matchAgentCommands
 parseAgentCommand
 }
@@ -741,9 +742,7 @@ return
 parsed
 &
 &
-AGENT_COMMAND_ITEMS
-.
-has
+isAgentCommandItemAvailable
 (
 parsed
 .
