@@ -243,7 +243,7 @@ arguments
 .
 It
 calls
-run_ab_profiles
+run_ab
 which
 runs
 raptor_script
@@ -1002,7 +1002,7 @@ e
 "
 )
 def
-run_ab_profiles
+run_ab
 (
 )
 :

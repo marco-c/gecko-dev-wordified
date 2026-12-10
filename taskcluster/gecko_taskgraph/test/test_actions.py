@@ -9737,7 +9737,7 @@ exe
 "
 ]
 def
-ab_profiles_graph
+ab_tasks_graph
 (
 )
 :
@@ -10044,7 +10044,7 @@ pytest
 .
 fixture
 def
-ab_profiles_mocks
+ab_tasks_mocks
 (
 mocker
 )
@@ -10071,7 +10071,7 @@ reads
     
 graph
 =
-ab_profiles_graph
+ab_tasks_graph
 (
 )
     
@@ -10085,7 +10085,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 fetch_graph_and_labels
 "
@@ -10143,7 +10143,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 find_decision_task
 "
@@ -10164,7 +10164,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 get_artifact
 "
@@ -10237,7 +10237,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 get_task_definition
 "
@@ -10258,7 +10258,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 status_task
 "
@@ -10288,7 +10288,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 list_artifacts
 "
@@ -10337,9 +10337,9 @@ zip
     
 )
 def
-test_ab_profiles
+test_ab_tasks
 (
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 get_artifact
 )
@@ -10355,7 +10355,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
         
 params
@@ -10782,8 +10782,6 @@ action
 "
 ab
 -
-profiles
--
 task
 "
     
@@ -10907,10 +10905,10 @@ running
 ]
 )
 def
-test_ab_profiles_waits_for_unfinished_base_build
+test_ab_tasks_waits_for_unfinished_base_build
 (
     
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 get_artifact
@@ -10928,7 +10926,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 status_task
 "
@@ -10951,7 +10949,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
         
 params
@@ -11012,7 +11010,7 @@ check
 yet
 .
     
-ab_profiles_mocks
+ab_tasks_mocks
 .
 assert_not_called
 (
@@ -11036,10 +11034,9 @@ exception
 ]
 )
 def
-test_ab_profiles_refuses_failed_base_build
+test_ab_tasks_refuses_failed_base_build
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 state
@@ -11056,7 +11053,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 status_task
 "
@@ -11100,7 +11097,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params
@@ -11152,10 +11149,9 @@ exception
 ]
 )
 def
-test_ab_profiles_refuses_failed_new_build
+test_ab_tasks_refuses_failed_new_build
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 state
@@ -11172,7 +11168,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 status_task
 "
@@ -11238,7 +11234,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params
@@ -11272,9 +11268,9 @@ AB_PROFILES_BASE_REV
         
 )
 def
-test_ab_profiles_push_action
+test_ab_tasks_push_action
 (
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 get_artifact
 )
@@ -11286,7 +11282,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 -
 push
 "
@@ -11448,10 +11444,10 @@ installer_url
 "
 ]
 def
-test_ab_profiles_push_action_schedules_the_new_build
+test_ab_tasks_push_action_schedules_the_new_build
 (
     
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 get_artifact
@@ -11468,7 +11464,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 fetch_graph_and_labels
 "
@@ -11479,7 +11475,7 @@ return_value
 "
 gid
 "
-ab_profiles_graph
+ab_tasks_graph
 (
 )
 {
@@ -11495,7 +11491,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 -
 push
 "
@@ -11587,10 +11583,9 @@ dependencies
 "
 ]
 def
-test_ab_profiles_push_action_rejects_unsupported_task
+test_ab_tasks_push_action_rejects_unsupported_task
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 )
 :
@@ -11626,7 +11621,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 -
 push
 "
@@ -11676,7 +11671,7 @@ AB_PROFILES_BASE_REV
         
 )
 def
-test_ab_profiles_requires_a_base
+test_ab_tasks_requires_a_base
 (
 mocker
 run_action
@@ -11692,7 +11687,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 fetch_graph_and_labels
 "
@@ -11724,7 +11719,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
 input
 =
@@ -11739,10 +11734,9 @@ try
 }
 )
 def
-test_ab_profiles_task_id_overrides_revision
+test_ab_tasks_task_id_overrides_revision
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 get_artifact
 )
@@ -11754,7 +11748,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
         
 params
@@ -11907,10 +11901,9 @@ installer_url
 "
 ]
 def
-test_ab_profiles_same_build_on_both_sides
+test_ab_tasks_same_build_on_both_sides
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 get_artifact
 )
@@ -11922,7 +11915,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
         
 params
@@ -11979,9 +11972,9 @@ newbuildtid
 =
 1
 def
-test_ab_profiles_short_base_revision
+test_ab_tasks_short_base_revision
 (
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 )
 :
@@ -12011,7 +12004,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params
@@ -12047,9 +12040,9 @@ baserev45678
         
 )
 def
-test_ab_profiles_unknown_base_task_id
+test_ab_tasks_unknown_base_task_id
 (
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 )
@@ -12105,7 +12098,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 status_task
 "
@@ -12142,7 +12135,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params
@@ -12204,10 +12197,9 @@ level
 ]
 )
 def
-test_ab_profiles_less_trusted_base
+test_ab_tasks_less_trusted_base
 (
-    
-ab_profiles_mocks
+ab_tasks_mocks
 mocker
 run_action
 scheduler_id
@@ -12224,7 +12216,7 @@ gecko_taskgraph
 .
 actions
 .
-ab_profiles
+ab_tasks
 .
 get_task_definition
 "
@@ -12296,7 +12288,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params
@@ -12339,14 +12331,14 @@ basebuildtid
         
 )
 def
-test_ab_profiles_expired_base_artifacts
+test_ab_tasks_expired_base_artifacts
 (
-ab_profiles_mocks
+ab_tasks_mocks
 run_action
 )
 :
     
-ab_profiles_mocks
+ab_tasks_mocks
 .
 return_value
 =
@@ -12390,7 +12382,7 @@ run_action
 "
 ab
 -
-profiles
+tasks
 "
             
 params

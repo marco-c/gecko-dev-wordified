@@ -297,7 +297,7 @@ run_raptor
 assert
 raptor_ab
 .
-run_ab_profiles
+run_ab
 (
 )
 =
@@ -765,7 +765,7 @@ run_raptor
 assert
 raptor_ab
 .
-run_ab_profiles
+run_ab
 (
 )
 =

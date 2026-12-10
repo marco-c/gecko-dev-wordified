@@ -75,7 +75,7 @@ one
 task
 for
 AB
-profiles
+tasks
 .
 "
 "
@@ -120,7 +120,7 @@ testing
 .
 raptor_ab
 import
-run_ab_profiles
+run_ab
 if
 __name__
 =
@@ -134,7 +134,7 @@ sys
 .
 exit
 (
-run_ab_profiles
+run_ab
 (
 )
 )
