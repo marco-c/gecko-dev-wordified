@@ -78,7 +78,6 @@ batch
 {
 BatchKey
 BatchKind
-BatchFeatures
 }
 ;
 use
@@ -6245,9 +6244,6 @@ key
 :
 &
 BatchKey
-features
-:
-BatchFeatures
 debug_flags
 :
 DebugFlags
@@ -6266,7 +6262,6 @@ self
 get_handle
 (
 key
-features
 debug_flags
 )
 ;
@@ -6290,9 +6285,6 @@ key
 :
 &
 BatchKey
-_features
-:
-BatchFeatures
 debug_flags
 :
 DebugFlags

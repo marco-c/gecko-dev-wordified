@@ -5199,14 +5199,6 @@ Vec
 new
 (
 )
-pending_shader_updates
-:
-Vec
-:
-:
-new
-(
-)
 shaders
 debug
 :
