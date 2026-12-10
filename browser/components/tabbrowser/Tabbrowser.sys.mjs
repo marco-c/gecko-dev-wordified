@@ -10761,6 +10761,7 @@ aBrowser
 tabDialogBox
 ;
 }
+#
 getTabFromAudioEvent
 (
 aEvent
@@ -66577,6 +66578,7 @@ tab
 =
 this
 .
+#
 getTabFromAudioEvent
 (
 event
@@ -66652,6 +66654,7 @@ tab
 =
 this
 .
+#
 getTabFromAudioEvent
 (
 event
