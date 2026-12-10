@@ -1836,7 +1836,7 @@ usize
 ;
 pub
 const
-USED_TARGETS
+PICTURE_CACHE_SLICES
 :
 usize
 =
@@ -1844,7 +1844,7 @@ usize
 ;
 pub
 const
-CREATED_TARGETS
+COLOR_PASSES
 :
 usize
 =
@@ -1852,7 +1852,7 @@ usize
 ;
 pub
 const
-PICTURE_CACHE_SLICES
+ALPHA_PASSES
 :
 usize
 =
@@ -1860,7 +1860,7 @@ usize
 ;
 pub
 const
-COLOR_PASSES
+PICTURE_TILES
 :
 usize
 =
@@ -1868,7 +1868,7 @@ usize
 ;
 pub
 const
-ALPHA_PASSES
+RENDERED_PICTURE_TILES
 :
 usize
 =
@@ -1876,7 +1876,7 @@ usize
 ;
 pub
 const
-PICTURE_TILES
+FONT_TEMPLATES
 :
 usize
 =
@@ -1884,7 +1884,7 @@ usize
 ;
 pub
 const
-RENDERED_PICTURE_TILES
+FONT_TEMPLATES_MEM
 :
 usize
 =
@@ -1892,7 +1892,7 @@ usize
 ;
 pub
 const
-FONT_TEMPLATES
+IMAGE_TEMPLATES
 :
 usize
 =
@@ -1900,27 +1900,11 @@ usize
 ;
 pub
 const
-FONT_TEMPLATES_MEM
-:
-usize
-=
-45
-;
-pub
-const
-IMAGE_TEMPLATES
-:
-usize
-=
-46
-;
-pub
-const
 IMAGE_TEMPLATES_MEM
 :
 usize
 =
-47
+45
 ;
 /
 /
@@ -1953,7 +1937,7 @@ ATLAS_ITEMS_MEM
 :
 usize
 =
-48
+46
 ;
 pub
 const
@@ -1961,7 +1945,7 @@ ATLAS_A8_PIXELS
 :
 usize
 =
-49
+47
 ;
 pub
 const
@@ -1969,7 +1953,7 @@ ATLAS_A8_TEXTURES
 :
 usize
 =
-50
+48
 ;
 pub
 const
@@ -1977,7 +1961,7 @@ ATLAS_A16_PIXELS
 :
 usize
 =
-51
+49
 ;
 pub
 const
@@ -1985,7 +1969,7 @@ ATLAS_A16_TEXTURES
 :
 usize
 =
-52
+50
 ;
 pub
 const
@@ -1993,7 +1977,7 @@ ATLAS_RGBA8_LINEAR_PIXELS
 :
 usize
 =
-53
+51
 ;
 pub
 const
@@ -2001,7 +1985,7 @@ ATLAS_RGBA8_LINEAR_TEXTURES
 :
 usize
 =
-54
+52
 ;
 pub
 const
@@ -2009,7 +1993,7 @@ ATLAS_RGBA8_NEAREST_PIXELS
 :
 usize
 =
-55
+53
 ;
 pub
 const
@@ -2017,7 +2001,7 @@ ATLAS_RGBA8_NEAREST_TEXTURES
 :
 usize
 =
-56
+54
 ;
 pub
 const
@@ -2025,7 +2009,7 @@ ATLAS_RGBA8_GLYPHS_PIXELS
 :
 usize
 =
-57
+55
 ;
 pub
 const
@@ -2033,7 +2017,7 @@ ATLAS_RGBA8_GLYPHS_TEXTURES
 :
 usize
 =
-58
+56
 ;
 pub
 const
@@ -2041,7 +2025,7 @@ ATLAS_A8_GLYPHS_PIXELS
 :
 usize
 =
-59
+57
 ;
 pub
 const
@@ -2049,7 +2033,7 @@ ATLAS_A8_GLYPHS_TEXTURES
 :
 usize
 =
-60
+58
 ;
 pub
 const
@@ -2057,7 +2041,7 @@ ATLAS_COLOR8_LINEAR_PRESSURE
 :
 usize
 =
-61
+59
 ;
 pub
 const
@@ -2065,7 +2049,7 @@ ATLAS_COLOR8_NEAREST_PRESSURE
 :
 usize
 =
-62
+60
 ;
 pub
 const
@@ -2073,7 +2057,7 @@ ATLAS_COLOR8_GLYPHS_PRESSURE
 :
 usize
 =
-63
+61
 ;
 pub
 const
@@ -2081,7 +2065,7 @@ ATLAS_ALPHA8_PRESSURE
 :
 usize
 =
-64
+62
 ;
 pub
 const
@@ -2089,7 +2073,7 @@ ATLAS_ALPHA8_GLYPHS_PRESSURE
 :
 usize
 =
-65
+63
 ;
 pub
 const
@@ -2097,7 +2081,7 @@ ATLAS_ALPHA16_PRESSURE
 :
 usize
 =
-66
+64
 ;
 pub
 const
@@ -2105,7 +2089,7 @@ ATLAS_STANDALONE_PRESSURE
 :
 usize
 =
-67
+65
 ;
 pub
 const
@@ -2113,7 +2097,7 @@ TEXTURE_CACHE_EVICTION_COUNT
 :
 usize
 =
-68
+66
 ;
 pub
 const
@@ -2121,7 +2105,7 @@ TEXTURE_CACHE_YOUNGEST_EVICTION
 :
 usize
 =
-69
+67
 ;
 pub
 const
@@ -2129,7 +2113,7 @@ EXTERNAL_IMAGE_BYTES
 :
 usize
 =
-70
+68
 ;
 pub
 const
@@ -2137,7 +2121,7 @@ ATLAS_TEXTURES_MEM
 :
 usize
 =
-71
+69
 ;
 pub
 const
@@ -2145,7 +2129,7 @@ STANDALONE_TEXTURES_MEM
 :
 usize
 =
-72
+70
 ;
 pub
 const
@@ -2153,7 +2137,7 @@ PICTURE_TILES_MEM
 :
 usize
 =
-73
+71
 ;
 pub
 const
@@ -2161,7 +2145,7 @@ RENDER_TARGET_MEM
 :
 usize
 =
-74
+72
 ;
 pub
 const
@@ -2169,7 +2153,7 @@ ALPHA_TARGETS_SAMPLERS
 :
 usize
 =
-75
+73
 ;
 pub
 const
@@ -2177,7 +2161,7 @@ TRANSPARENT_PASS_SAMPLERS
 :
 usize
 =
-76
+74
 ;
 pub
 const
@@ -2185,7 +2169,7 @@ OPAQUE_PASS_SAMPLERS
 :
 usize
 =
-77
+75
 ;
 pub
 const
@@ -2193,7 +2177,7 @@ TOTAL_SAMPLERS
 :
 usize
 =
-78
+76
 ;
 pub
 const
@@ -2201,7 +2185,7 @@ INTERNED_PRIMITIVES
 :
 usize
 =
-79
+77
 ;
 pub
 const
@@ -2209,7 +2193,7 @@ INTERNED_CLIPS
 :
 usize
 =
-80
+78
 ;
 pub
 const
@@ -2217,7 +2201,7 @@ INTERNED_TEXT_RUNS
 :
 usize
 =
-81
+79
 ;
 pub
 const
@@ -2225,7 +2209,7 @@ INTERNED_NORMAL_BORDERS
 :
 usize
 =
-82
+80
 ;
 pub
 const
@@ -2233,7 +2217,7 @@ INTERNED_IMAGE_BORDERS
 :
 usize
 =
-83
+81
 ;
 pub
 const
@@ -2241,7 +2225,7 @@ INTERNED_IMAGES
 :
 usize
 =
-84
+82
 ;
 pub
 const
@@ -2249,7 +2233,7 @@ INTERNED_YUV_IMAGES
 :
 usize
 =
-85
+83
 ;
 pub
 const
@@ -2257,7 +2241,7 @@ INTERNED_LINE_DECORATIONS
 :
 usize
 =
-86
+84
 ;
 pub
 const
@@ -2265,7 +2249,7 @@ INTERNED_LINEAR_GRADIENTS
 :
 usize
 =
-87
+85
 ;
 pub
 const
@@ -2273,7 +2257,7 @@ INTERNED_RADIAL_GRADIENTS
 :
 usize
 =
-88
+86
 ;
 pub
 const
@@ -2281,7 +2265,7 @@ INTERNED_CONIC_GRADIENTS
 :
 usize
 =
-89
+87
 ;
 pub
 const
@@ -2289,7 +2273,7 @@ INTERNED_PICTURES
 :
 usize
 =
-90
+88
 ;
 pub
 const
@@ -2297,7 +2281,7 @@ INTERNED_FILTER_DATA
 :
 usize
 =
-91
+89
 ;
 pub
 const
@@ -2305,7 +2289,7 @@ INTERNED_BACKDROP_CAPTURES
 :
 usize
 =
-92
+90
 ;
 pub
 const
@@ -2313,7 +2297,7 @@ INTERNED_BACKDROP_RENDERS
 :
 usize
 =
-93
+91
 ;
 pub
 const
@@ -2321,7 +2305,7 @@ INTERNED_BOX_SHADOWS
 :
 usize
 =
-94
+92
 ;
 pub
 const
@@ -2329,7 +2313,7 @@ DEPTH_TARGETS_MEM
 :
 usize
 =
-95
+93
 ;
 pub
 const
@@ -2337,7 +2321,7 @@ SHADER_BUILD_TIME
 :
 usize
 =
-96
+94
 ;
 pub
 const
@@ -2345,7 +2329,7 @@ RENDER_REASON_SCENE
 :
 usize
 =
-97
+95
 ;
 pub
 const
@@ -2353,7 +2337,7 @@ RENDER_REASON_ANIMATED_PROPERTY
 :
 usize
 =
-98
+96
 ;
 pub
 const
@@ -2361,7 +2345,7 @@ RENDER_REASON_RESOURCE_UPDATE
 :
 usize
 =
-99
+97
 ;
 pub
 const
@@ -2369,7 +2353,7 @@ RENDER_REASON_ASYNC_IMAGE
 :
 usize
 =
-100
+98
 ;
 pub
 const
@@ -2377,7 +2361,7 @@ RENDER_REASON_CLEAR_RESOURCES
 :
 usize
 =
-101
+99
 ;
 pub
 const
@@ -2385,7 +2369,7 @@ RENDER_REASON_APZ
 :
 usize
 =
-102
+100
 ;
 pub
 const
@@ -2393,7 +2377,7 @@ RENDER_REASON_RESIZE
 :
 usize
 =
-103
+101
 ;
 pub
 const
@@ -2401,7 +2385,7 @@ RENDER_REASON_WIDGET
 :
 usize
 =
-104
+102
 ;
 pub
 const
@@ -2409,7 +2393,7 @@ RENDER_REASON_TEXTURE_CACHE_FLUSH
 :
 usize
 =
-105
+103
 ;
 pub
 const
@@ -2417,7 +2401,7 @@ RENDER_REASON_SNAPSHOT
 :
 usize
 =
-106
+104
 ;
 pub
 const
@@ -2425,7 +2409,7 @@ RENDER_REASON_POST_RESOURCE_UPDATE_HOOKS
 :
 usize
 =
-107
+105
 ;
 pub
 const
@@ -2433,7 +2417,7 @@ RENDER_REASON_CONFIG_CHANGE
 :
 usize
 =
-108
+106
 ;
 pub
 const
@@ -2441,7 +2425,7 @@ RENDER_REASON_CONTENT_SYNC
 :
 usize
 =
-109
+107
 ;
 pub
 const
@@ -2449,7 +2433,7 @@ RENDER_REASON_FLUSH
 :
 usize
 =
-110
+108
 ;
 pub
 const
@@ -2457,7 +2441,7 @@ RENDER_REASON_TESTING
 :
 usize
 =
-111
+109
 ;
 pub
 const
@@ -2465,7 +2449,7 @@ RENDER_REASON_OTHER
 :
 usize
 =
-112
+110
 ;
 pub
 const
@@ -2473,7 +2457,7 @@ RENDER_REASON_VSYNC
 :
 usize
 =
-113
+111
 ;
 pub
 const
@@ -2481,7 +2465,7 @@ RENDER_REASON_SKIPPED_COMPOSITE
 :
 usize
 =
-114
+112
 ;
 pub
 const
@@ -2489,7 +2473,7 @@ RENDER_REASON_START_OBSERVING_VSYNC
 :
 usize
 =
-115
+113
 ;
 pub
 const
@@ -2497,7 +2481,7 @@ RENDER_REASON_ASYNC_IMAGE_COMPOSITE_UNTIL
 :
 usize
 =
-116
+114
 ;
 const
 _
@@ -2563,7 +2547,7 @@ TEXTURES_CREATED
 :
 usize
 =
-117
+115
 ;
 pub
 const
@@ -2571,7 +2555,7 @@ TEXTURES_DELETED
 :
 usize
 =
-118
+116
 ;
 pub
 const
@@ -2579,7 +2563,7 @@ SLOW_FRAME_CPU_COUNT
 :
 usize
 =
-119
+117
 ;
 pub
 const
@@ -2587,7 +2571,7 @@ SLOW_FRAME_GPU_COUNT
 :
 usize
 =
-120
+118
 ;
 pub
 const
@@ -2595,7 +2579,7 @@ SLOW_FRAME_BUILD_COUNT
 :
 usize
 =
-121
+119
 ;
 pub
 const
@@ -2603,7 +2587,7 @@ SLOW_UPLOAD_COUNT
 :
 usize
 =
-122
+120
 ;
 pub
 const
@@ -2611,7 +2595,7 @@ SLOW_RENDER_COUNT
 :
 usize
 =
-123
+121
 ;
 pub
 const
@@ -2619,7 +2603,7 @@ SLOW_DRAW_CALLS_COUNT
 :
 usize
 =
-124
+122
 ;
 pub
 const
@@ -2627,7 +2611,7 @@ SLOW_TARGETS_COUNT
 :
 usize
 =
-125
+123
 ;
 pub
 const
@@ -2635,7 +2619,7 @@ SLOW_BLOB_COUNT
 :
 usize
 =
-126
+124
 ;
 pub
 const
@@ -2643,7 +2627,7 @@ SLOW_SCROLL_AFTER_SCENE_COUNT
 :
 usize
 =
-127
+125
 ;
 pub
 const
@@ -2651,7 +2635,7 @@ GPU_BUFFER_MEM
 :
 usize
 =
-128
+126
 ;
 pub
 const
@@ -2659,7 +2643,7 @@ GPU_TOTAL_MEM
 :
 usize
 =
-129
+127
 ;
 pub
 const
@@ -2667,7 +2651,7 @@ FRAME_SEND_TIME
 :
 usize
 =
-130
+128
 ;
 pub
 const
@@ -2675,7 +2659,7 @@ UPDATE_DOCUMENT_TIME
 :
 usize
 =
-131
+129
 ;
 pub
 const
@@ -2683,7 +2667,7 @@ COMPOSITOR_SURFACE_UNDERLAYS
 :
 usize
 =
-132
+130
 ;
 pub
 const
@@ -2691,7 +2675,7 @@ COMPOSITOR_SURFACE_OVERLAYS
 :
 usize
 =
-133
+131
 ;
 pub
 const
@@ -2699,7 +2683,7 @@ COMPOSITOR_SURFACE_BLITS
 :
 usize
 =
-134
+132
 ;
 /
 /
@@ -2750,7 +2734,7 @@ VISIBILITY_VISITED_PRIMS
 :
 usize
 =
-135
+133
 ;
 /
 /
@@ -2790,7 +2774,7 @@ PREPARE_VISITED_PRIMS
 :
 usize
 =
-136
+134
 ;
 /
 /
@@ -2838,7 +2822,7 @@ PREPARE_CMD_TARGETS
 :
 usize
 =
-137
+135
 ;
 /
 /
@@ -2859,7 +2843,7 @@ PREPARE_PICTURES
 :
 usize
 =
-138
+136
 ;
 /
 /
@@ -2947,7 +2931,7 @@ INTERN_INSERTIONS
 :
 usize
 =
-139
+137
 ;
 /
 /
@@ -2988,7 +2972,7 @@ INTERN_REMOVALS
 :
 usize
 =
-140
+138
 ;
 /
 /
@@ -3069,7 +3053,7 @@ OFF_GRID_COORDS
 :
 usize
 =
-141
+139
 ;
 /
 /
@@ -3184,7 +3168,7 @@ VIS_CLIP_PROJECTIONS
 :
 usize
 =
-142
+140
 ;
 /
 /
@@ -3230,7 +3214,7 @@ VIS_CLIP_PROJECTION_FAILS
 :
 usize
 =
-143
+141
 ;
 /
 /
@@ -3277,7 +3261,7 @@ VIS_CLIP_REJECTS
 :
 usize
 =
-144
+142
 ;
 /
 /
@@ -3327,7 +3311,7 @@ VIS_CULLING_RECT_FALLBACKS
 :
 usize
 =
-145
+143
 ;
 /
 /
@@ -3385,7 +3369,7 @@ VIS_CLIP_INDETERMINATE
 :
 usize
 =
-146
+144
 ;
 pub
 const
@@ -3393,7 +3377,7 @@ INTERNED_PATHS
 :
 usize
 =
-147
+145
 ;
 /
 /
@@ -3414,7 +3398,7 @@ PATH_FILLS
 :
 usize
 =
-148
+146
 ;
 /
 /
@@ -3435,7 +3419,7 @@ PATH_CLIPS
 :
 usize
 =
-149
+147
 ;
 pub
 const
@@ -3443,7 +3427,7 @@ NUM_PROFILER_EVENTS
 :
 usize
 =
-150
+148
 ;
 pub
 struct
@@ -4711,40 +4695,6 @@ expected
 .
 .
 5000
-)
-)
-int
-(
-"
-Used
-targets
-"
-"
-"
-USED_TARGETS
-expected
-(
-1
-.
-.
-4
-)
-)
-int
-(
-"
-Created
-targets
-"
-"
-"
-CREATED_TARGETS
-expected
-(
-0
-.
-.
-3
 )
 )
 int

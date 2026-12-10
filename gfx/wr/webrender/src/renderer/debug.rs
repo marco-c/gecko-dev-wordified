@@ -1823,13 +1823,6 @@ vertex_count
 )
 ;
 }
-#
-[
-allow
-(
-dead_code
-)
-]
 pub
 fn
 add_line

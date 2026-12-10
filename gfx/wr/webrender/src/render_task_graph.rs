@@ -6085,13 +6085,6 @@ task
 graph
 to
 console
-#
-[
-allow
-(
-dead_code
-)
-]
 pub
 fn
 print
