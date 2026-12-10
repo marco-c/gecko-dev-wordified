@@ -4195,6 +4195,17 @@ nsINavBookmarksService
 TYPE_FOLDER
 )
 {
+options
+-
+>
+SetResultType
+(
+nsINavHistoryQueryOptions
+:
+:
+RESULTS_AS_URI
+)
+;
 auto
 *
 node
