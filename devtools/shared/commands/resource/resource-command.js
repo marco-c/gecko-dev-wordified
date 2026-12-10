@@ -123,7 +123,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 devtools_resourcecommand
@@ -8971,6 +8971,11 @@ SOURCE
 :
 "
 source
+"
+HTML
+:
+"
+html
 "
 THREAD_STATE
 :
