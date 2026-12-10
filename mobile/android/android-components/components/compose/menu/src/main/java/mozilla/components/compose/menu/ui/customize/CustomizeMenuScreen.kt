@@ -1187,6 +1187,16 @@ announce
 moveAnnouncement
 )
 }
+if
+(
+!
+dragState
+.
+items
+.
+isEmpty
+)
+{
 LazyColumn
 (
 modifier
@@ -1497,6 +1507,7 @@ onClick
 =
 onResetToDefaultClick
 )
+}
 }
 }
 }

@@ -777,6 +777,14 @@ dragState
 announcer
 onShowActions
 )
+if
+(
+!
+menuItems
+.
+isEmpty
+)
+{
 LazyColumn
 (
 modifier
@@ -973,6 +981,7 @@ actionsItemId
 .
 value
 )
+}
 }
 EditMenuItemActionsSheetOf
 (
