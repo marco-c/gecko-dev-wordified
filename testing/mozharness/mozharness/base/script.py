@@ -8244,6 +8244,59 @@ success
 "
 "
         
+with
+resource_marker
+(
+"
+copytree
+"
+f
+"
+{
+src
+}
+to
+{
+dest
+}
+"
+)
+:
+            
+return
+self
+.
+_copytree
+(
+src
+dest
+overwrite
+log_level
+error_level
+)
+    
+def
+_copytree
+(
+        
+self
+src
+dest
+overwrite
+=
+"
+no_overwrite
+"
+log_level
+=
+INFO
+error_level
+=
+ERROR
+    
+)
+:
+        
 self
 .
 info
@@ -8384,7 +8437,7 @@ abs_dest_f
                             
 self
 .
-copytree
+_copytree
 (
 abs_src_f
 abs_dest_f
@@ -8441,7 +8494,7 @@ abs_dest_f
                             
 self
 .
-copytree
+_copytree
 (
                                 
 abs_src_f
@@ -8542,7 +8595,7 @@ abs_dest_f
                             
 self
 .
-copytree
+_copytree
 (
                                 
 abs_src_f
