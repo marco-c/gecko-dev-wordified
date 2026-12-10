@@ -4620,6 +4620,15 @@ interrupted
 )
 |
 |
+(
+iter
+-
+>
+CanYieldParserAfterwards
+(
+)
+&
+&
 MOZ_UNLIKELY
 (
 nsContentSink
@@ -4631,6 +4640,7 @@ DidProcessATokenImpl
 =
 =
 NS_ERROR_HTMLPARSER_INTERRUPTED
+)
 )
 )
 {
