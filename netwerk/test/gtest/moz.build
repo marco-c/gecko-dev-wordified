@@ -203,6 +203,11 @@ TestMozURL
 cpp
 "
 "
+TestNeqoNetAddr
+.
+cpp
+"
+"
 TestNoVarySearchUtils
 .
 cpp
