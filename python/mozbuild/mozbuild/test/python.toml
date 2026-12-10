@@ -631,6 +631,15 @@ py
 "
 repackaging
 /
+test_install_script_desktop_entry
+.
+py
+"
+]
+[
+"
+repackaging
+/
 test_utils
 .
 py
