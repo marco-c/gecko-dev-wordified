@@ -7129,7 +7129,7 @@ getId
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7308,7 +7308,7 @@ focused
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7329,6 +7329,9 @@ AutofillManager
 .
 notifyViewEntered
 :
+"
++
+"
 "
 e
 )
@@ -7398,7 +7401,7 @@ focused
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7513,7 +7516,7 @@ getValue
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7591,7 +7594,7 @@ cancel
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7664,7 +7667,7 @@ commit
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
@@ -7742,7 +7745,7 @@ cancel
 catch
 (
 final
-SecurityException
+Exception
 e
 )
 {
