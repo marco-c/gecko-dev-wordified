@@ -1657,6 +1657,10 @@ satisfied_by
 .
 location
 )
+#
+noqa
+:
+PTH100
         
 if
 site_packages
@@ -5594,13 +5598,13 @@ once
     
 if
 not
-os
-.
-path
-.
-isdir
+Path
 (
 directory
+)
+.
+is_dir
+(
 )
 :
         
@@ -6111,12 +6115,6 @@ candidates
 :
         
 if
-os
-.
-path
-.
-isfile
-(
 Path
 (
 java_home
@@ -6127,6 +6125,9 @@ bin
 java
 "
 )
+.
+is_file
+(
 )
 :
             

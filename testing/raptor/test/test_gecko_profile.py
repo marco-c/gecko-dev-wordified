@@ -844,14 +844,12 @@ names
 ]
             
 assert
-os
-.
-path
-.
-basename
+Path
 (
 name
 )
+.
+name
 .
 startswith
 (

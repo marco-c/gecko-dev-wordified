@@ -1325,11 +1325,7 @@ options
 )
     
 assert
-os
-.
-path
-.
-isdir
+Path
 (
 perftest
 .
@@ -1339,6 +1335,10 @@ config
 local_profile_dir
 "
 ]
+)
+.
+is_dir
+(
 )
 patch
 (

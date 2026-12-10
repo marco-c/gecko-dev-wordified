@@ -322,8 +322,6 @@ xre
 +
 os
 .
-path
-.
 sep
 +
 "
@@ -347,8 +345,6 @@ xre
 "
 +
 os
-.
-path
 .
 sep
 +
@@ -1088,8 +1084,6 @@ xre
 "
 +
 os
-.
-path
 .
 sep
 +

@@ -473,6 +473,8 @@ http
         
 file_url
 =
+(
+            
 f
 "
 http
@@ -492,18 +494,18 @@ port
 }
 /
 {
-os
-.
-path
-.
-basename
+Path
 (
 self
 .
 gecko_profile_data_path
 )
+.
+name
 }
 "
+        
+)
         
 self
 .
@@ -681,15 +683,15 @@ args
     
 if
 not
-os
-.
-path
-.
-isfile
+Path
 (
 args
 .
 profile_zip
+)
+.
+is_file
+(
 )
 :
         

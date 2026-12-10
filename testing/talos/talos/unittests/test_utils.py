@@ -53,8 +53,10 @@ MPL
 0
 /
 .
+from
+pathlib
 import
-os
+Path
 from
 unittest
 import
@@ -158,15 +160,15 @@ x
 "
     
 assert
-os
-.
-path
-.
-isdir
+Path
 (
 utils
 .
 here
+)
+.
+is_dir
+(
 )
 def
 test_interpolate_extra_kwargs_and_unknown_kept

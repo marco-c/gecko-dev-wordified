@@ -100,14 +100,11 @@ here
 =
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -498,16 +495,25 @@ has_collisions
 :
             
 folder_name
-profile_name
 =
-os
-.
-path
-.
-split
+str
+(
+Path
 (
 base_archive_path
 )
+.
+parent
+)
+            
+profile_name
+=
+Path
+(
+base_archive_path
+)
+.
+name
             
 alias
 =
@@ -1110,17 +1116,17 @@ self
 .
 _is_extra_profiler_run
 else
+Path
+(
 topdir
+)
             
 if
 not
-os
-.
-path
-.
-isdir
-(
 result_dir
+.
+is_dir
+(
 )
 :
                 
@@ -1168,15 +1174,20 @@ return
 ]
             
 for
-filename
+entry
 in
-os
-.
-listdir
-(
 result_dir
+.
+iterdir
+(
 )
 :
+                
+filename
+=
+entry
+.
+name
                 
 if
 filename
@@ -1196,14 +1207,7 @@ main
 "
 ]
 =
-str
-(
-Path
-(
-result_dir
-filename
-)
-)
+entry
                 
 elif
 filename
@@ -1225,14 +1229,7 @@ cold
 "
 ]
 =
-str
-(
-Path
-(
-result_dir
-filename
-)
-)
+entry
                 
 elif
 filename
@@ -1254,14 +1251,7 @@ warm
 "
 ]
 =
-str
-(
-Path
-(
-result_dir
-filename
-)
-)
+entry
                 
 if
 all
@@ -1647,11 +1637,9 @@ path
 :
 str
 (
-Path
-(
 results_dir
+/
 rel_profile_path
-)
 )
                                 
 "
@@ -1738,13 +1726,15 @@ directory
 for
 profile
 in
-os
-.
-listdir
+Path
 (
 self
 .
 temp_profile_dir
+)
+.
+iterdir
+(
 )
 :
                 
@@ -1760,13 +1750,7 @@ path
 :
 str
 (
-Path
-(
-self
-.
-temp_profile_dir
 profile
-)
 )
                     
 "

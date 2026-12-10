@@ -54,8 +54,6 @@ MPL
 /
 .
 import
-os
-import
 sys
 from
 pathlib
@@ -67,14 +65,11 @@ str
 (
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent

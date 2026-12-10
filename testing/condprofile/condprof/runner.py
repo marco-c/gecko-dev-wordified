@@ -644,6 +644,10 @@ self
 .
 archive
 )
+#
+noqa
+:
+PTH100
             
 logger
 .

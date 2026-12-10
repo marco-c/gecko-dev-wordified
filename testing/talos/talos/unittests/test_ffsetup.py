@@ -91,15 +91,18 @@ xdg_config_home
 =
 lambda
 :
-os
-.
-path
-.
-expanduser
+str
+(
+Path
 (
 "
 ~
 "
+)
+.
+expanduser
+(
+)
 )
 )
 )
@@ -990,19 +993,20 @@ LD_LIBRARY_PATH
 ]
 =
 =
-os
-.
-path
-.
-dirname
+str
 (
         
+Path
+(
 browser_config
 [
 "
 browser_path
 "
 ]
+)
+.
+parent
     
 )
 def
@@ -2568,15 +2572,15 @@ clean
     
 assert
 not
-os
-.
-path
-.
-exists
+Path
 (
 setup
 .
 _tmp_dir
+)
+.
+exists
+(
 )
     
 setup

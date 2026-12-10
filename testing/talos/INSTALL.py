@@ -215,17 +215,14 @@ dirs
 :
         
 if
-os
-.
-path
-.
-isfile
-(
 Path
 (
 dir
 path
 )
+.
+is_file
+(
 )
 :
             
@@ -240,12 +237,6 @@ path
 )
         
 if
-os
-.
-path
-.
-isfile
-(
 Path
 (
 dir
@@ -256,6 +247,9 @@ path
 exe
 "
 )
+.
+is_file
+(
 )
 :
             

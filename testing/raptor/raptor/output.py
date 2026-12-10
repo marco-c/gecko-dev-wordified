@@ -1607,6 +1607,10 @@ MOZ_UPLOAD_DIR
 ]
 )
 )
+#
+noqa
+:
+PTH120
             
 results_path
 =
@@ -2736,6 +2740,10 @@ MOZ_UPLOAD_DIR
 ]
 )
 )
+#
+noqa
+:
+PTH120
                     
 /
 f

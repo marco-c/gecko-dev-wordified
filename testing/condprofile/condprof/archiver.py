@@ -69,8 +69,6 @@ copy
 import
 glob
 import
-os
-import
 tarfile
 from
 pathlib
@@ -438,14 +436,12 @@ tar
 add
 (
 filename
-os
-.
-path
-.
-basename
+Path
 (
 filename
 )
+.
+name
 filter
 =
 _filter

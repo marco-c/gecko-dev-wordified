@@ -2516,6 +2516,10 @@ allowlist
 1
 ]
 :
+#
+noqa
+:
+PTH120
         
 return
 True
@@ -2886,30 +2890,41 @@ if
 outputFile
 :
         
-base
-ext
+output_path
 =
-os
-.
-path
-.
-splitext
+Path
 (
 outputFile
 )
         
 fname
 =
+str
+(
+            
+output_path
+.
+with_name
+(
+                
 f
 "
 {
-base
+output_path
+.
+stem
 }
 _thread_stats
 {
-ext
+output_path
+.
+suffix
 }
 "
+            
+)
+        
+)
         
 with
 open

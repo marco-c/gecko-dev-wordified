@@ -3047,6 +3047,10 @@ path
 .
 abspath
 (
+#
+noqa
+:
+PTH100
         
 Path
 (
@@ -3080,6 +3084,10 @@ satisfied_by
 .
 location
 )
+#
+noqa
+:
+PTH100
     
 return
 not

@@ -1026,6 +1026,10 @@ options
 .
 xperf_path
 )
+#
+noqa
+:
+PTH100
         
 if
 not

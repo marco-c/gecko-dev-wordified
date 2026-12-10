@@ -430,14 +430,16 @@ path
     
 max_mtime
 =
-os
-.
-path
-.
-getmtime
+Path
 (
 path
 )
+.
+stat
+(
+)
+.
+st_mtime
     
 for
 root
@@ -462,18 +464,17 @@ files
             
 age
 =
-os
-.
-path
-.
-getmtime
-(
 Path
 (
 root
 element
 )
+.
+stat
+(
 )
+.
+st_mtime
             
 max_mtime
 =
@@ -575,24 +576,23 @@ profiles_dir
 =
 Path
 (
-os
-.
-path
-.
-expanduser
-(
 "
 ~
 "
 )
+.
+expanduser
+(
+)
+/
 "
 .
 mozilla
 "
+/
 "
 profiles
 "
-)
         
 else
 :

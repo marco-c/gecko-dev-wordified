@@ -132,14 +132,11 @@ mitm_folder
 =
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -604,12 +601,7 @@ invalid
 )
             
 if
-not
-os
-.
-path
-.
-splitext
+Path
 (
 self
 .
@@ -622,10 +614,9 @@ recording_file
 "
 )
 )
-[
-1
-]
-=
+.
+suffix
+!
 =
 "
 .
@@ -1077,6 +1068,10 @@ path
 .
 dirname
 (
+#
+noqa
+:
+PTH120
                 
 os
 .
@@ -1093,6 +1088,10 @@ MOZ_UPLOAD_DIR
 "
 ]
 )
+#
+noqa
+:
+PTH120
             
 )
             
@@ -2363,14 +2362,12 @@ Path
 self
 .
 mozproxy_dir
-os
-.
-path
-.
-basename
+Path
 (
 playback_file
 )
+.
+name
 )
 )
                 
@@ -2482,17 +2479,12 @@ exist
 )
             
 if
-os
-.
-path
-.
-splitext
+Path
 (
 playback_file
 )
-[
-1
-]
+.
+suffix
 =
 =
 "
@@ -2536,17 +2528,12 @@ playback_file
 )
             
 elif
-os
-.
-path
-.
-splitext
+Path
 (
 playback_file
 )
-[
-1
-]
+.
+suffix
 =
 =
 "
@@ -3100,6 +3087,10 @@ env
 PATH
 "
 ]
+#
+noqa
+:
+PTH120
         
 command
 =
@@ -3822,11 +3813,7 @@ replay_paths
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
 mitm_folder
 /
@@ -4006,11 +3993,7 @@ replay_paths
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
 mitm_folder
 /
@@ -4173,13 +4156,8 @@ playback_files
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
-                        
 mitm_folder
 /
 "
@@ -4195,7 +4173,6 @@ replay
 .
 py
 "
-                    
 )
                 
 ]
@@ -4317,6 +4294,10 @@ PATH
 "
 ]
 :
+#
+noqa
+:
+PTH120
             
 env
 [
@@ -4346,6 +4327,10 @@ env
 PATH
 "
 ]
+#
+noqa
+:
+PTH120
         
 mitmproxy_log_path
 =

@@ -6137,14 +6137,12 @@ _virtualenv_path
 lib
 "
                         
-os
-.
-path
-.
-basename
+Path
 (
 _python_interp
 )
+.
+name
                         
 "
 site
@@ -6781,11 +6779,7 @@ full
         
 if
 not
-os
-.
-path
-.
-isdir
+Path
 (
 env
 [
@@ -6793,6 +6787,10 @@ env
 MOZ_UPLOAD_DIR
 "
 ]
+)
+.
+is_dir
+(
 )
 :
             

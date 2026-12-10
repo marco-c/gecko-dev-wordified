@@ -56,8 +56,6 @@ MPL
 import
 json
 import
-os
-import
 pathlib
 import
 re
@@ -1850,11 +1848,9 @@ suite
             
 s
 =
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 test
 [
@@ -1863,6 +1859,8 @@ here
 "
 ]
 )
+.
+name
             
 if
 s

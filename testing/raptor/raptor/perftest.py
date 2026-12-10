@@ -482,6 +482,14 @@ chimera
 =
 False
         
+detect_mode
+=
+None
+        
+base_binary
+=
+None
+        
 extra_prefs
 =
 {
@@ -816,6 +824,18 @@ chimera
 "
 :
 chimera
+            
+"
+detect_mode
+"
+:
+detect_mode
+            
+"
+base_binary
+"
+:
+base_binary
             
 "
 extra_prefs
@@ -3508,10 +3528,13 @@ self
         
 artifact_dir
 =
-os
-.
-getcwd
+str
 (
+Path
+.
+cwd
+(
+)
 )
         
 if

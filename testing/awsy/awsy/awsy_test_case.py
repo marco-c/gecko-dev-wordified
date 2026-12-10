@@ -106,14 +106,11 @@ str
 (
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -828,8 +825,6 @@ _resultsDir
                     
 file
 =
-str
-(
 Path
 (
 self
@@ -837,16 +832,12 @@ self
 _resultsDir
 name
 )
-)
                     
 if
-os
-.
-path
-.
-isfile
-(
 file
+.
+is_file
+(
 )
 :
                         
@@ -2129,15 +2120,14 @@ in
 incomplete
 :
                     
-os
-.
-remove
-(
 Path
 (
 tmpdir
 f
 )
+.
+unlink
+(
 )
         
 except

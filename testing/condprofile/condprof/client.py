@@ -1203,13 +1203,16 @@ dir
         
 download_dir
 =
-os
-.
-path
+str
+(
+Path
+(
+CONDPROF_CACHE
+)
 .
 expanduser
 (
-CONDPROF_CACHE
+)
 )
         
 Path

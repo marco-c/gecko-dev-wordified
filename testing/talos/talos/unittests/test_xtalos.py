@@ -1,8 +1,6 @@
 import
 json
 import
-os
-import
 re
 import
 mozunit
@@ -1404,15 +1402,12 @@ options
 xperf_path
 =
 =
-os
-.
-path
-.
-abspath
-(
 str
 (
 xperf
+.
+absolute
+(
 )
 )
     

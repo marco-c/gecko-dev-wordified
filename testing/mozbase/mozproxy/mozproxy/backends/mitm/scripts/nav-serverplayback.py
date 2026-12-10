@@ -203,8 +203,6 @@ hashlib
 import
 logging
 import
-os
-import
 traceback
 import
 urllib
@@ -1366,28 +1364,21 @@ continue
             
 origin
 =
-os
-.
-path
-.
-basename
-(
 Path
 (
 path
 )
 .
 parent
-)
+.
+name
 or
-os
-.
-path
-.
-basename
+Path
 (
 path
 )
+.
+name
             
 http_count
 =

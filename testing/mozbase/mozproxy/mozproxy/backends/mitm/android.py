@@ -436,15 +436,15 @@ if
 not
 (
                 
-os
-.
-path
-.
-isfile
+Path
 (
 self
 .
 certutil_path
+)
+.
+is_file
+(
 )
                 
 and
@@ -1029,15 +1029,15 @@ bin_suffix
 )
         
 if
-os
-.
-path
-.
-isfile
+Path
 (
 self
 .
 certutil_path
+)
+.
+is_file
+(
 )
 :
             

@@ -2338,6 +2338,10 @@ path
 .
 join
 (
+#
+noqa
+:
+PTH118
                         
 gcov_prefix
                         
@@ -2379,6 +2383,10 @@ dirname
 gcda_archive_file
 )
 )
+#
+noqa
+:
+PTH120
                     
 #
 create

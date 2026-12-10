@@ -1218,8 +1218,6 @@ KEY_XRE
 {
 os
 .
-path
-.
 sep
 }
 dependentlibs
@@ -1260,8 +1258,6 @@ KEY_XRE
 }
 {
 os
-.
-path
 .
 sep
 }

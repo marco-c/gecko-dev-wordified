@@ -173,6 +173,10 @@ path
 .
 abspath
 (
+#
+noqa
+:
+PTH100
             
 os
 .
@@ -191,6 +195,10 @@ bin_path
 lib
 "
 )
+#
+noqa
+:
+PTH118
         
 )
         
@@ -208,6 +216,10 @@ satisfied_by
 .
 location
 )
+#
+noqa
+:
+PTH100
         
 if
 site_packages
@@ -1318,11 +1330,10 @@ exists
 )
 :
             
-os
-.
-remove
-(
 record_file
+.
+unlink
+(
 )
 def
 test_run_playback

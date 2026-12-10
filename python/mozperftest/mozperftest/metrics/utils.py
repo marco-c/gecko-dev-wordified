@@ -58,8 +58,6 @@ ast
 import
 json
 import
-os
-import
 pathlib
 import
 re
@@ -479,18 +477,14 @@ f
 :
         
 if
-os
+pathlib
 .
-path
-.
-splitext
+Path
 (
 path
 )
-[
--
-1
-]
+.
+suffix
 =
 =
 "

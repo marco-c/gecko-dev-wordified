@@ -55,8 +55,10 @@ MPL
 .
 import
 json
+from
+pathlib
 import
-os
+Path
 import
 mozunit
 import
@@ -75,15 +77,12 @@ names
 =
 sorted
 (
-        
-os
-.
-path
-.
-basename
+Path
 (
 path
 )
+.
+name
 for
 path
 in
@@ -92,7 +91,6 @@ customization
 get_customizations
 (
 )
-    
 )
     
 assert
@@ -133,13 +131,11 @@ default
 )
 =
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 customization
 .
 HERE
@@ -148,6 +144,7 @@ default
 .
 json
 "
+)
     
 )
     

@@ -850,13 +850,15 @@ output
 ]
         
 if
-os
+pathlib
 .
-path
-.
-isdir
+Path
 (
 filepath
+)
+.
+is_dir
+(
 )
 :
             

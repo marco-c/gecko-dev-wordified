@@ -9,6 +9,10 @@ runpy
 import
 sys
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -3722,15 +3726,12 @@ xperf
 csvfile
 =
 =
-os
-.
-path
-.
-abspath
-(
 str
 (
 csv_path
+.
+absolute
+(
 )
 )
     
@@ -3842,16 +3843,10 @@ etl
     
 expected_csv
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 trace
 .
@@ -3916,15 +3911,12 @@ exe
 i
 "
         
-os
-.
-path
-.
-abspath
-(
 str
 (
 etl
+.
+absolute
+(
 )
 )
         
@@ -3999,13 +3991,13 @@ pass
     
 assert
 not
-os
-.
-path
+Path
+(
+expected_csv
+)
 .
 exists
 (
-expected_csv
 )
 def
 test_xperf_file_etl_with_csvout_and_keepcsv
@@ -4098,15 +4090,12 @@ call_args
 ]
 =
 =
-os
-.
-path
-.
-abspath
-(
 str
 (
 out
+.
+absolute
+(
 )
 )
     
@@ -4116,15 +4105,12 @@ xperf
 csvfile
 =
 =
-os
-.
-path
-.
-abspath
-(
 str
 (
 out
+.
+absolute
+(
 )
 )
     
@@ -4353,16 +4339,10 @@ tmp_path
     
 dir_a
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 a
 "
@@ -4370,16 +4350,10 @@ a
     
 dir_b
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 b
 "
@@ -4387,11 +4361,9 @@ b
     
 expected
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dir_b
 "
@@ -4399,6 +4371,7 @@ xperf
 .
 exe
 "
+)
 )
     
 xperf
@@ -4477,13 +4450,16 @@ get_xperf_path
 )
 =
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 expected
+)
+.
+absolute
+(
+)
 )
             
 assert
@@ -4494,13 +4470,16 @@ get_xperf_path
 )
 =
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 expected
+)
+.
+absolute
+(
+)
 )
 def
 test_get_xperf_path_missing

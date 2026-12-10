@@ -81,9 +81,10 @@ sites
 txt
 "
 with
+sites
+.
 open
 (
-sites
 )
 as
 f

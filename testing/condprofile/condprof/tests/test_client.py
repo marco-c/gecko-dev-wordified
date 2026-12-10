@@ -235,11 +235,9 @@ self
 .
 download_dir
 =
-os
-.
-path
-.
-expanduser
+str
+(
+Path
 (
 "
 ~
@@ -249,6 +247,11 @@ condprof
 -
 cache
 "
+)
+.
+expanduser
+(
+)
 )
         
 if
@@ -522,11 +525,7 @@ self
         
 download_dir
 =
-os
-.
-path
-.
-expanduser
+Path
 (
 "
 ~
@@ -537,12 +536,13 @@ condprof
 cache
 "
 )
+.
+expanduser
+(
+)
         
 if
-Path
-(
 download_dir
-)
 .
 exists
 (
