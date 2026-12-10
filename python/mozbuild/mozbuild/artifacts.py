@@ -5686,6 +5686,16 @@ gfxtest
 product
 }
 /
+llvm
+-
+symbolizer
+"
+        
+"
+{
+product
+}
+/
 *
 *
 /
@@ -6478,6 +6488,12 @@ bin
 *
 .
 dylib
+"
+                
+"
+llvm
+-
+symbolizer
 "
                 
 "
