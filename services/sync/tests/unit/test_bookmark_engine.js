@@ -2644,6 +2644,12 @@ serverForFoo
 engine
 )
 ;
+server
+.
+requireConfirmedCollectionDelete
+=
+true
+;
 await
 SyncTestingInfrastructure
 (
