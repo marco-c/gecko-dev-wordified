@@ -1917,6 +1917,9 @@ define
 DEPRECATED_OPERATION
 (
 _op
+.
+.
+.
 )
 e
 #
