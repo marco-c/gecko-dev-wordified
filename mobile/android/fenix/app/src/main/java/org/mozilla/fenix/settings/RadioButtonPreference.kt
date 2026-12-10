@@ -646,6 +646,13 @@ onBindViewHolder
 (
 holder
 )
+holder
+.
+itemView
+.
+tag
+=
+key
 bindRadioButton
 (
 holder
