@@ -21586,6 +21586,18 @@ items
 (
 )
                 
+#
+_file_existence
+only
+caches
+what
+is
+on
+the
+file
+system
+.
+                
 if
 k
 not
@@ -21599,6 +21611,9 @@ info
 "
 "
 _logger
+"
+"
+_file_existence
 "
 )
             
