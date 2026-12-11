@@ -4175,8 +4175,15 @@ offers
 to
 open
 it
-.
+or
 *
+says
+it
+could
+not
+be
+created
+.
 Closing
 that
 tab
@@ -4184,6 +4191,7 @@ or
 its
 window
 stops
+*
 creation
 .
 *
@@ -4495,9 +4503,10 @@ result
 uiData
 )
 {
+await
 notification
 .
-close
+showFailed
 (
 )
 ;

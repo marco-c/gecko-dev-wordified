@@ -1043,6 +1043,12 @@ aitab
 -
 ready
 "
+|
+"
+aitab
+-
+failed
+"
 }
 value
 *
