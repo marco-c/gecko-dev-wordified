@@ -44770,8 +44770,11 @@ background
 task
 '
 s
-temporary
 profile
+if
+it
+is
+ephemeral
 .
 mozilla
 :

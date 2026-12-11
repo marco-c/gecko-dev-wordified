@@ -398,10 +398,9 @@ cleanup
 of
 /
 /
-the
 ephemeral
 profile
-directory
+directories
 .
 pref
 (
@@ -470,7 +469,10 @@ being
 created
 in
 the
-ephemeral
+background
+task
+/
+/
 profile
 .
 pref
