@@ -822,6 +822,10 @@ indexeddb
 -
 browsertime
 -
+opfs
+-
+browsertime
+-
 video
 -
 playback
