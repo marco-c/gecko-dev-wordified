@@ -115,6 +115,11 @@ isMemory
 ;
 ARMRegister
 base
+=
+MacroAssembler
+:
+:
+toARMRegister
 (
 operand
 .

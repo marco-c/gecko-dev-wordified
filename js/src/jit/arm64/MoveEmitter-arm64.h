@@ -300,7 +300,10 @@ reg
 else
 {
 return
-ARMRegister
+MacroAssembler
+:
+:
+toARMRegister
 (
 operand
 .
