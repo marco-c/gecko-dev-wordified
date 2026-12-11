@@ -781,10 +781,6 @@ tpmanifest
 "
         
 "
-profile
-"
-        
-"
 firstpaint
 "
         
@@ -1166,39 +1162,6 @@ required
 :
 False
 }
-register_test
-(
-)
-class
-ts_paint_heavy
-(
-ts_paint
-)
-:
-    
-"
-"
-"
-    
-ts_paint
-test
-ran
-against
-a
-heavy
--
-user
-profile
-    
-"
-"
-"
-    
-profile
-=
-"
-simple
-"
 register_test
 (
 )
@@ -2172,10 +2135,6 @@ unit
         
 "
 webextensions
-"
-        
-"
-profile
 "
         
 "

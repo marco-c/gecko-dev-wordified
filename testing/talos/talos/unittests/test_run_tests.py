@@ -1941,16 +1941,6 @@ assert
 test
 [
 "
-profile
-"
-]
-is
-None
-    
-assert
-test
-[
-"
 cleanup
 "
 ]

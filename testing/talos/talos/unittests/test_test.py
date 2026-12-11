@@ -464,7 +464,7 @@ items
         
 #
 not
-overriden
+overridden
 Test
 instance
         
@@ -494,7 +494,7 @@ Test
 ]
         
 #
-overriden
+overridden
 Test
 instance
         
@@ -901,10 +901,6 @@ tphero
         
 "
 tpmanifest
-"
-        
-"
-profile
 "
         
 "
