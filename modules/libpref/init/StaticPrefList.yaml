@@ -82323,7 +82323,7 @@ XP_WIN
 )
 value
 :
-IS_NIGHTLY_BUILD
+IS_NIGHTLY_OR_DEV_EDITION
 #
 elif
 defined
