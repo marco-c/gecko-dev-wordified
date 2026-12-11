@@ -10454,6 +10454,11 @@ return
             
 if
 process_output
+and
+not
+self
+.
+timedout
 :
                 
 #
@@ -10476,6 +10481,17 @@ here
 all
 at
 once
+.
+After
+a
+timeout
+killTimeout
+has
+already
+                
+#
+parsed
+it
 .
                 
 self
