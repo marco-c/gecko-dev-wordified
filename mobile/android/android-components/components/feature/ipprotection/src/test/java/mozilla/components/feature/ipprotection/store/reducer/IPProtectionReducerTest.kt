@@ -5179,6 +5179,15 @@ LocationAction
 .
 LocationUpdateFailed
 (
+IPProtectionHandler
+.
+RequestError
+(
+errorCode
+=
+null
+cause
+=
 RuntimeException
 (
 "
@@ -5186,6 +5195,7 @@ unknown
 -
 error
 "
+)
 )
 )
 )
@@ -5249,6 +5259,15 @@ LocationAction
 .
 LocationUpdateFailed
 (
+IPProtectionHandler
+.
+RequestError
+(
+errorCode
+=
+null
+cause
+=
 RuntimeException
 (
 "
@@ -5256,6 +5275,7 @@ unknown
 -
 error
 "
+)
 )
 )
 )

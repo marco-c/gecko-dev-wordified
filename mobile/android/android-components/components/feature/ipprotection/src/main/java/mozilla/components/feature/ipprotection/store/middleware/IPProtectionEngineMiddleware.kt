@@ -2060,7 +2060,9 @@ String
 ?
 )
 :
-Throwable
+IPProtectionHandler
+.
+RequestError
 ?
 =
 suspendCancellableCoroutine
@@ -2093,7 +2095,9 @@ deactivateAwait
 (
 )
 :
-Throwable
+IPProtectionHandler
+.
+RequestError
 ?
 =
 suspendCancellableCoroutine
