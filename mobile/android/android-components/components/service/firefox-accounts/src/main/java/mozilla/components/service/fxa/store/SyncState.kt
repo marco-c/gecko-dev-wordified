@@ -129,6 +129,18 @@ fxa
 .
 sync
 .
+SyncConnectionState
+import
+mozilla
+.
+components
+.
+service
+.
+fxa
+.
+sync
+.
 WorkManagerSyncManager
 /
 *
@@ -218,6 +230,14 @@ ConstellationState
 ?
 =
 null
+val
+syncConnectionState
+:
+SyncConnectionState
+=
+SyncConnectionState
+.
+Uninitialized
 )
 :
 State
@@ -241,7 +261,6 @@ as
 NotInitialized
 ]
 .
-*
 Becomes
 [
 Started
@@ -253,7 +272,6 @@ of
 a
 Sync
 .
-*
 Becomes
 [
 Idle
@@ -276,7 +294,6 @@ encounters
 an
 error
 .
-*
 Becomes
 [
 LoggedOut

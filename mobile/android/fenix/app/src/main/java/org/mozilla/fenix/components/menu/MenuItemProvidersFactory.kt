@@ -1755,6 +1755,9 @@ target
 scope
 =
 menuViewScope
+settings
+=
+settings
 )
 FenixMenuItem
 .
