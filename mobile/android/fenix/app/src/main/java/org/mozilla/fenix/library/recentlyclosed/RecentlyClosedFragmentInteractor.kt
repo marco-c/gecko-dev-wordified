@@ -80,6 +80,18 @@ state
 recover
 .
 TabState
+import
+org
+.
+mozilla
+.
+fenix
+.
+browser
+.
+browsingmode
+.
+BrowsingMode
 /
 *
 *
@@ -237,6 +249,9 @@ Set
 <
 TabState
 >
+mode
+:
+BrowsingMode
 )
 {
 recentlyClosedController
@@ -244,6 +259,7 @@ recentlyClosedController
 handleOpen
 (
 tabs
+mode
 )
 }
 override
