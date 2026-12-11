@@ -45,10 +45,10 @@ xmlparse
 .
 c
 -
-3440
+3735
 9
 +
-3440
+3735
 16
 doContent
 (
@@ -160,10 +160,10 @@ return
 XML_ERROR_RECURSIVE_ENTITY_REF
 ;
 -
-6844
+7103
 7
 +
-6851
+7110
 13
 appendAttributeValue
 (
