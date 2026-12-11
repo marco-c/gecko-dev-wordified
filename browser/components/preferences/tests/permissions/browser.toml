@@ -54,6 +54,13 @@ win
 ]
 [
 "
+browser_notifications_dialog_link
+.
+js
+"
+]
+[
+"
 browser_notifications_do_not_disturb
 .
 js
