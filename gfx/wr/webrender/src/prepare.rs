@@ -3385,10 +3385,13 @@ prim_data
 kind
 ;
 let
+Some
+(
 (
 task_id
 size
 is_opaque
+)
 )
 =
 border_data
@@ -3397,6 +3400,11 @@ update
 (
 frame_state
 )
+else
+{
+return
+;
+}
 ;
 let
 prim_rect
