@@ -71,6 +71,14 @@ plugin
 spidermonkey
 -
 js
+rm
+node_modules
+/
+stylelint
+-
+plugin
+-
+mozilla
 mkdir
 -
 p
