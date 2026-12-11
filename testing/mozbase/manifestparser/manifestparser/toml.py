@@ -4225,6 +4225,8 @@ tomlkit
 items
 import
 Comment
+KeyType
+SingleKey
 String
     
 preamble
@@ -5201,7 +5203,15 @@ new_manifest
 .
 add
 (
+SingleKey
+(
 section
+t
+=
+KeyType
+.
+Basic
+)
 sections
 [
 section
