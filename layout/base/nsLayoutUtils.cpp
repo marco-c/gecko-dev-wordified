@@ -52909,7 +52909,7 @@ nsIFrame
 aSubtreeRoot
 )
 {
-NS_ASSERTION
+MOZ_ASSERT
 (
 aSubtreeRoot
 -
@@ -53049,7 +53049,7 @@ id
 619021
 #
 c29
-NS_ASSERTION
+MOZ_ASSERT
 (
 start
 =
