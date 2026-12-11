@@ -21753,17 +21753,6 @@ sponsored_position
 row
 .
 sponsored_tile_id
-|
-|
-row
-.
-type
-=
-=
-=
-"
-SPOC
-"
 )
 ;
 this
