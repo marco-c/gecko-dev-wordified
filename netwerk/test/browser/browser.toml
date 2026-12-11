@@ -802,13 +802,6 @@ js
 ]
 [
 "
-browser_ai_protocol
-.
-js
-"
-]
-[
-"
 browser_akamai_waf_telemetry
 .
 js
