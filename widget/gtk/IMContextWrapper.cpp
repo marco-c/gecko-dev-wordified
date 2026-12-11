@@ -12405,6 +12405,8 @@ false
 ;
 }
 return
+!
+(
 aIMENotification
 .
 mSelectionChangeData
@@ -12432,6 +12434,7 @@ mDispatchedCompositionString
 .
 Length
 (
+)
 )
 ;
 }
