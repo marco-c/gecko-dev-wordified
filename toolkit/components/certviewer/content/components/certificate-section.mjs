@@ -259,16 +259,6 @@ InfoGroupContainer
 ;
 this
 .
-ready
-=
-Promise
-.
-resolve
-(
-)
-;
-this
-.
 render
 (
 )

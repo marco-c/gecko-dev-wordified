@@ -230,10 +230,6 @@ render
 (
 )
 {
-this
-.
-ready
-=
 RPMSendQuery
 (
 "
