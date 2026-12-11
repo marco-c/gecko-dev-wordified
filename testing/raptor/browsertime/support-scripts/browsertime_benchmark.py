@@ -3392,34 +3392,6 @@ results
 correctionFactor
         
 if
-testname
-.
-startswith
-(
-"
-raptor
--
-kraken
-"
-)
-or
-"
-sunspider
-"
-in
-testname
-:
-            
-return
-sum
-(
-_filter
-(
-vals
-)
-)
-        
-if
 "
 unity
 -
@@ -3980,7 +3952,7 @@ Unit
 unit
 }
 not
-suported
+supported
 "
 )
         

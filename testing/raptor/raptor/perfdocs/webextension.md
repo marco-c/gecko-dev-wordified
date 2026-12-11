@@ -4400,9 +4400,7 @@ raptor
 -
 -
 test
-raptor
--
-sunspider
+speedometer3
 -
 -
 gecko
