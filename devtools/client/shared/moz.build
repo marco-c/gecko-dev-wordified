@@ -171,6 +171,13 @@ classnames
 js
 "
 "
+components
+-
+l10n
+.
+js
+"
+"
 css
 -
 angle

@@ -229,17 +229,6 @@ startup
 .
 properties
 "
-"
-devtools
-/
-client
-/
-locales
-/
-components
-.
-properties
-"
 /
 /
 Used
