@@ -267,7 +267,7 @@ tab
 groups
 strip
 is
-enabled
+shown
 its
 height
 will
@@ -355,14 +355,12 @@ settings
 .
 shouldShowTabStripAtBottom
 val
-shouldShowTabGroupsStrip
+isTabGroupsStripShown
 =
 includeTabGroupsStrip
 &
 &
-settings
-.
-shouldShowTabGroupsStrip
+isTabGroupsStripVisible
 val
 navBarDimen
 =
@@ -472,7 +470,7 @@ tabGroupsStripHeight
 =
 when
 (
-shouldShowTabGroupsStrip
+isTabGroupsStripShown
 )
 {
 true
