@@ -967,6 +967,7 @@ extracted
 page
 text
 .
+export
 const
 MAX_SNIPPET_LENGTH
 =
@@ -2104,6 +2105,7 @@ number
 }
 *
 /
+export
 function
 normalizeAndTruncateText
 (
@@ -2375,6 +2377,7 @@ boolean
 }
 *
 /
+export
 function
 isUsableSearchResult
 (
