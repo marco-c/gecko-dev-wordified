@@ -2721,7 +2721,7 @@ rust
 -
 1
 .
-99
+100
 .
 1
 :
@@ -2730,7 +2730,7 @@ description
 Rust
 1
 .
-99
+100
 .
 1
 source
@@ -2765,7 +2765,7 @@ rust
 /
 revision
 :
-58cf8f9c35b355199727627d07ae34a4e2846d67
+20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
 rust
 -
 nightly
