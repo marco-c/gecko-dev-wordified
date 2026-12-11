@@ -781,7 +781,7 @@ these
 /
 capabilities
 .
-private
+public
 static
 ConnectionType
 getConnectionTypeFromCapabilities
@@ -905,7 +905,7 @@ these
 /
 capabilities
 .
-private
+public
 static
 NetworkStatus
 getNetworkStatusFromCapabilities
