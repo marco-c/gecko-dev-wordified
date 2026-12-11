@@ -1976,7 +1976,7 @@ P
 true
 [
 "
-deriveKey
+deriveBits
 "
 ]
 )

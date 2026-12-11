@@ -1188,7 +1188,7 @@ ECDH_KEY
 false
 [
 "
-deriveKey
+deriveBits
 "
 ]
 )
