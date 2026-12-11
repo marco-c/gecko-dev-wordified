@@ -713,12 +713,6 @@ false
 ;
 TestRunner
 .
-conditionedProfile
-=
-false
-;
-TestRunner
-.
 comparePrefs
 =
 false
