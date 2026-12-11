@@ -925,10 +925,6 @@ Text
 text
 =
 title
-.
-uppercase
-(
-)
 style
 =
 AcornTheme

@@ -500,7 +500,7 @@ R
 .
 string
 .
-unsubmitted_crash_dialog_positive_button
+unsubmitted_crash_dialog_positive_button_3
 )
 private
 fun
@@ -522,7 +522,7 @@ R
 .
 string
 .
-unsubmitted_crash_dialog_negative_button
+unsubmitted_crash_dialog_negative_button_2
 )
 private
 fun
@@ -636,7 +636,7 @@ R
 .
 string
 .
-unsubmitted_crash_requested_by_devs_dialog_never_button
+unsubmitted_crash_requested_by_devs_dialog_never_button_2
 )
 private
 fun

@@ -7160,7 +7160,7 @@ translatable
 false
 "
 >
-Enabled
+ENABLED
 <
 /
 string
@@ -7197,7 +7197,7 @@ translatable
 false
 "
 >
-Disabled
+DISABLED
 <
 /
 string

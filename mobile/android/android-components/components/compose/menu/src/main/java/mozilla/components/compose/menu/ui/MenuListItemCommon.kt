@@ -773,7 +773,7 @@ R
 .
 string
 .
-mozac_menu_item_new_indicator_label
+mozac_menu_item_new_indicator_label_2
 )
 )
 }
