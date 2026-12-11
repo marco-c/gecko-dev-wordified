@@ -559,6 +559,15 @@ py
 "
 frontend
 /
+test_emitter_parallel
+.
+py
+"
+]
+[
+"
+frontend
+/
 test_file_info_reviewers
 .
 py
