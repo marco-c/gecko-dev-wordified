@@ -2967,6 +2967,14 @@ NS_EVENT_MESSAGE
 (
 eScrollend
 )
+NS_EVENT_MESSAGE
+(
+eScrollSnapChange
+)
+NS_EVENT_MESSAGE
+(
+eScrollSnapChanging
+)
 /
 /
 Legacy
