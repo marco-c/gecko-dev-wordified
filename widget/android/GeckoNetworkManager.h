@@ -150,7 +150,7 @@ String
 :
 :
 Param
-aSubType
+aLinkType
 bool
 aIsWifi
 int32_t
@@ -198,7 +198,7 @@ NotifyObservers
 (
 nullptr
 NS_NETWORK_LINK_TYPE_TOPIC
-aSubType
+aLinkType
 -
 >
 ToString
