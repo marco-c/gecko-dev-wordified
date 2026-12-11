@@ -1917,9 +1917,9 @@ this
 _openPreferences
 (
 "
-privacy
+panePermissionsData
 -
-permissions
+notifications
 "
 )
 .
@@ -1957,9 +1957,9 @@ this
 _openPreferences
 (
 "
-privacy
+panePermissionsData
 -
-permissions
+notifications
 "
 )
 .
