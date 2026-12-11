@@ -695,6 +695,13 @@ py
 ]
 [
 "
+test_config_status
+.
+py
+"
+]
+[
+"
 test_confvars
 .
 py
