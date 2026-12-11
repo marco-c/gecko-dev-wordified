@@ -466,6 +466,13 @@ html
 ]
 [
 "
+test_spellcheck_WordSplitState_ClassifyCharacter_recursive_calls
+.
+html
+"
+]
+[
+"
 test_suggest
 .
 html
