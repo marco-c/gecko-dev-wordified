@@ -135,6 +135,30 @@ str
 =
 None
     
+#
+Commands
+run
+after
+the
+install
+by
+install
+method
+.
+    
+post_install
+:
+Optional
+[
+dict
+[
+str
+str
+]
+]
+=
+None
+    
 lang_arg
 :
 Optional
@@ -1350,6 +1374,26 @@ install
 None
 )
         
+post_install
+=
+task
+.
+pop
+(
+"
+post
+-
+install
+"
+{
+}
+)
+.
+get
+(
+method
+)
+        
 fx_cmd
 =
 task
@@ -1628,12 +1672,7 @@ parts
 [
 pre_install
 cmd
-]
-if
-pre_install
-else
-[
-cmd
+post_install
 ]
         
 if
@@ -1679,7 +1718,13 @@ command
 .
 join
 (
+p
+for
+p
+in
 parts
+if
+p
 )
         
 yield
