@@ -223,6 +223,7 @@ param
 -
 -
 ident
+:
 value
 )
 entry
@@ -653,7 +654,7 @@ input
 ;
 input
 .
-expect_comma
+expect_colon
 (
 )
 ?
@@ -662,7 +663,7 @@ expect_comma
 /
 if
 a
-comma
+colon
 exists
 then
 parse
@@ -826,6 +827,7 @@ dest
 write_str
 (
 "
+:
 "
 )
 ?
