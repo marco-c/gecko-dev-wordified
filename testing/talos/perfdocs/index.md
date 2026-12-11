@@ -1919,7 +1919,7 @@ Example
 {
 searchfox
 }
-v8
+kraken
 .
 manifest
 <
@@ -1931,9 +1931,9 @@ talos
 /
 tests
 /
-v8_7
+kraken
 /
-v8
+kraken
 .
 manifest
 >
