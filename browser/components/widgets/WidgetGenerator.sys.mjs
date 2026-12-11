@@ -512,6 +512,7 @@ accepts
 .
 *
 /
+export
 const
 MAX_PROMPT_LENGTH
 =
