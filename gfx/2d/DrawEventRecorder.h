@@ -957,9 +957,8 @@ ReferencePtr
 aUnscaledFont
 )
 {
-NS_ASSERT_OWNINGTHREAD
+ProcessPendingDeletions
 (
-DrawEventRecorderPrivate
 )
 ;
 int32_t
