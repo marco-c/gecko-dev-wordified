@@ -1417,6 +1417,7 @@ param
 {
 name
 }
+:
 light
 -
 dark
@@ -1473,6 +1474,7 @@ param
 tabbar
 -
 background
+:
 light
 -
 dark
@@ -1529,6 +1531,7 @@ param
 toolbar
 -
 background
+:
 light
 -
 dark
@@ -1582,6 +1585,7 @@ param
 toolbar
 -
 background
+:
 light
 -
 dark
@@ -4329,6 +4333,7 @@ param
 tabbar
 -
 background
+:
 light
 -
 dark
@@ -4395,6 +4400,7 @@ param
 {
 name
 }
+:
 light
 -
 dark
