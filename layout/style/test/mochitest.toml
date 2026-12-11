@@ -2246,6 +2246,13 @@ html
 ]
 [
 "
+test_invalidation_stylesheet_attribute
+.
+html
+"
+]
+[
+"
 test_keyframes_rules
 .
 html
