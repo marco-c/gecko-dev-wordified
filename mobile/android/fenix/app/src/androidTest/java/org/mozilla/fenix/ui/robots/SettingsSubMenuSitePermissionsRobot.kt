@@ -75,6 +75,18 @@ Log
 import
 androidx
 .
+compose
+.
+ui
+.
+test
+.
+junit4
+.
+ComposeTestRule
+import
+androidx
+.
 preference
 .
 R
@@ -2015,6 +2027,9 @@ Transition
 fun
 openExceptions
 (
+composeTestRule
+:
+ComposeTestRule
 interact
 :
 SettingsSubMenuSitePermissionsExceptionsRobot
@@ -2155,6 +2170,7 @@ button
 )
 SettingsSubMenuSitePermissionsExceptionsRobot
 (
+composeTestRule
 )
 .
 interact

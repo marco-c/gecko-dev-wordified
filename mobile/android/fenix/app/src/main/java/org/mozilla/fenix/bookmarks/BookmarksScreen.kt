@@ -5501,6 +5501,11 @@ FirefoxTheme
 typography
 .
 headline6
+textAlign
+=
+TextAlign
+.
+Center
 )
 Spacer
 (

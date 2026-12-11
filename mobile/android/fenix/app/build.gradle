@@ -6039,6 +6039,14 @@ libs
 .
 androidx
 .
+paging
+.
+compose
+implementation
+libs
+.
+androidx
+.
 preference
 implementation
 libs

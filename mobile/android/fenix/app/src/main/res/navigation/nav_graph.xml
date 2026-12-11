@@ -10565,15 +10565,6 @@ string
 /
 preference_exceptions
 "
-tools
-:
-layout
-=
-"
-layout
-/
-fragment_site_permissions_exceptions
-"
 >
 <
 action

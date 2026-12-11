@@ -2367,6 +2367,9 @@ openSettingsSubMenuSiteSettings
 }
 .
 openExceptions
+(
+composeTestRule
+)
 {
 verifyExceptionCreated
 (
@@ -2470,6 +2473,9 @@ openSettingsSubMenuSiteSettings
 }
 .
 openExceptions
+(
+composeTestRule
+)
 {
 verifyExceptionCreated
 (
@@ -2577,6 +2583,9 @@ openSettingsSubMenuSiteSettings
 }
 .
 openExceptions
+(
+composeTestRule
+)
 {
 verifyExceptionCreated
 (

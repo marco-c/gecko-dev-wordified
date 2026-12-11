@@ -3157,6 +3157,11 @@ FirefoxTheme
 typography
 .
 body2
+textAlign
+=
+TextAlign
+.
+Center
 )
 }
 }
@@ -3263,6 +3268,11 @@ FirefoxTheme
 typography
 .
 headline6
+textAlign
+=
+TextAlign
+.
+Center
 )
 Spacer
 (
@@ -3309,6 +3319,11 @@ FirefoxTheme
 typography
 .
 body2
+textAlign
+=
+TextAlign
+.
+Center
 )
 }
 }
