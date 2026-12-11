@@ -914,11 +914,9 @@ product
                     
 dependencies
 [
-"
-startup
--
-test
-"
+kind_dep
+.
+label
 ]
 =
 kind_dep
