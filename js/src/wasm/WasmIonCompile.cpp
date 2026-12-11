@@ -2061,13 +2061,6 @@ UseHardFpABI
 (
 )
 ;
-abi
-.
-setUseHardFp
-(
-hardFP
-)
-;
 #
 endif
 }
