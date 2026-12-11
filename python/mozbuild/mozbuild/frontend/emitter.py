@@ -6808,12 +6808,15 @@ defines
                         
 defines
 =
+list
+(
 lib
 .
 defines
 .
 get_defines
 (
+)
 )
                     
 yield
