@@ -15091,12 +15091,6 @@ mPerFrameKey
 aItem
 .
 mBackfaceHidden
-/
-*
-aAntialiased
-*
-/
-false
 provider
 result
 aBuilder
@@ -17923,12 +17917,6 @@ mPerFrameKey
 aItem
 .
 mBackfaceHidden
-/
-*
-aAntialiased
-*
-/
-false
 provider
 drawResult
 aBuilder

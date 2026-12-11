@@ -37406,6 +37406,15 @@ aBuilder
 )
 const
 ;
+static
+bool
+MayBeAnimated
+(
+nsIFrame
+*
+aFrame
+)
+;
 void
 WriteDebugInfo
 (
