@@ -9,13 +9,8 @@ from
 xmltok
 .
 c
-1
--
 3
 times
-depending
-on
-XML_MIN_SIZE
 )
 !
 __

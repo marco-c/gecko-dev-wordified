@@ -501,9 +501,6 @@ define
 INTERNAL_H
 1
 #
-ifndef
-XML_MIN_SIZE
-#
 if
 !
 defined
@@ -526,13 +523,6 @@ __GNUC__
 /
 #
 endif
-#
-endif
-/
-*
-XML_MIN_SIZE
-*
-/
 #
 ifndef
 inline
