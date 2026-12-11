@@ -737,12 +737,6 @@ ALL_HARNESSES
 ]
 )
     
-condprof
-=
-args
-.
-condprof
-    
 trainhop
 =
 args
@@ -791,22 +785,6 @@ args
 reftest
 )
     
-if
-condprof
-:
-        
-harness_requirements
-[
-"
-common
-"
-]
-.
-append
-(
-condprof
-)
-    
 for
 harness
 in
@@ -840,20 +818,6 @@ harness
 append
 (
 pkg_name
-)
-        
-if
-condprof
-:
-            
-harness_requirements
-[
-harness
-]
-.
-append
-(
-condprof
 )
         
 if
