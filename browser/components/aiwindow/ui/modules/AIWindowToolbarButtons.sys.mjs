@@ -2826,7 +2826,7 @@ l10nId
 "
 smartwindow
 -
-monitor
+tasks
 -
 button
 "

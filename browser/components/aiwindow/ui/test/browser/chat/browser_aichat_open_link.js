@@ -3402,9 +3402,9 @@ id
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 watching
 -

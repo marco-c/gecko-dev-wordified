@@ -371,7 +371,7 @@ list
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -382,7 +382,7 @@ create
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -

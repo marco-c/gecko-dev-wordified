@@ -197,11 +197,9 @@ l10n
 formatValue
 (
 "
-ai
+smartwindow
 -
 tasks
--
-alert
 -
 history
 -

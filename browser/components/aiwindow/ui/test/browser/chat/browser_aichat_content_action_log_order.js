@@ -2699,9 +2699,9 @@ l10nId
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 limit
 -

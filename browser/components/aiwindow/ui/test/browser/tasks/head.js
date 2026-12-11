@@ -1548,11 +1548,11 @@ l10n
 id
 =
 "
-ai
+smartwindow
 -
 tasks
 -
-alert
+form
 -
 create
 -
@@ -1726,9 +1726,9 @@ startsWith
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 watching
 "

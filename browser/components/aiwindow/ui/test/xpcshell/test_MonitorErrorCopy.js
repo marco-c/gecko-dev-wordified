@@ -109,7 +109,7 @@ Localization
 (
 [
 "
-preview
+browser
 /
 aiWindow
 .

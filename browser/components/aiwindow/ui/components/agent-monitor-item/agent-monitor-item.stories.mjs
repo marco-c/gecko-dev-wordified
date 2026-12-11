@@ -109,7 +109,7 @@ MozXULElement
 insertFTLIfNeeded
 (
 "
-preview
+browser
 /
 aiWindow
 .

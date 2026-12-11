@@ -1357,7 +1357,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -1441,7 +1441,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -1485,7 +1485,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -1940,7 +1940,7 @@ renderSection
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -1961,11 +1961,11 @@ renderSection
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
-watching
+recent
 "
 recent
 false
@@ -2026,7 +2026,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -2059,7 +2059,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -2099,7 +2099,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -2311,7 +2311,7 @@ atLimit
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -2325,7 +2325,7 @@ limit
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
@@ -2404,7 +2404,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -
