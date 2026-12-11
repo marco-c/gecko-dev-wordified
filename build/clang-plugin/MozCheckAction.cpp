@@ -150,9 +150,8 @@ return
 true
 ;
 }
-DenseMap
+StringMap
 <
-StringRef
 bool
 >
 InThirdPartyPathCache

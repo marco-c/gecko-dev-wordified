@@ -188,6 +188,17 @@ include
 "
 llvm
 /
+ADT
+/
+StringMap
+.
+h
+"
+#
+include
+"
+llvm
+/
 Support
 /
 FileSystem
