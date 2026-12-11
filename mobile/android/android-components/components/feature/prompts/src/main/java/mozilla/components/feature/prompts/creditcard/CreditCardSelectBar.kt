@@ -411,6 +411,16 @@ creditCard
 )
 emitSuccessfulCreditCardAutofillSuccessFact
 (
+cardHasCvv
+=
+!
+creditCard
+.
+cardCvv
+.
+isNullOrEmpty
+(
+)
 )
 }
 }
