@@ -2570,6 +2570,13 @@ tabs
 "
 [
 "
+browser_tab_groups_fitts
+.
+js
+"
+]
+[
+"
 browser_tab_groups_insertAfterCurrent
 .
 js
