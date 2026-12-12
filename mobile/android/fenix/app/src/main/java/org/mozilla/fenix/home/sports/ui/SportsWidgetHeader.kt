@@ -550,7 +550,7 @@ layout
 .
 space
 .
-static150
+static200
 )
 verticalAlignment
 =

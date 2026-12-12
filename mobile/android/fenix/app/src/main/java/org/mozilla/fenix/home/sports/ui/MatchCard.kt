@@ -642,16 +642,6 @@ label
 state
 .
 label
-modifier
-=
-Modifier
-.
-padding
-(
-horizontal
-=
-MatchContentHorizontalPadding
-)
 pageNumber
 =
 pageNumber
