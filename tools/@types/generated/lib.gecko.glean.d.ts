@@ -83219,6 +83219,10 @@ bookmarksCount
 :
 GleanCustomDistribution
 ;
+connectionOpen
+:
+GleanDualLabeledCounter
+;
 databaseFaviconsFilesize
 :
 GleanMemoryDistribution
