@@ -88,13 +88,6 @@ MOZ_SRC_FILES
 =
 [
 "
-IPPL10nHelper
-.
-sys
-.
-mjs
-"
-"
 IPPOnboardingMessageHelper
 .
 sys
