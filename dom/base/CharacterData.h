@@ -1497,6 +1497,7 @@ GetNameSpaceElement
 )
 final
 ;
+virtual
 nsresult
 SetTextInternal
 (
