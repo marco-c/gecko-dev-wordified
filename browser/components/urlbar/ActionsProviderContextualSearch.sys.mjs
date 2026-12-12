@@ -2069,6 +2069,16 @@ let
 rows
 =
 await
+lazy
+.
+PlacesUtils
+.
+runInLargeCacheDBCriticalSection
+(
+(
+)
+=
+>
 db
 .
 executeCached
@@ -2154,6 +2164,7 @@ LIMIT
 {
 host
 }
+)
 )
 ;
 let
