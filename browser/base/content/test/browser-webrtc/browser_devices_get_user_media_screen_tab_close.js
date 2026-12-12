@@ -277,7 +277,7 @@ ok
 (
 browser
 .
-_sharingState
+sharingState
 .
 webRTC
 .
@@ -418,7 +418,7 @@ gBrowser
 .
 selectedBrowser
 .
-_sharingState
+sharingState
 ?
 .
 webRTC

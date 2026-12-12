@@ -139,7 +139,7 @@ is
 (
 browser
 .
-_sharingState
+sharingState
 undefined
 "
 No
@@ -198,7 +198,7 @@ deepEqual
 (
 browser
 .
-_sharingState
+sharingState
 {
 webRTC
 :
@@ -265,7 +265,7 @@ deepEqual
 (
 browser
 .
-_sharingState
+sharingState
 {
 webRTC
 :
@@ -340,7 +340,7 @@ deepEqual
 (
 browser
 .
-_sharingState
+sharingState
 {
 geo
 :
@@ -413,7 +413,7 @@ deepEqual
 (
 browser
 .
-_sharingState
+sharingState
 {
 geo
 :
@@ -482,7 +482,7 @@ deepEqual
 (
 browser
 .
-_sharingState
+sharingState
 {
 geo
 :

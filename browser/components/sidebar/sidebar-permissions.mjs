@@ -987,7 +987,7 @@ this
 contentBrowser
 ?
 .
-_sharingState
+sharingState
 )
 {
 this
@@ -995,7 +995,7 @@ this
 #
 contentBrowser
 .
-_sharingState
+sharingState
 =
 {
 }

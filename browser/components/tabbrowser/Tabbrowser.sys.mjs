@@ -16540,11 +16540,11 @@ periods
 .
 aBrowser
 .
-_sharingState
+sharingState
 =
 aBrowser
 .
-_sharingState
+sharingState
 ?
 .
 webRTC
@@ -16615,7 +16615,7 @@ a
 browser
 '
 s
-_sharingState
+sharingState
 and
 updates
 *
@@ -16701,7 +16701,7 @@ state
 *
 param
 {
-object
+WebRTCSharingState
 }
 [
 aState
@@ -16823,7 +16823,7 @@ if
 (
 aBrowser
 .
-_sharingState
+sharingState
 =
 =
 null
@@ -16831,7 +16831,7 @@ null
 {
 aBrowser
 .
-_sharingState
+sharingState
 =
 {
 }
@@ -16839,7 +16839,7 @@ _sharingState
 }
 aBrowser
 .
-_sharingState
+sharingState
 =
 Object
 .
@@ -16847,7 +16847,7 @@ assign
 (
 aBrowser
 .
-_sharingState
+sharingState
 aState
 )
 ;
@@ -16875,7 +16875,7 @@ serial
 =
 aBrowser
 .
-_sharingState
+sharingState
 ;
 /
 /
@@ -17140,12 +17140,12 @@ assign
 }
 browser
 .
-_sharingState
+sharingState
 &
 &
 browser
 .
-_sharingState
+sharingState
 .
 webRTC
 )
@@ -45290,7 +45290,7 @@ selectedTab
 &
 browser
 .
-_sharingState
+sharingState
 ?
 .
 webRTC
@@ -49898,11 +49898,11 @@ sharing
 ;
 ourBrowser
 .
-_sharingState
+sharingState
 =
 otherBrowser
 .
-_sharingState
+sharingState
 ;
 lazy
 .
@@ -52338,7 +52338,7 @@ aTab
 .
 linkedBrowser
 .
-_sharingState
+sharingState
 ?
 .
 webRTC

@@ -2785,7 +2785,7 @@ tabA
 .
 linkedBrowser
 .
-_sharingState
+sharingState
 ?
 .
 serial
@@ -2806,7 +2806,7 @@ tabB
 .
 linkedBrowser
 .
-_sharingState
+sharingState
 ?
 .
 serial

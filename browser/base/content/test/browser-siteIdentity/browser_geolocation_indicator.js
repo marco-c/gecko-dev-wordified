@@ -1916,7 +1916,7 @@ sharingState
 =
 browser
 .
-_sharingState
+sharingState
 ;
 return
 (

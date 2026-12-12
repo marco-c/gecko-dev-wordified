@@ -4018,7 +4018,7 @@ sharingState
 =
 browser
 .
-_sharingState
+sharingState
 ?
 .
 webRTC
