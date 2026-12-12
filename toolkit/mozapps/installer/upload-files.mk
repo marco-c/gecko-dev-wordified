@@ -215,7 +215,10 @@ call
 py_action
 package
 (
-MOZ_PKG_FORMAT
+notdir
+(
+PACKAGE
+)
 )
 \
 -
