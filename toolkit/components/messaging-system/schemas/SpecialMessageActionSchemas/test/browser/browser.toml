@@ -422,6 +422,13 @@ js
 ]
 [
 "
+browser_sma_set_ai_control_default
+.
+js
+"
+]
+[
+"
 browser_sma_set_bookmarks_toolbar_visibility
 .
 js
