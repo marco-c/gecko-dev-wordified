@@ -2643,14 +2643,6 @@ webgl
 motionmark_webgl
 )
 )
--
-[
-stylebench
-]
-(
-#
-stylebench
-)
 #
 #
 #
