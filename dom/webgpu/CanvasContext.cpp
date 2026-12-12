@@ -1077,7 +1077,7 @@ n
 "
 "
 missing
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 dmabuf
 format
 "

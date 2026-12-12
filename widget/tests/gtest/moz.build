@@ -371,7 +371,7 @@ CXXFLAGS
 CONFIG
 [
 "
-MOZ_GBM_CFLAGS
+MOZ_LIBDRM_CFLAGS
 "
 ]
 if
@@ -397,7 +397,7 @@ not
 CONFIG
 [
 "
-MOZ_SYSTEM_GBM
+MOZ_SYSTEM_LIBDRM
 "
 ]
 :
@@ -409,10 +409,11 @@ LOCAL_INCLUDES
 /
 third_party
 /
-gbm
+drm
 /
-gbm
+drm
 /
+include
 "
 ]
 DisableStlWrapping

@@ -81,6 +81,15 @@ h
 #
 include
 <
+libdrm
+/
+drm_fourcc
+.
+h
+>
+#
+include
+<
 sys
 /
 mman
@@ -1193,7 +1202,7 @@ GetFormat
 (
 )
 :
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 ;
 buffer
 -
