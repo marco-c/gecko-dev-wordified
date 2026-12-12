@@ -348,6 +348,13 @@ js
 ]
 [
 "
+browser_opentabs_sidebar_tab_groups
+.
+js
+"
+]
+[
+"
 browser_places_sidebar
 .
 js
