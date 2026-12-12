@@ -67,6 +67,12 @@ settings
 .
 account
 import
+android
+.
+annotation
+.
+SuppressLint
+import
 androidx
 .
 lifecycle
@@ -295,7 +301,7 @@ ExperimentalCoroutinesApi
 :
 class
 )
-Suppress
+SuppressLint
 (
 "
 NoDispatchersSetMainInTests

@@ -67,6 +67,12 @@ browser
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 app
 .
 Application
@@ -467,7 +473,7 @@ behavior
 to
 test
 .
-Suppress
+SuppressLint
 (
 "
 NoSystemCurrentTimeMillis

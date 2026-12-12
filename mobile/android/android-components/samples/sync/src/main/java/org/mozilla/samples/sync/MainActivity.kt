@@ -67,6 +67,12 @@ sync
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 os
 .
 Bundle
@@ -755,7 +761,9 @@ behavior
 to
 test
 .
-Suppress
+delegate
+:
+SuppressLint
 (
 "
 NoSystemCurrentTimeMillis

@@ -69,6 +69,12 @@ adapter
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 view
 .
 LayoutInflater
@@ -560,7 +566,7 @@ newItem
 :
 :
 class
-Suppress
+SuppressLint
 (
 "
 DiffUtilEquals

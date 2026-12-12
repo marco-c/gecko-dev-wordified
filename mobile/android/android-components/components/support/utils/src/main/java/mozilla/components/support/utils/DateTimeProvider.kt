@@ -65,6 +65,12 @@ support
 .
 utils
 import
+android
+.
+annotation
+.
+SuppressLint
+import
 java
 .
 time
@@ -94,11 +100,11 @@ useful
 for
 separating
 the
-*
 implementation
 of
 getting
 date
+*
 and
 time
 from
@@ -112,7 +118,6 @@ it
 easier
 to
 test
-*
 the
 code
 that
@@ -127,7 +132,6 @@ interface
 DateTimeProvider
 {
 /
-*
 *
 *
 Get
@@ -147,7 +151,6 @@ LocalDate
 /
 *
 *
-*
 Get
 the
 current
@@ -163,7 +166,6 @@ currentZoneId
 :
 ZoneId
 /
-*
 *
 *
 Get
@@ -183,7 +185,6 @@ currentTimeMillis
 Long
 }
 /
-*
 *
 *
 The
@@ -265,7 +266,7 @@ call
 is
 intentional
 .
-Suppress
+SuppressLint
 (
 "
 NoSystemCurrentTimeMillis

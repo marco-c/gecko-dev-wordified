@@ -69,6 +69,12 @@ ui
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 app
 .
 Dialog
@@ -237,7 +243,6 @@ getParcelableCompat
 /
 *
 *
-*
 The
 dialog
 warns
@@ -254,7 +259,6 @@ cancellation
 of
 active
 private
-*
 downloads
 .
 *
@@ -581,10 +585,13 @@ MATCH_PARENT
 Suppress
 (
 "
-InflateParams
-"
-"
 NestedBlockDepth
+"
+)
+SuppressLint
+(
+"
+InflateParams
 "
 )
 private
@@ -910,6 +917,7 @@ DownloadCancelDialogFragment
 ]
 .
 *
+*
 param
 downloadCount
 The
@@ -1113,7 +1121,6 @@ downloads
 cancellation
 dialog
 .
-*
 Note
 that
 for
@@ -1123,8 +1130,8 @@ positiveButtonRadius
 to
 be
 applied
-*
 specifying
+*
 [
 positiveButtonBackgroundColor
 ]
@@ -1183,7 +1190,6 @@ null
 :
 Parcelable
 /
-*
 *
 *
 The

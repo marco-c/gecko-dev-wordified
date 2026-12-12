@@ -67,6 +67,12 @@ ext
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 graphics
 .
 ColorFilter
@@ -227,7 +233,7 @@ colorFilter
 }
 }
 }
-Suppress
+SuppressLint
 (
 "
 RestrictedApi

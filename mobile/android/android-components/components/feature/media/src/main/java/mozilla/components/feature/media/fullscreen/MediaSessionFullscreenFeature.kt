@@ -69,6 +69,12 @@ fullscreen
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 app
 .
 Activity
@@ -199,7 +205,6 @@ feature
 .
 LifecycleAwareFeature
 /
-*
 *
 *
 Feature
@@ -408,7 +413,7 @@ state
 }
 }
 }
-Suppress
+SuppressLint
 (
 "
 SourceLockedOrientationActivity

@@ -67,6 +67,12 @@ utils
 .
 ext
 import
+android
+.
+annotation
+.
+SuppressLint
+import
 androidx
 .
 activity
@@ -91,7 +97,6 @@ app
 .
 Fragment
 /
-*
 *
 *
 Requests
@@ -199,11 +204,11 @@ reducing
 verbosity
 when
 accessing
-*
 dimension
 values
 from
 a
+*
 [
 Fragment
 ]
@@ -232,7 +237,7 @@ resource
 .
 *
 /
-Suppress
+SuppressLint
 (
 "
 Resources

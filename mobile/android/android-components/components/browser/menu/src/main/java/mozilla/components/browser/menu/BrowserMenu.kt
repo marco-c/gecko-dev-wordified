@@ -67,6 +67,12 @@ menu
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 graphics
 .
 Color
@@ -434,7 +440,7 @@ visible
 .
 *
 /
-Suppress
+SuppressLint
 (
 "
 InflateParams

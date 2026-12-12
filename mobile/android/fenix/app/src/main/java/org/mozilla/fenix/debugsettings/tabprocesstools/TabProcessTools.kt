@@ -69,6 +69,12 @@ tabprocesstools
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 content
 .
 Context
@@ -512,7 +518,7 @@ val
 COLOR_OTHER
 =
 0x22888888
-Suppress
+SuppressLint
 (
 "
 NewApi

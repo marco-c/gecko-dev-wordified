@@ -75,6 +75,12 @@ ValueAnimator
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 content
 .
 Context
@@ -1588,7 +1594,7 @@ false
 return
 expandedHeight
 }
-Suppress
+SuppressLint
 (
 "
 WrongCall
