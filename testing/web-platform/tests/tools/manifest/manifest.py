@@ -1247,26 +1247,7 @@ None
                 
 source_file
 =
-SourceFile
-(
-self
-.
-tests_root
-                                         
-path
-                                         
-self
-.
-url_base
-                                         
-file_hash
-)
-                
-hash_changed
-:
-bool
-=
-False
+None
                 
 if
 not
@@ -1278,6 +1259,23 @@ file_hash
 is
 None
 :
+                        
+source_file
+=
+SourceFile
+(
+self
+.
+tests_root
+                                                 
+path
+                                                 
+self
+.
+url_base
+                                                 
+file_hash
+)
                         
 file_hash
 =
@@ -1313,15 +1311,13 @@ path_parts
                     
 if
 old_hash
-!
+=
 =
 file_hash
 :
                         
-hash_changed
-=
-True
-                        
+continue
+                    
 del
 data
 [
@@ -1332,11 +1328,28 @@ path_parts
 ]
                 
 if
-is_new
-or
-hash_changed
+source_file
+is
+None
 :
                     
+source_file
+=
+SourceFile
+(
+self
+.
+tests_root
+                                             
+path
+                                             
+self
+.
+url_base
+                                             
+file_hash
+)
+                
 to_update
 .
 append
