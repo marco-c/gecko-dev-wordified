@@ -14,6 +14,13 @@ js
 ]
 [
 "
+test_ai_l10n
+.
+js
+"
+]
+[
+"
 test_ipv6_host_literal
 .
 js
