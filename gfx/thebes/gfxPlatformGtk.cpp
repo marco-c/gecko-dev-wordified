@@ -1543,7 +1543,7 @@ aFeature
 if
 (
 !
-GdkIsWaylandDisplay
+IsWaylandDisplay
 (
 )
 )
@@ -2011,7 +2011,7 @@ Wayland
 .
 if
 (
-GdkIsWaylandDisplay
+IsWaylandDisplay
 (
 )
 &
