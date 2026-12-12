@@ -373,11 +373,6 @@ NavigatorHWConcurrencyTiered
 number
 ;
 let
-WebGLRandomization
-:
-number
-;
-let
 EfficientCanvasRandomization
 :
 number
