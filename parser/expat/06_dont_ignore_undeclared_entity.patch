@@ -45,10 +45,10 @@ xmlparse
 .
 c
 -
-3735
+3789
 9
 +
-3735
+3789
 16
 doContent
 (
@@ -160,10 +160,10 @@ return
 XML_ERROR_RECURSIVE_ENTITY_REF
 ;
 -
-7103
+7631
 7
 +
-7110
+7638
 13
 appendAttributeValue
 (
@@ -173,7 +173,7 @@ const
 ENCODING
 *
 enc
-XML_Bool
+bool
 isCdata
 if
 (
