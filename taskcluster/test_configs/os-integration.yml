@@ -545,10 +545,6 @@ service
 -
 worker
 -
-startup
--
-geckoview
--
 kind
 :
 browsertime
@@ -764,3 +760,6 @@ kind
 startup
 -
 test
+shipping_product
+:
+firefox
