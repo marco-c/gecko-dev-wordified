@@ -765,6 +765,9 @@ collection
 fileName
 =
 fileName
+includePending
+=
+true
 )
 if
 (

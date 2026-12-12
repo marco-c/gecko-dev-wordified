@@ -745,6 +745,9 @@ fileExists
 (
 directoryPath
 newName
+includePending
+=
+true
 )
 )
 {

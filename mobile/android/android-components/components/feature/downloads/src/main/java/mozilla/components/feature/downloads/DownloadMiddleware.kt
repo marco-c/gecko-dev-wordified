@@ -908,6 +908,9 @@ fileName
 download
 .
 fileName
+includePending
+=
+true
 )
 if
 (
@@ -1267,6 +1270,9 @@ fileName
 download
 .
 fileName
+includePending
+=
+true
 )
 &
 &
