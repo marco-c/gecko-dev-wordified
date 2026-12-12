@@ -16452,6 +16452,11 @@ buffer
 )
 ;
 }
+zwp_linux_buffer_params_v1_destroy
+(
+params
+)
+;
 return
 buffer
 ;
