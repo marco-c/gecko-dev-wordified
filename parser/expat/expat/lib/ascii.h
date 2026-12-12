@@ -133,6 +133,8 @@ Copyright
 c
 )
 2017
+-
+2026
 Sebastian
 Pipping
 <
@@ -630,6 +632,10 @@ ASCII_EQUALS
 define
 ASCII_GT
 0x3E
+#
+define
+ASCII_QUEST
+0x3F
 #
 define
 ASCII_LSQB

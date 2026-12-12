@@ -7931,7 +7931,7 @@ atts
 *
 /
 static
-int
+size_t
 PREFIX
 (
 getAtts
@@ -7945,7 +7945,7 @@ const
 char
 *
 ptr
-int
+size_t
 attsMax
 ATTRIBUTE
 *
@@ -7962,7 +7962,7 @@ state
 =
 inName
 ;
-int
+size_t
 nAtts
 =
 0
