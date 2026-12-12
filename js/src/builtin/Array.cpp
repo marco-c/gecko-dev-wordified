@@ -10921,7 +10921,7 @@ zone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

@@ -23538,7 +23538,7 @@ if
 cellZone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

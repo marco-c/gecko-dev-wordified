@@ -11470,7 +11470,7 @@ if
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

@@ -8609,7 +8609,7 @@ atomsZone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -28707,7 +28707,7 @@ MOZ_ASSERT
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -28728,7 +28728,7 @@ MOZ_ASSERT
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -28771,7 +28771,7 @@ MOZ_ASSERT
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

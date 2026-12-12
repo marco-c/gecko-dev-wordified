@@ -6038,6 +6038,18 @@ offsetOfZoneNeedsMarkingBarrier
 )
 )
 ;
+const
+uint32_t
+incrementalFlag
+=
+uint32_t
+(
+Zone
+:
+:
+Incremental
+)
+;
 #
 ifdef
 DEBUG
@@ -6104,7 +6116,7 @@ NonZero
 needsBarrierAddr
 Imm32
 (
-0x1
+incrementalFlag
 )
 &
 copySet
@@ -6116,7 +6128,7 @@ Zero
 zoneAddr
 Imm32
 (
-0x1
+incrementalFlag
 )
 &
 ok
@@ -6140,7 +6152,7 @@ NonZero
 zoneAddr
 Imm32
 (
-0x1
+incrementalFlag
 )
 &
 ok
@@ -6190,7 +6202,7 @@ cond
 needsBarrierAddr
 Imm32
 (
-0x1
+incrementalFlag
 )
 label
 )

@@ -4502,7 +4502,7 @@ return
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 &

@@ -7155,7 +7155,7 @@ if
 shadowZone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -8798,7 +8798,7 @@ shadowZone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -9009,7 +9009,7 @@ shadowZone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

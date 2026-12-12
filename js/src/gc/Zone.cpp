@@ -3819,7 +3819,7 @@ delegate
 ;
 MOZ_ASSERT
 (
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
