@@ -2766,6 +2766,13 @@ tabs
 "
 [
 "
+browser_tab_moved_while_opening
+.
+js
+"
+]
+[
+"
 browser_tab_note_preview
 .
 js
