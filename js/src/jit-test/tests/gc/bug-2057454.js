@@ -1,14 +1,8 @@
-gczeal
-(
-0
-)
-;
 try
 {
 grayRoot
 (
 )
-;
 }
 catch
 {
@@ -64,10 +58,7 @@ Sweep
 (
 )
 )
-{
 gcslice
 (
 1000
 )
-;
-}
