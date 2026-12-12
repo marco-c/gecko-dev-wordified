@@ -27,7 +27,6 @@ taskcluster
 -
 taskgraph
 [
-orjson
 load
 -
 image
