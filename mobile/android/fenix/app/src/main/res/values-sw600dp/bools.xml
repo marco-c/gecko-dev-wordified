@@ -143,7 +143,6 @@ tools
 ignore
 =
 "
-MissingDefaultResource
 UnusedResources
 "
 >
@@ -171,7 +170,6 @@ tools
 ignore
 =
 "
-MissingDefaultResource
 UnusedResources
 "
 >

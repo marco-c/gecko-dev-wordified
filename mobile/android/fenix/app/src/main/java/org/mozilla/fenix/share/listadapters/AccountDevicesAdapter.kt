@@ -142,7 +142,6 @@ be
 shared
 to
 .
-*
 May
 also
 display
@@ -155,6 +154,7 @@ device
 or
 send
 to
+*
 all
 devices
 .
@@ -317,12 +317,6 @@ oldItem
 =
 newItem
 }
-Suppress
-(
-"
-DiffUtilEquals
-"
-)
 override
 fun
 areContentsTheSame
@@ -342,7 +336,6 @@ newItem
 }
 }
 /
-*
 *
 *
 Different

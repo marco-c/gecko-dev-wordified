@@ -1633,12 +1633,6 @@ widthSpec
 heightSpec
 )
 }
-Suppress
-(
-"
-WrongCall
-"
-)
 VisibleForTesting
 /
 /

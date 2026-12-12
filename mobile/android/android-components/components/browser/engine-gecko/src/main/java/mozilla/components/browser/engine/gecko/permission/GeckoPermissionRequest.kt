@@ -1565,12 +1565,6 @@ mapVideoPermission
 mediaSource
 )
 }
-Suppress
-(
-"
-SwitchIntDef
-"
-)
 private
 fun
 mapAudioPermission
@@ -1644,12 +1638,6 @@ mediaSource
 name
 )
 }
-Suppress
-(
-"
-SwitchIntDef
-"
-)
 private
 fun
 mapVideoPermission

@@ -2831,13 +2831,6 @@ translatable
 "
 false
 "
-tools
-:
-ignore
-=
-"
-BrandUsage
-"
 >
 Firefox
 Suggest
@@ -7336,13 +7329,6 @@ name
 =
 "
 app_name_firefox
-"
-tools
-:
-ignore
-=
-"
-BrandUsage
 "
 >
 Firefox

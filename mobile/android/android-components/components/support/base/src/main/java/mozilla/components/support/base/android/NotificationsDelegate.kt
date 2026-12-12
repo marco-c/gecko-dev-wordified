@@ -731,9 +731,6 @@ invoke
 SuppressLint
 (
 "
-MissingPermission
-"
-"
 NotifyUsage
 "
 )

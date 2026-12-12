@@ -379,9 +379,6 @@ Suppress
 "
 TooGenericExceptionCaught
 "
-"
-ApplySharedPref
-"
 )
 fun
 bind
