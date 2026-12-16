@@ -78793,7 +78793,7 @@ name
 wrex_widget_onboarding_description
 "
 >
-Consegu
+Recib
 actualizaciones
 de
 partidos
@@ -78832,7 +78832,7 @@ name
 wrex_widget_get_started
 "
 >
-Comenzar
+Empezar
 <
 /
 string
@@ -78922,7 +78922,7 @@ Hasta
 el
 pr
 ximo
-saque
+puntapi
 inicial
 <
 /
@@ -78980,11 +78980,13 @@ name
 wrex_widget_offboarding_description
 "
 >
-Verificar
-la
+Volv
+cuando
+llegue
+el
 pr
-xima
-coincidencia
+ximo
+partido
 <
 /
 string
