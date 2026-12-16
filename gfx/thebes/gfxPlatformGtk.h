@@ -369,7 +369,7 @@ aOut
 override
 ;
 bool
-CheckWaylandAndDmabuf
+CheckDmabuf
 (
 mozilla
 :
