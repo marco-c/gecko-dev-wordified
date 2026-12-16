@@ -162,6 +162,8 @@ pass
 splits
 :
 -
+diagnostic
+-
 tree
 -
 stable
@@ -227,8 +229,6 @@ result
 pass
 splits
 :
--
-diagnostic
 -
 tree
 -
