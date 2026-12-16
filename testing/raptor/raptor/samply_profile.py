@@ -2853,6 +2853,22 @@ self
 macosx_sdk
 :
             
+#
+The
+system
+linker
+may
+not
+recognize
+newer
+SDK
+targets
+like
+arm64e
+.
+x1
+.
+            
 cmd
 .
 extend
@@ -2868,6 +2884,14 @@ self
 .
 macosx_sdk
 )
+"
+-
+fuse
+-
+ld
+=
+lld
+"
 ]
 )
         

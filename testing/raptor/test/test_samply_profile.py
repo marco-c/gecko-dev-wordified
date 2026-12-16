@@ -3153,6 +3153,15 @@ profiler
 .
 macosx_sdk
 )
+            
+"
+-
+fuse
+-
+ld
+=
+lld
+"
         
 ]
     
@@ -3236,6 +3245,22 @@ assert
 "
 -
 isysroot
+"
+not
+in
+calls
+[
+0
+]
+    
+assert
+"
+-
+fuse
+-
+ld
+=
+lld
 "
 not
 in
