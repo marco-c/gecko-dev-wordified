@@ -1302,6 +1302,16 @@ result
 if
 (
 hasHelpUrl
+|
+|
+UrlbarPrefs
+.
+get
+(
+"
+resultTargetMenuFeatureGate
+"
+)
 )
 {
 Assert
@@ -1311,8 +1321,6 @@ ok
 button
 "
 Row
-with
-helpUrl
 has
 a
 help

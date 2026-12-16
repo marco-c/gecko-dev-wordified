@@ -1100,7 +1100,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 #
 Shown
 in
@@ -7630,7 +7630,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 #
 This
 a11y
@@ -8120,7 +8120,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 urlbar
 -
 result
@@ -8650,7 +8650,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 #
 This
 accessibility
@@ -9820,7 +9820,7 @@ searches
 label
 =
 Recent
-Searches
+searches
 #
 A
 label
@@ -9943,7 +9943,7 @@ searches
 .
 accesskey
 =
-n
+o
 #
 #
 Reader

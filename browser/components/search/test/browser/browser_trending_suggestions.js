@@ -700,7 +700,7 @@ openResultMenuAndPressAccesskey
 (
 window
 "
-n
+o
 "
 {
 resultIndex

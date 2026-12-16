@@ -238,7 +238,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 firefox
 -
 suggest
@@ -267,7 +267,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 #
 #
 These
@@ -1927,7 +1927,7 @@ suggestions
 .
 accesskey
 =
-n
+o
 #
 This
 string
@@ -2363,7 +2363,7 @@ searches
 .
 accesskey
 =
-n
+o
 #
 A
 checkbox
