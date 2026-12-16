@@ -61,7 +61,7 @@ mozilla
 .
 components
 .
-service
+concept
 .
 fxa
 /

@@ -181,6 +181,16 @@ components
 .
 concept
 .
+fxa
+.
+FxaService
+import
+mozilla
+.
+components
+.
+concept
+.
 sync
 .
 AccountEventsObserver
