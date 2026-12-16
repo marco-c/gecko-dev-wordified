@@ -9114,6 +9114,10 @@ hasAnnotationStart
 )
 )
 {
+result
+.
+calendar
+=
 MOZ_TRY
 (
 annotations
