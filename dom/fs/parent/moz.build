@@ -115,6 +115,11 @@ FileSystemQuotaClientFactory
 h
 "
 "
+FileSystemSnapshot
+.
+h
+"
+"
 FileSystemWritableFileStreamParent
 .
 h
@@ -176,6 +181,11 @@ cpp
 "
 "
 FileSystemQuotaClientFactory
+.
+cpp
+"
+"
+FileSystemSnapshot
 .
 cpp
 "
