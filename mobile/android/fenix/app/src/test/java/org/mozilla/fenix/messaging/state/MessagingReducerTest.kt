@@ -421,15 +421,6 @@ createMessage
 id
 :
 String
-action
-:
-String
-=
-"
-action
--
-1
-"
 surface
 :
 MessageSurfaceId
@@ -454,9 +445,6 @@ surface
 =
 surface
 )
-action
-=
-action
 style
 =
 StyleData

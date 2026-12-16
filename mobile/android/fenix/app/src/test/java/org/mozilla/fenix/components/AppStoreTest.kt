@@ -971,9 +971,6 @@ FenixMessageSurfaceId
 .
 HOMESCREEN
 )
-"
-action
-"
 mockk
 (
 )

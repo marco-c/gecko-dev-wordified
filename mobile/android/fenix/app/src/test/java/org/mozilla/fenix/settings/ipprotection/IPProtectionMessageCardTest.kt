@@ -900,10 +900,6 @@ id
 data
 =
 data
-action
-=
-"
-"
 style
 =
 StyleData

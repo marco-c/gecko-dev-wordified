@@ -562,13 +562,6 @@ FenixMessageSurfaceId
 .
 MICROSURVEY
 )
-action
-=
-"
-action
--
-1
-"
 style
 =
 StyleData

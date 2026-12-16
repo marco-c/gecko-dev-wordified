@@ -873,9 +873,6 @@ key
 :
 return
 null
-val
-action
-=
 if
 (
 !
@@ -911,12 +908,6 @@ actions
 :
 return
 null
-}
-else
-{
-"
-CONTROL_ACTION
-"
 }
 val
 triggerIfAll
@@ -983,9 +974,6 @@ key
 data
 =
 message
-action
-=
-action
 style
 =
 style

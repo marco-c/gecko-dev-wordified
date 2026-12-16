@@ -1493,11 +1493,6 @@ id
 "
 message2
 "
-action
-=
-"
-action2
-"
 )
 /
 /
@@ -2782,13 +2777,6 @@ relaxed
 =
 true
 )
-action
-:
-String
-=
-"
-action
-"
 styleData
 :
 StyleData
@@ -2825,7 +2813,6 @@ Message
 (
 messageId
 data
-action
 styleData
 triggers
 except

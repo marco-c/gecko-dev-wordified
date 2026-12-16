@@ -897,10 +897,6 @@ message
 data
 =
 data
-action
-=
-"
-"
 style
 =
 StyleData

@@ -1370,11 +1370,6 @@ ID
 data
 =
 messageData
-action
-=
-"
-action
-"
 style
 =
 StyleData
