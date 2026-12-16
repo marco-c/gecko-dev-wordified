@@ -81,6 +81,10 @@ path
 as
 mozpath
 from
+mozfile
+import
+json
+from
 mozbuild
 .
 backend
@@ -967,9 +971,6 @@ filename
 }
 )
         
-import
-json
-        
 outputfile
 =
 self
@@ -997,7 +998,7 @@ db
 jsonout
 indent
 =
-0
+2
 )
     
 def
