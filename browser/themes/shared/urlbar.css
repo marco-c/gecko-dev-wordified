@@ -3664,15 +3664,6 @@ text
 color
 )
 ;
-}
-media
-not
-(
-forced
--
-colors
-)
-{
 -
 -
 toolbar
