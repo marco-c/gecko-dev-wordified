@@ -332,6 +332,17 @@ MozTabbrowserTabGroupMenu
 extends
 MozXULElement
 {
+/
+*
+*
+type
+{
+TabGroupColor
+[
+]
+}
+*
+/
 static
 COLORS
 =
