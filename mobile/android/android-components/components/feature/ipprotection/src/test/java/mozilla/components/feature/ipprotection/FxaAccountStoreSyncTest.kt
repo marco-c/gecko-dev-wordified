@@ -1005,6 +1005,8 @@ onFlowError
 AuthFlowError
 .
 FailedToCompleteAuth
+(
+)
 )
 captureMiddleware
 .

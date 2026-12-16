@@ -2654,6 +2654,7 @@ when
 error
 )
 {
+is
 AuthFlowError
 .
 FailedToBeginAuth
@@ -2665,6 +2666,7 @@ to
 begin
 authentication
 "
+is
 AuthFlowError
 .
 FailedToCompleteAuth

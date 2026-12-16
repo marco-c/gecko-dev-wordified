@@ -1254,6 +1254,8 @@ onFlowError
 AuthFlowError
 .
 FailedToBeginAuth
+(
+)
 )
 assertNull
 (
