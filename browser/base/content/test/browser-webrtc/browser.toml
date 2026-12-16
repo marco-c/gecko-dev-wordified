@@ -953,6 +953,13 @@ js
 ]
 [
 "
+browser_indicator_os_picker
+.
+js
+"
+]
+[
+"
 browser_indicator_popuphiding
 .
 js

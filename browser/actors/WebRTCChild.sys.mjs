@@ -3122,6 +3122,11 @@ scary
 device
 .
 scary
+canRequestOsLevelPrompt
+:
+device
+.
+canRequestOsLevelPrompt
 }
 ;
 }
