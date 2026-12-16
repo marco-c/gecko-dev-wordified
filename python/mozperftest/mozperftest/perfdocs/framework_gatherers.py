@@ -2319,7 +2319,7 @@ task
 "
 ]
                 
-run_on_projects
+attributes
 =
 self
 .
@@ -2330,11 +2330,6 @@ task
 [
 "
 attributes
-"
-]
-[
-"
-run_on_projects
 "
 ]
             
@@ -2352,7 +2347,7 @@ task
 .
 task
                 
-run_on_projects
+attributes
 =
 self
 .
@@ -2361,6 +2356,37 @@ _taskgraph
 task
 ]
 .
+attributes
+            
+#
+AB
+tasks
+run
+the
+tests
+of
+the
+tasks
+they
+derive
+from
+.
+            
+if
+attributes
+.
+get
+(
+"
+ab_task
+"
+)
+:
+                
+continue
+            
+run_on_projects
+=
 attributes
 [
 "
