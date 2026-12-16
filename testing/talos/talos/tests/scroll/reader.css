@@ -110,10 +110,15 @@ main
 {
 margin
 -
-inline
+right
+:
+10px
+;
+margin
+-
+left
 :
 20px
-10px
 ;
 overflow
 :
