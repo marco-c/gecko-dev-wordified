@@ -3,6 +3,13 @@ DEFAULT
 ]
 [
 "
+test_build_newtab_bundles
+.
+py
+"
+]
+[
+"
 test_jogfile_output_key
 .
 py

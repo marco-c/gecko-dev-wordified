@@ -188,9 +188,6 @@ entry_point
 "
 generate_js
 "
-force
-=
-True
 )
 GeneratedFile
 (
@@ -230,9 +227,6 @@ entry_point
 "
 generate_css
 "
-force
-=
-True
 )
 DIRS
 +
