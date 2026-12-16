@@ -2025,6 +2025,13 @@ const
 ColorDepth
 &
 aColorDepth
+const
+Maybe
+<
+ChromaSubsampling
+>
+&
+aChromaSubsampling
 YUVColorSpace
 aYUVColorSpace
 ColorSpace2

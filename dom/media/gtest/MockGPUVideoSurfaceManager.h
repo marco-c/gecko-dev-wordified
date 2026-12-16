@@ -176,6 +176,15 @@ gfx
 :
 ColorDepth
 &
+const
+Maybe
+<
+gfx
+:
+:
+ChromaSubsampling
+>
+&
 gfx
 :
 :

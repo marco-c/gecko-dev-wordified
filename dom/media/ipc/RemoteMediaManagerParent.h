@@ -288,6 +288,16 @@ gfx
 ColorDepth
 &
 aColorDepth
+const
+Maybe
+<
+gfx
+:
+:
+ChromaSubsampling
+>
+&
+aChromaSubsampling
 gfx
 :
 :

@@ -8176,6 +8176,13 @@ const
 ColorDepth
 &
 aColorDepth
+const
+Maybe
+<
+ChromaSubsampling
+>
+&
+aChromaSubsampling
 YUVColorSpace
 aYUVColorSpace
 ColorSpace2
@@ -8250,6 +8257,7 @@ this
 sd
 aSize
 aColorDepth
+aChromaSubsampling
 aYUVColorSpace
 aColorPrimaries
 aTransferFunction
