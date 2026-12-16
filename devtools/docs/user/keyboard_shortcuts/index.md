@@ -2087,7 +2087,7 @@ Up
 :
 kbd
 :
-Alt
+Opt
 +
 :
 kbd
@@ -2125,7 +2125,7 @@ Down
 :
 kbd
 :
-Alt
+Opt
 +
 :
 kbd
@@ -4079,7 +4079,7 @@ kbd
 :
 kbd
 :
-Alt
+Opt
 +
 :
 kbd
@@ -4116,7 +4116,7 @@ kbd
 :
 kbd
 :
-Alt
+Opt
 +
 :
 kbd
@@ -6253,7 +6253,7 @@ Cmd
 :
 kbd
 :
-Option
+Opt
 +
 :
 kbd
