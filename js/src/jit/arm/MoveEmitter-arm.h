@@ -254,8 +254,6 @@ cycleSlot
 (
 uint32_t
 slot
-uint32_t
-subslot
 )
 const
 ;
@@ -333,10 +331,6 @@ slot
 void
 completeCycle
 (
-const
-MoveOperand
-&
-from
 const
 MoveOperand
 &
