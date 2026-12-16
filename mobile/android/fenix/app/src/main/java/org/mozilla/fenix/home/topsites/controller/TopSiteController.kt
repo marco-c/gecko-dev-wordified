@@ -2127,6 +2127,11 @@ isExpanded
 Boolean
 )
 {
+settings
+.
+topSitesExpanded
+=
+isExpanded
 if
 (
 isExpanded
