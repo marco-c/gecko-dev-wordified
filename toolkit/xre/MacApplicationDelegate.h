@@ -126,6 +126,16 @@ gRestartedByOS
 )
 ;
 void
+ActivateMacAppAfterLaunch
+(
+)
+;
+bool
+IsMacAppActivationPending
+(
+)
+;
+void
 InitializeMacApp
 (
 )

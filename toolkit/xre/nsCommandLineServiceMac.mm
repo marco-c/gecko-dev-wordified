@@ -1080,6 +1080,11 @@ frontmostApplication
 ;
 if
 (
+IsMacAppActivationPending
+(
+)
+|
+|
 [
 frontApp
 isEqual

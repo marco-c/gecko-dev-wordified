@@ -2065,6 +2065,15 @@ sShouldActivateAfterLaunch
 true
 ;
 }
+bool
+IsMacAppActivationPending
+(
+)
+{
+return
+sShouldActivateAfterLaunch
+;
+}
 implementation
 MacApplicationDelegate
 -
