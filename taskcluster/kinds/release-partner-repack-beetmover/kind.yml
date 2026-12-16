@@ -198,7 +198,7 @@ subpartner
 /
 v
 {
-release_partner_build_number
+partner_build_number
 }
 /
 {
