@@ -3697,13 +3697,13 @@ consume
 their
 activations
 .
-MOZ_ASSERT
+if
 (
 XRE_IsContentProcess
 (
 )
 )
-;
+{
 ContentChild
 :
 :
@@ -3717,6 +3717,7 @@ SendConsumeHistoryActivation
 top
 )
 ;
+}
 /
 /
 Update
