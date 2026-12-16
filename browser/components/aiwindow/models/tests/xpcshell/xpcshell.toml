@@ -31,6 +31,13 @@ browser
 "
 [
 "
+test_AITask
+.
+js
+"
+]
+[
+"
 test_AuthImplSelector
 .
 js
