@@ -798,6 +798,16 @@ tagPoolAllowed_
 true
 ;
 }
+bool
+tagPoolAllowed
+(
+)
+const
+{
+return
+tagPoolAllowed_
+;
+}
 /
 /
 The
