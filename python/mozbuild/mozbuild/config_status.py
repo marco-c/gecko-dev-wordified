@@ -435,6 +435,9 @@ run
 (
 self
 backends
+diff
+=
+False
 )
 :
         
@@ -539,6 +542,7 @@ BackendPool
 .
 _run_worker
 backend
+diff
 )
                 
 for
@@ -552,27 +556,54 @@ backends
             
 ]
             
-BackendPool
-.
-_run_worker
-(
 backends
 [
 0
 ]
+.
+consume
+(
+BackendPool
+.
+per_process_definitions
 )
             
+summaries
+=
+{
+}
+            
 for
+backend
 future
 in
+zip
+(
+backends
+[
+1
+:
+]
 futures
+)
 :
                 
+summaries
+[
+backend
+]
+backend
+.
+file_diffs
+=
 future
 .
 result
 (
 )
+            
+return
+summaries
     
 staticmethod
     
@@ -595,10 +626,10 @@ def
 _run_worker
 (
 backend
+diff
 )
 :
         
-return
 backend
 .
 consume
@@ -607,6 +638,45 @@ BackendPool
 .
 per_process_definitions
 )
+        
+file_diffs
+=
+{
+}
+        
+if
+diff
+:
+            
+file_diffs
+=
+{
+path
+:
+list
+(
+d
+)
+for
+path
+d
+in
+backend
+.
+file_diffs
+.
+items
+(
+)
+}
+        
+return
+backend
+.
+summary
+(
+)
+file_diffs
 def
 _cpu_time
 (
@@ -1653,6 +1723,11 @@ list
 definitions
 )
     
+summaries
+=
+{
+}
+    
 #
 definitions
 objects
@@ -1804,11 +1879,18 @@ processes
 processes
 )
         
+summaries
+=
 pool
 .
 run
 (
 selected_backends
+diff
+=
+options
+.
+diff
 )
     
 else
@@ -1859,6 +1941,28 @@ selected_backends
 )
 :
         
+if
+obj
+in
+summaries
+:
+            
+print
+(
+summaries
+[
+obj
+]
+file
+=
+sys
+.
+stderr
+)
+        
+else
+:
+            
 summary
 =
 obj
@@ -1866,7 +1970,7 @@ obj
 summary
 (
 )
-        
+            
 print
 (
 summary
@@ -1876,7 +1980,7 @@ sys
 .
 stderr
 )
-        
+            
 execution_time
 +
 =

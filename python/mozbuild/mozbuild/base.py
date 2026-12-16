@@ -8623,8 +8623,23 @@ key
 )
 :
         
+try
+:
+            
 return
 self
 [
 key
 ]
+        
+except
+KeyError
+:
+            
+raise
+AttributeError
+(
+key
+)
+from
+None
