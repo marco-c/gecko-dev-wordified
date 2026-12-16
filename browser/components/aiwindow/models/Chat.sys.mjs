@@ -5654,9 +5654,6 @@ blockedBody
 name
 :
 toolName
-blocked
-:
-blockedError
 }
 )
 ;

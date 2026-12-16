@@ -210,13 +210,6 @@ js
 ]
 [
 "
-browser_chat_search_limit_action_log
-.
-js
-"
-]
-[
-"
 browser_chat_turn_limit
 .
 js
