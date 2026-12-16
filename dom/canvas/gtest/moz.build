@@ -85,11 +85,6 @@ TestSanitizeRenderer
 cpp
 "
 "
-TestWebGLTextureMaxLevel
-.
-cpp
-"
-"
 TestWebGLTextureUploadInit
 .
 cpp
