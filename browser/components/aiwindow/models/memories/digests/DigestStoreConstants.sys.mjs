@@ -109,9 +109,6 @@ unread
 memory_id
 "
 "
-ai_tab_slug
-"
-"
 schedule
 .
 type
