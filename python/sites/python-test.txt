@@ -413,13 +413,6 @@ third_party
 /
 python
 /
-mako
-vendored
-:
-third_party
-/
-python
-/
 mohawk
 vendored
 :
