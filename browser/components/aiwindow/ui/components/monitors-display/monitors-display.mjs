@@ -501,8 +501,6 @@ title
 |
 |
 "
-Untitled
-Monitor
 "
 url
 :
