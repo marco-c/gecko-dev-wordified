@@ -58208,6 +58208,17 @@ return
 false
 ;
 }
+if
+(
+inDeadCode
+(
+)
+)
+{
+return
+true
+;
+}
 return
 callBuiltinModuleFunc
 (
