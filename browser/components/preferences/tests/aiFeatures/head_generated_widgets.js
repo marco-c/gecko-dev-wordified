@@ -207,16 +207,6 @@ aiControls
 true
 ]
 [
-"
-extensions
-.
-ml
-.
-enabled
-"
-true
-]
-[
 DEFAULT_PREF
 "
 available
