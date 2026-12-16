@@ -544,7 +544,7 @@ if
 (
 ctx
 .
-globalHDRHeadroom
+globalLinearHDRHeadroom
 !
 =
 =
@@ -553,7 +553,7 @@ undefined
 {
 ctx
 .
-globalHDRHeadroom
+globalLinearHDRHeadroom
 =
 Infinity
 ;
