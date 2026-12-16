@@ -923,9 +923,9 @@ mNumForms
 void
 TryReloadCharset
 (
-nsIDocumentViewer
+nsIChannel
 *
-aViewer
+aChannel
 int32_t
 &
 aCharsetSource
@@ -942,9 +942,6 @@ aEncoding
 void
 TryUserForcedCharset
 (
-nsIDocumentViewer
-*
-aViewer
 nsIDocShell
 *
 aDocShell
