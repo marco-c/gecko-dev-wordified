@@ -692,14 +692,6 @@ fontSizeFactor
 sliderValue
 /
 PERCENT
-settingChanged
-.
-onFontSizeFactorChanged
-(
-sliderValue
-/
-PERCENT
-)
 }
 settingChanged
 .
