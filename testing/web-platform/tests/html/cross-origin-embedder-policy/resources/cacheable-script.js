@@ -1,6 +1,0 @@
-window
-.
-cacheableScriptExecuted
-=
-true
-;
