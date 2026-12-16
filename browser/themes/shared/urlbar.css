@@ -3665,6 +3665,14 @@ color
 )
 ;
 }
+media
+not
+(
+forced
+-
+colors
+)
+{
 -
 -
 toolbar
@@ -3688,6 +3696,7 @@ text
 color
 )
 ;
+}
 -
 -
 toolbar
