@@ -52126,7 +52126,7 @@ dest
 ;
 masm
 .
-loadPtr
+copyReturnAddress
 (
 Address
 (
@@ -52136,14 +52136,6 @@ sizeof
 uintptr_t
 )
 )
-scratch
-)
-;
-masm
-.
-storePtr
-(
-scratch
 Address
 (
 dest
@@ -52152,6 +52144,7 @@ sizeof
 uintptr_t
 )
 )
+scratch
 )
 ;
 masm
@@ -54305,7 +54298,7 @@ getStackPointer
 ;
 masm
 .
-loadPtr
+copyReturnAddress
 (
 Address
 (
@@ -54315,14 +54308,6 @@ sizeof
 uintptr_t
 )
 )
-scratch3
-)
-;
-masm
-.
-storePtr
-(
-scratch3
 Address
 (
 masm
@@ -54335,6 +54320,7 @@ sizeof
 uintptr_t
 )
 )
+scratch3
 )
 ;
 masm
