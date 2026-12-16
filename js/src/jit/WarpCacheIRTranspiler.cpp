@@ -4689,6 +4689,8 @@ New
 alloc
 (
 )
+obj
+value
 jitInfo
 -
 >
@@ -4714,8 +4716,6 @@ realm
 realmPtr
 (
 )
-obj
-value
 )
 ;
 addEffectful
