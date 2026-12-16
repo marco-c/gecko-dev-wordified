@@ -824,8 +824,15 @@ nsScriptSecurityManager
 ReportError
 (
 "
-ExternalDataError
+security
+-
+external
+-
+data
+-
+error
 "
+_ns
 sourceSpec
 targetSpec
 requestingPrincipal

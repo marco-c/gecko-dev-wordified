@@ -406,9 +406,9 @@ nsresult
 ReportError
 (
 const
-char
-*
-aMessageTag
+nsACString
+&
+aL10nId
 nsIURI
 *
 aSource
@@ -428,9 +428,9 @@ nsresult
 ReportError
 (
 const
-char
-*
-aMessageTag
+nsACString
+&
+aL10nId
 const
 nsACString
 &
