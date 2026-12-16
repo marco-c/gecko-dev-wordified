@@ -25004,7 +25004,13 @@ servo_pref
 "
 layout
 .
-unimplemented
+css
+.
+border
+-
+shape
+.
+enabled
 "
 spec
 =
