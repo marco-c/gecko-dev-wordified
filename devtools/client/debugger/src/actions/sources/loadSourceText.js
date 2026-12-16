@@ -290,6 +290,12 @@ throw
 new
 Error
 (
+Error
+loading
+generated
+source
+content
+with
 targetFront
 .
 getSourceContentForResource
