@@ -1699,17 +1699,6 @@ jar
 mn
 "
 ]
-CONTENT_ACCESSIBLE_FILES
-.
-html
-=
-[
-"
-folder
-.
-png
-"
-]
 MOCHITEST_MANIFESTS
 +
 =
