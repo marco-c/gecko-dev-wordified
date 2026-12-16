@@ -109,6 +109,10 @@ behaviour
 depend
 on
 it
+from
+__future__
+import
+annotations
 import
 os
 import
@@ -125,6 +129,10 @@ ctypes
 util
 import
 find_library
+from
+typing
+import
+Any
 from
 .
 string_version
@@ -147,7 +155,7 @@ _os
 =
 os
 class
-unknown
+_Unknown
 :
     
 "
@@ -202,7 +210,7 @@ UNKNOWN
 "
 unknown
 =
-unknown
+_Unknown
 (
 )
 #
@@ -390,8 +398,6 @@ _
 _
 )
 =
-os
-.
 sys
 .
 getwindowsversion
@@ -1279,7 +1285,7 @@ processor
 "
 aarch64
 "
-bits
+bits_match
 =
 re
 .
@@ -1296,6 +1302,11 @@ bit
 "
 bits
 )
+assert
+bits_match
+bits
+=
+bits_match
 .
 group
 (
@@ -1443,6 +1454,15 @@ for
 easy
 inspection
 choices
+:
+dict
+[
+str
+list
+[
+Any
+]
+]
 =
 {
     

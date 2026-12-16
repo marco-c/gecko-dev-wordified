@@ -1417,6 +1417,12 @@ errno
             
 )
     
+assert
+error
+is
+not
+None
+    
 raise
 error
 def
@@ -4262,6 +4268,29 @@ filename
 loader
 =
 loader
+)
+    
+if
+spec
+is
+None
+:
+        
+raise
+ImportError
+(
+f
+"
+Cannot
+load
+{
+modname
+}
+from
+{
+filename
+}
+"
 )
     
 module

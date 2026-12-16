@@ -66,13 +66,15 @@ queue
 import
 Empty
 Queue
+from
+typing
+import
+Any
 def
 run_and_wait
 (
     
 args
-=
-None
     
 cwd
 =
@@ -353,6 +355,14 @@ environ
 copy
 (
 )
+    
+kwargs
+:
+dict
+[
+str
+Any
+]
     
 if
 is_win
