@@ -537,16 +537,6 @@ regexp
 -
 bytecode
 -
-analysis
-.
-h
-"
-        
-"
-regexp
--
-bytecode
--
 peephole
 .
 h
