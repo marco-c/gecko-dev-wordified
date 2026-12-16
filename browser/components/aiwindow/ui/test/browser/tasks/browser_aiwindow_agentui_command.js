@@ -4031,7 +4031,7 @@ enabled
 ;
 const
 {
-Research
+ResearchAgent
 }
 =
 ChromeUtils
@@ -4056,7 +4056,7 @@ models
 /
 agents
 /
-Research
+ResearchAgent
 .
 sys
 .
@@ -4216,7 +4216,7 @@ sinon
 .
 stub
 (
-Research
+ResearchAgent
 "
 startReport
 "

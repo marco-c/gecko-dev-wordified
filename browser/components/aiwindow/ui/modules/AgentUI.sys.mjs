@@ -405,7 +405,7 @@ sys
 .
 mjs
 "
-Research
+ResearchAgent
 :
 "
 moz
@@ -425,7 +425,7 @@ models
 /
 agents
 /
-Research
+ResearchAgent
 .
 sys
 .
@@ -1775,7 +1775,7 @@ in
 .
 lazy
 .
-Research
+ResearchAgent
 .
 startReport
 (
