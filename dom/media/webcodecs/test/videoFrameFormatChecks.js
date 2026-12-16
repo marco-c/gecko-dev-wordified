@@ -20,7 +20,8 @@ reports
 *
 The
 quadrants
-fixtures
+test
+files
 are
 a
 64x64

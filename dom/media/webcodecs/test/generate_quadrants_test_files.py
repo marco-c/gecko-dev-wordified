@@ -68,7 +68,8 @@ MPL
 Generate
 the
 quadrants
-fixtures
+test
+files
 checked
 by
 videoFrameFormatChecks
@@ -76,7 +77,8 @@ videoFrameFormatChecks
 js
 .
 Each
-fixture
+test
+file
 encodes
 the
 same
@@ -106,7 +108,8 @@ CI
 ;
 regenerate
 every
-fixture
+test
+file
 or
 the
 named
@@ -115,11 +118,11 @@ ones
   
 .
 /
-generate_quadrants_fixtures
+generate_quadrants_test_files
 .
 py
 [
-FIXTURE
+TEST_FILE
 .
 .
 .
@@ -128,7 +131,8 @@ The
 checked
 -
 in
-fixtures
+test
+files
 were
 generated
 with
@@ -213,7 +217,7 @@ QUADRANTS
 146
 )
 ]
-FIXTURES
+TEST_FILES
 =
 {
     
@@ -418,7 +422,7 @@ encode
 (
 ffmpeg
 output
-fixture
+test_file
 )
 :
     
@@ -526,7 +530,7 @@ v
         
 str
 (
-fixture
+test_file
 [
 "
 frames
@@ -535,7 +539,7 @@ frames
 )
         
 *
-fixture
+test_file
 [
 "
 args
@@ -560,7 +564,7 @@ i420_picture
 (
 )
 *
-fixture
+test_file
 [
 "
 frames
@@ -599,7 +603,7 @@ parser
 add_argument
 (
 "
-fixtures
+test_files
 "
 nargs
 =
@@ -609,7 +613,7 @@ nargs
 metavar
 =
 "
-FIXTURE
+TEST_FILE
 "
 )
     
@@ -667,10 +671,10 @@ set
 (
 args
 .
-fixtures
+test_files
 )
 -
-FIXTURES
+TEST_FILES
 .
 keys
 (
@@ -687,7 +691,8 @@ error
 f
 "
 unknown
-fixture
+test
+file
 :
 {
 '
@@ -709,9 +714,9 @@ name
 in
 args
 .
-fixtures
+test_files
 or
-FIXTURES
+TEST_FILES
 :
         
 encode
@@ -724,7 +729,7 @@ args
 output_dir
 /
 name
-FIXTURES
+TEST_FILES
 [
 name
 ]
