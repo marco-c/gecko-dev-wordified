@@ -83,6 +83,16 @@ fenix
 .
 customannotations
 .
+Critical
+import
+org
+.
+mozilla
+.
+fenix
+.
+customannotations
+.
 SmokeTest
 import
 org
@@ -357,7 +367,7 @@ cases
 /
 view
 /
-3349494
+3960907
 /
 /
 Verifies
@@ -381,7 +391,7 @@ links
 "
 )
 .
-SmokeTest
+Critical
 Test
 fun
 verifyTheSetAsDefaultBrowserOnboardingCardTest
