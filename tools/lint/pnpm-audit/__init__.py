@@ -680,20 +680,6 @@ message
 message
             
 "
-lineno
-"
-:
--
-1
-            
-"
-column
-"
-:
--
-1
-            
-"
 level
 "
 :
