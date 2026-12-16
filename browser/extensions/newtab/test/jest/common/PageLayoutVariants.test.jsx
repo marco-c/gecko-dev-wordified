@@ -1351,14 +1351,6 @@ enabled
 :
 true
 "
-weather
-.
-display
-"
-:
-"
-"
-"
 widgets
 .
 weather

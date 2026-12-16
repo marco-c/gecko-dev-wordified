@@ -3348,13 +3348,10 @@ false
 mayHaveWidgets
 :
 false
-mayHaveWeatherForecast
-:
-false
-weatherDisplay
+weatherSize
 :
 "
-simple
+small
 "
 mayHaveTimerWidget
 :
