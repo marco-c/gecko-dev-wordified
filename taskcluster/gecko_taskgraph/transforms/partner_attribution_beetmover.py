@@ -148,6 +148,8 @@ import
 (
     
 apply_partner_priority
+    
+get_partner_config_by_kind
 )
 from
 gecko_taskgraph
@@ -506,19 +508,14 @@ build_number
 ]
             
 "
-release_partner_build_number
+partner_build_number
 "
 :
-config
-.
-params
-[
-                
 "
-release_partner_build_number
+{
+partner_build_number
+}
 "
-            
-]
             
 "
 version
@@ -614,6 +611,58 @@ format
 repl_dict
 )
         
+partner_config
+=
+get_partner_config_by_kind
+(
+config
+config
+.
+kind
+)
+        
+partner_build_numbers
+=
+{
+            
+(
+entry
+[
+"
+campaign
+"
+]
+entry
+[
+"
+content
+"
+]
+)
+:
+entry
+[
+"
+build_number
+"
+]
+            
+for
+entry
+in
+partner_config
+.
+get
+(
+"
+configs
+"
+[
+]
+)
+        
+}
+        
 job
 .
 setdefault
@@ -636,11 +685,14 @@ artifacts
             
 generate_upstream_artifacts
 (
+                
 dep_job
 .
 kind
 artifacts
 partner_path
+partner_build_numbers
+            
 )
         
 )
@@ -988,9 +1040,11 @@ task
 def
 generate_upstream_artifacts
 (
+    
 attribution_task_kind
 artifacts
 partner_path
+partner_build_numbers
 )
 :
     
@@ -1060,6 +1114,16 @@ partner_path
 .
 format
 (
+                
+partner_build_number
+=
+partner_build_numbers
+[
+(
+partner
+subpartner
+)
+]
                 
 partner
 =

@@ -164,9 +164,6 @@ release_partners
 :
 [
 ]
-release_partner_build_number
-:
-1
 release_partner_config
 :
 null

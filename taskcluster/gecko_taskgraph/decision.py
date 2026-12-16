@@ -3369,15 +3369,6 @@ release_partner_config
 parameters
 [
 "
-release_partner_build_number
-"
-]
-=
-1
-    
-parameters
-[
-"
 release_enable_emefree
 "
 ]
