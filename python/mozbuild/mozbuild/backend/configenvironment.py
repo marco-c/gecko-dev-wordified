@@ -2352,25 +2352,6 @@ requires
 only
 the
 topobjdir
-which
-is
-    
-needed
-to
-distinguish
-between
-the
-top
--
-level
-environment
-and
-the
-js
-/
-src
-    
-environment
 .
     
 The
