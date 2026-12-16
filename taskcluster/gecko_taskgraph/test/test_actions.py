@@ -10169,9 +10169,9 @@ patch
 "
 gecko_taskgraph
 .
-actions
+util
 .
-ab_tasks
+ab
 .
 find_decision_task
 "
@@ -10190,9 +10190,9 @@ patch
 "
 gecko_taskgraph
 .
-actions
+util
 .
-ab_tasks
+ab
 .
 get_artifact
 "

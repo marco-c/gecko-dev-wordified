@@ -191,6 +191,13 @@ from
 .
 util
 .
+ab
+import
+resolve_ab_base_builds
+from
+.
+util
+.
 backstop
 import
 ANDROID_PERFTEST_BACKSTOP_INDEX
@@ -4459,6 +4466,28 @@ selector
 .
 "
         
+)
+    
+if
+parameters
+[
+"
+try_task_config
+"
+]
+.
+get
+(
+"
+ab
+"
+)
+:
+        
+resolve_ab_base_builds
+(
+parameters
+graph_config
 )
     
 result
