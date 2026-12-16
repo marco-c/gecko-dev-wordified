@@ -152,7 +152,9 @@ adds
 <
 moz
 -
-urlbar
+newtab
+-
+searchbar
 >
 to
 about
@@ -162,9 +164,9 @@ newtab
 about
 :
 home
+*
 while
 the
-*
 urlbar
 '
 s
@@ -175,9 +177,9 @@ is
 enabled
 .
 It
+*
 supersedes
 the
-*
 handoff
 search
 bar
@@ -454,7 +456,7 @@ content
 /
 urlbar
 /
-UrlbarInput
+NewtabSearchbarInput
 .
 mjs
 "
@@ -463,7 +465,9 @@ tagName
 "
 moz
 -
-urlbar
+newtab
+-
+searchbar
 "
 attributes
 :

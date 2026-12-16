@@ -486,7 +486,9 @@ newtab
 <
 moz
 -
-urlbar
+newtab
+-
+searchbar
 >
 /
 /

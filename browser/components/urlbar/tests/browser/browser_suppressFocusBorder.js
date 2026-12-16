@@ -285,7 +285,9 @@ newtab
 <
 moz
 -
-urlbar
+newtab
+-
+searchbar
 >
 supersedes
 when

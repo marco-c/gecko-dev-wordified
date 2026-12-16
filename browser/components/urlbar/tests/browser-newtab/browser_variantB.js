@@ -156,7 +156,9 @@ querySelector
 "
 moz
 -
-urlbar
+newtab
+-
+searchbar
 "
 )
 ;

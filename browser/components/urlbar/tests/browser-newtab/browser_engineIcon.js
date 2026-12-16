@@ -78,7 +78,9 @@ a
 <
 moz
 -
-urlbar
+newtab
+-
+searchbar
 >
 in
 a
