@@ -2842,7 +2842,7 @@ wasi
 -
 sdk
 -
-34
+35
 source
 code
 fetch
@@ -2867,7 +2867,7 @@ wasi
 sdk
 revision
 :
-5a0bf653a1a06e1c18867567c5937006d3394a69
+cd0673eeb91c404ee808e4215dbc157ee9a5cca4
 macosx64
 -
 ninja
