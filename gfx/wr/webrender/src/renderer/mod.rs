@@ -2134,6 +2134,9 @@ BatchKind
 :
 :
 Path
+(
+_
+)
 =
 >
 GPU_TAG_PRIMITIVE
