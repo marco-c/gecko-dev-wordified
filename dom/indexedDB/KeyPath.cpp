@@ -2253,6 +2253,12 @@ rv
 {
 if
 (
+rv
+=
+=
+NS_ERROR_DOM_INDEXEDDB_DATA_ERR
+&
+&
 !
 aAutoIncrementedObjectStoreKeyPath
 .
@@ -2421,6 +2427,7 @@ Exception
 )
 )
 {
+return
 result
 .
 unwrapErr
@@ -2431,7 +2438,7 @@ AsException
 (
 )
 .
-SuppressException
+StealNSResult
 (
 )
 ;
