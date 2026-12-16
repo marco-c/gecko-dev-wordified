@@ -115,6 +115,12 @@ the
 print
 PDF
 button
+or
+null
+to
+hide
+that
+button
 .
 *
 property
@@ -156,10 +162,13 @@ val
 onPrintClick
 :
 (
+(
 )
 -
 >
 Unit
+)
+?
 val
 onShareClick
 :
