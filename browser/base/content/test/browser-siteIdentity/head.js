@@ -628,7 +628,9 @@ doc
 =
 tabbrowser
 .
-ownerDocument
+documentGlobal
+.
+document
 ;
 let
 identityBox

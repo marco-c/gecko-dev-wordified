@@ -1114,9 +1114,7 @@ waitUntil
 )
 =
 >
-gBrowser
-.
-ownerDocument
+document
 .
 getElementById
 (
@@ -1570,7 +1568,6 @@ dropmarker
 "
 )
 ;
-await
 EventUtils
 .
 synthesizeMouseAtCenter
@@ -4820,9 +4817,7 @@ waitUntil
 )
 =
 >
-gBrowser
-.
-ownerDocument
+document
 .
 getElementById
 (

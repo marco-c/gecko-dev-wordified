@@ -180,9 +180,7 @@ ui
 .
 browserWindow
 .
-gBrowser
-.
-ownerDocument
+document
 .
 getElementById
 (
@@ -409,7 +407,6 @@ while
 mouseMoveFired
 )
 {
-await
 EventUtils
 .
 synthesizeMouse
@@ -429,7 +426,6 @@ mousemove
 content
 )
 ;
-await
 EventUtils
 .
 synthesizeMouse
@@ -583,7 +579,6 @@ over
 the
 target
 .
-await
 EventUtils
 .
 synthesizeMouse
@@ -604,7 +599,6 @@ false
 content
 )
 ;
-await
 EventUtils
 .
 synthesizeMouse
@@ -625,7 +619,6 @@ false
 content
 )
 ;
-await
 EventUtils
 .
 synthesizeMouse
@@ -763,7 +756,6 @@ h1
 "
 )
 ;
-await
 EventUtils
 .
 synthesizeMouse

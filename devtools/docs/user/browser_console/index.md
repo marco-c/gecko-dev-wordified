@@ -1538,11 +1538,7 @@ appmenuPrimaryPane
 var
 makeTheTea
 =
-gBrowser
-.
-ownerDocument
-.
-defaultView
+window
 .
 document
 .
@@ -1651,11 +1647,7 @@ menu_ToolsPopup
 var
 makeTheTea
 =
-gBrowser
-.
-ownerDocument
-.
-defaultView
+window
 .
 document
 .

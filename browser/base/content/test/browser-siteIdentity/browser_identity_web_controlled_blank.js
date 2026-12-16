@@ -600,9 +600,7 @@ securityButton
 =
 popupWindow
 .
-gBrowser
-.
-ownerDocument
+document
 .
 querySelector
 (
