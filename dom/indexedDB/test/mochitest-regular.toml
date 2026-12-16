@@ -40,6 +40,13 @@ toml
 ]
 [
 "
+test_database_filename_identity
+.
+html
+"
+]
+[
+"
 test_file_os_delete
 .
 html
