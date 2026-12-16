@@ -1,0 +1,6 @@
+window
+.
+cacheableScriptExecuted
+=
+true
+;
