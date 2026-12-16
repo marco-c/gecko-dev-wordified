@@ -88,11 +88,6 @@ XULToolbarAccessible
 )
 XULMAP_TYPE
 (
-groupbox
-XULGroupboxAccessible
-)
-XULMAP_TYPE
-(
 iframe
 OuterDocAccessible
 )

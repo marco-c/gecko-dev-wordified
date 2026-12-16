@@ -136,16 +136,6 @@ NativeState
 const
 override
 ;
-virtual
-Relation
-RelationByType
-(
-RelationType
-aType
-)
-const
-override
-;
 protected
 :
 /

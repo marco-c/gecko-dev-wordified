@@ -5800,16 +5800,6 @@ groups
 Atom
 (
 "
-groupbox
-"
-"
-groupbox
-"
-)
-    
-Atom
-(
-"
 groupingSeparator
 "
 "
