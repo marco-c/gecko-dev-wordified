@@ -138,9 +138,6 @@ mjs
 AboutNewTabResourceMapping
 .
 firstStartupNewProfile
-#
-ifdef
-NIGHTLY_BUILD
 category
 addon
 -
@@ -193,8 +190,6 @@ mjs
 GeneratedWidgetsFeature
 .
 init
-#
-endif
 #
 Browser
 global

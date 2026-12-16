@@ -72,10 +72,6 @@ widget
 manifest
 schema
 .
-"
-!
-nightly_build
-"
 ]
 [
 "
