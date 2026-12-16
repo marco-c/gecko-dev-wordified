@@ -79,6 +79,16 @@ annotation
 .
 VisibleForTesting
 import
+kotlin
+.
+time
+.
+Duration
+.
+Companion
+.
+milliseconds
+import
 kotlinx
 .
 coroutines
@@ -636,6 +646,8 @@ coroutineExceptionHandler
 withTimeout
 (
 operationTimeoutMs
+.
+milliseconds
 )
 {
 val
@@ -650,6 +662,9 @@ copy
 download
 .
 canonicalPath
+internetResource
+.
+private
 onCopyConfirmation
 )
 }
@@ -663,6 +678,9 @@ copy
 filePath
 :
 String
+isPrivate
+:
+Boolean
 onCopyConfirmation
 :
 (
@@ -677,6 +695,7 @@ context
 copyImage
 (
 filePath
+isPrivate
 onCopyConfirmation
 )
 }
