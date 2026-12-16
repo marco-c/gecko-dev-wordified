@@ -1109,13 +1109,9 @@ start
 (
 )
         
-time
-.
-sleep
+_wait_for_measurement
 (
-1
-.
-0
+monitor
 )
         
 monitor
