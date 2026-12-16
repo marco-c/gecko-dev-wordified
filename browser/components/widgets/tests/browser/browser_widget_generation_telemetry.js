@@ -790,7 +790,7 @@ add_task
 (
 async
 function
-test_a_missing_page_records_generation
+test_a_missing_page_records_missing_page
 (
 )
 {
@@ -860,7 +860,7 @@ code
 =
 =
 "
-generation
+missing_page
 "
 "
 No
@@ -879,16 +879,12 @@ failedExtra
 .
 code
 "
-generation
+missing_page
 "
 "
-A
-missing
+Missing
 page
-is
-a
-generation
-error
+code
 "
 )
 ;

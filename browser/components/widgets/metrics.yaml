@@ -454,7 +454,12 @@ budget
 rate_limit
 capacity
 network
-generation
+prompt_too_long
+no_files
+tool_error
+turn_limit
+invalid_manifest
+missing_page
 policy
 unsupported
 unclear
