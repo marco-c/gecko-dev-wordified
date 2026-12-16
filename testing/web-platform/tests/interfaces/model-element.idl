@@ -161,6 +161,10 @@ undefined
 >
 environmentMapReady
 ;
+attribute
+DOMMatrixReadOnly
+environmentMapRotation
+;
 [
 Reflect
 =

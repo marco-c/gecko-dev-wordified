@@ -906,6 +906,11 @@ invertStereo
 =
 false
 ;
+boolean
+allowSyntheticStereo
+=
+false
+;
 }
 ;
 dictionary

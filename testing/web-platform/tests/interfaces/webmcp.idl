@@ -278,6 +278,9 @@ sequence
 USVString
 >
 exposedTo
+=
+[
+]
 ;
 AbortSignal
 signal
