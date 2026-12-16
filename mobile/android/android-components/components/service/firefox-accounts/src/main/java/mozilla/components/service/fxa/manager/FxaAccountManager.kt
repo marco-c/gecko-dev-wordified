@@ -4494,6 +4494,10 @@ notifyObservers
 onAuthenticated
 (
 account
+=
+account
+authType
+=
 AuthType
 .
 Existing
@@ -4537,6 +4541,10 @@ notifyObservers
 onAuthenticated
 (
 account
+=
+account
+authType
+=
 via
 .
 authData
@@ -4613,6 +4621,10 @@ notifyObservers
 onAuthenticated
 (
 account
+=
+account
+authType
+=
 AuthType
 .
 Recovered
@@ -5242,9 +5254,11 @@ is
 AuthType
 .
 OtherExternal
+is
 AuthType
 .
 Signin
+is
 AuthType
 .
 Signup
@@ -5254,6 +5268,7 @@ MigratedReuse
 AuthType
 .
 MigratedCopy
+is
 AuthType
 .
 Pairing

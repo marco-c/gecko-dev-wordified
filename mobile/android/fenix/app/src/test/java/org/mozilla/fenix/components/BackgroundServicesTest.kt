@@ -558,6 +558,8 @@ account
 AuthType
 .
 Signin
+(
+)
 )
 }
 assertEquals
@@ -644,6 +646,8 @@ account
 AuthType
 .
 Signup
+(
+)
 )
 }
 assertEquals
@@ -729,6 +733,8 @@ account
 AuthType
 .
 Pairing
+(
+)
 )
 }
 assertEquals
@@ -1127,6 +1133,8 @@ mockk
 AuthType
 .
 Signin
+(
+)
 )
 verify
 {
@@ -1340,6 +1348,8 @@ mockk
 AuthType
 .
 Pairing
+(
+)
 )
 }
 val
@@ -1434,6 +1444,8 @@ mockk
 AuthType
 .
 Signin
+(
+)
 )
 }
 val
@@ -1528,6 +1540,8 @@ mockk
 AuthType
 .
 Signup
+(
+)
 )
 }
 val
@@ -1624,6 +1638,8 @@ mockk
 AuthType
 .
 Signin
+(
+)
 )
 }
 assertNull
@@ -1700,6 +1716,8 @@ mockk
 AuthType
 .
 Signin
+(
+)
 )
 }
 assertNull
@@ -1754,6 +1772,8 @@ mockk
 AuthType
 .
 Signin
+(
+)
 )
 }
 assertNull

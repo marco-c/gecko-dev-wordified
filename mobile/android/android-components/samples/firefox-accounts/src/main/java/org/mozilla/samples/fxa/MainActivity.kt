@@ -1087,6 +1087,8 @@ FxaAuthData
 AuthType
 .
 Signin
+(
+)
 code
 =
 code

@@ -657,6 +657,8 @@ FakeOAuthAccount
 AuthType
 .
 Signin
+(
+)
 )
 assertEquals
 (

@@ -718,6 +718,8 @@ account
 AuthType
 .
 Signup
+(
+)
 )
 verifyNoMoreInteractions
 (
@@ -731,6 +733,8 @@ account
 AuthType
 .
 Signin
+(
+)
 )
 verifyNoMoreInteractions
 (

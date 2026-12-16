@@ -1126,6 +1126,8 @@ toAuthType
 AuthType
 .
 Signin
+(
+)
 accountManager
 .
 finishAuthentication

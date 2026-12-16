@@ -1324,6 +1324,9 @@ onAuthenticated
 account
 :
 OAuthAccount
+authType
+:
+AuthType
 )
 =
 launch
@@ -2192,6 +2195,8 @@ FxaAuthData
 AuthType
 .
 Signin
+(
+)
 code
 state
 )

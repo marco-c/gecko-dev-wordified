@@ -1965,6 +1965,7 @@ existing
 FxA
 account
 .
+is
 AuthType
 .
 Signin
@@ -2001,6 +2002,7 @@ new
 FxA
 account
 .
+is
 AuthType
 .
 Signup
@@ -2029,6 +2031,7 @@ QR
 code
 scanning
 .
+is
 AuthType
 .
 Pairing
@@ -2515,6 +2518,7 @@ when
 this
 )
 {
+is
 AuthType
 .
 Pairing
@@ -2523,6 +2527,7 @@ Pairing
 "
 pairing
 "
+is
 AuthType
 .
 Signin
@@ -2531,6 +2536,7 @@ Signin
 "
 sign_in
 "
+is
 AuthType
 .
 Signup
