@@ -8299,15 +8299,34 @@ res
             
 create_tar_zst_from_files
 (
+                
 fh
+                
 files
+                
 compresslevel
 =
 5
+                
 threads
 =
 -
 1
+                
+processes
+=
+min
+(
+os
+.
+cpu_count
+(
+)
+or
+1
+16
+)
+            
 )
             
 file_count
