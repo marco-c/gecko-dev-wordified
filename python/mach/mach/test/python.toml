@@ -50,6 +50,13 @@ py
 ]
 [
 "
+test_dispatch_subcommands
+.
+py
+"
+]
+[
+"
 test_dispatcher
 .
 py
@@ -86,6 +93,13 @@ py
 [
 "
 test_mach
+.
+py
+"
+]
+[
+"
+test_resource_usage
 .
 py
 "
