@@ -13845,6 +13845,18 @@ in
 task
 .
 label
+                
+and
+"
+storage
+-
+applink
+"
+not
+in
+task
+.
+label
             
 )
             
