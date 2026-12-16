@@ -11614,7 +11614,7 @@ return
 ARMFlags
 :
 :
-HasVFP
+HasVFPv3
 (
 )
 ;
