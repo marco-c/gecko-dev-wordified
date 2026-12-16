@@ -523,15 +523,6 @@ py
 "
 controller
 /
-test_resource_markers
-.
-py
-"
-]
-[
-"
-controller
-/
 test_source_repo
 .
 py
