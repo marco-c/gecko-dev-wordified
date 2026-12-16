@@ -962,6 +962,13 @@ DecodeImcuRow
 (
 )
 ;
+int
+GetComponentScanlinePadding
+(
+int
+component
+)
+;
 /
 /
 A
