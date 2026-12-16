@@ -1836,7 +1836,7 @@ win
 window
 .
 browsingContext
-alsoDeleteLastBackup
+isChangingBackupLocation
 :
 true
 }

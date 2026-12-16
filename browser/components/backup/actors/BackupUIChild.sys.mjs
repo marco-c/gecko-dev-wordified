@@ -673,14 +673,14 @@ detail
 ?
 .
 existingBackupPath
-alsoDeleteLastBackup
+isChangingBackupLocation
 :
 event
 .
 detail
 ?
 .
-alsoDeleteLastBackup
+isChangingBackupLocation
 deferSave
 :
 event

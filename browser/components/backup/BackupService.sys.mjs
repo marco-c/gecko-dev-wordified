@@ -34033,6 +34033,9 @@ deleteLastBackup
 ;
 }
 catch
+(
+e
+)
 {
 lazy
 .
@@ -34052,6 +34055,7 @@ backup
 location
 .
 "
+e
 )
 ;
 /
