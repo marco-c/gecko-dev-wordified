@@ -6964,15 +6964,6 @@ tests
 /
 browser
 /
-image
-.
-html
-dom
-/
-tests
-/
-browser
-/
 test_new_window_from_content_child
 .
 html

@@ -518,8 +518,8 @@ function
 addFrame
 (
 browser
-path
-selector
+givenPath
+givenSelector
 )
 {
 await
@@ -529,8 +529,8 @@ spawn
 (
 browser
 [
-path
-selector
+givenPath
+givenSelector
 ]
 async
 function
