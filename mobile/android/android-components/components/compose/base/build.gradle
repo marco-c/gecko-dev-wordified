@@ -170,6 +170,14 @@ icons
 "
 )
 implementation
+libs
+.
+androidx
+.
+activity
+.
+compose
+implementation
 platform
 (
 libs

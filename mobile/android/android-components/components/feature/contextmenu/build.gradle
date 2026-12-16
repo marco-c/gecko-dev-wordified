@@ -191,6 +191,18 @@ ui
 widgets
 '
 )
+api
+libs
+.
+androidx
+.
+fragment
+implementation
+libs
+.
+androidx
+.
+appcompat
 implementation
 platform
 (
@@ -226,8 +238,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

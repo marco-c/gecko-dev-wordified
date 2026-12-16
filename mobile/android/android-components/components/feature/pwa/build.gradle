@@ -333,6 +333,12 @@ support
 utils
 '
 )
+api
+libs
+.
+androidx
+.
+appcompat
 implementation
 libs
 .
@@ -345,8 +351,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

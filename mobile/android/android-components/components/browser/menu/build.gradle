@@ -204,6 +204,14 @@ libs
 .
 androidx
 .
+appcompat
+.
+resources
+implementation
+libs
+.
+androidx
+.
 cardview
 implementation
 libs
@@ -223,8 +231,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

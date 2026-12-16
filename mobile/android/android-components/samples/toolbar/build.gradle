@@ -387,6 +387,14 @@ androidx
 .
 appcompat
 implementation
+libs
+.
+androidx
+.
+appcompat
+.
+resources
+implementation
 platform
 (
 libs
@@ -419,8 +427,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

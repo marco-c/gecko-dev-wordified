@@ -299,6 +299,12 @@ implementation
 ComponentsDependencies
 .
 mozilla_remote_settings
+api
+libs
+.
+androidx
+.
+appcompat
 implementation
 libs
 .

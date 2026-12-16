@@ -248,6 +248,14 @@ libs
 .
 androidx
 .
+appcompat
+.
+resources
+implementation
+libs
+.
+androidx
+.
 constraintlayout
 implementation
 libs
@@ -261,8 +269,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

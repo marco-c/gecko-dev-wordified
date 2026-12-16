@@ -105,6 +105,12 @@ support
 base
 '
 )
+api
+libs
+.
+androidx
+.
+fragment
 implementation
 libs
 .
@@ -117,8 +123,6 @@ libs
 androidx
 .
 core
-.
-ktx
 testImplementation
 project
 (

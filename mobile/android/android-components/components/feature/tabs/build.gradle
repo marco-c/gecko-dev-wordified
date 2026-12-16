@@ -268,12 +268,6 @@ libs
 .
 androidx
 .
-fragment
-implementation
-libs
-.
-androidx
-.
 recyclerview
 implementation
 libs

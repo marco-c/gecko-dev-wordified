@@ -636,6 +636,14 @@ libs
 .
 androidx
 .
+activity
+.
+compose
+implementation
+libs
+.
+androidx
+.
 appcompat
 implementation
 libs
@@ -643,8 +651,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 platform
 (

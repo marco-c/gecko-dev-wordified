@@ -282,9 +282,15 @@ libs
 .
 androidx
 .
-core
+appcompat
 .
-ktx
+resources
+implementation
+libs
+.
+androidx
+.
+core
 testImplementation
 project
 (

@@ -274,6 +274,14 @@ accompanist
 .
 drawablepainter
 implementation
+libs
+.
+androidx
+.
+appcompat
+.
+resources
+implementation
 platform
 (
 libs

@@ -146,6 +146,12 @@ libs
 .
 androidx
 .
+appcompat
+implementation
+libs
+.
+androidx
+.
 constraintlayout
 implementation
 libs
@@ -153,8 +159,6 @@ libs
 androidx
 .
 core
-.
-ktx
 testImplementation
 project
 (

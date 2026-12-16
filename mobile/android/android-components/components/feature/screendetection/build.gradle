@@ -113,6 +113,12 @@ support
 base
 '
 )
+api
+libs
+.
+androidx
+.
+appcompat
 testImplementation
 project
 (

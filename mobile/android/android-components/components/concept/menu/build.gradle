@@ -129,6 +129,8 @@ libs
 androidx
 .
 appcompat
+.
+resources
 testImplementation
 project
 (
