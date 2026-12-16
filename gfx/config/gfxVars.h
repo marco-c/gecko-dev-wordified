@@ -752,13 +752,6 @@ false
 \
 _
 (
-UseEGL
-bool
-false
-)
-\
-_
-(
 DrmRenderDevice
 nsCString
 nsCString
