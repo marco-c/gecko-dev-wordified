@@ -577,6 +577,16 @@ js
 ]
 [
 "
+browser_letterboxing_lazy_tab
+.
+js
+"
+]
+https_first_disabled
+=
+true
+[
+"
 browser_math
 .
 js
