@@ -3560,7 +3560,7 @@ with
 resource_marker
 (
 "
-configure
+gyp
 "
 f
 "
@@ -4214,7 +4214,7 @@ with
 resource_marker
 (
 "
-configure
+gyp
 "
 f
 "
