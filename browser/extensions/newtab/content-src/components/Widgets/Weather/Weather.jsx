@@ -120,13 +120,7 @@ LocationSearch
 }
 from
 "
-content
--
-src
-/
-components
-/
-Weather
+.
 /
 LocationSearch
 "

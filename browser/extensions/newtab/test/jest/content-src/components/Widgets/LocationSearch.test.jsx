@@ -91,6 +91,8 @@ src
 /
 components
 /
+Widgets
+/
 Weather
 /
 LocationSearch
