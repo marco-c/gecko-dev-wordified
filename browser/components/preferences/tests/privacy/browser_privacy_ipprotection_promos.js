@@ -535,7 +535,7 @@ isDefault
 and
 refreshes
 the
-VPN
+shared
 default
 -
 browser
@@ -650,7 +650,7 @@ Preferences
 getSetting
 (
 "
-ipProtectionIsDefaultBrowser
+isDefaultBrowser
 "
 )
 .
@@ -1959,7 +1959,7 @@ Preferences
 getSetting
 (
 "
-ipProtectionIsDefaultBrowser
+isDefaultBrowser
 "
 )
 .
@@ -2457,7 +2457,7 @@ Preferences
 getSetting
 (
 "
-ipProtectionIsDefaultBrowser
+isDefaultBrowser
 "
 )
 ;
@@ -4232,7 +4232,7 @@ Preferences
 getSetting
 (
 "
-ipProtectionIsDefaultBrowser
+isDefaultBrowser
 "
 )
 .
