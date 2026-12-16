@@ -180,6 +180,12 @@ cmd_find
 cmd_findAgain
 "
 "
+cmd_findPrevious
+"
+"
+cmd_findSelection
+"
+"
 viewToolbarsMenu
 "
 "
