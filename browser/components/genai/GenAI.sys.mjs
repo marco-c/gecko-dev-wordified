@@ -5891,8 +5891,8 @@ calloutTarget
 >
 [
 searchActionButton
-aiActionButton
 copyActionButton
+aiActionButton
 ]
 .
 find

@@ -810,7 +810,7 @@ button
 name
 :
 "
-AI
+Copy
 without
 Search
 "
@@ -833,7 +833,7 @@ false
 targetId
 :
 "
-ai
+copy
 -
 action
 -
