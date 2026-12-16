@@ -1746,7 +1746,6 @@ toHaveLength
 describe
 (
 "
-Nova
 highlights
 "
 (
@@ -1777,7 +1776,7 @@ example
 }
 ;
 function
-renderNovaHighlights
+renderHighlights
 (
 rows
 initialized
@@ -1820,13 +1819,6 @@ rows
 "
 :
 2
-"
-nova
-.
-enabled
-"
-:
-true
 }
 }
 }
@@ -1857,7 +1849,7 @@ hide
 {
 wrapper
 =
-renderNovaHighlights
+renderHighlights
 (
 new
 Array
@@ -2015,7 +2007,7 @@ initialized
 {
 wrapper
 =
-renderNovaHighlights
+renderHighlights
 (
 [
 ]
@@ -2048,7 +2040,7 @@ toHaveLength
 ;
 wrapper
 =
-renderNovaHighlights
+renderHighlights
 (
 [
 fakeSite
