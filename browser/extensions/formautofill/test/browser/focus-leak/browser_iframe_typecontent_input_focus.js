@@ -120,13 +120,6 @@ function
 )
 {
 const
-doc
-=
-gBrowser
-.
-ownerDocument
-;
-const
 linkedBrowser
 =
 gBrowser
@@ -164,7 +157,7 @@ content
 const
 frame
 =
-doc
+document
 .
 createXULElement
 (

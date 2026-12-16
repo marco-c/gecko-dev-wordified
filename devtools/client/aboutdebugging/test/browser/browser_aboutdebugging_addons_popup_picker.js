@@ -670,7 +670,7 @@ popup
 =
 gBrowser
 .
-ownerDocument
+document
 .
 querySelector
 (
