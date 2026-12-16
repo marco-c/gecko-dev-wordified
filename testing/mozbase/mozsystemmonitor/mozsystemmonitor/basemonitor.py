@@ -3542,21 +3542,7 @@ _to_parent_path
             
 self
 .
-start_timestamp
-=
-time
-.
-time
-(
-)
-            
-self
-.
-start_time
-=
-time
-.
-monotonic
+_set_time_origin
 (
 )
             
@@ -3857,21 +3843,7 @@ swap
         
 self
 .
-start_timestamp
-=
-time
-.
-time
-(
-)
-        
-self
-.
-start_time
-=
-time
-.
-monotonic
+_set_time_origin
 (
 )
         
@@ -3939,6 +3911,33 @@ self
 _process
 .
 join
+(
+)
+    
+def
+_set_time_origin
+(
+self
+)
+:
+        
+self
+.
+start_timestamp
+=
+time
+.
+time
+(
+)
+        
+self
+.
+start_time
+=
+time
+.
+monotonic
 (
 )
     
@@ -4122,11 +4121,7 @@ True
             
 self
 .
-start_time
-=
-time
-.
-monotonic
+_set_time_origin
 (
 )
             
@@ -4172,11 +4167,7 @@ True
         
 self
 .
-start_time
-=
-time
-.
-monotonic
+_set_time_origin
 (
 )
         
