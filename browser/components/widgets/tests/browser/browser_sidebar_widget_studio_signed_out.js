@@ -1492,6 +1492,7 @@ event
 "
 )
 ;
+await
 panel
 .
 handleSidebarFocusedEvent
@@ -2145,12 +2146,13 @@ openWidgetsSidebar
 )
 ;
 await
-selectView
+setGroupExpanded
 (
 panel
 "
 homepage
 "
+true
 )
 ;
 let
