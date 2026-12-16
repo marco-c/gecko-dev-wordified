@@ -9563,11 +9563,6 @@ archives
 [
 ]
         
-test_archives
-=
-[
-]
-        
 for
 obj
 in
@@ -9663,15 +9658,7 @@ pp
 "
 )
             
-(
-test_archives
-if
-obj
-.
-destdir
-else
 archives
-)
 .
 append
 (
@@ -9879,28 +9866,43 @@ depfile
 "
 )
         
-if
+#
+Everything
+an
+archive
+reads
+is
+installed
+in
+pre
+-
+export
+or
+by
+a
+rule
+        
+#
+it
+depends
+on
+so
+the
 archives
-:
-            
-root_deps_mk
+don
+'
+t
+need
+to
+wait
+for
+the
+libs
+tier
 .
-create_rule
-(
-[
-"
-recurse_tools
-"
-]
-)
-.
-add_dependencies
-(
-archives
-)
         
 if
-test_archives
+archives
 :
             
 root_deps_mk
@@ -9916,7 +9918,7 @@ recurse_misc
 .
 add_dependencies
 (
-test_archives
+archives
 )
     
 def

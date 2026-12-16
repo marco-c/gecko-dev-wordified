@@ -393,7 +393,7 @@ assertIn
 (
             
 "
-recurse_tools
+recurse_misc
 :
 (
 DEPTH
