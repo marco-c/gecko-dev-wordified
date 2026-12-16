@@ -53,6 +53,10 @@ client_window
 =
 None
     
+has_planned_navigation
+=
+None
+    
 original_opener
 =
 None
@@ -375,6 +379,24 @@ assert
 parent
 is
 None
+    
+if
+has_planned_navigation
+is
+not
+None
+:
+        
+assert
+info
+[
+"
+hasPlannedNavigation
+"
+]
+=
+=
+has_planned_navigation
     
 assert
 "

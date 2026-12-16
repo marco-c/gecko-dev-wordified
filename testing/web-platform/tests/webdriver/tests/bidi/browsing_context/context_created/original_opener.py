@@ -153,6 +153,10 @@ contexts
 clientWindow
 "
 ]
+        
+has_planned_navigation
+=
+False
     
 )
 pytest
@@ -463,5 +467,9 @@ found_context
 clientWindow
 "
 ]
+        
+has_planned_navigation
+=
+True
     
 )

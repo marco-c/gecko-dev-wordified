@@ -268,6 +268,10 @@ contexts
 clientWindow
 "
 ]
+        
+has_planned_navigation
+=
+False
     
 )
 pytest
@@ -443,6 +447,10 @@ contexts
 clientWindow
 "
 ]
+        
+has_planned_navigation
+=
+False
     
 )
 pytest
@@ -617,6 +625,10 @@ find_client_window_by_context
 second_context
 contexts
 )
+            
+has_planned_navigation
+=
+False
         
 )
         
@@ -712,6 +724,10 @@ children
 clientWindow
 "
 ]
+            
+has_planned_navigation
+=
+False
         
 )
         
@@ -850,6 +866,10 @@ children
 clientWindow
 "
 ]
+            
+has_planned_navigation
+=
+False
         
 )
 pytest
@@ -1106,6 +1126,10 @@ find_client_window_by_context
 top_context
 contexts
 )
+            
+has_planned_navigation
+=
+False
         
 )
         
@@ -1146,6 +1170,10 @@ find_client_window_by_context
 first_context
 contexts
 )
+            
+has_planned_navigation
+=
+False
         
 )
 pytest
@@ -1323,6 +1351,10 @@ find_client_window_by_context
 first_context
 contexts
 )
+            
+has_planned_navigation
+=
+False
         
 )
         
@@ -1418,5 +1450,9 @@ children
 clientWindow
 "
 ]
+            
+has_planned_navigation
+=
+False
         
 )
