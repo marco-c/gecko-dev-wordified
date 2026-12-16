@@ -5085,8 +5085,10 @@ DOMFullscreen
 CleanUp
 "
 {
-remoteFrameBC
+isNotTheRequestSource
 :
+!
+!
 inProcessBC
 }
 )
