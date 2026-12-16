@@ -3335,6 +3335,10 @@ def
 merge_partner_configs
 (
 configs
+*
+replace_repack_partners
+=
+False
 )
 :
     
@@ -3348,13 +3352,29 @@ in
 caller
 order
 replacing
+matching
+subpartner
+entries
+.
+    
+With
+replace_repack_partners
 each
 repack
 partner
 '
 s
+latest
+config
+supplies
+its
+    
+entire
+set
+of
 subpartners
 .
+    
 "
 "
 "
@@ -3547,6 +3567,8 @@ partner
 -
 repack
 "
+and
+replace_repack_partners
 :
                 
 result
