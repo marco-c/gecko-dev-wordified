@@ -672,6 +672,11 @@ smartbar
 "
 smartbar
 "
+smartwindow_actions
+:
+"
+smartwindow_actions
+"
 smartwindow_assistant
 :
 "
