@@ -301,18 +301,6 @@ str
 =
 None
     
-required_rebuild_kinds
-:
-Optional
-[
-list
-[
-str
-]
-]
-=
-None
-    
 version_bump
 :
 Optional

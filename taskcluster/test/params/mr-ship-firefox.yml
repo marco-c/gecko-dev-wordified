@@ -413929,6 +413929,9 @@ release_history
 :
 {
 }
+release_partner_build_number
+:
+1
 release_partner_config
 :
 release
@@ -413951,9 +413954,6 @@ EME
 -
 free
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414221,9 +414221,6 @@ configs
 campaign
 :
 softonic
-build_number
-:
-1
 content
 :
 softonic
@@ -414268,9 +414265,6 @@ true
 campaign
 :
 smi
-build_number
-:
-1
 content
 :
 smi
@@ -414306,9 +414300,6 @@ true
 campaign
 :
 smi
-build_number
-:
-1
 content
 :
 smi
@@ -414344,9 +414335,6 @@ true
 campaign
 :
 smi
-build_number
-:
-1
 content
 :
 smi
@@ -414382,9 +414370,6 @@ true
 campaign
 :
 softonic
-build_number
-:
-1
 content
 :
 softonic
@@ -414474,9 +414459,6 @@ artmotion
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414520,9 +414502,6 @@ discord
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414616,9 +414595,6 @@ kujtesa
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414662,9 +414638,6 @@ lenovo
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414704,9 +414677,6 @@ mozillaonline
 :
 baidu
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414726,9 +414696,6 @@ true
 '
 baizhu
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414748,9 +414715,6 @@ true
 '
 cumulon
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414770,9 +414734,6 @@ true
 '
 kingsoft
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414792,9 +414753,6 @@ true
 '
 mainOther
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414822,9 +414780,6 @@ true
 '
 mainWinFull
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414852,9 +414807,6 @@ true
 '
 mainWinStub
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414887,9 +414839,6 @@ true
 '
 mainWinStubFallback
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414917,9 +414866,6 @@ true
 '
 mydown
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414939,9 +414885,6 @@ true
 '
 others
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414965,9 +414908,6 @@ true
 '
 qihoo
 :
-build_number
-:
-1
 locales
 :
 -
@@ -414991,9 +414931,6 @@ true
 '
 tencent
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415017,9 +414954,6 @@ true
 '
 xbsafe
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415043,9 +414977,6 @@ true
 '
 zol
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415069,9 +415000,6 @@ predecessor
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415121,9 +415049,6 @@ softonic
 -
 004
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415179,9 +415104,6 @@ softonic
 -
 005
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415233,9 +415155,6 @@ softonic
 -
 006
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415287,9 +415206,6 @@ softonic
 -
 007
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415323,9 +415239,6 @@ softonic
 -
 008
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415369,9 +415282,6 @@ softonic
 -
 009
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415419,9 +415329,6 @@ softonic
 -
 010
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415465,9 +415372,6 @@ softonic
 -
 011
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415511,9 +415415,6 @@ softonic
 -
 012
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415557,9 +415458,6 @@ unitedinternet
 :
 1und1
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415603,9 +415501,6 @@ true
 '
 1und1_notb
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415644,9 +415539,6 @@ true
 '
 gmx
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415694,9 +415586,6 @@ co
 .
 uk
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415744,9 +415633,6 @@ gmx
 .
 es
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415794,9 +415680,6 @@ gmx
 .
 fr
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415840,9 +415723,6 @@ true
 '
 gmx_notb
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415883,9 +415763,6 @@ mail
 .
 com
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415931,9 +415808,6 @@ mail
 .
 com_notb
 :
-build_number
-:
-1
 locales
 :
 -
@@ -415974,9 +415848,6 @@ web
 .
 de
 :
-build_number
-:
-1
 locales
 :
 -
@@ -416022,9 +415893,6 @@ web
 .
 de_notb
 :
-build_number
-:
-1
 locales
 :
 -
@@ -416067,9 +415935,6 @@ wrexham
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -
@@ -416117,9 +415982,6 @@ mac
 -
 001
 :
-build_number
-:
-1
 locales
 :
 -

@@ -40349,6 +40349,9 @@ release_history
 :
 {
 }
+release_partner_build_number
+:
+1
 release_partner_config
 :
 release
@@ -40369,9 +40372,6 @@ mozillaonline
 :
 esrOther
 :
-build_number
-:
-1
 locales
 :
 -
@@ -40395,9 +40395,6 @@ true
 '
 esrWinFull
 :
-build_number
-:
-1
 locales
 :
 -

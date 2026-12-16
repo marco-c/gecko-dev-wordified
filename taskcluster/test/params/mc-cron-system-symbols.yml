@@ -845,6 +845,9 @@ release_history
 :
 {
 }
+release_partner_build_number
+:
+1
 release_partner_config
 :
 {

@@ -1834,20 +1834,18 @@ platform
 ftp_platform
             
 "
-partner_build_number
+release_partner_build_number
 "
 :
-partner_config
+config
+.
+params
 [
-partner
-]
-[
-subpartner
-]
-[
+                
 "
-build_number
+release_partner_build_number
 "
+            
 ]
             
 "

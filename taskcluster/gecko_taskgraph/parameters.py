@@ -649,6 +649,10 @@ Optional
 dict
 ]
     
+release_partner_build_number
+:
+int
+    
 release_type
 :
 str
@@ -1010,6 +1014,12 @@ release_partner_config
 "
 :
 None
+        
+"
+release_partner_build_number
+"
+:
+1
         
 "
 release_product
