@@ -11017,6 +11017,12 @@ string
 window
 .
 csd
+.
+moz
+-
+custom
+-
+titlebar
 decoration
 {
 "
