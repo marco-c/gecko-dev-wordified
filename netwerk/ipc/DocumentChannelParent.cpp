@@ -503,14 +503,6 @@ docArgs
 uriModified
 (
 )
-Some
-(
-docArgs
-.
-isEmbeddingBlockedError
-(
-)
-)
 contentParent
 &
 rv

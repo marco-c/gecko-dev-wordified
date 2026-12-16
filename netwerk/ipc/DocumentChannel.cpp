@@ -510,8 +510,6 @@ uint32_t
 aCacheKey
 bool
 aUriModified
-bool
-aIsEmbeddingBlockedError
 )
 :
 mLoadState
@@ -542,10 +540,6 @@ aLoadInfo
 mUriModified
 (
 aUriModified
-)
-mIsEmbeddingBlockedError
-(
-aIsEmbeddingBlockedError
 )
 {
 LOG
@@ -1259,8 +1253,6 @@ uint32_t
 aCacheKey
 bool
 aUriModified
-bool
-aIsEmbeddingBlockedError
 )
 {
 RefPtr
@@ -1286,7 +1278,6 @@ aLoadInfo
 aLoadFlags
 aCacheKey
 aUriModified
-aIsEmbeddingBlockedError
 )
 ;
 }
@@ -1302,7 +1293,6 @@ aLoadInfo
 aLoadFlags
 aCacheKey
 aUriModified
-aIsEmbeddingBlockedError
 )
 ;
 }
@@ -1358,7 +1348,6 @@ aLoadInfo
 aLoadFlags
 aNotificationCallbacks
 0
-false
 false
 )
 ;

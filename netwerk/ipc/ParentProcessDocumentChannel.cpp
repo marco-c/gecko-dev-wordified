@@ -219,8 +219,6 @@ uint32_t
 aCacheKey
 bool
 aUriModified
-bool
-aIsEmbeddingBlockedError
 )
 :
 DocumentChannel
@@ -230,7 +228,6 @@ aLoadInfo
 aLoadFlags
 aCacheKey
 aUriModified
-aIsEmbeddingBlockedError
 )
 {
 LOG
@@ -1123,10 +1120,6 @@ move
 initialClientInfo
 )
 mUriModified
-Some
-(
-mIsEmbeddingBlockedError
-)
 nullptr
 /
 *

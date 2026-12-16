@@ -3027,9 +3027,6 @@ loadFlags
 bool
 uriModified
 ;
-bool
-isEmbeddingBlockedError
-;
 }
 ;
 struct

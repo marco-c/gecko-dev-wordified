@@ -9542,11 +9542,6 @@ ClientInfo
 aInfo
 bool
 aUriModified
-Maybe
-<
-bool
->
-aIsEmbeddingBlockedError
 dom
 :
 :
@@ -9703,13 +9698,6 @@ CalculateChannelLoadFlags
 (
 browsingContext
 aUriModified
-std
-:
-:
-move
-(
-aIsEmbeddingBlockedError
-)
 )
 ;
 const
@@ -10458,9 +10446,6 @@ loadingInfo
 mInfo
 .
 GetURIWasModified
-(
-)
-Nothing
 (
 )
 )

@@ -1152,11 +1152,6 @@ ClientInfo
 aInfo
 bool
 aUriModified
-Maybe
-<
-bool
->
-aIsEmbeddingBlockedError
 dom
 :
 :

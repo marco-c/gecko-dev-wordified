@@ -211,10 +211,10 @@ content
 document
 .
 readyState
-=
+!
 =
 "
-interactive
+loading
 "
 )
 ;
@@ -459,10 +459,10 @@ content
 document
 .
 readyState
-=
+!
 =
 "
-interactive
+loading
 "
 )
 ;
