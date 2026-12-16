@@ -83615,7 +83615,7 @@ MobileViewportManager
 ManagerType
 :
 :
-VisualAndMetaViewport
+VisualAndLayoutViewport
 )
 ;
 }

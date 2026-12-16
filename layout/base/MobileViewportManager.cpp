@@ -4936,7 +4936,7 @@ mManagerType
 ManagerType
 :
 :
-VisualAndMetaViewport
+VisualAndLayoutViewport
 &
 &
 (
