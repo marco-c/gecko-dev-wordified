@@ -422,10 +422,11 @@ reload
 Wait
 for
 the
+HTML
 script
 and
 style
-soources
+sources
 to
 be
 added
@@ -440,9 +441,9 @@ ADD_SOURCES
 "
 styleSheetInDebuggerEnabled
 ?
-2
+3
 :
-1
+2
 )
 ;
 reloads
@@ -486,9 +487,9 @@ ADD_SOURCES
 "
 styleSheetInDebuggerEnabled
 ?
-2
+3
 :
-1
+2
 )
 ;
 reloads

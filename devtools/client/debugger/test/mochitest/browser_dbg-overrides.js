@@ -336,6 +336,11 @@ waitForSourcesInSourceTree
 dbg
 [
 "
+index
+.
+html
+"
+"
 test
 .
 js
@@ -828,6 +833,11 @@ waitForSourcesInSourceTree
 (
 otherDebugger
 [
+"
+index
+.
+html
+"
 "
 test
 .

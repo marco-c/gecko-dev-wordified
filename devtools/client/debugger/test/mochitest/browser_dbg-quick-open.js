@@ -133,6 +133,15 @@ const
 sources
 =
 [
+"
+doc
+-
+script
+-
+switching
+.
+html
+"
 ]
 ;
 for
@@ -329,6 +338,7 @@ dbg
 [
 undefined
 undefined
+undefined
 ]
 )
 ;
@@ -338,9 +348,9 @@ resultCount
 (
 dbg
 )
-2
+3
 "
-two
+three
 file
 results
 "

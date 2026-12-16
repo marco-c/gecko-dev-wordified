@@ -147,6 +147,13 @@ waitForSourcesInSourceTree
 dbg
 [
 "
+doc
+-
+sourcemaps3
+.
+html
+"
+"
 bundle
 .
 js
@@ -309,6 +316,13 @@ waitForSourcesInSourceTree
 (
 dbg
 [
+"
+doc
+-
+sourcemaps3
+.
+html
+"
 "
 bundle
 .
