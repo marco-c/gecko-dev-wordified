@@ -253,6 +253,16 @@ mozlog
 .
 0
 "
+"
+mozsystemmonitor
+>
+=
+2
+.
+0
+.
+0
+"
 ]
     
 tests_require

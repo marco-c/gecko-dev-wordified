@@ -68,6 +68,12 @@ mozlog
 import
 get_proxy_logger
 from
+mozsystemmonitor
+.
+resourcemonitor
+import
+SystemResourceMonitor
+from
 .
 symbolication
 import
@@ -1165,6 +1171,20 @@ profile_files
 try
 :
             
+with
+SystemResourceMonitor
+.
+marker
+(
+"
+symbolication
+"
+profile_file
+.
+name
+)
+:
+                
 symbolicate_profile_json
 (
 profile_file
