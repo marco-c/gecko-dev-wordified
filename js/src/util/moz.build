@@ -379,6 +379,11 @@ NativeStack
 h
 "
 "
+PointerAuthentication
+.
+h
+"
+"
 Poison
 .
 h

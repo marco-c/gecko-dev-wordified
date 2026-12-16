@@ -176,6 +176,15 @@ h
 #
 include
 "
+util
+/
+PointerAuthentication
+.
+h
+"
+#
+include
+"
 vm
 /
 JitActivation
@@ -5366,7 +5375,10 @@ jitRuntime
 >
 lookupDebugModeOSRReturnSite
 (
+StripInstructionPAC
+(
 returnAddress
+)
 )
 ;
 MOZ_RELEASE_ASSERT

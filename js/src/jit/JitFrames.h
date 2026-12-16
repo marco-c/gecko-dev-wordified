@@ -139,6 +139,15 @@ Value
 .
 h
 "
+#
+include
+"
+util
+/
+PointerAuthentication
+.
+h
+"
 namespace
 js
 {
@@ -4029,7 +4038,10 @@ returnAddress
 const
 {
 return
+StripInstructionPAC
+(
 returnAddress_
+)
 ;
 }
 void
@@ -7557,7 +7569,10 @@ osiPointReturnAddress
 const
 {
 return
+StripInstructionPAC
+(
 osiPointReturnAddress_
+)
 ;
 }
 static
