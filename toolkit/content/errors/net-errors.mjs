@@ -4923,7 +4923,7 @@ image
 :
 NET_ERROR_ILLUSTRATIONS
 .
-noConnection
+kitUnplugError
 hasNoUserFix
 :
 false
