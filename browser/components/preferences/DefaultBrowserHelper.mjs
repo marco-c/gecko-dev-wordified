@@ -673,6 +673,17 @@ hash
 =
 "
 #
+home
+"
+|
+|
+location
+.
+hash
+=
+=
+"
+#
 sync
 "
 |
