@@ -1628,6 +1628,7 @@ PushRect
 (
 layoutRect
 layoutRect
+!
 BackfaceIsHidden
 (
 )
