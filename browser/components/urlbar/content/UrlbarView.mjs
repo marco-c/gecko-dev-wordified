@@ -9564,7 +9564,7 @@ mousedownSelectedElement
 type
 {
 ?
-WeakKey
+object
 }
 *
 /

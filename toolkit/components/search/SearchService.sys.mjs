@@ -8765,7 +8765,10 @@ false
 *
 *
 *
-The
+An
+object
+containing
+the
 id
 of
 the
@@ -8773,10 +8776,10 @@ AppProvidedConfigEngine
 for
 the
 default
+*
 engine
 as
 suggested
-*
 by
 the
 configuration
@@ -8785,8 +8788,7 @@ configuration
 *
 type
 {
-?
-string
+object
 }
 *
 /
@@ -8799,7 +8801,10 @@ null
 *
 *
 *
-The
+An
+object
+containing
+the
 id
 of
 the
@@ -8807,10 +8812,10 @@ AppProvidedConfigEngine
 for
 the
 default
+*
 engine
 for
 private
-*
 browsing
 mode
 as
@@ -8823,8 +8828,7 @@ configuration
 *
 type
 {
-?
-string
+object
 }
 *
 /

@@ -2706,8 +2706,7 @@ instances
 type
 {
 ?
-{
-}
+object
 }
 *
 /
@@ -2779,8 +2778,7 @@ instances
 type
 {
 ?
-{
-}
+object
 }
 *
 /

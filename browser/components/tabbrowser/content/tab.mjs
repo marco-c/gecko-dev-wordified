@@ -2390,7 +2390,7 @@ closed
 *
 type
 {
-WeakKey
+object
 |
 undefined
 }

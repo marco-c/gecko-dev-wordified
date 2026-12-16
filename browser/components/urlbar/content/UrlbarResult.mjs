@@ -2346,15 +2346,7 @@ picks
 *
 type
 {
-{
-id
-:
-string
-args
-?
-:
-L10nArgs
-}
+object
 }
 *
 /
