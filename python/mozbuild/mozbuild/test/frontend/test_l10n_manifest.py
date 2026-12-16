@@ -407,7 +407,7 @@ updater
 /
 updater
 .
-ini
+ftl
 "
 ]
                             
