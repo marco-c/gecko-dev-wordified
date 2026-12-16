@@ -402,11 +402,6 @@ TestMediaCapabilities
 cpp
 "
 "
-TestMediaChangeMonitor
-.
-cpp
-"
-"
 TestMediaCodecsSupport
 .
 cpp
@@ -736,11 +731,6 @@ cpp
 "
 "
 TestWebrtcCodecFactory
-.
-cpp
-"
-"
-TestWebrtcMediaDataDecoder
 .
 cpp
 "
