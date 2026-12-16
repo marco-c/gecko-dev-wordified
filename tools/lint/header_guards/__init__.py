@@ -368,9 +368,11 @@ level
 error
 "
                         
-line
+lineno
 =
 lineno
++
+1
                     
 )
                 
@@ -446,9 +448,11 @@ level
 error
 "
                         
-line
+lineno
 =
 lineno
++
+1
                     
 )
                 
