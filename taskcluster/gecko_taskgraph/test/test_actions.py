@@ -12743,6 +12743,10 @@ flavor
 previous_graph_ids
     
 previous_parameters
+    
+input_overrides
+=
+None
 )
 :
     
@@ -12999,6 +13003,14 @@ release_enable_emefree
 False
         
 }
+        
+|
+(
+input_overrides
+or
+{
+}
+)
     
 )
     
@@ -13202,17 +13214,76 @@ release_partner_config
 =
 =
 PARTNER_CONFIG
+pytest
+.
+mark
+.
+parametrize
+(
+    
+"
+flavor
+upload_kind
+"
+    
+[
+        
+(
+"
+promote_firefox_partner_repack
+"
+"
+release
+-
+partner
+-
+repack
+-
+beetmover
+"
+)
+        
+(
+            
+"
+promote_firefox_partner_attribution
+"
+            
+"
+release
+-
+partner
+-
+attribution
+-
+beetmover
+"
+        
+)
+    
+]
+)
 def
-test_release_promotion_partner_repack_flavor_refreshes_partner_config
+test_release_promotion_partner_flavors_refresh_config_and_rebuild
 (
     
 mocker
 monkeypatch
 responses
 run_action
-parameters
+flavor
+upload_kind
 )
 :
+    
+from
+gecko_taskgraph
+.
+actions
+import
+release_promotion
+as
+promotion
     
 #
 No
@@ -13262,9 +13333,7 @@ run_action
         
 flavor
 =
-"
-promote_firefox_partner_repack
-"
+flavor
         
 previous_graph_ids
 =
@@ -13299,6 +13368,17 @@ id
 {
 }
 }
+        
+input_overrides
+=
+{
+"
+rebuild_kinds
+"
+:
+[
+]
+}
     
 )
     
@@ -13307,6 +13387,24 @@ get_partner_config
 assert_called_once
 (
 )
+    
+rebuild_kinds
+=
+promotion
+.
+find_existing_tasks_from_previous_kinds
+.
+call_args
+.
+args
+[
+2
+]
+    
+assert
+upload_kind
+in
+rebuild_kinds
 def
 test_backfill_standard
 (
