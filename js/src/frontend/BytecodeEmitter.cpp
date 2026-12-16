@@ -70463,7 +70463,7 @@ MemberInitializers
 BytecodeEmitter
 :
 :
-findMemberInitializersForCall
+findConstructorMemberInitializers
 (
 )
 const
@@ -70634,7 +70634,7 @@ by
 /
 /
 |
-findMemberInitializersForCall
+findConstructorMemberInitializers
 |
 .
 This
@@ -70645,9 +70645,9 @@ the
 start
 of
 base
+/
+/
 class
-/
-/
 constructors
 and
 after
@@ -71685,7 +71685,7 @@ MemberInitializers
 &
 memberInitializers
 =
-findMemberInitializersForCall
+findConstructorMemberInitializers
 (
 )
 ;
