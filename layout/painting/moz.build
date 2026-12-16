@@ -185,6 +185,11 @@ mozilla
 =
 [
 "
+CachedWrPath
+.
+h
+"
+"
 DisplayListArenaObjectId
 .
 h
@@ -196,6 +201,11 @@ UNIFIED_SOURCES
 [
 "
 ActiveLayerTracker
+.
+cpp
+"
+"
+CachedWrPath
 .
 cpp
 "
