@@ -1038,7 +1038,7 @@ void
 nsIGlobalObject
 :
 :
-SetWebTaskSchedulingState
+ChangeWebTaskSchedulingState
 (
 mozilla
 :
