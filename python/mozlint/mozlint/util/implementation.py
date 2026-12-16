@@ -243,6 +243,14 @@ self
 )
 :
         
+assert
+self
+.
+stdout
+is
+not
+None
+        
 for
 line
 in

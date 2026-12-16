@@ -53,6 +53,10 @@ MPL
 0
 /
 .
+from
+__future__
+import
+annotations
 import
 atexit
 import
@@ -71,6 +75,10 @@ from
 pathlib
 import
 Path
+from
+typing
+import
+Any
 from
 mozlint
 .
@@ -91,6 +99,14 @@ ArgumentParser
 :
     
 arguments
+:
+list
+[
+list
+[
+Any
+]
+]
 =
 [
         
@@ -2535,6 +2551,9 @@ list
 set
 (
 linters
+or
+(
+)
 )
 .
 difference
@@ -3664,6 +3683,12 @@ dump_stdin_file
 is
 True
 :
+            
+assert
+old_stdout
+is
+not
+None
             
 sys
 .

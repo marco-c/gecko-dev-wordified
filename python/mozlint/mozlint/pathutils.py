@@ -2793,6 +2793,19 @@ search_locations
     
 )
     
+assert
+spec
+is
+not
+None
+and
+spec
+.
+loader
+is
+not
+None
+    
 module
 =
 importlib

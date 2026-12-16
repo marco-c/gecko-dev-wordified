@@ -723,6 +723,7 @@ _lint
 (
 self
 path
+/
 config
 *
 *
@@ -790,6 +791,7 @@ abstractmethod
 def
 condition
 (
+self
 payload
 line
 config
