@@ -1035,6 +1035,12 @@ py
 "
             
 "
+test_summary
+"
+:
+True
+            
+"
 testsdir
 "
 :

@@ -1280,6 +1280,12 @@ py
 "
             
 "
+test_summary
+"
+:
+True
+            
+"
 testsdir
 "
 :
@@ -1522,6 +1528,12 @@ remotereftest
 .
 py
 "
+            
+"
+test_summary
+"
+:
+True
             
 "
 testsdir
@@ -1766,6 +1778,12 @@ remotereftest
 .
 py
 "
+            
+"
+test_summary
+"
+:
+True
             
 "
 testsdir
@@ -1986,6 +2004,12 @@ remotereftest
 .
 py
 "
+            
+"
+test_summary
+"
+:
+True
             
 "
 testsdir
@@ -2335,6 +2359,12 @@ remotereftest
 .
 py
 "
+            
+"
+test_summary
+"
+:
+True
             
 "
 testsdir
