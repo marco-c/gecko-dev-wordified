@@ -465,7 +465,7 @@ periodicityInfo
 )
 assertTrue
 (
-workRequest
+workInfo
 .
 tags
 .

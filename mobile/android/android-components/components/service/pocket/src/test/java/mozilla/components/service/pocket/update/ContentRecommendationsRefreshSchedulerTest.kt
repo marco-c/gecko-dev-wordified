@@ -647,7 +647,7 @@ CONNECTED
 )
 assertTrue
 (
-result
+workInfo
 .
 tags
 .

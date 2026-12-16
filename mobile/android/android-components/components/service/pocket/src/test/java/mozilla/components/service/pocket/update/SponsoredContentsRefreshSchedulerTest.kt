@@ -708,7 +708,7 @@ CONNECTED
 )
 assertTrue
 (
-result
+workInfo
 .
 tags
 .
@@ -1088,7 +1088,7 @@ CONNECTED
 )
 assertTrue
 (
-result
+workInfo
 .
 tags
 .

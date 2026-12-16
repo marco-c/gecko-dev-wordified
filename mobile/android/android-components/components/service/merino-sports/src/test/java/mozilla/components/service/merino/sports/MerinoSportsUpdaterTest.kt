@@ -573,7 +573,7 @@ get
 !
 assertTrue
 (
-workRequest
+workInfo
 .
 tags
 .
