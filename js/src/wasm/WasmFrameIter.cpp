@@ -5599,7 +5599,7 @@ ok
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -12059,7 +12059,7 @@ ok
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;

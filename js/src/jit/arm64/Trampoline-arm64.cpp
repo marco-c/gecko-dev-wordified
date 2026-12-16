@@ -3369,7 +3369,7 @@ x23OK
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -3400,7 +3400,7 @@ x24OK
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;

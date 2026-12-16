@@ -2137,7 +2137,7 @@ Equal
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -2363,7 +2363,7 @@ Equal
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;

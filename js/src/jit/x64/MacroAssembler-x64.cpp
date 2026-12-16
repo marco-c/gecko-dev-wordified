@@ -3356,7 +3356,7 @@ upperBitsZeroed
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -4092,7 +4092,7 @@ JSVAL_TYPE_OBJECT
 isPointerSized
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -4235,7 +4235,7 @@ scratch
 upperBitsZeroed
 )
 ;
-breakpoint
+crash
 (
 )
 ;

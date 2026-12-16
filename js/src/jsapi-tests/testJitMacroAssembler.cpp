@@ -790,7 +790,7 @@ remainderOutput
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -1259,7 +1259,7 @@ output
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -1727,7 +1727,7 @@ output
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -2310,7 +2310,7 @@ failure
 .
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -3100,7 +3100,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -3452,7 +3452,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -3847,7 +3847,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -4212,7 +4212,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -4605,7 +4605,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -4701,7 +4701,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -5082,7 +5082,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -5179,7 +5179,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -5549,7 +5549,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -5645,7 +5645,7 @@ n
 \
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -6049,7 +6049,7 @@ n
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;

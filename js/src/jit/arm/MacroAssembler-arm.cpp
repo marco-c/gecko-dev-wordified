@@ -19323,7 +19323,7 @@ Assembler
 BelowOrEqual
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -19609,7 +19609,7 @@ JSVAL_TYPE_OBJECT
 ok
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -19636,7 +19636,7 @@ src
 ok
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -19667,7 +19667,7 @@ Imm32
 ok
 )
 ;
-breakpoint
+crash
 (
 )
 ;

@@ -65132,7 +65132,7 @@ temp3
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -79109,7 +79109,7 @@ ok
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;

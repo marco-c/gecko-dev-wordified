@@ -12473,7 +12473,7 @@ ShortJump
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -12534,7 +12534,7 @@ ShortJump
 ;
 masm
 .
-breakpoint
+crash
 (
 )
 ;
@@ -12783,7 +12783,7 @@ payloads
 above
 UINT32_MAX
 .
-breakpoint
+crash
 (
 )
 ;
@@ -12817,7 +12817,7 @@ Zero
 ShortJump
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -12856,7 +12856,7 @@ BelowOrEqual
 ShortJump
 )
 ;
-breakpoint
+crash
 (
 )
 ;
@@ -12918,7 +12918,7 @@ Equal
 ShortJump
 )
 ;
-breakpoint
+crash
 (
 )
 ;
