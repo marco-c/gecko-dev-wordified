@@ -1730,6 +1730,12 @@ aMode
 =
 =
 NORMAL
+|
+|
+aMode
+=
+=
+VIEW_SOURCE_HTML
 )
 {
 mTokenizer
