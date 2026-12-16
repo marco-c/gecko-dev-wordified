@@ -352,6 +352,26 @@ stage
 .
 track
 :
+"
+            
+"
+(
+if
+(
+wildcard
+(
+DEPTH
+)
+/
+install_dist_xpi
+-
+stage
+.
+track
+)
+"
+            
+"
 install
 -
 dist
@@ -359,8 +379,10 @@ dist
 xpi
 -
 stage
+)
 ;
 "
+            
 lines
         
 )
