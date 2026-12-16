@@ -2283,6 +2283,15 @@ MOZ_GUARDED_BY
 mLock
 )
 ;
+size_t
+mNumSpares
+MOZ_GUARDED_BY
+(
+mLock
+)
+=
+0
+;
 /
 /
 A
