@@ -363,6 +363,13 @@ URI
 )
 ;
 let
+adImpressionsReported
+=
+waitForPageWithAdImpressions
+(
+)
+;
+let
 tab
 =
 await
@@ -404,6 +411,9 @@ load
 .
 await
 observeAdPreviouslyRecorded
+;
+await
+adImpressionsReported
 ;
 await
 assertSearchSourcesTelemetry
