@@ -3592,13 +3592,13 @@ None
 )
             
 assert
-result
+wasm_ref_type
 is
 None
 or
 isinstance
 (
-result
+wasm_ref_type
 str
 )
             
