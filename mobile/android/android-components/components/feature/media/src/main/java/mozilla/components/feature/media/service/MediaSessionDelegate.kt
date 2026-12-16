@@ -174,6 +174,7 @@ SessionState
 /
 *
 *
+*
 Refresh
 the
 media
@@ -192,6 +193,13 @@ media
 session
 state
 untouched
+or
+that
+*
+leaves
+its
+media
+paused
 .
 *
 /
