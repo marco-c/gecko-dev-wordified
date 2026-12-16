@@ -6396,10 +6396,6 @@ version
 1
 .
 4
-.
-or
-.
-more
 "
         
 type
@@ -6462,10 +6458,6 @@ version
 1
 .
 4
-.
-or
-.
-more
 "
         
 type
