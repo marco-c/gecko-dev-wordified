@@ -43,6 +43,13 @@ js
 ]
 [
 "
+test_migrate_rkv
+.
+js
+"
+]
+[
+"
 test_shutdown_instances
 .
 js
