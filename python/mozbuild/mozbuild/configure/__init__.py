@@ -84,6 +84,12 @@ path
 as
 mozpath
 from
+mach
+.
+util
+import
+resource_marker
+from
 mozbuild
 .
 configure
@@ -915,6 +921,18 @@ self
 dependencies
 ]
             
+with
+resource_marker
+(
+"
+configure
+"
+self
+.
+name
+)
+:
+                
 return
 self
 .

@@ -791,7 +791,7 @@ when
 )
 checking_fn
 def
-func
+compile_check
 (
 compiler
 flags
@@ -892,7 +892,7 @@ None
 return
 True
 return
-func
+compile_check
 compiler
 .
 __class__
