@@ -83,9 +83,7 @@ Form
 Autofill
 "
 )
-EXTRA_JS_MODULES
-.
-shared
+MOZ_SRC_FILES
 +
 =
 [
