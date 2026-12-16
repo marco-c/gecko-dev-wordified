@@ -7,10 +7,6 @@ rules
 "
 :
 [
-web
--
-based
--
 payment
 -
 handler
