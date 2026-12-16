@@ -1168,9 +1168,9 @@ accountsAuthFeature
 .
 beginPairingAuthentication
 (
-context
+activity
 =
-requireContext
+requireActivity
 (
 )
 pairingUrl

@@ -1562,9 +1562,9 @@ accountsAuthFeature
 .
 beginAuthentication
 (
-context
+activity
 =
-requireContext
+requireActivity
 (
 )
 entrypoint
