@@ -4996,7 +4996,12 @@ action
 none
 ;
 }
+:
+is
+(
 span
+br
+)
 {
 color
 :
@@ -5048,7 +5053,12 @@ difference
 &
 .
 debugFonts
+:
+is
+(
 span
+br
+)
 {
 color
 :
