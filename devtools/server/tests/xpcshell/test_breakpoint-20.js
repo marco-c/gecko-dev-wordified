@@ -169,6 +169,7 @@ js
 "
 )
 ;
+await
 setBreakpoint
 (
 threadFront
