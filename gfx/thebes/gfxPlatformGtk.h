@@ -321,11 +321,6 @@ InitAcceleration
 override
 ;
 void
-InitX11EGLConfig
-(
-)
-;
-void
 InitDmabufConfig
 (
 )

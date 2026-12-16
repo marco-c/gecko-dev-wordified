@@ -162,15 +162,6 @@ aWindowProtocol
 override
 ;
 NS_IMETHOD
-GetTestType
-(
-nsAString
-&
-aTestType
-)
-override
-;
-NS_IMETHOD
 GetAdapterDescription
 (
 nsAString
@@ -613,9 +604,6 @@ mOS
 ;
 nsCString
 mOSRelease
-;
-nsCString
-mTestType
 ;
 nsCString
 mSecondaryVendorId

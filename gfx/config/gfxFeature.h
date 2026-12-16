@@ -284,16 +284,6 @@ WebGPU
 \
 _
 (
-X11_EGL
-Feature
-"
-X11
-EGL
-"
-)
-\
-_
-(
 DMABUF
 Feature
 "
