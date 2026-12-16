@@ -36658,16 +36658,10 @@ Set
 to
 true
 to
-allow
-the
-user
-to
 silence
 all
 notifications
 when
-/
-/
 sharing
 the
 screen
