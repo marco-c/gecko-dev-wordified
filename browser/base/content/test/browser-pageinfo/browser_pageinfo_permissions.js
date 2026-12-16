@@ -662,7 +662,7 @@ p
 >
 SitePermissions
 .
-getPermissionLabel
+getPermissionL10nId
 (
 p
 )
@@ -1000,7 +1000,7 @@ p
 >
 SitePermissions
 .
-getPermissionLabel
+getPermissionL10nId
 (
 p
 )
