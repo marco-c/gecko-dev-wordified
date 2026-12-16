@@ -141,9 +141,12 @@ match
 href
 =
 "
-about
-:
+/
+common
+/
 blank
+.
+html
 "
 /
 >
