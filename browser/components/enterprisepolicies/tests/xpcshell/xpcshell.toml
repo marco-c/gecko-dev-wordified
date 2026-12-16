@@ -181,6 +181,13 @@ js
 ]
 [
 "
+test_extension_install_lists
+.
+js
+"
+]
+[
+"
 test_extensions
 .
 js
@@ -224,6 +231,13 @@ js
 [
 "
 test_extensionsettings_runtime_blocked_hosts
+.
+js
+"
+]
+[
+"
+test_extensionsettings_system_signed
 .
 js
 "
