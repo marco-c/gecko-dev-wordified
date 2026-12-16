@@ -382,6 +382,13 @@ js
 ]
 [
 "
+browser_creditCard_nss_init_failure
+.
+js
+"
+]
+[
+"
 browser_creditCard_osAuth
 .
 js
