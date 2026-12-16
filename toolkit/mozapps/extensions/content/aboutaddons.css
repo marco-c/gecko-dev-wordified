@@ -2085,9 +2085,9 @@ bar
 {
 border
 -
-top
+start
 -
-left
+start
 -
 radius
 :
@@ -2095,9 +2095,9 @@ radius
 ;
 border
 -
-top
+start
 -
-right
+end
 -
 radius
 :
