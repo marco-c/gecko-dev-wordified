@@ -1126,8 +1126,6 @@ Assembler
 :
 Condition
 c
-RelocStyle
-rs
 Iter
 iter
 )
