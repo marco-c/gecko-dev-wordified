@@ -203,6 +203,13 @@ js
 ]
 [
 "
+browser_chat_reply_text_update_gap
+.
+js
+"
+]
+[
+"
 browser_chat_turn_limit
 .
 js
