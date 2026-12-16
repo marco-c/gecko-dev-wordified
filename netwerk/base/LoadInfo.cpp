@@ -1936,7 +1936,6 @@ GetPrincipal
 ;
 }
 }
-}
 /
 /
 Let
@@ -1982,6 +1981,7 @@ Clone
 (
 )
 ;
+}
 /
 /
 XXX
