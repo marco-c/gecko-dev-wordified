@@ -1734,6 +1734,8 @@ Mask
 )
 |
 |
+/
+/
 (
 instr
 -
@@ -1748,6 +1750,12 @@ Mask
 )
 |
 |
+/
+/
+match
+XPACLRI
+/
+/
 (
 instr
 -
@@ -1762,6 +1770,10 @@ Mask
 )
 |
 |
+/
+/
+match
+PAuth
 /
 /
 (
