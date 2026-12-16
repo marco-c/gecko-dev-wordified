@@ -1298,7 +1298,7 @@ a
 guess
 of
 ~
-80px
+40px
 for
 the
 browser
@@ -1353,7 +1353,7 @@ height
 -
 100
 -
-80
+40
 )
 }
 ;
