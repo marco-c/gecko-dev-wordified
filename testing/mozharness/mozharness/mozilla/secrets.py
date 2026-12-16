@@ -84,6 +84,14 @@ import
 urllib
 .
 request
+from
+mozharness
+.
+base
+.
+script
+import
+resource_marker
 class
 SecretsMixin
 :
@@ -670,6 +678,16 @@ continue
 else
 :
                 
+with
+resource_marker
+(
+"
+secret
+"
+secret_name
+)
+:
+                    
 secret
 =
 self
