@@ -376,6 +376,9 @@ HandlePopupShownEvent
 LocalAccessible
 *
 aAccessible
+nsINode
+*
+aPopup
 )
 ;
 /
