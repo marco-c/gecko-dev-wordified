@@ -666,6 +666,7 @@ arm
 -
 hwcap
 =
+armv7
 vfp
 #
 Profiling

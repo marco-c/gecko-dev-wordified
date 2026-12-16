@@ -11,6 +11,7 @@ arm
 -
 hwcap
 =
+armv7
 vfp
 var
 x

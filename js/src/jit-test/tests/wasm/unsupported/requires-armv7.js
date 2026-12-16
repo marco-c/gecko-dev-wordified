@@ -45,10 +45,9 @@ armv7
 is
 required
 for
-atomics
-and
-unaligned
-accesses
+the
+JIT
+backend
 .
 assertEq
 (

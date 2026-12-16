@@ -33,6 +33,7 @@ arm
 -
 hwcap
 =
+armv7
 vfp
 function
 foo

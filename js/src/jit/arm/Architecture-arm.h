@@ -4796,8 +4796,14 @@ of
 the
 ARMv7
 arch
-otherwise
-ARMv6
+.
+The
+JIT
+backend
+is
+disabled
+without
+it
 .
 ARMv7
 }
