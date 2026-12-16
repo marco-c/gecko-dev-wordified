@@ -2314,6 +2314,11 @@ directory
 def
 copy
 (
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
         

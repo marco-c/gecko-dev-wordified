@@ -5529,6 +5529,10 @@ slots
 def
 __init__
 (
+#
+noqa
+:
+PLR0913
         
 self
         

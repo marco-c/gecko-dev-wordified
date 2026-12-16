@@ -4867,6 +4867,10 @@ staticmethod
 def
 write_vs_project
 (
+#
+noqa
+:
+PLR0913
         
 fh
         

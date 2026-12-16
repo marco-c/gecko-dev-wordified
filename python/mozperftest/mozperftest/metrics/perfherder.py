@@ -1365,6 +1365,10 @@ metadata
 def
 _build_blob
 (
+#
+noqa
+:
+PLR0913
         
 self
         

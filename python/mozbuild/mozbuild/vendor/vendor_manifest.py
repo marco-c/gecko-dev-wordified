@@ -1235,6 +1235,10 @@ steps
 def
 vendor
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -4781,6 +4785,11 @@ self
 revision
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

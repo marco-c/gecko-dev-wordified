@@ -2638,6 +2638,12 @@ relpath
 def
 repackage_msix
 (
+#
+noqa
+:
+PLR0912
+PLR0913
+PLR0915
     
 dir_or_package
     

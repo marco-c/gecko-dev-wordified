@@ -6611,6 +6611,10 @@ self
 line
 )
 :
+#
+noqa
+:
+PLR0912
         
 "
 "
@@ -10548,6 +10552,10 @@ None
 def
 build
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -10718,6 +10726,12 @@ status
 def
 _build
 (
+#
+noqa
+:
+PLR0912
+PLR0913
+PLR0915
         
 self
         
