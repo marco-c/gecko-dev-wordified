@@ -2287,6 +2287,33 @@ main
 run
 .
 "
+        
+"
+On
+local
+runs
+the
+profile
+opens
+in
+profiler
+.
+firefox
+.
+com
+;
+set
+"
+        
+"
+DISABLE_PROFILE_LAUNCH
+=
+1
+to
+stop
+this
+.
+"
     
 )
     
