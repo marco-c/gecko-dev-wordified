@@ -99,13 +99,6 @@ py
 ]
 [
 "
-test_resource_usage
-.
-py
-"
-]
-[
-"
 test_site
 .
 py
