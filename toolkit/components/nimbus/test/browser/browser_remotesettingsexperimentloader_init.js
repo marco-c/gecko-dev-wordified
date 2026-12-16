@@ -85,13 +85,6 @@ recordEnrollmentFailure
 "
 )
 ;
-await
-ExperimentAPI
-.
-ready
-(
-)
-;
 Assert
 .
 strictEqual

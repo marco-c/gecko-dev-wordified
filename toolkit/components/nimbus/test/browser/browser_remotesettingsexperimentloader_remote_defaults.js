@@ -380,13 +380,6 @@ true
 await
 ExperimentAPI
 .
-ready
-(
-)
-;
-await
-ExperimentAPI
-.
 _rsLoader
 .
 finishedUpdating
