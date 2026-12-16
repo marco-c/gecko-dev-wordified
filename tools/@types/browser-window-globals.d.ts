@@ -323,16 +323,6 @@ RTL_UI
 :
 boolean
 ;
-const
-gReduceMotion
-:
-boolean
-;
-const
-TAB_DROP_TYPE
-:
-string
-;
 function
 isBlankPageURL
 (
