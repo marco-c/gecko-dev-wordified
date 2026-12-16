@@ -1028,7 +1028,7 @@ INT
 )
 assertNotNull
 (
-stringResult
+intResult
 )
 assertEquals
 (
@@ -1038,8 +1038,6 @@ int
 pref
 "
 intResult
-!
-!
 .
 pref
 )
