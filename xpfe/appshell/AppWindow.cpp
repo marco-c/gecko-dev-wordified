@@ -7021,6 +7021,15 @@ windowSizeCSS
 -
 contentSizeCSS
 ;
+chromeSizeCSS
+-
+=
+GetOuterToInnerSizeDifferenceInCSSPixels
+(
+mWindow
+scale
+)
+;
 CSSIntSize
 targetSizeCSS
 ;
