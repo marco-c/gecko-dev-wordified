@@ -16877,6 +16877,8 @@ disabled
 {
 privateBrowsingAutoStart
 cookieBehavior
+clearOnCloseCookies
+clearOnCloseCache
 }
 )
 {
@@ -16897,6 +16899,16 @@ Ci
 nsICookieService
 .
 BEHAVIOR_REJECT
+|
+|
+clearOnCloseCookies
+.
+locked
+|
+|
+clearOnCloseCache
+.
+locked
 )
 ;
 }
