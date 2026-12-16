@@ -857,6 +857,11 @@ FirefoxTheme
 typography
 .
 headline5
+textAlign
+=
+TextAlign
+.
+Center
 )
 Text
 (

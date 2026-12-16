@@ -1953,6 +1953,11 @@ FirefoxTheme
 typography
 .
 button
+textAlign
+=
+TextAlign
+.
+Center
 )
 if
 (
