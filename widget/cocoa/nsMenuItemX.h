@@ -675,6 +675,11 @@ SetAttributedTitle
 )
 ;
 void
+SetAlternate
+(
+)
+;
+void
 SetChecked
 (
 )

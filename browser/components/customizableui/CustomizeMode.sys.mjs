@@ -1544,6 +1544,9 @@ cmd_close
 cmd_closeWindow
 "
 "
+cmd_closeAllWindows
+"
+"
 cmd_maximizeWindow
 "
 "

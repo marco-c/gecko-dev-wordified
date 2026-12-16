@@ -257,6 +257,9 @@ UndoCloseTab
 "
 menu_openFirefoxView
 "
+"
+cmd_closeAllWindows
+"
 ]
 ;
 var
