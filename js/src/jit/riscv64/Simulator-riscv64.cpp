@@ -13524,7 +13524,7 @@ by
 MacroAssemblerRiscv64Compat
 :
 :
-breakpoint
+resumableBreakpoint
 (
 )
 .

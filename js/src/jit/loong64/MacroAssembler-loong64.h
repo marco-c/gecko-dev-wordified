@@ -7483,7 +7483,7 @@ dest
 )
 ;
 void
-breakpoint
+resumableBreakpoint
 (
 uint32_t
 value

@@ -1674,7 +1674,7 @@ command
 call
 masm
 .
-breakpoint
+resumableBreakpoint
 (
 )
 >

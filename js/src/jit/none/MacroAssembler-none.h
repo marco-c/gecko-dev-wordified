@@ -664,7 +664,7 @@ MOZ_CRASH
 ;
 }
 void
-breakpoint
+resumableBreakpoint
 (
 )
 {

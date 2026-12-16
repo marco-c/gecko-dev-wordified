@@ -3858,7 +3858,7 @@ void
 MacroAssemblerCompat
 :
 :
-breakpoint
+resumableBreakpoint
 (
 )
 {
@@ -3906,7 +3906,7 @@ crash
 #
 ifdef
 DEBUG
-breakpoint
+resumableBreakpoint
 (
 )
 ;

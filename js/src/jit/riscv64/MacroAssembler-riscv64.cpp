@@ -14644,7 +14644,7 @@ void
 MacroAssemblerRiscv64Compat
 :
 :
-breakpoint
+resumableBreakpoint
 (
 uint32_t
 value

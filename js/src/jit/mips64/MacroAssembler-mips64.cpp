@@ -14538,7 +14538,7 @@ void
 MacroAssemblerMIPS64Compat
 :
 :
-breakpoint
+resumableBreakpoint
 (
 )
 {

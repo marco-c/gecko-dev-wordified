@@ -8514,7 +8514,7 @@ callsite
 ;
 }
 void
-breakpoint
+resumableBreakpoint
 (
 )
 {
@@ -8533,7 +8533,7 @@ crash
 #
 ifdef
 DEBUG
-breakpoint
+resumableBreakpoint
 (
 )
 ;

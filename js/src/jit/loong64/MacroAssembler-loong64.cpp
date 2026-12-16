@@ -42636,7 +42636,7 @@ void
 MacroAssemblerLOONG64Compat
 :
 :
-breakpoint
+resumableBreakpoint
 (
 uint32_t
 value
