@@ -182,6 +182,13 @@ xhtml
 ]
 [
 "
+test_tooltip_detached_target
+.
+xhtml
+"
+]
+[
+"
 test_windowminmaxsize
 .
 xhtml
