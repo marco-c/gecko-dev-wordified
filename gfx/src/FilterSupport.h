@@ -1108,9 +1108,6 @@ GaussianBlurAttributes
 Size
 mStdDeviation
 ;
-SVGEdgeMode
-mEdgeMode
-;
 bool
 operator
 =
@@ -1130,14 +1127,6 @@ mStdDeviation
 aOther
 .
 mStdDeviation
-&
-&
-mEdgeMode
-=
-=
-aOther
-.
-mEdgeMode
 ;
 }
 }

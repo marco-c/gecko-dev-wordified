@@ -3871,7 +3871,6 @@ gfx
 :
 GaussianBlurAttributes
 mStdDeviation
-mEdgeMode
 )
 ;
 DEFINE_IPC_SERIALIZER_WITH_FIELDS
