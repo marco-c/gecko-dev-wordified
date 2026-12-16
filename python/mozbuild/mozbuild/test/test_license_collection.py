@@ -2793,6 +2793,14 @@ json
 "
             
 "
+!
+/
+sbom
+.
+json
+"
+            
+"
 content
 /
 overrides
