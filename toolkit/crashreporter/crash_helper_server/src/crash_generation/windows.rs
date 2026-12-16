@@ -80,6 +80,7 @@ crash_annotations
 :
 :
 CrashAnnotation
+get_last_error
 messages
 ApplicationInfo
 ExtraCrashData
@@ -167,7 +168,6 @@ Foundation
 :
 :
 {
-GetLastError
 FALSE
 FILETIME
 HANDLE
@@ -1497,7 +1497,7 @@ error
 x
 }
 "
-GetLastError
+get_last_error
 (
 )
 )

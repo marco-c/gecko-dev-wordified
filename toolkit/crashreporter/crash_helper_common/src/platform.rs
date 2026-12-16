@@ -73,6 +73,7 @@ windows
 :
 :
 {
+get_last_error
 server_addr
 PlatformError
 ProcessHandle

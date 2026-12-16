@@ -281,7 +281,10 @@ crate
 platform
 :
 :
+{
+get_last_error
 server_addr
+}
 ;
 #
 [
