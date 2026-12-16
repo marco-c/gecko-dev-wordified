@@ -3862,6 +3862,7 @@ ifdef
 OVERRIDE_INNER_PRODUCT_DOUBLE
 if
 (
+!
 moz_speex_have_double_simd
 (
 )
