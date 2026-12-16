@@ -1550,16 +1550,6 @@ MouseCursorUpdateLogRef
 (
 )
 ;
-static
-bool
-IsOutsideDragThreshold
-(
-const
-LayoutDeviceIntPoint
-&
-aDistance
-)
-;
 /
 *
 The
