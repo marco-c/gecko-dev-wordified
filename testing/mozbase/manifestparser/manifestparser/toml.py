@@ -575,13 +575,32 @@ except
 ImportError
 :
             
+try
+:
+                
+from
+tomli
+import
+TOMLDecodeError
+                
+from
+tomli
+import
+loads
+as
+TOMLloads
+            
+except
+ImportError
+:
+                
 from
 toml
 import
 TomlDecodeError
 as
 TOMLDecodeError
-            
+                
 from
 toml
 import
@@ -612,6 +631,7 @@ rtoml
 fastest
 )
 tomllib
+tomli
 or
 toml
     

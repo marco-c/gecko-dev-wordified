@@ -107,6 +107,25 @@ toml
 "
     
 "
+tomli
+>
+=
+1
+.
+1
+.
+0
+;
+python_version
+<
+'
+3
+.
+11
+'
+"
+    
+"
 tomlkit
 >
 =
