@@ -115,11 +115,11 @@ from
 or
 null
 for
-*
 Compose
 -
 based
 screens
+*
 that
 have
 no
@@ -228,7 +228,6 @@ Int
 /
 *
 *
-*
 Represents
 the
 main
@@ -286,6 +285,21 @@ Accessibility
 settings
 screen
 .
+This
+screen
+is
+Compose
+-
+based
+and
+has
+no
+backing
+XML
+preference
+*
+file
+.
 *
 /
 object
@@ -293,13 +307,6 @@ AccessibilityPreferences
 :
 PreferenceFileInformation
 (
-xmlResourceId
-=
-R
-.
-xml
-.
-accessibility_preferences
 topBreadcrumbResourceId
 =
 R
@@ -323,7 +330,6 @@ id
 accessibilityFragment
 )
 /
-*
 *
 *
 Represents
@@ -373,7 +379,6 @@ autofill_graph
 /
 *
 *
-*
 Represents
 the
 "
@@ -419,7 +424,6 @@ id
 customizationFragment
 )
 /
-*
 *
 *
 Represents
@@ -471,7 +475,6 @@ search_engine_graph
 /
 *
 *
-*
 Represents
 the
 "
@@ -519,7 +522,6 @@ openDownloadsSettingsFragment
 /
 *
 *
-*
 Represents
 the
 "
@@ -565,7 +567,6 @@ id
 homeSettingsFragment
 )
 /
-*
 *
 *
 Represents
@@ -618,7 +619,6 @@ openLinksInAppsFragment
 /
 *
 *
-*
 Represents
 the
 "
@@ -665,7 +665,6 @@ id
 privateBrowsingFragment
 )
 /
-*
 *
 *
 Represents
@@ -716,7 +715,6 @@ savedLogins
 /
 *
 *
-*
 Represents
 the
 "
@@ -763,7 +761,6 @@ id
 search_engine_graph
 )
 /
-*
 *
 *
 Represents
@@ -814,7 +811,6 @@ sitePermissionsFragment
 /
 *
 *
-*
 Represents
 the
 "
@@ -860,7 +856,6 @@ id
 tabsSettingsFragment
 )
 /
-*
 *
 *
 Represents
@@ -909,7 +904,6 @@ id
 trackingProtectionFragment
 )
 /
-*
 *
 *
 Represents
@@ -967,7 +961,6 @@ Collection
 settings
 screen
 .
-*
 This
 screen
 is
@@ -980,6 +973,7 @@ no
 backing
 XML
 preference
+*
 file
 .
 *
@@ -1024,7 +1018,6 @@ Controls
 settings
 screen
 .
-*
 This
 screen
 is
@@ -1037,6 +1030,7 @@ no
 backing
 XML
 preference
+*
 file
 .
 *
@@ -1081,7 +1075,6 @@ summaries
 settings
 screen
 .
-*
 This
 screen
 is
@@ -1094,6 +1087,7 @@ no
 backing
 XML
 preference
+*
 file
 .
 *
@@ -1138,7 +1132,6 @@ Labs
 settings
 screen
 .
-*
 This
 screen
 is
@@ -1151,6 +1144,7 @@ no
 backing
 XML
 preference
+*
 file
 .
 *

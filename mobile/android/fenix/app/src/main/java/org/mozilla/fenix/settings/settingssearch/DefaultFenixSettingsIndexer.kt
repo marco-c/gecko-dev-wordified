@@ -2226,12 +2226,6 @@ PreferenceFileInformation
 .
 GeneralPreferences
 )
-add
-(
-PreferenceFileInformation
-.
-AccessibilityPreferences
-)
 if
 (
 includeAutofillPreferences

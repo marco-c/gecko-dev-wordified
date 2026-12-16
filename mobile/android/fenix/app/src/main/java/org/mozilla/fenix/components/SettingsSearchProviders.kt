@@ -73,6 +73,16 @@ fenix
 .
 settings
 .
+AccessibilitySettingsSearchProvider
+import
+org
+.
+mozilla
+.
+fenix
+.
+settings
+.
 ToolbarShortcutSettingsSearchProvider
 import
 org
@@ -290,4 +300,5 @@ FirefoxLabsSettingsSearchProvider
 )
 ToolbarShortcutSettingsSearchProvider
 GoogleLensSettingsSearchProvider
+AccessibilitySettingsSearchProvider
 )
