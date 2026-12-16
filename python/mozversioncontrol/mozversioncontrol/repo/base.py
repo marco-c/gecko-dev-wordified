@@ -117,16 +117,11 @@ get_tool_path
 (
 tool
 :
-Optional
-[
 Union
 [
 str
 Path
 ]
-]
-=
-None
 )
 :
     
@@ -1064,8 +1059,6 @@ clone
 "
 "
 "
-    
-property
     
 abc
 .
@@ -3389,6 +3382,12 @@ print
 line
 )
         
+if
+process
+.
+stdout
+:
+            
 process
 .
 stdout
@@ -3543,7 +3542,10 @@ get_commit_patches
 self
 nodes
 :
+list
+[
 str
+]
 )
 -
 >

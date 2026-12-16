@@ -1050,7 +1050,10 @@ get_commit_patches
 self
 nodes
 :
+list
+[
 str
+]
 )
 :
         

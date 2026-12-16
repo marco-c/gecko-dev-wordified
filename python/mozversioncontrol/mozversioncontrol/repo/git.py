@@ -1810,19 +1810,6 @@ paths
             
 return
         
-paths
-=
-[
-str
-(
-path
-)
-for
-path
-in
-paths
-]
-        
 cmd
 =
 [
@@ -1853,7 +1840,16 @@ _run_batched
 cmd
 paths
 =
+[
+str
+(
+path
+)
+for
+path
+in
 paths
+]
 )
     
 def
@@ -1878,6 +1874,13 @@ paths
             
 return
         
+self
+.
+_run_batched
+(
+"
+reset
+"
 paths
 =
 [
@@ -1890,17 +1893,6 @@ path
 in
 paths
 ]
-        
-self
-.
-_run_batched
-(
-"
-reset
-"
-paths
-=
-paths
 )
     
 def
@@ -4680,6 +4672,14 @@ steps
 "
 "
         
+assert
+self
+.
+_tool
+is
+not
+None
+        
 if
 not
 update_only
@@ -5463,14 +5463,11 @@ is_cinnabar_repo
             
 cinnabar_dir
 =
-str
-(
 self
 .
 _update_git_cinnabar
 (
 state_dir
-)
 )
             
 cinnabar
@@ -6285,6 +6282,14 @@ configured
 "
 )
         
+assert
+self
+.
+_tool
+is
+not
+None
+        
 hooks
 =
 Path
@@ -6594,6 +6599,7 @@ get_patch_for_uncommitted_changes
 (
         
 self
+        
 message
 :
 str
@@ -6605,9 +6611,13 @@ PATCH
 Uncommitted
 changes
 "
+        
 date
 :
+Optional
+[
 datetime
+]
 =
 None
     

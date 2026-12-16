@@ -75,7 +75,6 @@ from
 typing
 import
 Literal
-Optional
 Union
 overload
 from
@@ -177,10 +176,14 @@ def
 get_specific_repository_object
 (
     
-data
+path
 :
+Union
+[
 str
-output_format
+Path
+]
+vcs
 :
 Literal
 [
@@ -201,10 +204,14 @@ def
 get_specific_repository_object
 (
     
-data
+path
 :
+Union
+[
 str
-output_format
+Path
+]
+vcs
 :
 Literal
 [
@@ -225,10 +232,14 @@ def
 get_specific_repository_object
 (
     
-data
+path
 :
+Union
+[
 str
-output_format
+Path
+]
+vcs
 :
 Literal
 [
@@ -249,10 +260,14 @@ def
 get_specific_repository_object
 (
     
-data
+path
 :
+Union
+[
 str
-output_format
+Path
+]
+vcs
 :
 Literal
 [
@@ -273,13 +288,10 @@ get_specific_repository_object
 (
 path
 :
-Optional
-[
 Union
 [
 str
 Path
-]
 ]
 vcs
 :
@@ -612,13 +624,10 @@ get_repository_object
 (
 path
 :
-Optional
-[
 Union
 [
 str
 Path
-]
 ]
 )
 :

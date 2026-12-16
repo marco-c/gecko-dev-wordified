@@ -613,7 +613,7 @@ __exit__
 (
 self
 exc_type
-exc_val
+exc_value
 exc_tb
 )
 :
@@ -1694,19 +1694,6 @@ paths
             
 return
         
-paths
-=
-[
-str
-(
-path
-)
-for
-path
-in
-paths
-]
-        
 args
 =
 [
@@ -1788,7 +1775,16 @@ _run_batched
 args
 paths
 =
+[
+str
+(
+path
+)
+for
+path
+in
 paths
+]
 )
     
 def
@@ -1813,6 +1809,13 @@ paths
             
 return
         
+self
+.
+_run_batched
+(
+"
+forget
+"
 paths
 =
 [
@@ -1825,17 +1828,6 @@ path
 in
 paths
 ]
-        
-self
-.
-_run_batched
-(
-"
-forget
-"
-paths
-=
-paths
 )
     
 def
@@ -2953,15 +2945,6 @@ str
 =
 None
         
-base_ref
-:
-Optional
-[
-str
-]
-=
-None
-        
 limit
 :
 Optional
@@ -2979,6 +2962,15 @@ list
 [
 str
 ]
+]
+=
+None
+        
+base_ref
+:
+Optional
+[
+str
 ]
 =
 None
@@ -3893,6 +3885,14 @@ repository
 "
 "
         
+assert
+self
+.
+_tool
+is
+not
+None
+        
 #
 Disable
 common
@@ -4227,6 +4227,14 @@ wizard
 "
 "
 "
+        
+assert
+self
+.
+_tool
+is
+not
+None
         
 vct_dir
 =
