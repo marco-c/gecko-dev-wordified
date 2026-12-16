@@ -3415,6 +3415,8 @@ aRequest
 ScriptFetchOptions
 *
 aFetchOptions
+ScriptLoadRequestType
+aRequestType
 )
 ;
 /
