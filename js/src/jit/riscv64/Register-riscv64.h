@@ -923,9 +923,6 @@ FloatRegisters
 fa0
 }
 ;
-#
-ifdef
-ENABLE_JIT_SIMD
 static
 constexpr
 FloatRegister
@@ -940,8 +937,6 @@ ScratchSimd128Reg
 =
 InvalidFloatReg
 ;
-#
-endif
 static
 constexpr
 FloatRegister
