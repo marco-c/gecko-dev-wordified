@@ -557,11 +557,11 @@ size
 =
 Math
 .
-min
+max
 (
 Math
 .
-max
+min
 (
 prefSize
 1000
