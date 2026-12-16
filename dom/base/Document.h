@@ -19005,7 +19005,7 @@ const
 /
 We
 check
-IsBeingUsedAsImage
+IsResourceDoc
 (
 )
 so
@@ -19014,6 +19014,8 @@ SVG
 documents
 loaded
 as
+resources
+or
 /
 /
 images
@@ -19032,7 +19034,7 @@ IsCurrentActiveDocument
 )
 |
 |
-IsBeingUsedAsImage
+IsResourceDoc
 (
 )
 |
@@ -21659,6 +21661,16 @@ it
 can
 suspend
 .
+bool
+ImageAnimationState
+(
+)
+const
+{
+return
+mAnimatingImages
+;
+}
 void
 SetImageAnimationState
 (
