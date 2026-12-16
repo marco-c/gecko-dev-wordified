@@ -1121,6 +1121,9 @@ all
 observerPromises
 )
 ;
+await
+promise
+;
 checkDeviceSelectors
 (
 [
