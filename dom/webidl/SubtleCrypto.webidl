@@ -1176,3 +1176,16 @@ priv
 ;
 }
 ;
+[
+GenerateInit
+]
+dictionary
+ContextParams
+:
+Algorithm
+{
+BufferSource
+context
+;
+}
+;
