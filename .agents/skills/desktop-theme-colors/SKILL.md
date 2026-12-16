@@ -2136,9 +2136,11 @@ themes
 /
 tools
 /
-pair_walk
+pair
+-
+walk
 .
-py
+js
 lists
 them
 :
