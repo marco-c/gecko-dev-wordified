@@ -13327,6 +13327,11 @@ self
 test_names
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

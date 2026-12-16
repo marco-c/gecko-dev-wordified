@@ -2067,6 +2067,11 @@ extra_profiler_run
 False
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "
@@ -8792,6 +8797,11 @@ test
 timeout
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
 .

@@ -4314,6 +4314,10 @@ ADBDEVICES
 def
 ADBDeviceFactory
 (
+#
+noqa
+:
+PLR0913
     
 device
 =
@@ -5731,6 +5735,12 @@ wait
 def
 __init__
 (
+#
+noqa
+:
+PLR0912
+PLR0913
+PLR0915
         
 self
         
@@ -15231,6 +15241,11 @@ methods
 def
 shell
 (
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
         
@@ -36071,6 +36086,10 @@ timeout
 def
 launch_service
 (
+#
+noqa
+:
+PLR0913
         
 self
         

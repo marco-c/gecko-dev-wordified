@@ -2344,6 +2344,10 @@ _build_command
 self
 )
 :
+#
+noqa
+:
+PLR0912
         
 c
 =

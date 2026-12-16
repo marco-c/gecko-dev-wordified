@@ -2640,6 +2640,11 @@ self
 test_types
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 if
 not

@@ -170,6 +170,10 @@ __call__
 self
 )
 :
+#
+noqa
+:
+PLR0912
         
 suites
 =

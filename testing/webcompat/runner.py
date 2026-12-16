@@ -75,6 +75,10 @@ geckoview_example
 def
 run
 (
+#
+noqa
+:
+PLR0913
     
 logger
     
@@ -968,8 +972,19 @@ finally
 os
 .
 environ
-=
+.
+clear
+(
+)
+        
+os
+.
+environ
+.
+update
+(
 old_environ
+)
 class
 WDConfig
 :

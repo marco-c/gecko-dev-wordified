@@ -14267,6 +14267,10 @@ as_profile
 self
 )
 :
+#
+noqa
+:
+PLR0915
         
 "
 "

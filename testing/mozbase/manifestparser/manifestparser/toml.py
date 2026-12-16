@@ -1706,6 +1706,11 @@ str
 >
 TupleOptStrListStr
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "
@@ -4167,6 +4172,11 @@ bool
 False
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "
@@ -6801,6 +6811,10 @@ False
 def
 add_skip_if
 (
+#
+noqa
+:
+PLR0912
     
 manifest
 :

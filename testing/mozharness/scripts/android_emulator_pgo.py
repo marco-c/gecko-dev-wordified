@@ -1557,6 +1557,10 @@ run_tests
 self
 )
 :
+#
+noqa
+:
+PLR0915
         
 "
 "

@@ -6615,6 +6615,11 @@ options
 context
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "

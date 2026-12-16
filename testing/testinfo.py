@@ -2872,6 +2872,10 @@ path
 def
 description
 (
+#
+noqa
+:
+PLR0913
         
 self
         
@@ -5270,6 +5274,12 @@ retVal
 def
 report
 (
+#
+noqa
+:
+PLR0912
+PLR0913
+PLR0915
         
 self
         

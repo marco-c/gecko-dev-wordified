@@ -2605,6 +2605,11 @@ args
 oskey
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "

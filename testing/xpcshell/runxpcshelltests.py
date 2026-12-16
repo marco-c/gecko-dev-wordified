@@ -8289,6 +8289,11 @@ run_test
 self
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 "
 "
@@ -17436,6 +17441,11 @@ testClass
 mobileArgs
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
         
 #
 Number
@@ -21759,6 +21769,11 @@ join
 def
 runTestList
 (
+#
+noqa
+:
+PLR0912
+PLR0915
         
 self
 tests_queue
