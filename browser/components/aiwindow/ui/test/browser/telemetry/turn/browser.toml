@@ -1,6 +1,5 @@
 #
-First
--
+Chat
 turn
 and
 request
@@ -37,6 +36,13 @@ js
 head
 -
 common
+.
+js
+"
+]
+[
+"
+browser_smartwindow_accumulated_time_to_first_chunk
 .
 js
 "
