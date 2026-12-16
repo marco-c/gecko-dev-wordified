@@ -14604,6 +14604,13 @@ Register
 trueValAndDest
 )
 {
+MaybeUseCheaperCondition
+(
+cond
+lhs
+rhs
+)
+;
 if
 constexpr
 (
@@ -15032,6 +15039,13 @@ Register
 trueValAndDest
 )
 {
+MaybeUseCheaperCondition
+(
+cond
+lhs
+rhs
+)
+;
 if
 constexpr
 (
