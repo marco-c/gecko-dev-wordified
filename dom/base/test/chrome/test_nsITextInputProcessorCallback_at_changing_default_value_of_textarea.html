@@ -137,7 +137,7 @@ test
 .
 ime_content_observer
 .
-assert_invalid_cache
+assert_valid_cache
 "
 true
 ]
@@ -229,12 +229,12 @@ return
 }
 return
 {
-offset
+textChangeOffset
 :
 {
 aNotification
 .
-offset
+textChangeOffset
 }
 removedLength
 :
@@ -338,11 +338,18 @@ case
 "
 notify
 -
-text
+content
 -
 change
 "
 :
+if
+(
+aNotification
+.
+textChanged
+)
+{
 notifications
 .
 push
@@ -350,6 +357,7 @@ push
 aNotification
 )
 ;
+}
 break
 ;
 }
@@ -416,7 +424,7 @@ notifications
 stringifyTextChangeNotification
 (
 {
-offset
+textChangeOffset
 :
 0
 removedLength
@@ -495,7 +503,7 @@ notifications
 stringifyTextChangeNotification
 (
 {
-offset
+textChangeOffset
 :
 0
 removedLength
@@ -601,7 +609,7 @@ notifications
 stringifyTextChangeNotification
 (
 {
-offset
+textChangeOffset
 :
 0
 removedLength
@@ -690,7 +698,7 @@ notifications
 stringifyTextChangeNotification
 (
 {
-offset
+textChangeOffset
 :
 0
 removedLength
