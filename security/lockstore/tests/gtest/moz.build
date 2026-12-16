@@ -73,6 +73,14 @@ security
 /
 lockstore
 "
+"
+/
+xpcom
+/
+tests
+/
+gtest
+"
 ]
 FINAL_LIBRARY
 =

@@ -465,7 +465,7 @@ XPCOMWillShutdown
 )
 )
 {
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
@@ -766,7 +766,7 @@ NS_IsMainThread
 )
 ;
 {
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
@@ -905,7 +905,7 @@ widePath
 return
 ;
 }
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
@@ -1033,7 +1033,7 @@ EnsureOpenLocked
 {
 mMutex
 .
-AssertCurrentThreadOwns
+AssertCurrentThreadIn
 (
 )
 ;
@@ -1454,7 +1454,7 @@ fail
 via
 EnsureOpenLocked
 .
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
@@ -2972,7 +2972,7 @@ bool
 aOut
 )
 {
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
@@ -3216,7 +3216,7 @@ instead
 )
 ;
 \
-MutexAutoLock
+RecursiveMutexAutoLock
 lock
 (
 mMutex
