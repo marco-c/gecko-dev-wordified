@@ -1,6 +1,17 @@
 [
 DEFAULT
 ]
+support
+-
+files
+=
+[
+"
+hooks_throttling
+.
+py
+"
+]
 [
 "
 perftest_http3_cloudflareblog
