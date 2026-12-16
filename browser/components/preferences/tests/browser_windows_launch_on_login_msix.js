@@ -114,11 +114,14 @@ mjs
 WindowsLaunchOnLogin
 :
 "
-resource
+moz
+-
+src
 :
 /
 /
-gre
+/
+toolkit
 /
 modules
 /
