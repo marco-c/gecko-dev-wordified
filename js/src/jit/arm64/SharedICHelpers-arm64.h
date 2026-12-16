@@ -511,6 +511,12 @@ done
 ;
 masm
 .
+stripReturnAddress
+(
+)
+;
+masm
+.
 push
 (
 lr

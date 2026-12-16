@@ -14277,6 +14277,10 @@ isn
 t
 modified
 .
+stripReturnAddress
+(
+)
+;
 push
 (
 lr

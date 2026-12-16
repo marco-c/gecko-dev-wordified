@@ -19504,6 +19504,12 @@ BaselineStub
 ;
 masm
 .
+stripReturnAddress
+(
+)
+;
+masm
+.
 pushRegs
 (
 ICTailCallReg
