@@ -4504,6 +4504,7 @@ enable
 -
 application
 "
+moz_automation
 )
 def
 build_backend_defaults
@@ -4514,6 +4515,7 @@ artifact_builds
 compile_environment
 project
 application
+moz_automation
 )
 :
 if
@@ -4558,6 +4560,10 @@ RecursiveMake
 FasterMake
 "
 ]
+if
+not
+moz_automation
+:
 if
 (
 host
