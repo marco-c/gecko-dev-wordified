@@ -355,9 +355,6 @@ sizes
 :
 [
 "
-small
-"
-"
 medium
 "
 "
