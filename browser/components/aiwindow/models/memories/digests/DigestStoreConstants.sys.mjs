@@ -160,6 +160,9 @@ last_read_time
 next_run_time
 "
 "
+enabled_at
+"
+"
 created_at
 "
 "
