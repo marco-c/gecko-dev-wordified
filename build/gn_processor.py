@@ -2617,6 +2617,11 @@ gn_out
 def
 process_gn_config
 (
+#
+noqa
+:
+PLR0912
+PLR0915
     
 gn_config
     
@@ -8869,6 +8874,10 @@ file
 def
 generate_gn_config
 (
+#
+noqa
+:
+PLR0913
     
 topsrcdir
     

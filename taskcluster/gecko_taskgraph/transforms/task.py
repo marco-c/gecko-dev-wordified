@@ -5218,6 +5218,10 @@ task
 task_def
 )
 :
+#
+noqa
+:
+PLR0912
     
 worker
 =

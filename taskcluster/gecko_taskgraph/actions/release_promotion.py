@@ -2733,6 +2733,11 @@ task_group_id
 task_id
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 release_promotion_flavor
 =

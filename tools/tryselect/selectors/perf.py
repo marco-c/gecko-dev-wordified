@@ -10501,6 +10501,10 @@ labels
 def
 perf_push_to_try
 (
+#
+noqa
+:
+PLR0913
         
 selected_tasks
         
@@ -12387,6 +12391,10 @@ try_config_params
 def
 run
 (
+#
+noqa
+:
+PLR0913
         
 update
 =

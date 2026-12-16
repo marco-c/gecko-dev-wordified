@@ -2931,6 +2931,10 @@ config
 jobs
 )
 :
+#
+noqa
+:
+PLR0912
     
 artifact_names
 =
