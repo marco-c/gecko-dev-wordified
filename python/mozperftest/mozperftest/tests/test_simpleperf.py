@@ -748,6 +748,20 @@ simpleperf
 "
 ]
     
+assert
+metadata
+.
+get_tags
+(
+)
+=
+=
+[
+"
+profiling
+"
+]
+    
 #
 Test
 teardown

@@ -144,6 +144,13 @@ extra_options
 =
 [
 ]
+        
+self
+.
+tags
+=
+[
+]
     
 def
 add
@@ -177,6 +184,23 @@ extra_options
 append
 (
 extra_option
+)
+    
+def
+add_tag
+(
+self
+tag
+)
+:
+        
+self
+.
+tags
+.
+append
+(
+tag
 )
     
 def

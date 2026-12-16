@@ -892,6 +892,14 @@ get_extra_options
 (
 )
                 
+tags
+=
+metadata
+.
+get_tags
+(
+)
+                
 should_alert
 =
 strtobool
@@ -1378,6 +1386,10 @@ extra_options
 =
 None
         
+tags
+=
+None
+        
 should_alert
 =
 False
@@ -1704,6 +1716,32 @@ extra
 options
 to
 store
+.
+        
+:
+param
+tags
+list
+:
+A
+list
+of
+tags
+to
+store
+.
+Unlike
+extra
+options
+they
+            
+don
+'
+t
+create
+new
+Perfherder
+signatures
 .
         
 :
@@ -2258,6 +2296,25 @@ subtests
 perf_subtests
         
 }
+        
+if
+tags
+:
+            
+suite
+[
+"
+tags
+"
+]
+=
+sorted
+(
+set
+(
+tags
+)
+)
         
 #
 Only

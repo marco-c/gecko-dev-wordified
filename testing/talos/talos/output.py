@@ -335,6 +335,27 @@ True
                 
 }
                 
+if
+self
+.
+results
+.
+tags
+:
+                    
+suite
+[
+"
+tags
+"
+]
+=
+self
+.
+results
+.
+tags
+                
 suites
 .
 append
@@ -1403,10 +1424,8 @@ if
 counter_subtests
 :
                 
-suites
-.
-append
-(
+counter_suite
+=
 {
                     
 "
@@ -1455,6 +1474,33 @@ True
 )
                 
 }
+                
+if
+self
+.
+results
+.
+tags
+:
+                    
+counter_suite
+[
+"
+tags
+"
+]
+=
+self
+.
+results
+.
+tags
+                
+suites
+.
+append
+(
+counter_suite
 )
         
 return

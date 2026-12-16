@@ -3593,5 +3593,16 @@ simpleperf
 ]
 )
         
+metadata
+.
+add_tags
+(
+[
+"
+profiling
+"
+]
+)
+        
 return
 metadata

@@ -2026,6 +2026,17 @@ profile
 ]
 )
         
+metadata
+.
+add_tags
+(
+[
+"
+profiling
+"
+]
+)
+        
 pkg
 =
 getattr
