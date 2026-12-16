@@ -3803,17 +3803,6 @@ toolkit
 /
 components
 /
-media
-/
-WindowsMediaFoundationCDMOriginsListService
-.
-sys
-.
-mjs
-toolkit
-/
-components
-/
 mozintl
 /
 mozIntl

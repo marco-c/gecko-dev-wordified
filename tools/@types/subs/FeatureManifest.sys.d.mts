@@ -7410,7 +7410,7 @@ string
 "
 creditcards
 -
-nickname
+label
 "
 :
 {

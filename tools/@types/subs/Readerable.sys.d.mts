@@ -69,7 +69,7 @@ node
 any
 )
 :
-boolean
+any
 ;
 _blockedHosts
 :

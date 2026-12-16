@@ -91,7 +91,7 @@ XPIDL_MODULE
 "
 toolkit_media
 "
-EXTRA_JS_MODULES
+MOZ_SRC_FILES
 +
 =
 [
