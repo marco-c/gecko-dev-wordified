@@ -955,9 +955,13 @@ mSerializedStencilOffset
 (
 0
 )
-mCacheEntryId
+mCacheEntryIdLow
 (
-InvalidCacheEntryId
+InvalidCacheEntryIdLow
+)
+mCacheEntryIdHigh
+(
+InvalidCacheEntryIdHigh
 )
 mIsDirty
 (
