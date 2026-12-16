@@ -6039,7 +6039,7 @@ assistantLastMessage
 {
 assistantLastMessage
 .
-isLastChunk
+isFinalChunk
 =
 true
 ;
@@ -6598,7 +6598,7 @@ assistant
 !
 lastMessage
 .
-isLastChunk
+isFinalChunk
 ;
 this
 .
@@ -7280,7 +7280,7 @@ FOLLOW_UP_QTY
 )
 ;
 const
-isLastChunk
+isFinalChunk
 =
 !
 !
@@ -7297,7 +7297,7 @@ ordinal
 ]
 ?
 .
-isLastChunk
+isFinalChunk
 ;
 /
 /
@@ -7477,7 +7477,7 @@ showMemoriesCallout
 |
 |
 keepCallout
-isLastChunk
+isFinalChunk
 toolUIData
 toolUIDraft
 historyResultsMap
@@ -12316,7 +12316,7 @@ assistant
 !
 msg
 .
-isLastChunk
+isFinalChunk
 }
 .
 conversationId
@@ -12403,7 +12403,7 @@ assistant
 &
 msg
 .
-isLastChunk
+isFinalChunk
 &
 &
 msg
@@ -12454,7 +12454,7 @@ assistant
 &
 msg
 .
-isLastChunk
+isFinalChunk
 ?
 /
 /
