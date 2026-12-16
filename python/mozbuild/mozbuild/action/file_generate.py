@@ -108,6 +108,12 @@ buildconfig
 from
 mozbuild
 .
+dirutils
+import
+ensureParentDir
+from
+mozbuild
+.
 makeutil
 import
 Makefile
@@ -959,6 +965,13 @@ mk
 dump
 (
 dep_file
+)
+                
+ensureParentDir
+(
+args
+.
+dep_target
 )
             
 else
