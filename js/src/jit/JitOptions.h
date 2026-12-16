@@ -558,9 +558,6 @@ spectreJitToCxxCalls
 bool
 writeProtectCode
 ;
-bool
-supportsUnalignedAccesses
-;
 BaseRegForAddress
 baseRegForLocals
 ;

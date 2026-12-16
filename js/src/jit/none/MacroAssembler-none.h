@@ -401,16 +401,6 @@ false
 }
 static
 bool
-SupportsUnalignedAccesses
-(
-)
-{
-return
-false
-;
-}
-static
-bool
 SupportsFastUnalignedFPAccesses
 (
 )
