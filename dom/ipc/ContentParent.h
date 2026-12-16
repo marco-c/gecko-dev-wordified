@@ -6899,6 +6899,16 @@ aMsgName
 )
 override
 ;
+void
+HandleFatalError
+(
+const
+char
+*
+aErrorMsg
+)
+override
+;
 mozilla
 :
 :

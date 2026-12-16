@@ -10457,6 +10457,9 @@ nsILayoutHistoryState
 "
 )
 ;
+return
+false
+;
 }
 if
 (
