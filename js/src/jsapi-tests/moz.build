@@ -931,6 +931,11 @@ testJitcodeGlobalTableReuse
 cpp
 "
 "
+testJitCrash
+.
+cpp
+"
+"
 testJitDCEinGVN
 .
 cpp
