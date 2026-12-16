@@ -192,8 +192,6 @@ color
 }
 html
 body
-#
-app
 {
 height
 :
@@ -321,7 +319,9 @@ content
 {
 margin
 -
-right
+inline
+-
+end
 :
 10px
 ;
@@ -341,7 +341,9 @@ child
 {
 margin
 -
-right
+inline
+-
+end
 :
 0
 ;
@@ -512,7 +514,9 @@ study
 {
 margin
 -
-right
+inline
+-
+end
 :
 15px
 ;
@@ -528,7 +532,9 @@ child
 {
 margin
 -
-right
+inline
+-
+end
 :
 0
 ;
@@ -853,7 +859,9 @@ header
 {
 margin
 -
-right
+inline
+-
+end
 :
 5px
 ;
@@ -871,7 +879,9 @@ child
 {
 margin
 -
-right
+inline
+-
+end
 :
 0
 ;
