@@ -298,7 +298,7 @@ time
 if
 defined
 (
-ANDROID
+__ANDROID__
 )
 &
 &
@@ -476,7 +476,7 @@ long
 if
 defined
 (
-ANDROID
+__ANDROID__
 )
 &
 &

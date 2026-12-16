@@ -227,7 +227,7 @@ uint32_t
 ;
 #
 ifdef
-XP_WIN
+_WIN32
 using
 SmallFutex
 =

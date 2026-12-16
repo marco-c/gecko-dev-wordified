@@ -205,7 +205,7 @@ COM
 /
 #
 ifdef
-XP_WIN
+_WIN32
 typedef
 unsigned
 long

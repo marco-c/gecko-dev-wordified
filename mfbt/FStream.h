@@ -158,7 +158,7 @@ mozilla_FStream_h
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 #
 include
@@ -183,7 +183,7 @@ mozilla
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 class
 IFStream

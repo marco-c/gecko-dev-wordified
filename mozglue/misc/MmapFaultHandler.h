@@ -66,7 +66,7 @@ MmapFaultHandler_h_
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 /
 /
@@ -161,7 +161,7 @@ endif
 elif
 defined
 (
-XP_DARWIN
+__APPLE__
 )
 /
 /

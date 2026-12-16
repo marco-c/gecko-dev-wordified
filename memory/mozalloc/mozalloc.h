@@ -895,11 +895,8 @@ delete
 #
 endif
 #
-if
-defined
-(
-XP_MACOSX
-)
+ifdef
+__APPLE__
 #
 define
 MOZALLOC_EXPORT_NEW

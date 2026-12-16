@@ -296,7 +296,7 @@ ids
 elif
 defined
 (
-XP_WIN
+_WIN32
 )
 #
 include
@@ -618,11 +618,13 @@ id
 -
 -
 macOS
+/
+iOS
 #
 if
 defined
 (
-XP_MACOSX
+__APPLE__
 )
 #
 include
@@ -757,12 +759,6 @@ defined
 (
 __ANDROID__
 )
-|
-|
-defined
-(
-ANDROID
-)
 namespace
 mozilla
 :
@@ -856,7 +852,7 @@ Linux
 elif
 defined
 (
-XP_LINUX
+__linux__
 )
 #
 include
@@ -1000,7 +996,7 @@ FreeBSD
 elif
 defined
 (
-XP_FREEBSD
+__FreeBSD__
 )
 #
 include
@@ -1168,7 +1164,7 @@ End
 of
 non
 -
-XP_WIN
+_WIN32
 .
 /
 /

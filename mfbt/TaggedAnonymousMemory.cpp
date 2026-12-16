@@ -58,7 +58,7 @@ MPL
 /
 #
 ifdef
-XP_LINUX
+__linux__
 #
 include
 "
@@ -71,9 +71,7 @@ h
 #
 include
 <
-sys
-/
-types
+stdint
 .
 h
 >
@@ -107,14 +105,16 @@ h
 #
 include
 <
-unistd
+sys
+/
+types
 .
 h
 >
 #
 include
 <
-stdint
+unistd
 .
 h
 >
@@ -602,4 +602,4 @@ mapped
 endif
 /
 /
-XP_LINUX
+__linux__

@@ -128,7 +128,7 @@ endif
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 &
 &
@@ -149,17 +149,6 @@ define
 MOZ_BUFFER_STDERR
 #
 endif
-/
-/
-It
-appears
-that
-this
-is
-sometimes
-compiled
-without
-XP_WIN
 #
 if
 defined
@@ -609,7 +598,7 @@ MOZ_END_EXTERN_C
 endif
 #
 ifdef
-ANDROID
+__ANDROID__
 #
 include
 <
@@ -626,7 +615,7 @@ MOZ_BEGIN_EXTERN_C
 if
 defined
 (
-ANDROID
+__ANDROID__
 )
 &
 &
@@ -1039,7 +1028,7 @@ aStr
 ;
 #
 ifdef
-ANDROID
+__ANDROID__
 __android_log_print
 (
 ANDROID_LOG_FATAL
@@ -1251,7 +1240,7 @@ aFilename
 ;
 #
 ifdef
-ANDROID
+__ANDROID__
 __android_log_print
 (
 ANDROID_LOG_FATAL

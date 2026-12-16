@@ -115,7 +115,7 @@ public
 :
 #
 ifdef
-XP_WIN
+_WIN32
 using
 value_type
 =

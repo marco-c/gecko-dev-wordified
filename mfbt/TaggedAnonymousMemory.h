@@ -377,7 +377,7 @@ define
 mozilla_TaggedAnonymousMemory_h
 #
 ifndef
-XP_WIN
+_WIN32
 #
 ifdef
 __wasi__
@@ -395,7 +395,7 @@ include
 <
 sys
 /
-types
+mman
 .
 h
 >
@@ -404,7 +404,7 @@ include
 <
 sys
 /
-mman
+types
 .
 h
 >
@@ -433,7 +433,7 @@ MFBT_API
 )
 #
 ifdef
-XP_LINUX
+__linux__
 #
 ifdef
 __cplusplus
@@ -500,7 +500,8 @@ endif
 else
 /
 /
-XP_LINUX
+!
+__linux__
 static
 inline
 void
@@ -588,13 +589,13 @@ endif
 endif
 /
 /
-XP_LINUX
+__linux__
 #
 endif
 /
 /
 !
-XP_WIN
+_WIN32
 #
 endif
 /

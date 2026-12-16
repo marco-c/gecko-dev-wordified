@@ -594,7 +594,7 @@ ptr
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 /
 /

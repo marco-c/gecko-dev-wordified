@@ -813,7 +813,7 @@ GetInfoForSelf
 ;
 #
 ifdef
-XP_WIN
+_WIN32
 MFBT_API
 static
 SharedLibraryInfo

@@ -214,7 +214,7 @@ endif
 if
 defined
 (
-XP_LINUX
+__linux__
 )
 #
 if

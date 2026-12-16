@@ -80,7 +80,7 @@ if
 !
 defined
 (
-XP_WIN
+_WIN32
 )
 &
 &
@@ -125,7 +125,7 @@ detail
 {
 #
 ifdef
-XP_MACOSX
+__APPLE__
 #
 if
 defined
@@ -506,7 +506,7 @@ Type
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 /
 *
@@ -1425,7 +1425,7 @@ MOZ_CRASH
 if
 defined
 (
-XP_WIN
+_WIN32
 )
 |
 |

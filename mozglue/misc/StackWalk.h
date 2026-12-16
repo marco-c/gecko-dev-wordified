@@ -1492,13 +1492,13 @@ aStackEnd
 if
 defined
 (
-XP_LINUX
+__linux__
 )
 |
 |
 defined
 (
-XP_FREEBSD
+__FreeBSD__
 )
 MFBT_API
 void

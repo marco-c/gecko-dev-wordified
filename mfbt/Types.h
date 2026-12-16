@@ -265,7 +265,7 @@ file
 if
 defined
 (
-WIN32
+_WIN32
 )
 #
 define
