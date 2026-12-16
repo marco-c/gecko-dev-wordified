@@ -2370,7 +2370,7 @@ contains
 IMENotificationRequest
 :
 :
-PositionChange
+LayoutChange
 )
 ;
 }

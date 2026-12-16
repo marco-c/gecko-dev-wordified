@@ -2692,7 +2692,7 @@ return
 IMENotificationRequest
 :
 :
-PositionChange
+LayoutChange
 IMENotificationRequest
 :
 :

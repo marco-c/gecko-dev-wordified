@@ -24612,7 +24612,7 @@ TextChange
 IMENotificationRequest
 :
 :
-PositionChange
+LayoutChange
 IMENotificationRequest
 :
 :

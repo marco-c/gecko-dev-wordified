@@ -4881,13 +4881,7 @@ blur
 break
 ;
 case
-NOTIFY_IME_OF_TEXT_CHANGE
-:
-case
-NOTIFY_IME_OF_SELECTION_CHANGE
-:
-case
-NOTIFY_IME_OF_POSITION_CHANGE
+NOTIFY_IME_OF_CONTENT_CHANGE
 :
 notification
 =
@@ -5070,7 +5064,7 @@ TextChange
 IMENotificationRequest
 :
 :
-PositionChange
+LayoutChange
 }
 ;
 }

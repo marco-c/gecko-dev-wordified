@@ -3056,7 +3056,7 @@ void
 MaybeNotifyIME
 (
 nsIWidget
-*
+&
 aWidget
 const
 IMENotification
@@ -3370,13 +3370,7 @@ aCompositionId
 ;
 }
 IMENotification
-mPendingSelectionChange
-;
-IMENotification
-mPendingTextChange
-;
-IMENotification
-mPendingLayoutChange
+mPendingContentChange
 ;
 IMENotification
 mPendingCompositionUpdate

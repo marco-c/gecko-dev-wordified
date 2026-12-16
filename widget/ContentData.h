@@ -181,7 +181,7 @@ event
 *
 notified
 with
-NOTIFY_IME_OF_SELECTION_CHANGE
+NOTIFY_IME_OF_CONTENT_CHANGE
 or
 set
 by
