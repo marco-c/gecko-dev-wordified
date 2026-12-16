@@ -129,7 +129,16 @@ padding
 ;
 width
 :
-20px
+var
+(
+-
+-
+icon
+-
+size
+-
+medium
+)
 ;
 height
 :
