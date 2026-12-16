@@ -1159,7 +1159,9 @@ testDesc
 let
 securityButton
 =
-document
+gBrowser
+.
+ownerDocument
 .
 querySelector
 (

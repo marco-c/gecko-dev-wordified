@@ -691,7 +691,11 @@ ResponsiveUIManager
 .
 toggle
 (
-window
+gBrowser
+.
+ownerDocument
+.
+defaultView
 tab
 {
                           

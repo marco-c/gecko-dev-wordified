@@ -560,7 +560,9 @@ type
 const
 parentBrowser
 =
-document
+gBrowser
+.
+ownerDocument
 .
 createXULElement
 (

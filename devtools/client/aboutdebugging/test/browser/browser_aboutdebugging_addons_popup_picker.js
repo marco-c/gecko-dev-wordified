@@ -668,7 +668,9 @@ onReloaded
 const
 popup
 =
-document
+gBrowser
+.
+ownerDocument
 .
 querySelector
 (

@@ -1114,7 +1114,9 @@ waitUntil
 )
 =
 >
-document
+gBrowser
+.
+ownerDocument
 .
 getElementById
 (
@@ -4817,7 +4819,9 @@ waitUntil
 )
 =
 >
-document
+gBrowser
+.
+ownerDocument
 .
 getElementById
 (

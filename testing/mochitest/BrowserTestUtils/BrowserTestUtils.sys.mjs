@@ -2801,9 +2801,9 @@ false
 )
 |
 |
-win
+tabbrowser
 .
-document
+ownerDocument
 .
 hidden
 ?

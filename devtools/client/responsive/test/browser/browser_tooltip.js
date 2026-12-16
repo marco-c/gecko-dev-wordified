@@ -180,7 +180,9 @@ ui
 .
 browserWindow
 .
-document
+gBrowser
+.
+ownerDocument
 .
 getElementById
 (
