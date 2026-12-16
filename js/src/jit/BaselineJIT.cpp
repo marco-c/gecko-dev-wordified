@@ -2534,13 +2534,6 @@ return
 false
 ;
 }
-task
--
->
-markScriptsAsCompiling
-(
-)
-;
 clearSnapshotList
 .
 release
@@ -2569,6 +2562,13 @@ return
 false
 ;
 }
+task
+-
+>
+markScriptsAsCompiling
+(
+)
+;
 (
 void
 )
