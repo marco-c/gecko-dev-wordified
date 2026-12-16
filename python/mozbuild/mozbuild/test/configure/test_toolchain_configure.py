@@ -953,30 +953,30 @@ CLANGXX
 )
 +
 DEFAULT_CXX_14
-CLANG_19
+CLANG_20
 =
 CLANG
 (
 "
-19
+20
 .
 1
 .
-7
+8
 "
 )
 +
 DEFAULT_C17
-CLANGXX_19
+CLANGXX_20
 =
 CLANGXX
 (
 "
-19
+20
 .
 1
 .
-7
+8
 "
 )
 +
@@ -1030,14 +1030,14 @@ SUPPORTS_GNUXX20
 +
 SUPPORTS_CXX20
 )
-XCODE_CLANG_19
+XCODE_CLANG_21
 =
 XCODE
 (
 CLANG
 (
 "
-17
+21
 .
 0
 .
@@ -1047,7 +1047,7 @@ CLANG
 +
 DEFAULT_C17
 )
-XCODE_CLANGXX_19
+XCODE_CLANGXX_21
 =
 XCODE
 (
@@ -1055,7 +1055,7 @@ XCODE
 CLANGXX
 (
 "
-17
+21
 .
 0
 .
@@ -1080,10 +1080,10 @@ SUPPORTS_CXX20
 )
 DEFAULT_CLANG
 =
-CLANG_19
+CLANG_20
 DEFAULT_CLANGXX
 =
-CLANGXX_19
+CLANGXX_20
 def
 CLANG_PLATFORM
 (
@@ -1499,11 +1499,11 @@ __cplusplus
 "
 }
 }
-CLANG_CL_19
+CLANG_CL_20
 =
 (
     
-CLANG_19
+CLANG_20
     
 +
 VS
@@ -3198,10 +3198,10 @@ bin
 /
 clang
 -
-19
+20
 "
 :
-CLANG_19
+CLANG_20
 +
 CLANG_PLATFORM_X86_64_LINUX
         
@@ -3215,10 +3215,10 @@ clang
 +
 +
 -
-19
+20
 "
 :
-CLANGXX_19
+CLANGXX_20
 +
 CLANG_PLATFORM_X86_64_LINUX
     
@@ -3504,7 +3504,7 @@ Only
 clang
 /
 llvm
-19
+20
 .
 0
 or
@@ -3534,7 +3534,7 @@ Only
 clang
 /
 llvm
-19
+20
 .
 0
 or
@@ -3555,7 +3555,7 @@ version
     
 )
     
-CLANG_19_RESULT
+CLANG_20_RESULT
 =
 CompilerResult
 (
@@ -3568,11 +3568,11 @@ flags
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 type
@@ -3591,7 +3591,7 @@ bin
 /
 clang
 -
-19
+20
 "
         
 language
@@ -3602,7 +3602,7 @@ C
     
 )
     
-CLANGXX_19_RESULT
+CLANGXX_20_RESULT
 =
 CompilerResult
 (
@@ -3624,11 +3624,11 @@ gnu
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 type
@@ -3649,7 +3649,7 @@ clang
 +
 +
 -
-19
+20
 "
         
 language
@@ -3664,7 +3664,7 @@ C
     
 DEFAULT_CLANG_RESULT
 =
-CLANG_19_RESULT
+CLANG_20_RESULT
 +
 {
 "
@@ -3683,7 +3683,7 @@ clang
     
 DEFAULT_CLANGXX_RESULT
 =
-CLANGXX_19_RESULT
+CLANGXX_20_RESULT
 +
 {
 "
@@ -4720,7 +4720,7 @@ c_compiler
 :
 self
 .
-CLANG_19_RESULT
+CLANG_20_RESULT
                 
 "
 cxx_compiler
@@ -4728,7 +4728,7 @@ cxx_compiler
 :
 self
 .
-CLANGXX_19_RESULT
+CLANGXX_20_RESULT
             
 }
             
@@ -4742,7 +4742,7 @@ CC
 "
 clang
 -
-19
+20
 "
 }
         
@@ -6254,7 +6254,7 @@ bin
 clang
 "
 :
-XCODE_CLANG_19
+XCODE_CLANG_21
 +
 CLANG_PLATFORM_X86_64_OSX
         
@@ -6269,7 +6269,7 @@ clang
 +
 "
 :
-XCODE_CLANGXX_19
+XCODE_CLANGXX_21
 +
 CLANG_PLATFORM_X86_64_OSX
         
@@ -6327,7 +6327,7 @@ Only
 clang
 /
 llvm
-19
+20
 .
 0
 or
@@ -6357,7 +6357,7 @@ Only
 clang
 /
 llvm
-19
+20
 .
 0
 or
@@ -6391,11 +6391,15 @@ flags
 version
 =
 "
-19
+21
 .
 1
 .
-4
+6
+.
+or
+.
+more
 "
         
 type
@@ -6453,11 +6457,15 @@ gnu
 version
 =
 "
-19
+21
 .
 1
 .
-4
+6
+.
+or
+.
+more
 "
         
 type
@@ -7007,7 +7015,7 @@ clang
 cl
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86
         
@@ -7198,7 +7206,7 @@ Only
 clang
 -
 cl
-19
+20
 .
 0
 or
@@ -7219,7 +7227,7 @@ version
     
 )
     
-CLANG_CL_19_RESULT
+CLANG_CL_20_RESULT
 =
 CompilerResult
 (
@@ -7227,11 +7235,11 @@ CompilerResult
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 flags
@@ -7268,7 +7276,7 @@ C
     
 )
     
-CLANGXX_CL_19_RESULT
+CLANGXX_CL_20_RESULT
 =
 CompilerResult
 (
@@ -7276,11 +7284,11 @@ CompilerResult
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 flags
@@ -7464,7 +7472,7 @@ c_compiler
 :
 self
 .
-CLANG_CL_19_RESULT
+CLANG_CL_20_RESULT
                 
 "
 cxx_compiler
@@ -7472,7 +7480,7 @@ cxx_compiler
 :
 self
 .
-CLANGXX_CL_19_RESULT
+CLANGXX_CL_20_RESULT
             
 }
         
@@ -8267,7 +8275,7 @@ c_compiler
 :
 self
 .
-CLANG_CL_19_RESULT
+CLANG_CL_20_RESULT
                         
 +
 {
@@ -8286,7 +8294,7 @@ cxx_compiler
 :
 self
 .
-CLANGXX_CL_19_RESULT
+CLANGXX_CL_20_RESULT
                         
 +
 {
@@ -8465,7 +8473,7 @@ clang
 cl
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86_64
         
@@ -11595,7 +11603,7 @@ bin
 clang
 "
 :
-CLANG_19
+CLANG_20
 +
 CLANG_PLATFORM_X86_64_LINUX
         
@@ -11610,7 +11618,7 @@ clang
 +
 "
 :
-CLANGXX_19
+CLANGXX_20
 +
 CLANG_PLATFORM_X86_64_LINUX
     
@@ -11630,11 +11638,11 @@ flags
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 type
@@ -11684,11 +11692,11 @@ gnu
 version
 =
 "
-19
+20
 .
 1
 .
-7
+8
 "
         
 type
@@ -12020,7 +12028,7 @@ clang
 cl
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86_64
         
@@ -12068,7 +12076,7 @@ c_compiler
 :
 WindowsToolchainTest
 .
-CLANG_CL_19_RESULT
+CLANG_CL_20_RESULT
                 
 "
 cxx_compiler
@@ -12076,7 +12084,7 @@ cxx_compiler
 :
 WindowsToolchainTest
 .
-CLANGXX_CL_19_RESULT
+CLANGXX_CL_20_RESULT
                 
 "
 host_c_compiler
@@ -12324,7 +12332,7 @@ cl
 EXE
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86
 }
@@ -12523,7 +12531,7 @@ cl
 EXE
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86
 }
@@ -12731,7 +12739,7 @@ clang
 cl
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86_64
                 
@@ -12748,7 +12756,7 @@ clang
 cl
 "
 :
-CLANG_CL_19
+CLANG_CL_20
 +
 CLANG_CL_PLATFORM_X86
             

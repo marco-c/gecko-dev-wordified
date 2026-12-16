@@ -104,7 +104,7 @@ compiler
 -
 rt
 -
-19
+20
 :
 description
 :
@@ -117,7 +117,7 @@ Compiler
 rt
 for
 Clang
-19
+20
 toolchain
 build
 "
@@ -129,7 +129,7 @@ WASI
 (
 crt
 -
-19
+20
 )
 worker
 -
@@ -207,7 +207,7 @@ fetch
 -
 clang
 -
-19
+20
 -
 wasi
 -
@@ -219,7 +219,7 @@ linux64
 -
 clang
 -
-19
+20
 -
 raw
 android

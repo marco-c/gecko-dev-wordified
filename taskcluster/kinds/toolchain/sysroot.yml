@@ -415,7 +415,7 @@ wasi
 -
 clang
 -
-19
+20
 :
 description
 :
@@ -439,7 +439,7 @@ WASI
 (
 sysroot
 -
-19
+20
 )
 run
 :
@@ -545,7 +545,7 @@ fetch
 -
 clang
 -
-19
+20
 -
 wasi
 -
@@ -557,7 +557,7 @@ linux64
 -
 clang
 -
-19
+20
 -
 raw
 sysroot
