@@ -104,9 +104,9 @@ t
 const
 scope
 =
-'
-/
-'
+location
+.
+pathname
 ;
 const
 script

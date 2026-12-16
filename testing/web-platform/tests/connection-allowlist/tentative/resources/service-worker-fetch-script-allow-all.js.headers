@@ -5,3 +5,9 @@ Worker
 Allowed
 :
 /
+connection
+-
+allowlist
+/
+tentative
+/
