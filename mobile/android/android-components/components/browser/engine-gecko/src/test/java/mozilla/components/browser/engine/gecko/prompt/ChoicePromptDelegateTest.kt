@@ -340,6 +340,17 @@ prompt
 uid
 observedUID
 )
+assertEquals
+(
+prompt
+.
+uid
+observedPrompt
+!
+!
+.
+uid
+)
 /
 /
 Verify
