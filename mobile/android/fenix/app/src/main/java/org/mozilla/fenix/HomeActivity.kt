@@ -9211,6 +9211,15 @@ stop
 }
 components
 .
+useCases
+.
+pictureInPictureUseCases
+.
+closeWindow
+(
+)
+components
+.
 core
 .
 store
