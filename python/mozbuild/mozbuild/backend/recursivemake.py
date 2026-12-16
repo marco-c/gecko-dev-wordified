@@ -1445,6 +1445,11 @@ only
 list
 .
         
+if
+not
+stub
+:
+            
 _check_blacklisted_variables
 (
 makefile_in
@@ -1473,6 +1478,9 @@ dry_run
             
 stub
             
+not
+stub
+and
 bool
 (
 re
@@ -1502,6 +1510,9 @@ M
 )
 )
             
+not
+stub
+and
 bool
 (
 re
