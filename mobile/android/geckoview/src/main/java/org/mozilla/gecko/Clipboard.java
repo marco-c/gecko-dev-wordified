@@ -1332,13 +1332,9 @@ extras
 putBoolean
 (
 "
-android
+ClipDescription
 .
-content
-.
-extra
-.
-IS_SENSITIVE
+EXTRA_IS_SENSITIVE
 "
 true
 )
