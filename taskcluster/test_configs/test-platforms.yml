@@ -2975,6 +2975,8 @@ android14
 -
 x86_64
 -
+lite
+-
 tests
 android
 -
@@ -3052,6 +3054,8 @@ sets
 android14
 -
 x86_64
+-
+lite
 -
 tests
 android
@@ -3388,6 +3392,14 @@ android
 -
 hw
 -
+speedometer3
+-
+a11y
+-
+android
+-
+hw
+-
 browsertime
 -
 android
@@ -3444,6 +3456,14 @@ hw
 speedometer3
 -
 nightlyasrelease
+-
+android
+-
+hw
+-
+speedometer3
+-
+a11y
 -
 android
 -
