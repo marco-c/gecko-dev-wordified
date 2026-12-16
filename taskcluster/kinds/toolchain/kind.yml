@@ -188,6 +188,12 @@ yml
 -
 clang
 -
+plugin
+.
+yml
+-
+clang
+-
 tidy
 .
 yml
@@ -205,6 +211,10 @@ yml
 custom
 -
 car
+.
+yml
+-
+darling
 .
 yml
 -
@@ -277,6 +287,10 @@ yml
 macos
 -
 sdk
+.
+yml
+-
+metal
 .
 yml
 -
