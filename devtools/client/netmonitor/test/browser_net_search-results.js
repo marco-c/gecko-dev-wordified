@@ -2320,7 +2320,7 @@ TEST_URI
 {
 requestCount
 :
-1
+2
 }
 )
 ;

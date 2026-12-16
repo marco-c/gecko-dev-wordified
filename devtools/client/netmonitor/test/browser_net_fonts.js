@@ -71,7 +71,7 @@ fonts
 {
 requestCount
 :
-1
+3
 }
 )
 ;
