@@ -1562,15 +1562,6 @@ props
 .
 enabledSections
 }
-enabledWidgets
-=
-{
-this
-.
-props
-.
-enabledWidgets
-}
 wallpapersEnabled
 =
 {
