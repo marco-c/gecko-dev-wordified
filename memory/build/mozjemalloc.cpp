@@ -11120,7 +11120,7 @@ if
 (
 mNumSpares
 >
-1
+kMaxSpareChunksPerArena
 )
 {
 arena_chunk_t
