@@ -802,6 +802,11 @@ define
 MFD_HUGETLB
 4U
 #
+endif
+#
+ifndef
+MFD_HUGE_MASK
+#
 define
 MFD_HUGE_MASK
 MAP_HUGE_MASK
