@@ -82,6 +82,11 @@ Client
 cpp
 "
 "
+ClientDOMUtil
+.
+cpp
+"
+"
 Clients
 .
 cpp
