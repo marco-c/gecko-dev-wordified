@@ -652,6 +652,15 @@ mStdDeviation
 =
 radiusInFilterSpace
 ;
+atts
+.
+mEdgeMode
+=
+SVGEdgeMode
+:
+:
+None
+;
 aDescr
 .
 Attributes
