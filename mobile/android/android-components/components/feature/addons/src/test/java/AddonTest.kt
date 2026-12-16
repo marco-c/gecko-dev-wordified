@@ -355,9 +355,6 @@ tabs
 topSites
 "
 "
-trialML
-"
-"
 userScripts
 "
 "
@@ -500,11 +497,6 @@ R
 string
 .
 mozac_feature_addons_permissions_top_sites_description
-R
-.
-string
-.
-mozac_feature_addons_permissions_trial_ml_description
 R
 .
 string
