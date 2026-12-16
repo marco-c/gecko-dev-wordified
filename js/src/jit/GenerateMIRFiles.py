@@ -1065,6 +1065,14 @@ LexicalScope
 ArgumentsObject
 *
 "
+    
+"
+JS
+:
+:
+Symbol
+*
+"
 ]
 special_storage_types
 =
