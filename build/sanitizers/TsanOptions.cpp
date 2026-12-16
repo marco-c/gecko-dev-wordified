@@ -696,6 +696,15 @@ n
 "
 called_from_lib
 :
+libglycin
+-
+2
+\
+n
+"
+"
+called_from_lib
+:
 libgobject
 \
 n
