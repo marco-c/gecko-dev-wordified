@@ -3682,6 +3682,9 @@ groupIds
 "
 vpnSiteRules
 "
+"
+vpnBrowserRules
+"
 ]
 }
 containers
