@@ -726,6 +726,15 @@ js
 "
 browser_browsingContext
 -
+hasPlannedNavigationForWebDriver
+.
+js
+"
+]
+[
+"
+browser_browsingContext
+-
 webProgress
 .
 js

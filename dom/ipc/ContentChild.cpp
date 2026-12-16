@@ -6644,6 +6644,12 @@ browsingContext
 >
 EnsureAttached
 (
+aOpenWindowInfo
+-
+>
+CreationURI
+(
+)
 )
 ;
 /

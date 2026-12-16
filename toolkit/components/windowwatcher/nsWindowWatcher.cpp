@@ -6271,6 +6271,13 @@ PRINT_WINDOW_DOT_PRINT
 openWindowInfo
 -
 >
+mCreationURI
+=
+aUri
+;
+openWindowInfo
+-
+>
 mIsTopLevelCreatedByWebContent
 =
 !
