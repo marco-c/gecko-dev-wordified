@@ -42,6 +42,13 @@ js
 ]
 [
 "
+browser_aboutPDF_defaultInfoBar_widget
+.
+js
+"
+]
+[
+"
 browser_aboutPDF_features
 .
 js
