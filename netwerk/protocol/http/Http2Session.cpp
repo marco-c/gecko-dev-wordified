@@ -28597,6 +28597,9 @@ SetConnection
 nsAHttpConnection
 *
 aConn
+const
+char
+*
 )
 {
 mConnection

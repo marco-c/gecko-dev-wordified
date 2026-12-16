@@ -15015,6 +15015,9 @@ SetConnection
 nsAHttpConnection
 *
 aConn
+const
+char
+*
 )
 {
 MOZ_ASSERT

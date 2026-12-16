@@ -1158,6 +1158,14 @@ SetConnection
 (
 nsAHttpConnection
 *
+const
+char
+*
+aCaller
+=
+__builtin_FUNCTION
+(
+)
 )
 override
 {
