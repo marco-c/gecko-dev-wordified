@@ -5333,6 +5333,7 @@ make_manifests
 options
 .
 make_manifests
+test_dir
 test_gen
 )
         

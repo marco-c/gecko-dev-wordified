@@ -2587,6 +2587,7 @@ def
 _emit_manifest_at
 (
 location
+source
 relative
 test_gen
 depth
@@ -2610,6 +2611,19 @@ to
 write
 the
 manifest
+    
+source
+-
+str
+:
+absolute
+path
+of
+the
+directory
+containing
+the
+tests
     
 relative
 -
@@ -2700,18 +2714,6 @@ items
 )
 :
         
-fullpath
-=
-os
-.
-path
-.
-join
-(
-location
-k
-)
-        
 if
 os
 .
@@ -2719,7 +2721,15 @@ path
 .
 isdir
 (
-fullpath
+os
+.
+path
+.
+join
+(
+source
+k
+)
 )
 :
             
@@ -2755,12 +2765,35 @@ k
             
 _emit_manifest_at
 (
-fullpath
+                
+os
+.
+path
+.
+join
+(
+location
+k
+)
+                
+os
+.
+path
+.
+join
+(
+source
+k
+)
+                
 relpath
+                
 test_list
+                
 depth
 +
 1
+            
 )
         
 else
@@ -2878,6 +2911,16 @@ relative
 +
 manifest
     
+os
+.
+makedirs
+(
+location
+exist_ok
+=
+True
+)
+    
 fp
 =
 open
@@ -2936,6 +2979,7 @@ def
 make_manifests
 (
 location
+source
 test_gen
 )
 :
@@ -2943,6 +2987,7 @@ test_gen
 _emit_manifest_at
 (
 location
+source
 "
 "
 test_gen
