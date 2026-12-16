@@ -1035,7 +1035,10 @@ dialog
 [
 inbrowserwindow
 ]
-groupbox
+.
+clearing
+-
+group
 dialog
 [
 inbrowserwindow
@@ -1099,11 +1102,10 @@ dialog
 [
 inbrowserwindow
 ]
-groupbox
-:
-last
+.
+clearing
 -
-child
+group
 {
 margin
 -
