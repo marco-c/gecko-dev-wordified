@@ -39716,6 +39716,9 @@ hash
 serde
 "
 "
+serde_bytes
+"
+"
 serde_json
 "
 "
