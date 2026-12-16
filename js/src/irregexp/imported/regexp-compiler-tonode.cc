@@ -39,6 +39,11 @@ file
 .
 #
 include
+<
+iterator
+>
+#
+include
 "
 irregexp
 /
@@ -1977,7 +1982,10 @@ constexpr
 int
 kCount
 =
-arraysize
+std
+:
+:
+size
 (
 kStarts
 )
@@ -1987,7 +1995,10 @@ static_assert
 kCount
 =
 =
-arraysize
+std
+:
+:
+size
 (
 kEnds
 )
@@ -1998,7 +2009,10 @@ static_assert
 kCount
 =
 =
-arraysize
+std
+:
+:
+size
 (
 kTargets
 )
@@ -16970,6 +16984,7 @@ if
 (
 from
 <
+=
 kMaxCodePoint
 )
 {
