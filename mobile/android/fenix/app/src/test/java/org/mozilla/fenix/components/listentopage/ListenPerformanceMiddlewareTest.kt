@@ -4972,6 +4972,11 @@ PlaybackSpeedSelected
 PlaybackSpeed
 .
 X1_5
+ListenAction
+.
+UiSource
+.
+ListenSheet
 )
 )
 store

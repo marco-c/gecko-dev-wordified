@@ -783,6 +783,11 @@ Controls
 PlaybackSpeedSelected
 (
 it
+ListenAction
+.
+UiSource
+.
+ListenSheet
 )
 )
 }
