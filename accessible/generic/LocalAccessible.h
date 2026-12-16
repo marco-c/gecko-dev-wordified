@@ -4959,11 +4959,13 @@ aDescription
 )
 const
 ;
+virtual
 uint64_t
 ExplicitState
 (
 )
 const
+override
 ;
 /
 *

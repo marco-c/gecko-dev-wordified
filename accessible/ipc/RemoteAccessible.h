@@ -1386,6 +1386,14 @@ State
 override
 ;
 virtual
+uint64_t
+ExplicitState
+(
+)
+const
+override
+;
+virtual
 already_AddRefed
 <
 AccAttributes
