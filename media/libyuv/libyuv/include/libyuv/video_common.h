@@ -1182,6 +1182,8 @@ P
 rgb565
 LE
 .
+deprecated
+.
 FOURCC_RGBO
 =
 FOURCC
@@ -1204,6 +1206,8 @@ O
 argb1555
 LE
 .
+deprecated
+.
 FOURCC_R444
 =
 FOURCC
@@ -1225,6 +1229,8 @@ R
 /
 argb4444
 LE
+.
+deprecated
 .
 /
 /
@@ -2179,6 +2185,8 @@ Alias
 for
 RGBO
 .
+deprecated
+.
 FOURCC_L565
 =
 FOURCC
@@ -2202,6 +2210,8 @@ Alias
 for
 RGBP
 .
+deprecated
+.
 FOURCC_5551
 =
 FOURCC
@@ -2224,6 +2234,8 @@ FOURCC
 Alias
 for
 RGBO
+.
+deprecated
 .
 /
 /
@@ -2457,12 +2469,21 @@ FOURCC_BPP_RAW
 FOURCC_BPP_RGBP
 =
 16
+/
+/
+deprecated
 FOURCC_BPP_RGBO
 =
 16
+/
+/
+deprecated
 FOURCC_BPP_R444
 =
 16
+/
+/
+deprecated
 FOURCC_BPP_RGGB
 =
 8
