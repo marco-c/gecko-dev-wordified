@@ -393,6 +393,13 @@ pref_key_sync_enable_sync
 "
 android
 :
+persistent
+=
+"
+false
+"
+android
+:
 title
 =
 "
