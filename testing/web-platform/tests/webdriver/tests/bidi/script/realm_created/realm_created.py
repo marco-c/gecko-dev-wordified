@@ -625,8 +625,6 @@ test_navigate_without_script
     
 bidi_session
 subscribe_events
-wait_for_event
-wait_for_future_safe
 inline
 new_tab
 domain
@@ -700,11 +698,36 @@ context
 ]
 )
     
-on_realm_created
+events
 =
-wait_for_event
+[
+]
+    
+async
+def
+on_event
 (
+method
+data
+)
+:
+        
+events
+.
+append
+(
+data
+)
+    
+remove_listener
+=
+bidi_session
+.
+add_event_listener
+(
+        
 REALM_CREATED_EVENT
+on_event
 )
     
 #
@@ -778,14 +801,6 @@ complete
     
 )
     
-event
-=
-await
-wait_for_future_safe
-(
-on_realm_created
-)
-    
 result
 =
 await
@@ -806,13 +821,21 @@ context
 )
     
 assert
-event
+events
+[
+-
+1
+]
 =
 =
 result
 [
 0
 ]
+    
+remove_listener
+(
+)
 async
 def
 test_reload
@@ -1633,8 +1656,6 @@ test_iframe_navigate
     
 bidi_session
 subscribe_events
-wait_for_event
-wait_for_future_safe
 new_tab
 inline
 iframe
@@ -1751,11 +1772,36 @@ context
 ]
 )
     
-on_realm_created
+events
 =
-wait_for_event
+[
+]
+    
+async
+def
+on_event
 (
+method
+data
+)
+:
+        
+events
+.
+append
+(
+data
+)
+    
+remove_listener
+=
+bidi_session
+.
+add_event_listener
+(
+        
 REALM_CREATED_EVENT
+on_event
 )
     
 await
@@ -1795,14 +1841,6 @@ complete
     
 )
     
-event
-=
-await
-wait_for_future_safe
-(
-on_realm_created
-)
-    
 result
 =
 await
@@ -1817,14 +1855,45 @@ context
 frame_context
 )
     
-assert
+#
+Firefox
+sends
+additionally
+an
 event
+for
+an
+intermediate
+realm
+    
+#
+so
+assert
+the
+last
+event
+received
+after
+the
+navigation
+.
+    
+assert
+events
+[
+-
+1
+]
 =
 =
 result
 [
 0
 ]
+    
+remove_listener
+(
+)
 async
 def
 test_subscribe_to_one_context
@@ -2069,6 +2138,29 @@ context
 "
 ]
 )
+    
+#
+Firefox
+sends
+additionally
+an
+event
+for
+an
+intermediate
+realm
+    
+#
+so
+assert
+the
+last
+event
+received
+after
+the
+navigation
+.
     
 assert
 events
