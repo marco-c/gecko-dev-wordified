@@ -437,8 +437,6 @@ char16_t
 )
 =
 {
-AccelerateDataWriteThroughFastest
-AccelerateDataWriteThroughLineCol
 AccelerateCommentFastest
 AccelerateCommentLineCol
 AccelerateCommentViewSource
