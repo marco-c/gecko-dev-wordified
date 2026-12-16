@@ -641,6 +641,10 @@ println
 def
 writeMappingsBinarySearch
 (
+#
+noqa
+:
+PLR0913
     
 println
     
@@ -5913,6 +5917,11 @@ readSupplementalData
 core_file
 )
 :
+#
+noqa
+:
+PLR0912
+PLR0915
     
 "
 "

@@ -2547,6 +2547,10 @@ path
 def
 createReftestProfile
 (
+#
+noqa
+:
+PLR0912
         
 self
         

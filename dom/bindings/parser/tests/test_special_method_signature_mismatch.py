@@ -7,6 +7,10 @@ parser
 harness
 )
 :
+#
+noqa
+:
+PLR0915
     
 threw
 =

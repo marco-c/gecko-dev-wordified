@@ -368,6 +368,10 @@ web_socket_transfer_data
 request
 )
 :
+#
+noqa
+:
+PLR0912
     
 if
 request
