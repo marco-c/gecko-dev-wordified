@@ -306,8 +306,6 @@ sandbox
 import
 (
     
-CodeCache
-    
 Sandbox
     
 SandboxError
@@ -2075,9 +2073,6 @@ metadata
 finder
 =
 default_finder
-code_cache
-=
-None
 )
 :
         
@@ -2097,9 +2092,6 @@ context
 finder
 =
 finder
-code_cache
-=
-code_cache
 )
         
 self
@@ -8000,9 +7992,6 @@ config
 finder
 =
 default_finder
-code_cache
-=
-None
 )
 :
         
@@ -8042,12 +8031,6 @@ self
 finder
 =
 finder
-        
-self
-.
-_code_cache
-=
-code_cache
         
 #
 Finder
@@ -10696,15 +10679,12 @@ staticmethod
 def
 _init_worker
 (
-        
 config
 finder
 gyp_env
 process
 split_time
 split_count
-code_cache_path
-    
 )
 :
         
@@ -10723,19 +10703,9 @@ BuildReader
 (
             
 config
-            
 finder
 or
 default_finder
-            
-code_cache
-=
-code_cache_path
-and
-CodeCache
-(
-code_cache_path
-)
         
 )
         
@@ -11494,20 +11464,6 @@ _file_count
 )
 )
         
-code_cache_used
-=
-self
-.
-_code_cache
-and
-self
-.
-_code_cache
-.
-take_used
-(
-)
-        
 return
 data
 .
@@ -11517,7 +11473,6 @@ getvalue
 self
 .
 _split_reads
-code_cache_used
     
 def
 _split_parent
@@ -11947,16 +11902,6 @@ PARALLEL_READ_SPLIT_TIME
 self
 .
 PARALLEL_READ_SPLIT_COUNT
-                
-self
-.
-_code_cache
-and
-self
-.
-_code_cache
-.
-path
             
 )
         
@@ -12255,6 +12200,7 @@ giving
 the
 pickled
 contexts
+and
 the
 futures
 of
@@ -12274,17 +12220,9 @@ soon
 as
 it
 returns
-and
-the
-        
-code
-cache
-entries
-the
-worker
-used
 or
 the
+        
 error
 message
 and
@@ -12333,7 +12271,6 @@ set_result
 (
 result
 None
-None
 )
 )
                     
@@ -12341,7 +12278,6 @@ return
                 
 data
 splits
-code_cache_used
 =
 result
                 
@@ -12369,8 +12305,6 @@ c
 in
 splits
 ]
-                    
-code_cache_used
                 
 )
 )
@@ -12473,7 +12407,6 @@ monotonic
         
 result
 split_futures
-code_cache_used
 =
 future
 .
@@ -12493,19 +12426,6 @@ raise
 _SubtreeError
 (
 result
-)
-        
-if
-code_cache_used
-:
-            
-self
-.
-_code_cache
-.
-update_used
-(
-code_cache_used
 )
         
 #
@@ -14347,25 +14267,15 @@ sandbox
 =
 MozbuildSandbox
 (
-            
 context
-            
 metadata
 =
 metadata
-            
 finder
 =
 self
 .
 finder
-            
-code_cache
-=
-self
-.
-_code_cache
-        
 )
         
 sandbox
