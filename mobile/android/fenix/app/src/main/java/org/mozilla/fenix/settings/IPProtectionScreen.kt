@@ -2402,7 +2402,7 @@ messageController
 .
 onMessagePressed
 (
-it
+message
 .
 id
 MessageController
@@ -2410,7 +2410,7 @@ MessageController
 ActionName
 .
 PRIMARY_BUTTON
-it
+message
 .
 messageAction
 )
@@ -2422,7 +2422,7 @@ messageController
 .
 onMessageDismissed
 (
-it
+message
 .
 id
 )

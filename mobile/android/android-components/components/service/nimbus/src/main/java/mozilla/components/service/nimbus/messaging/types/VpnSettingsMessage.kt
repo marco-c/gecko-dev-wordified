@@ -285,13 +285,6 @@ the
 message
 .
 *
-property
-original
-Original
-nimbus
-message
-.
-*
 /
 ConsistentCopyVisibility
 data
@@ -314,10 +307,6 @@ actionText
 :
 String
 ?
-val
-original
-:
-Message
 )
 {
 companion
@@ -559,9 +548,6 @@ text
 actionText
 =
 actionText
-original
-=
-message
 )
 }
 /
