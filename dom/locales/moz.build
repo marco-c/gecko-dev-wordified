@@ -205,13 +205,11 @@ en
 -
 US
 /
-chrome
-/
-layout
+dom
 /
 htmlparser
 .
-properties
+ftl
 "
 )
 :
