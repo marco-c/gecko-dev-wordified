@@ -16960,7 +16960,7 @@ test_name
                                 
 for
 test
-traceback
+tb
 in
 result_obj
 .
@@ -16978,7 +16978,7 @@ f
 Failure
 :
 {
-traceback
+tb
 }
 "
 )
@@ -17007,7 +17007,7 @@ test_name
                                 
 for
 test
-traceback
+tb
 in
 result_obj
 .
@@ -17025,7 +17025,7 @@ f
 Error
 :
 {
-traceback
+tb
 }
 "
 )

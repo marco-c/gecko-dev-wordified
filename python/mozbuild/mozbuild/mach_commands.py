@@ -12067,7 +12067,7 @@ so
 Push
         
 for
-path
+push_path
 in
 paths_to_push
 :
@@ -12076,7 +12076,7 @@ device
 .
 push
 (
-path
+push_path
 "
 /
 data
