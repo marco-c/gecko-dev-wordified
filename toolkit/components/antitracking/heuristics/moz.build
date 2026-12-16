@@ -68,11 +68,6 @@ DynamicFpiNavigationHeuristic
 .
 h
 "
-"
-DynamicFpiRedirectHeuristic
-.
-h
-"
 ]
 UNIFIED_SOURCES
 +
@@ -85,11 +80,6 @@ cpp
 "
 "
 DynamicFpiNavigationHeuristic
-.
-cpp
-"
-"
-DynamicFpiRedirectHeuristic
 .
 cpp
 "
