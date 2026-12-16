@@ -11838,6 +11838,14 @@ UnattachShadow
 )
 ;
 void
+UnlinkShadowRoot
+(
+ShadowRoot
+&
+aRoot
+)
+;
+void
 SetSlot
 (
 const
