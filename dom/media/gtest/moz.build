@@ -740,6 +740,11 @@ TestWebrtcCodecFactory
 cpp
 "
 "
+TestWebrtcMediaDataDecoder
+.
+cpp
+"
+"
 TestWebrtcTaskQueueWrapper
 .
 cpp
