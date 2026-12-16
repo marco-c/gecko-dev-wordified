@@ -1762,6 +1762,7 @@ window
 .
 gBrowser
 .
+#
 init
 (
 )
@@ -1777,11 +1778,13 @@ window
 .
 gBrowser
 .
-destroy
+#
+uninit
 (
 )
 ;
 }
+#
 init
 (
 )
@@ -66226,7 +66229,8 @@ Tabbrowser
 uniquePanelIDCounter
 ;
 }
-destroy
+#
+uninit
 (
 )
 {
