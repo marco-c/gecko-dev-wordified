@@ -454,6 +454,7 @@ budget
 rate_limit
 capacity
 network
+offline
 prompt_too_long
 no_files
 tool_error
