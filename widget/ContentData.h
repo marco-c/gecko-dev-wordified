@@ -125,7 +125,7 @@ Those
 data
 should
 be
-retrived
+retrieved
 by
 WidgetQueryContentEvent
 *
@@ -196,7 +196,7 @@ ContentSelection
 public
 :
 using
-SelectionChangeDataBase
+SelectionChangeData
 =
 widget
 :
@@ -204,7 +204,7 @@ widget
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 ;
 ContentSelection
 (
@@ -216,7 +216,7 @@ explicit
 ContentSelection
 (
 const
-SelectionChangeDataBase
+SelectionChangeData
 &
 aSelectionChangeData
 )

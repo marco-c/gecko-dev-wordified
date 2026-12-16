@@ -311,17 +311,6 @@ IMENotification
 TextChangeData
 ;
 using
-TextChangeDataBase
-=
-widget
-:
-:
-IMENotification
-:
-:
-TextChangeDataBase
-;
-using
 IMENotificationRequest
 =
 widget
@@ -1987,9 +1976,8 @@ void
 MaybeNotifyIMEOfTextChange
 (
 const
-TextChangeDataBase
+TextChangeData
 &
-aTextChangeData
 )
 ;
 void
@@ -2288,7 +2276,7 @@ void
 MergeTextChangeData
 (
 const
-TextChangeDataBase
+TextChangeData
 &
 aTextChangeData
 )
@@ -4076,7 +4064,7 @@ the
 same
 rules
 as
-TextChangeDataBase
+TextChangeData
 :
 :
 MergeWith
@@ -4133,7 +4121,7 @@ members
 of
 /
 /
-TextChangeDataBase
+TextChangeData
 which
 have
 the

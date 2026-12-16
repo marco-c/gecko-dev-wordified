@@ -666,9 +666,8 @@ const
 IMENotification
 :
 :
-TextChangeDataBase
+TextChangeData
 &
-aChange
 )
 ;
 void

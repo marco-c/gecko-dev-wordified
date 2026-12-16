@@ -2706,7 +2706,7 @@ const
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 &
 aData
 )
@@ -2784,8 +2784,7 @@ if
 aData
 .
 mString
--
->
+.
 Length
 (
 )
@@ -2809,8 +2808,7 @@ Length
 aData
 .
 mString
--
->
+.
 Length
 (
 )
@@ -2831,7 +2829,6 @@ mString
 <
 NS_ConvertUTF16toUTF8
 (
-*
 aData
 .
 mString
@@ -2852,8 +2849,7 @@ Length
 aData
 .
 mString
--
->
+.
 Length
 (
 )
@@ -2993,7 +2989,7 @@ const
 IMENotification
 :
 :
-TextChangeDataBase
+TextChangeData
 &
 aData
 )
@@ -3738,7 +3734,7 @@ GetID
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 *
 *
 *
@@ -3822,7 +3818,7 @@ void
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 :
 :
 Assign
@@ -3897,7 +3893,6 @@ StartOffset
 (
 )
 ;
-*
 mString
 =
 aQuerySelectedTextEvent
@@ -3938,8 +3933,7 @@ mOffset
 UINT32_MAX
 ;
 mString
--
->
+.
 Truncate
 (
 )
@@ -3977,7 +3971,7 @@ void
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 :
 :
 SetWritingMode
@@ -4001,7 +3995,7 @@ WritingMode
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 :
 :
 GetWritingMode
@@ -4020,7 +4014,7 @@ bool
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 :
 :
 EqualsRange
@@ -4077,7 +4071,6 @@ StartOffset
 )
 &
 &
-*
 mString
 =
 =
@@ -4096,7 +4089,7 @@ bool
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 :
 :
 EqualsRangeAndWritingMode
@@ -4212,7 +4205,7 @@ GetBits
 IMENotification
 :
 :
-TextChangeDataBase
+TextChangeData
 *
 *
 *
@@ -4296,7 +4289,7 @@ void
 IMENotification
 :
 :
-TextChangeDataBase
+TextChangeData
 :
 :
 MergeWith
@@ -4305,7 +4298,7 @@ const
 IMENotification
 :
 :
-TextChangeDataBase
+TextChangeData
 &
 aOther
 )
@@ -4776,14 +4769,14 @@ mAddedEndOffset
 |
 .
 const
-TextChangeDataBase
+TextChangeData
 &
 newData
 =
 aOther
 ;
 const
-TextChangeDataBase
+TextChangeData
 oldData
 =
 *

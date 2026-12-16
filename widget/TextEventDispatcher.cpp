@@ -5908,7 +5908,8 @@ mHasFocus
 aIMENotification
 .
 mSelectionChangeData
-.
+-
+>
 HasRange
 (
 )
@@ -5921,7 +5922,8 @@ Some
 aIMENotification
 .
 mSelectionChangeData
-.
+-
+>
 GetWritingMode
 (
 )

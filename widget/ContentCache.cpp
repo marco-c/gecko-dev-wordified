@@ -5285,7 +5285,7 @@ const
 IMENotification
 :
 :
-SelectionChangeDataBase
+SelectionChangeData
 &
 aSelectionChangeData
 )

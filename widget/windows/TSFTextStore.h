@@ -2681,7 +2681,7 @@ explicit
 Selection
 (
 const
-SelectionChangeDataBase
+SelectionChangeData
 &
 aSelectionChangeData
 )
@@ -2820,7 +2820,7 @@ bool
 SetSelection
 (
 const
-SelectionChangeDataBase
+SelectionChangeData
 &
 aSelectionChangeData
 )
@@ -3673,7 +3673,7 @@ bool
 EqualsExceptDirection
 (
 const
-SelectionChangeDataBase
+SelectionChangeData
 &
 aChangedSelection
 )

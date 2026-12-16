@@ -3665,7 +3665,8 @@ if
 aIMENotification
 .
 mSelectionChangeData
-.
+-
+>
 mCausedByComposition
 &
 &
@@ -3678,7 +3679,8 @@ aWindow
 aIMENotification
 .
 mSelectionChangeData
-.
+-
+>
 GetWritingMode
 (
 )
@@ -3724,6 +3726,10 @@ ContentSelection
 aIMENotification
 .
 mSelectionChangeData
+.
+ref
+(
+)
 )
 )
 ;
@@ -16925,7 +16931,8 @@ if
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mEventMessage
 !
 =
@@ -16990,7 +16997,8 @@ if
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mOffset
 <
 compositionStart
@@ -16999,7 +17007,8 @@ compositionStart
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mOffset
 >
 =
@@ -17018,7 +17027,8 @@ switch
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mButton
 )
 {
@@ -17099,7 +17109,8 @@ cursorPos
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mCursorPos
 ;
 LayoutDeviceIntRect
@@ -17108,7 +17119,8 @@ charRect
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mCharRect
 ;
 int32_t
@@ -17248,7 +17260,8 @@ offset
 aIMENotification
 .
 mMouseButtonEventData
-.
+-
+>
 mOffset
 -
 compositionStart
