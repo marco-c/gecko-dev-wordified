@@ -7882,6 +7882,8 @@ if
 (
 this
 .
+_tabbrowserTabs
+.
 expandOnHover
 )
 {
