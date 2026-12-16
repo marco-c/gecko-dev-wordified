@@ -80,6 +80,10 @@ friend
 struct
 nsHtml5FastestPolicyALU
 ;
+friend
+struct
+nsHtml5DataWriteThroughSIMD
+;
 private
 :
 int32_t
