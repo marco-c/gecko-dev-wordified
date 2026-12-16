@@ -194,6 +194,13 @@ js
 ]
 [
 "
+browser_fullscreen_content_size
+.
+js
+"
+]
+[
+"
 browser_fullscreen_context_menu
 .
 js
