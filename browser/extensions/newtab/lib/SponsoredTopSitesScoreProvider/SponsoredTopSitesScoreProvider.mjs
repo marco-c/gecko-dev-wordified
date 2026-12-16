@@ -202,7 +202,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 SponsoredTopSitesScoreProvider

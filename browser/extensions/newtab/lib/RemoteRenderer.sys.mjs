@@ -431,7 +431,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 RemoteRenderer

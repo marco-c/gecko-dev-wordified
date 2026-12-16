@@ -122,7 +122,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 NewTabAttributionParent

@@ -80,7 +80,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 NewTabGleanUtils

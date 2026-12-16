@@ -129,7 +129,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 MozNewTabRemoteRendererProtocolParent

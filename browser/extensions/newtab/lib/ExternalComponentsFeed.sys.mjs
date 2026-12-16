@@ -197,7 +197,7 @@ console
 createInstance
 (
 {
-prefix
+logModule
 :
 "
 ExternalComponentsFeed
