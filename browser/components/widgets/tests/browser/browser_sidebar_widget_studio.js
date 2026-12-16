@@ -5158,7 +5158,7 @@ widget
 -
 placeholder
 -
-edit
+dismiss
 -
 button
 "

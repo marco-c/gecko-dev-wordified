@@ -948,7 +948,7 @@ widget
 -
 placeholder
 -
-edit
+retry
 -
 button
 "
