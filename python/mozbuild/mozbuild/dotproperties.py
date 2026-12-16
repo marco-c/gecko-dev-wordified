@@ -455,8 +455,7 @@ self
 prefix
 required_keys
 =
-[
-]
+None
 )
 :
         
@@ -608,6 +607,17 @@ prefix
 :
 ]
         
+)
+        
+if
+required_keys
+is
+None
+:
+            
+required_keys
+=
+(
 )
         
 for
