@@ -2284,15 +2284,12 @@ keys
 "
 )
 \
-IF_DECORATORS
-(
 MACRO_
 (
 kind
 "
 kind
 "
-)
 )
 \
 MACRO_
