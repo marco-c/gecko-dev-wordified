@@ -2953,13 +2953,6 @@ AccSelChangeEvent
 eSelectionAdd
 )
 ;
-selChangeEvent
--
->
-ResolveEventType
-(
-)
-;
 nsEventShell
 :
 :
