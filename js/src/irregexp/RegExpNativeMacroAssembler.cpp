@@ -6855,7 +6855,10 @@ no_match
 }
 static_assert
 (
-arraysize
+std
+:
+:
+size
 (
 word_character_map_
 )
@@ -6969,7 +6972,10 @@ done
 }
 static_assert
 (
-arraysize
+std
+:
+:
+size
 (
 word_character_map_
 )
