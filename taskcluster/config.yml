@@ -5769,6 +5769,8 @@ promote_firefox_partner_repack
 product
 :
 firefox
+required
+-
 rebuild
 -
 kinds
@@ -5847,6 +5849,8 @@ promote_firefox_partner_attribution
 product
 :
 firefox
+required
+-
 rebuild
 -
 kinds
