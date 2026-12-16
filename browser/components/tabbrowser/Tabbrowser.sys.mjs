@@ -55771,6 +55771,8 @@ MozTabbrowserTab
 |
 MozTabbrowserTabGroup
 |
+MozTabSplitViewWrapper
+|
 MozTabbrowserTabGroupLabel
 }
 element
@@ -55791,6 +55793,8 @@ param
 MozTabbrowserTab
 |
 MozTabbrowserTabGroup
+|
+MozTabSplitViewWrapper
 |
 MozTabbrowserTabGroupLabel
 }
@@ -55871,6 +55875,10 @@ param
 MozTabbrowserTab
 |
 MozTabbrowserTabGroup
+|
+MozTabSplitViewWrapper
+|
+MozTabbrowserTabGroupLabel
 }
 targetElement
 *
@@ -55939,6 +55947,8 @@ MozTabbrowserTab
 |
 MozTabbrowserTabGroup
 |
+MozTabSplitViewWrapper
+|
 MozTabbrowserTabGroupLabel
 }
 element
@@ -55959,6 +55969,8 @@ param
 MozTabbrowserTab
 |
 MozTabbrowserTabGroup
+|
+MozTabSplitViewWrapper
 |
 MozTabbrowserTabGroupLabel
 }
@@ -56039,6 +56051,10 @@ param
 MozTabbrowserTab
 |
 MozTabbrowserTabGroup
+|
+MozTabSplitViewWrapper
+|
+MozTabbrowserTabGroupLabel
 }
 targetElement
 *
@@ -56720,6 +56736,8 @@ MozTabbrowserTab
 MozTabbrowserTabGroup
 |
 MozTabSplitViewWrapper
+|
+MozTabbrowserTabGroupLabel
 }
 targetElement
 *
@@ -59955,7 +59973,9 @@ param
 {
 boolean
 }
+[
 aRestoreTabImmediately
+]
 *
 Can
 defer
