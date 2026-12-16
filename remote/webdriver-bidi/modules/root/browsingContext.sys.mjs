@@ -14904,7 +14904,17 @@ browsingContext
 .
 contextCreated
 "
+{
+.
+.
+.
 browsingContextInfo
+hasPlannedNavigation
+:
+browsingContext
+.
+hasPlannedNavigationForWebDriver
+}
 )
 ;
 /

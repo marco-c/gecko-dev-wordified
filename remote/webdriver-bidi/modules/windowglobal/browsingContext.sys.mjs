@@ -2731,6 +2731,9 @@ this
 messageHandler
 .
 context
+hasPlannedNavigation
+:
+false
 }
 )
 ;
