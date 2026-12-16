@@ -5097,17 +5097,6 @@ require
 js
 toolkit
 /
-components
-/
-xulstore
-/
-XULStore
-.
-sys
-.
-mjs
-toolkit
-/
 crashreporter
 /
 networking
