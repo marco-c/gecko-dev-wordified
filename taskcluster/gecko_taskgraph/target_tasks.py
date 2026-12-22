@@ -736,6 +736,19 @@ get
 MOZ_AUTOMATION
 "
 )
+or
+os
+.
+environ
+.
+get
+(
+        
+"
+TASKGRAPH_SKIP_CRON_INDEX_CHECK
+"
+    
+)
 :
         
 return
