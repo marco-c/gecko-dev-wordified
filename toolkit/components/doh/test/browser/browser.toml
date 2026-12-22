@@ -92,6 +92,13 @@ js
 ]
 [
 "
+browser_heuristics_networkID
+.
+js
+"
+]
+[
+"
 browser_platformDetection
 .
 js
