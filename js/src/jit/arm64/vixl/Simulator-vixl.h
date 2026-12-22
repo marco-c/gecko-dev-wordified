@@ -7280,15 +7280,6 @@ rightmost_lane
 )
 ;
 void
-DoUnreachable
-(
-const
-Instruction
-*
-instr
-)
-;
-void
 DoTrace
 (
 const

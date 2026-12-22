@@ -45,15 +45,9 @@ js
 const
 WasmTrapIns
 =
-dcps0
-\
-\
-{
+udf
 #
-0x0
-\
-\
-}
+0xbad
 \
 \
 (

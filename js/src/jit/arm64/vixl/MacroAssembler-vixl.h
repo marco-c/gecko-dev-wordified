@@ -11325,8 +11325,10 @@ ra
 ;
 }
 void
-Unreachable
+Udf
 (
+int
+code
 )
 {
 SingleEmissionCheckScope
@@ -11335,9 +11337,9 @@ guard
 this
 )
 ;
-Emit
+udf
 (
-UNDEFINED_INST_PATTERN
+code
 )
 ;
 }

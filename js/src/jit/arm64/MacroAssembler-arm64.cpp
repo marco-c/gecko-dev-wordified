@@ -3912,8 +3912,12 @@ resumableBreakpoint
 ;
 #
 endif
-Unreachable
+Udf
 (
+vixl
+:
+:
+kCrashUdfCode
 )
 ;
 }
@@ -16716,8 +16720,12 @@ currentOffset
 )
 )
 ;
-Unreachable
+Udf
 (
+vixl
+:
+:
+kWasmTrapUdfCode
 )
 ;
 return
