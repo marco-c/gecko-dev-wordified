@@ -2364,11 +2364,6 @@ line
 clamp
 for
 event
-and
-frame
-visibility
-/
-/
 processing
 .
 if
@@ -2377,14 +2372,6 @@ aBuilder
 -
 >
 IsForEventDelivery
-(
-)
-|
-|
-aBuilder
--
->
-IsForFrameVisibility
 (
 )
 )
