@@ -111,6 +111,45 @@ L10nManifestContextData
 write_l10n_manifest
 )
 def
+_write_manifest
+(
+manifest
+path
+)
+:
+    
+with
+path
+.
+open
+(
+"
+w
+"
+encoding
+=
+"
+utf
+-
+8
+"
+newline
+=
+"
+\
+n
+"
+)
+as
+fh
+:
+        
+write_l10n_manifest
+(
+manifest
+fh
+)
+def
 _necko_manifest
 (
 )
@@ -793,7 +832,7 @@ manifest
 json
 "
             
-write_l10n_manifest
+_write_manifest
 (
 _comm_manifest
 (
@@ -1027,7 +1066,7 @@ manifest
 json
 "
             
-write_l10n_manifest
+_write_manifest
 (
 _comm_manifest
 (
@@ -1296,7 +1335,7 @@ manifest
 json
 "
         
-write_l10n_manifest
+_write_manifest
 (
 _two_section_manifest
 (
@@ -1972,7 +2011,7 @@ manifest
 json
 "
             
-write_l10n_manifest
+_write_manifest
 (
 _necko_manifest
 (
