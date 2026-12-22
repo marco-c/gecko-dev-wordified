@@ -1858,8 +1858,7 @@ cwd
 None
 append_env
 =
-{
-}
+None
 )
 :
     
@@ -1872,6 +1871,10 @@ os
 environ
 )
     
+if
+append_env
+:
+        
 env
 .
 update
