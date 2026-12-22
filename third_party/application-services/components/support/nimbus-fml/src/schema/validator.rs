@@ -740,6 +740,12 @@ PrefBranch
 :
 :
 User
+&
+&
+!
+self
+.
+lax_gecko_pref_validation
 {
 return
 Err
@@ -4581,8 +4587,6 @@ la
 )
 )
 ;
-/
-/
 let
 validator
 =
@@ -4602,8 +4606,6 @@ with_lax_gecko_pref_validation
 true
 )
 ;
-/
-/
 assert
 !
 (

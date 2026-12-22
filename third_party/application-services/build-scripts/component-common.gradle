@@ -299,8 +299,6 @@ version
 =
 release
 (
-rootProject
-.
 config
 .
 compileSdkMajorVersion
@@ -308,8 +306,6 @@ compileSdkMajorVersion
 {
 minorApiLevel
 =
-rootProject
-.
 config
 .
 compileSdkMinorVersion
@@ -319,20 +315,14 @@ defaultConfig
 {
 ndkVersion
 =
-rootProject
-.
 config
 .
 ndkVersion
 minSdkVersion
-rootProject
-.
 config
 .
 minSdkVersion
 targetSdkVersion
-rootProject
-.
 config
 .
 targetSdkVersion
@@ -608,8 +598,6 @@ ext
 .
 configurePublish
 (
-rootProject
-.
 config
 .
 appServicesGroupId
@@ -644,7 +632,7 @@ crateName
 >
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -681,7 +669,7 @@ srcDirs
 =
 "
 {
-gradle
+project
 .
 mozconfig
 .

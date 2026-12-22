@@ -114,7 +114,7 @@ std
 time
 :
 :
-SystemTime
+Duration
 ;
 use
 sync15
@@ -268,6 +268,17 @@ crate
 enum
 LocalLogin
 {
+/
+/
+local_modified
+is
+the
+time
+since
+the
+Unix
+epoch
+.
 Tombstone
 {
 id
@@ -275,7 +286,7 @@ id
 String
 local_modified
 :
-SystemTime
+Duration
 }
 Alive
 {
@@ -287,7 +298,7 @@ EncryptedLogin
 >
 local_modified
 :
-SystemTime
+Duration
 }
 }
 impl
@@ -356,7 +367,7 @@ self
 )
 -
 >
-SystemTime
+Duration
 {
 match
 &
@@ -416,7 +427,7 @@ local_modified
 util
 :
 :
-system_time_millis_from_row
+duration_since_epoch_from_row
 (
 row
 "

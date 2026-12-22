@@ -30,3 +30,17 @@ ffi_module_filename
 "
 viaductFFI
 "
+[
+bindings
+.
+swift
+.
+rename
+]
+"
+Client
+"
+=
+"
+ViaductClient
+"

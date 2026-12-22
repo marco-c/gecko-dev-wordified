@@ -11,7 +11,7 @@ library
 if
 (
 !
-gradle
+project
 .
 hasProperty
 (
@@ -59,8 +59,6 @@ version
 =
 release
 (
-rootProject
-.
 config
 .
 compileSdkMajorVersion
@@ -68,8 +66,6 @@ compileSdkMajorVersion
 {
 minorApiLevel
 =
-rootProject
-.
 config
 .
 compileSdkMinorVersion
@@ -79,20 +75,14 @@ defaultConfig
 {
 ndkVersion
 =
-rootProject
-.
 config
 .
 ndkVersion
 minSdkVersion
-rootProject
-.
 config
 .
 minSdkVersion
 targetSdkVersion
-rootProject
-.
 config
 .
 targetSdkVersion
@@ -404,8 +394,6 @@ megazord
 libsForTests
 :
 {
-rootProject
-.
 config
 .
 componentsVersion
@@ -671,7 +659,7 @@ asFile
 }
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -684,7 +672,7 @@ mozconfig
 def
 isFatAar
 =
-gradle
+project
 .
 mozconfig
 .
@@ -694,7 +682,7 @@ MOZ_ANDROID_FAT_AAR_ARCHITECTURES
 def
 topobjdir
 =
-gradle
+project
 .
 mozconfig
 .
@@ -1163,7 +1151,7 @@ extractLibJniDispatch
 if
 (
 !
-gradle
+project
 .
 hasProperty
 (
@@ -1208,7 +1196,7 @@ capitalize
 else
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -1220,7 +1208,7 @@ MOZ_ANDROID_FAT_AAR_DESKTOP_ARCHITECTURES
 from
 "
 {
-gradle
+project
 .
 mozconfig
 .
@@ -1245,7 +1233,7 @@ else
 from
 "
 {
-gradle
+project
 .
 mozconfig
 .
@@ -1281,7 +1269,7 @@ packageLibsForTest
 if
 (
 !
-gradle
+project
 .
 hasProperty
 (
@@ -1358,8 +1346,6 @@ target
 .
 apiLevel
 =
-rootProject
-.
 config
 .
 minSdkVersion
@@ -1497,8 +1483,6 @@ environment
 "
 MEGAZORD_VERSION
 "
-rootProject
-.
 config
 .
 componentsVersion
@@ -1563,8 +1547,6 @@ ext
 .
 configurePublish
 (
-rootProject
-.
 config
 .
 appServicesGroupId
@@ -1717,7 +1699,7 @@ packageLibsForTest
 if
 (
 !
-gradle
+project
 .
 hasProperty
 (
@@ -1757,8 +1739,6 @@ pom
 {
 groupId
 =
-rootProject
-.
 config
 .
 appServicesGroupId
@@ -1797,14 +1777,12 @@ publish
 .
 version
 =
-rootProject
-.
 config
 .
 componentsVersion
 +
 (
-rootProject
+project
 .
 hasProperty
 (
@@ -1817,7 +1795,7 @@ local
 -
 '
 +
-rootProject
+project
 .
 property
 (

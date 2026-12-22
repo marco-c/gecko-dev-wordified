@@ -216,6 +216,7 @@ retry
 mod
 scoped_keys
 ;
+pub
 mod
 scopes
 ;

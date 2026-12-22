@@ -3639,7 +3639,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-463
+467
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_apply
@@ -3721,7 +3721,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-464
+468
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_ensure_current_sync_id
@@ -3789,7 +3789,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-465
+469
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_last_sync
@@ -3842,7 +3842,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-466
+470
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_reset
@@ -3893,7 +3893,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-467
+471
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_reset_last_sync
@@ -3953,7 +3953,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-468
+472
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_reset_sync_id
@@ -4038,7 +4038,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-469
+473
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_set_uploaded
@@ -4119,7 +4119,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-470
+474
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_store_incoming
@@ -4176,7 +4176,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-471
+475
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_sync_finished
@@ -4237,7 +4237,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-472
+476
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_sync_id
@@ -4290,7 +4290,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-473
+477
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_sync_started
@@ -4341,7 +4341,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-474
+478
 /
 /
 uniffi_webext_storage_fn_method_webextstoragebridgedengine_wipe
@@ -4507,7 +4507,7 @@ dataStream
 .
 readPointer
 (
-27
+28
 )
 )
 ;
@@ -4523,7 +4523,7 @@ dataStream
 .
 writePointer
 (
-27
+28
 this
 .
 lower
@@ -5325,7 +5325,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-475
+479
 /
 /
 uniffi_webext_storage_fn_constructor_webextstoragestore_new
@@ -5387,7 +5387,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-476
+480
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_bridged_engine
@@ -5456,7 +5456,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-477
+481
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_clear
@@ -5515,7 +5515,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-478
+482
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_close
@@ -5603,7 +5603,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-479
+483
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_get
@@ -5705,7 +5705,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-480
+484
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_get_bytes_in_use
@@ -5793,7 +5793,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-481
+485
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_get_keys
@@ -5865,7 +5865,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-482
+486
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_get_synced_changes
@@ -5955,7 +5955,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-483
+487
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_remove
@@ -6057,7 +6057,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-484
+488
 /
 /
 uniffi_webext_storage_fn_method_webextstoragestore_set
@@ -6237,7 +6237,7 @@ dataStream
 .
 readPointer
 (
-28
+29
 )
 )
 ;
@@ -6253,7 +6253,7 @@ dataStream
 .
 writePointer
 (
-28
+29
 this
 .
 lower

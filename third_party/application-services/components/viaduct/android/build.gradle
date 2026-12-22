@@ -38,7 +38,7 @@ kotlinx
 coroutines
 if
 (
-gradle
+project
 .
 hasProperty
 (

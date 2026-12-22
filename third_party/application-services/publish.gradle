@@ -390,14 +390,12 @@ changed
 .
 version
 =
-rootProject
-.
 config
 .
 componentsVersion
 +
 (
-rootProject
+project
 .
 hasProperty
 (
@@ -410,7 +408,7 @@ local
 -
 '
 +
-rootProject
+project
 .
 property
 (
