@@ -637,7 +637,7 @@ support
 .
 utils
 .
-AMEX_SECURITY_CODE_LENGTH
+CreditCardNetworkType
 import
 mozilla
 .
@@ -2020,7 +2020,9 @@ isDigit
 .
 take
 (
-AMEX_SECURITY_CODE_LENGTH
+CreditCardNetworkType
+.
+MAX_SECURITY_CODE_LENGTH
 )
 }
 keyboardOptions
