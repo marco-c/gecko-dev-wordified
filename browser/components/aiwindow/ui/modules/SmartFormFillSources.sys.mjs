@@ -375,7 +375,7 @@ sys
 .
 mjs
 "
-GetPageContent
+getTabWithURL
 :
 "
 moz
@@ -393,7 +393,7 @@ aiwindow
 /
 models
 /
-Tools
+TabUtils
 .
 sys
 .
@@ -2470,8 +2470,6 @@ const
 tab
 =
 lazy
-.
-GetPageContent
 .
 getTabWithURL
 (

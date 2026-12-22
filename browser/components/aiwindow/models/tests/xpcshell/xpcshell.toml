@@ -199,6 +199,13 @@ js
 ]
 [
 "
+test_TabUtils
+.
+js
+"
+]
+[
+"
 test_TelemetryManager
 .
 js
@@ -235,13 +242,6 @@ js
 [
 "
 test_Tools_GetOpenTabs
-.
-js
-"
-]
-[
-"
-test_Tools_GetTabList
 .
 js
 "
