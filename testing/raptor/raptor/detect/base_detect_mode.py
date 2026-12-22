@@ -2329,6 +2329,18 @@ run
 to
 fail
 .
+The
+        
+regressions
+that
+are
+expected
+changes
+don
+'
+t
+count
+.
         
 :
 param
@@ -2436,6 +2448,17 @@ subtest
 not
 in
 DETECT_IGNORED_MEASUREMENTS
+                
+and
+not
+comparison
+.
+get
+(
+"
+expected_change
+"
+)
             
 )
 :
