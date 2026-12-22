@@ -612,6 +612,15 @@ HomeActivity
 .
 OPEN_PASSWORD_MANAGER
 )
+StaticShortcutIntentProcessor
+(
+StaticShortcutIntentProcessor
+.
+ACTION_OPEN_APP_ICON_SETTINGS
+HomeActivity
+.
+OPEN_APP_ICON_SETTINGS
+)
 )
 }
 }
