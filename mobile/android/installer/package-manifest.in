@@ -969,13 +969,6 @@ BINPATH
 /
 res
 /
-language
-.
-properties
-BINPATH
-/
-res
-/
 locale
 /
 layout

@@ -1905,13 +1905,6 @@ RESPATH
 /
 res
 /
-language
-.
-properties
-RESPATH
-/
-res
-/
 locale
 /
 layout
