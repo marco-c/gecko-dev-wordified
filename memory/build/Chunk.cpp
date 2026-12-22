@@ -4432,7 +4432,7 @@ new
 (
 fallible
 )
-extent_node_t
+RecycleNode
 (
 )
 )
@@ -4496,7 +4496,7 @@ aChunk
 aSize
 )
 ;
-extent_node_t
+RecycleNode
 *
 node
 =
@@ -4719,7 +4719,7 @@ to
 coalesce
 backward
 .
-extent_node_t
+RecycleNode
 *
 prev
 =
@@ -4960,7 +4960,7 @@ new
 (
 fallible
 )
-extent_node_t
+RecycleNode
 (
 )
 )
@@ -5018,7 +5018,7 @@ lock
 mMutex
 )
 ;
-extent_node_t
+RecycleNode
 *
 node
 =

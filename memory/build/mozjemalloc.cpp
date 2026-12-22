@@ -5184,8 +5184,11 @@ allocations
 static
 RedBlackTree
 <
-extent_node_t
+HugeNode
 ExtentTreeTrait
+<
+HugeNode
+>
 >
 huge
 MOZ_GUARDED_BY
@@ -19221,7 +19224,7 @@ lock
 huge_mtx
 )
 ;
-extent_node_t
+HugeNode
 *
 node
 =
@@ -19518,7 +19521,7 @@ AllocInfo
 (
 size_t
 aSize
-extent_node_t
+HugeNode
 *
 aNode
 )
@@ -19710,7 +19713,7 @@ for
 huge
 allocations
 .
-extent_node_t
+HugeNode
 *
 mNode
 ;
@@ -19908,7 +19911,7 @@ a
 huge
 allocation
 .
-extent_node_t
+HugeNode
 *
 node
 ;
@@ -19925,8 +19928,8 @@ reinterpret_cast
 <
 RedBlackTree
 <
-extent_node_t
-ExtentTreeBoundsTrait
+HugeNode
+HugeNodeBoundsTrait
 >
 *
 >
@@ -24318,7 +24321,7 @@ csize
 size_t
 psize
 ;
-extent_node_t
+HugeNode
 *
 node
 ;
@@ -24419,7 +24422,7 @@ new
 (
 fallible
 )
-extent_node_t
+HugeNode
 (
 )
 ;
@@ -24842,7 +24845,7 @@ lock
 huge_mtx
 )
 ;
-extent_node_t
+HugeNode
 *
 node
 =
@@ -24993,7 +24996,7 @@ lock
 huge_mtx
 )
 ;
-extent_node_t
+HugeNode
 *
 node
 =
@@ -25244,7 +25247,7 @@ arena_t
 aArena
 )
 {
-extent_node_t
+HugeNode
 *
 node
 ;

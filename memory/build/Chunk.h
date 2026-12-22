@@ -1944,8 +1944,8 @@ contents
 .
 RedBlackTree
 <
-extent_node_t
-ExtentTreeSzTrait
+RecycleNode
+RecycledNodeSizeTrait
 >
 gChunksBySize
 MOZ_GUARDED_BY
@@ -1955,8 +1955,11 @@ mMutex
 ;
 RedBlackTree
 <
-extent_node_t
+RecycleNode
 ExtentTreeTrait
+<
+RecycleNode
+>
 >
 gChunksByAddress
 MOZ_GUARDED_BY
