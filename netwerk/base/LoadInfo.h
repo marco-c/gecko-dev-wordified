@@ -757,7 +757,7 @@ GETTER
 (
 bool
 HstsStatus
-httpsOnlyStatus
+hstsStatus
 false
 )
 \
