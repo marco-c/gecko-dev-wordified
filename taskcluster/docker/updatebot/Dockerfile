@@ -93,6 +93,16 @@ arcanist_hg7_branchmap
 .
 patch
 COPY
+arcanist_less_context
+.
+patch
+/
+setup
+/
+arcanist_less_context
+.
+patch
+COPY
 updatebot
 -
 version
