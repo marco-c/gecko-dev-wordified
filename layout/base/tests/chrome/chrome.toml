@@ -199,6 +199,16 @@ printpreview_images_sw
 js
 "
 "
+printpreview_image_cache
+.
+html
+"
+"
+printpreview_image_cache
+.
+sjs
+"
+"
 printpreview_image_select
 .
 html
