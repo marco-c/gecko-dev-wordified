@@ -113,7 +113,7 @@ components
 /
 smartwindow
 -
-history
+more
 -
 menu
 .
@@ -136,7 +136,7 @@ AI
 Window
 /
 Smartwindow
-History
+More
 Menu
 "
 component
@@ -144,7 +144,7 @@ component
 "
 smartwindow
 -
-history
+more
 -
 menu
 "
@@ -343,7 +343,7 @@ relative
 <
 smartwindow
 -
-history
+more
 -
 menu
 mode
@@ -362,7 +362,7 @@ recentChats
 /
 smartwindow
 -
-history
+more
 -
 menu
 >

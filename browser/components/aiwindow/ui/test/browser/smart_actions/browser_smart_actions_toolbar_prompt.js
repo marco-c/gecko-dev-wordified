@@ -3035,7 +3035,7 @@ RegExp
 (
 ^
 Suggest
-3
+6
 for
 {
 RegExp

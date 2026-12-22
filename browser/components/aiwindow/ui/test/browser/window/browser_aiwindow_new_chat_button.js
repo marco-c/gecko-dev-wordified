@@ -369,7 +369,7 @@ querySelector
 "
 smartwindow
 -
-history
+more
 -
 menu
 "
@@ -435,7 +435,7 @@ the
 <
 smartwindow
 -
-history
+more
 -
 menu
 >

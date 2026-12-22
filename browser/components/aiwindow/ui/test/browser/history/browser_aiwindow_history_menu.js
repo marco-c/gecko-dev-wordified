@@ -1947,7 +1947,7 @@ own
 <
 smartwindow
 -
-history
+more
 -
 menu
 >
@@ -2023,7 +2023,7 @@ querySelector
 "
 smartwindow
 -
-history
+more
 -
 menu
 "
@@ -2051,7 +2051,7 @@ querySelector
 "
 smartwindow
 -
-history
+more
 -
 menu
 "

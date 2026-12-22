@@ -166,6 +166,13 @@ html
 ]
 [
 "
+browser_smart_actions_toolbar_sidebar
+.
+js
+"
+]
+[
+"
 browser_smart_actions_toolbar_visibility
 .
 js
