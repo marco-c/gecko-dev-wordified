@@ -119,6 +119,13 @@ js
 ]
 [
 "
+browser_popover_reducedMotion
+.
+js
+"
+]
+[
+"
 browser_popover_state
 .
 js
