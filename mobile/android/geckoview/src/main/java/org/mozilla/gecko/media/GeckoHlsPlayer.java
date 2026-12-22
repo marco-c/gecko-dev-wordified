@@ -224,15 +224,6 @@ androidx
 .
 media3
 .
-datasource
-.
-DefaultDataSource
-;
-import
-androidx
-.
-media3
-.
 exoplayer
 .
 DefaultLoadControl
@@ -1781,9 +1772,6 @@ HlsMediaSource
 Factory
 buildDataSourceFactory
 (
-final
-Context
-ctx
 )
 {
 return
@@ -1792,12 +1780,6 @@ HlsMediaSource
 .
 Factory
 (
-new
-DefaultDataSource
-.
-Factory
-(
-ctx
 new
 HttpChannelDataSource
 .
@@ -1812,7 +1794,6 @@ GeckoSession
 .
 getDefaultUserAgent
 (
-)
 )
 )
 )
@@ -4585,7 +4566,6 @@ mediaSource
 =
 buildDataSourceFactory
 (
-ctx
 )
 .
 createMediaSource
