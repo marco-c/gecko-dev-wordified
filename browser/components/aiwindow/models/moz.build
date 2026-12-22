@@ -216,6 +216,13 @@ sys
 mjs
 "
 "
+PageContent
+.
+sys
+.
+mjs
+"
+"
 PreferencesNavMap
 .
 sys
@@ -308,13 +315,6 @@ mjs
 "
 "
 TokenStreamParser
-.
-sys
-.
-mjs
-"
-"
-Tools
 .
 sys
 .
