@@ -78,6 +78,8 @@ import
 (
     
 get_partner_config_entries
+    
+should_publish_partner
 )
 PARTNER_BEETMOVER_KINDS
 =
@@ -178,13 +180,9 @@ attribution
 )
         
 and
-entry
-.
-get
+should_publish_partner
 (
-"
-publish_to_releases
-"
+entry
 )
         
 and
@@ -552,13 +550,9 @@ attribution
 )
 or
 not
-entry
-.
-get
+should_publish_partner
 (
-"
-publish_to_releases
-"
+entry
 )
 :
             

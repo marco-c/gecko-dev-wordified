@@ -161,6 +161,10 @@ get_partner_url_config
 get_token
     
 merge_partner_configs
+    
+normalize_partner_flags
+    
+should_publish_partner
 )
 from
 gecko_taskgraph
@@ -673,7 +677,8 @@ attribution
 "
 :
         
-return
+entry
+=
 config
 [
 kind
@@ -690,11 +695,23 @@ defaults
 |
 entry
     
-return
+else
+:
+        
+entry
+=
 dict
 (
 entry
 )
+    
+normalize_partner_flags
+(
+entry
+)
+    
+return
+entry
 def
 select_partner_config
 (
@@ -1208,13 +1225,9 @@ attribution
 )
             
 and
-entry
-.
-get
+should_publish_partner
 (
-"
-publish_to_releases
-"
+entry
 )
             
 and
@@ -4696,13 +4709,9 @@ not
 any
 (
             
-entry
-.
-get
+should_publish_partner
 (
-"
-publish_to_releases
-"
+entry
 )
             
 for
