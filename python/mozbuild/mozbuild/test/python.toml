@@ -767,6 +767,13 @@ py
 ]
 [
 "
+test_license_credits
+.
+py
+"
+]
+[
+"
 test_licenses
 .
 py
