@@ -49,8 +49,8 @@ continueChat
 describe
 (
 "
+Page
 Suggestions
-Bar
 chats
 "
 (

@@ -15029,8 +15029,8 @@ as
 when
 the
 same
+Page
 Suggestions
-Bar
 chat
 is
 picked
