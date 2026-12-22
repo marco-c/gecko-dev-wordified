@@ -3347,8 +3347,9 @@ tab_group
 fxms
 chat
 chat_followup
-or
 *
+digest
+or
 refresh
 .
 *
