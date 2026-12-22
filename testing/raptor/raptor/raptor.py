@@ -136,6 +136,10 @@ import
 DESKTOP_APPS
 parse_args
 from
+detect
+import
+get_failure_help
+from
 logger
 .
 logger
@@ -1449,6 +1453,22 @@ results_handler
 .
 detect_failures
 :
+        
+if
+not
+args
+.
+run_local
+:
+            
+LOG
+.
+info
+(
+get_failure_help
+(
+)
+)
         
 os
 .

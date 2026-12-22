@@ -211,6 +211,8 @@ compare_and_report
     
 get_build_info
     
+get_failure_help
+    
 summarize
 )
 from
