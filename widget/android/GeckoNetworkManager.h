@@ -151,10 +151,6 @@ String
 :
 Param
 aLinkType
-bool
-aIsWifi
-int32_t
-aGateway
 )
 {
 hal
@@ -168,8 +164,6 @@ hal
 NetworkInformation
 (
 aType
-aIsWifi
-aGateway
 )
 )
 ;

@@ -6679,10 +6679,8 @@ gecko
 )
 private
 static
-double
-[
-]
-getCurrentNetworkInformation
+int
+getCurrentConnectionType
 (
 )
 {
@@ -6693,7 +6691,7 @@ getInstance
 (
 )
 .
-getCurrentInformation
+getCurrentConnectionType
 (
 )
 ;

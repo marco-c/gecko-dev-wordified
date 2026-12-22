@@ -249,17 +249,6 @@ BatteryInformation
 aBatteryInfo
 )
 ;
-void
-GetCurrentNetworkInformation
-(
-hal
-:
-:
-NetworkInformation
-*
-aNetworkInfo
-)
-;
 nsresult
 GetProxyForURI
 (
