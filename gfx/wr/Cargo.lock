@@ -14458,9 +14458,9 @@ glean
 version
 =
 "
-71
+72
 .
-2
+0
 .
 0
 "
@@ -14490,7 +14490,7 @@ index
 checksum
 =
 "
-48c4b1cab330eebec2dcd6f2d6cb0ba8d89dbda1db43aa28c65d7b003062dbef
+b45b18497f30110f5afd78271436f9f77be38d105c2ba58d53d682eff53af221
 "
 dependencies
 =
@@ -14536,9 +14536,9 @@ core
 version
 =
 "
-71
+72
 .
-2
+0
 .
 0
 "
@@ -14568,7 +14568,7 @@ index
 checksum
 =
 "
-e85b5328a454940adb48f72876c421863633c3f9ff8110afebdd1375539b33cd
+19ef839fd2057719efab98c4201234d52ca9c6a24fe27a169a15c312bf92eff4
 "
 dependencies
 =
