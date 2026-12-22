@@ -12246,13 +12246,6 @@ js
 ]
 [
 "
-test_trackingProtection_annotateChannels
-.
-js
-"
-]
-[
-"
 test_transaction_restart_activity
 .
 js

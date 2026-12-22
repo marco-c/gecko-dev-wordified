@@ -1593,11 +1593,6 @@ ResumeTimeout
 (
 )
 ;
-void
-MaybeLowerChannelPriority
-(
-)
-;
 public
 :
 bool
