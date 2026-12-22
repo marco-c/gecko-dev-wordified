@@ -234,13 +234,11 @@ en
 -
 US
 /
-chrome
+dom
 /
 layout
-/
-layout_errors
 .
-properties
+ftl
 "
 )
 :
@@ -251,9 +249,7 @@ BUG_COMPONENT
 Core
 "
 "
-DOM
-:
-Animation
+Layout
 "
 )
 with
