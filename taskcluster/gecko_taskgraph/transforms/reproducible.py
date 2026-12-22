@@ -613,27 +613,6 @@ repr
 "
 )
         
-#
-Limited
-to
-trunk
-until
-bug
-1596350
-is
-fixed
-and
-not
-on
-autoland
-        
-#
-(
-bug
-1599197
-)
-.
-        
 reproduced
 [
 "
@@ -647,14 +626,7 @@ projects
 =
 [
 "
-mozilla
--
-central
-"
-"
-comm
--
-central
+release
 "
 ]
         
