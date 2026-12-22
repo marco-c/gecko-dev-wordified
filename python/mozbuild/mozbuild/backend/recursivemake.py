@@ -21798,10 +21798,7 @@ webidls
 for
 f
 in
-sorted
-(
 global_define_files
-)
 :
             
 backend_file

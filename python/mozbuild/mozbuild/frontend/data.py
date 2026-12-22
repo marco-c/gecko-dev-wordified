@@ -2122,14 +2122,11 @@ import
 WebIDLCodegenManager
         
 return
-sorted
-(
 list
 (
 WebIDLCodegenManager
 .
 GLOBAL_DEFINE_FILES
-)
 )
 +
 sorted

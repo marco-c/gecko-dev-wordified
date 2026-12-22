@@ -1644,10 +1644,16 @@ files
     
 GLOBAL_DEFINE_FILES
 =
-{
+(
         
 "
 BindingNames
+.
+cpp
+"
+        
+"
+PrototypeList
 .
 cpp
 "
@@ -1683,12 +1689,6 @@ cpp
 "
         
 "
-PrototypeList
-.
-cpp
-"
-        
-"
 WebIDLPrefs
 .
 cpp
@@ -1700,7 +1700,7 @@ WebIDLSerializable
 cpp
 "
     
-}
+)
     
 def
 __init__
