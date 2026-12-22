@@ -1882,7 +1882,7 @@ val
 ioDispatcher
 =
 IO
-private
+internal
 val
 messagingNimbusObserver
 =
