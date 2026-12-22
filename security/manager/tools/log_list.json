@@ -6,7 +6,7 @@ version
 "
 101
 .
-0
+2
 "
 "
 log_list_timestamp
@@ -17,11 +17,11 @@ log_list_timestamp
 -
 12
 -
-15T13
+17T13
 :
-42
+41
 :
-09Z
+19Z
 "
 "
 operators
