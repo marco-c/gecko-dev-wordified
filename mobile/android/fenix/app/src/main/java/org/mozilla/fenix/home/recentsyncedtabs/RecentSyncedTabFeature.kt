@@ -1280,6 +1280,7 @@ recentSyncedTabTimeToLoad
 .
 accumulateSingleSample
 (
+(
 SystemClock
 .
 uptimeMillis
@@ -1287,6 +1288,11 @@ uptimeMillis
 )
 -
 it
+)
+.
+toULong
+(
+)
 )
 syncStartMillis
 =

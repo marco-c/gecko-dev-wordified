@@ -1969,7 +1969,7 @@ try_into
 .
 unwrap_or
 (
-i64
+u64
 :
 :
 MAX
@@ -2222,7 +2222,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self

@@ -1780,7 +1780,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabsOpenCount
@@ -1802,7 +1802,7 @@ testGetValue
 )
 assertEquals
 (
-2
+2u
 Metrics
 .
 topSitesCount
@@ -2209,7 +2209,7 @@ testGetValue
 )
 assertEquals
 (
-7L
+7uL
 Metrics
 .
 deviceTotalRam

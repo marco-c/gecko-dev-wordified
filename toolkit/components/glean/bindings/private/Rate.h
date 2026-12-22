@@ -319,8 +319,8 @@ std
 :
 pair
 <
-int32_t
-int32_t
+uint32_t
+uint32_t
 >
 >
 nsCString
@@ -398,14 +398,14 @@ final
 void
 AddToNumerator
 (
-int32_t
+uint32_t
 aAmount
 )
 ;
 void
 AddToDenominator
 (
-int32_t
+uint32_t
 aAmount
 )
 ;

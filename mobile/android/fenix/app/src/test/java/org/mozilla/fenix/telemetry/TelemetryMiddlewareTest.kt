@@ -2236,7 +2236,7 @@ testGetValue
 !
 assertEquals
 (
-1
+1u
 count
 )
 }
@@ -2361,7 +2361,7 @@ testGetValue
 !
 assertEquals
 (
-1
+1u
 count
 )
 }
@@ -5734,7 +5734,7 @@ EnabledAction
 )
 assertEquals
 (
-1
+1u
 Addons
 .
 extensionsProcessUiRetry
@@ -5800,7 +5800,7 @@ DisabledAction
 )
 assertEquals
 (
-1
+1u
 Addons
 .
 extensionsProcessUiDisable

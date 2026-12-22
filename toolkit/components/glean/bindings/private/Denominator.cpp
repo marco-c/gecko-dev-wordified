@@ -151,7 +151,7 @@ DenominatorStandalone
 :
 Add
 (
-int32_t
+uint32_t
 aAmount
 )
 const
@@ -167,12 +167,6 @@ mId
 if
 (
 scalarId
-&
-&
-aAmount
->
-=
-0
 )
 {
 TelemetryScalar
@@ -200,7 +194,7 @@ Result
 <
 Maybe
 <
-int32_t
+uint32_t
 >
 nsCString
 >
@@ -250,7 +244,7 @@ aPingName
 return
 Maybe
 <
-int32_t
+uint32_t
 >
 (
 )
@@ -320,7 +314,7 @@ GleanDenominator
 :
 Add
 (
-int32_t
+uint32_t
 aAmount
 )
 {
@@ -337,7 +331,7 @@ dom
 :
 Nullable
 <
-int32_t
+uint32_t
 >
 GleanDenominator
 :
@@ -358,7 +352,7 @@ dom
 :
 Nullable
 <
-int32_t
+uint32_t
 >
 ret
 ;

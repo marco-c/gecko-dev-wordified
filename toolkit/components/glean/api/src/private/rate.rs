@@ -482,7 +482,7 @@ add_to_numerator
 self
 amount
 :
-i32
+u32
 )
 {
 #
@@ -644,7 +644,7 @@ IntLikeMetricMarker
 :
 <
 RateMetric
-i32
+u32
 >
 :
 :
@@ -670,7 +670,7 @@ add_to_denominator
 self
 amount
 :
-i32
+u32
 )
 {
 #
@@ -832,7 +832,7 @@ IntLikeMetricMarker
 :
 <
 RateMetric
-i32
+u32
 >
 :
 :
@@ -865,7 +865,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self

@@ -272,7 +272,7 @@ Result
 <
 Maybe
 <
-int64_t
+uint64_t
 >
 nsCString
 >
@@ -349,7 +349,7 @@ final
 void
 Set
 (
-int64_t
+uint64_t
 aValue
 )
 ;
@@ -358,7 +358,7 @@ dom
 :
 Nullable
 <
-int64_t
+uint64_t
 >
 TestGetValue
 (

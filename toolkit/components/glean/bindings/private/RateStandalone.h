@@ -126,7 +126,7 @@ positive
 void
 AddToNumerator
 (
-int32_t
+uint32_t
 aAmount
 =
 1
@@ -161,7 +161,7 @@ positive
 void
 AddToDenominator
 (
-int32_t
+uint32_t
 aAmount
 =
 1

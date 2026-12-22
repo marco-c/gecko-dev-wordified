@@ -2938,7 +2938,7 @@ testGetValue
 )
 assertEquals
 (
-0L
+0uL
 HomeBookmarks
 .
 bookmarksCount
@@ -3034,7 +3034,7 @@ testGetValue
 )
 assertEquals
 (
-1L
+1uL
 HomeBookmarks
 .
 bookmarksCount

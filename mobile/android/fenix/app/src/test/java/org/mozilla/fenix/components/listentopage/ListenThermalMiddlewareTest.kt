@@ -334,7 +334,7 @@ StopRequested
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -400,7 +400,7 @@ StopRequested
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -492,7 +492,7 @@ StopRequested
 )
 assertEquals
 (
-2
+2u
 ListenToPage
 .
 thermalThrottlingEntered
@@ -559,7 +559,7 @@ StopRequested
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -806,7 +806,7 @@ StopRequested
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -822,7 +822,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 thermalThrottlingEntered
@@ -1172,7 +1172,7 @@ org
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -1233,7 +1233,7 @@ PlaybackEnded
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -1295,7 +1295,7 @@ PlaybackFailed
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -1427,7 +1427,7 @@ StopRequested
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 sessionMaxThermalStatus
@@ -1545,7 +1545,7 @@ StopRequested
 )
 assertEquals
 (
-2
+2u
 ListenToPage
 .
 sessionMaxThermalStatus

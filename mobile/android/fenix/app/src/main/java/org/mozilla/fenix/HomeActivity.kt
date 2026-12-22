@@ -10818,6 +10818,10 @@ recentlyUsedPwaCount
 add
 (
 recentlyUsedPwaCount
+.
+toUInt
+(
+)
 )
 }
 }

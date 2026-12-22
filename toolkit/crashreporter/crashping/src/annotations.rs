@@ -786,6 +786,8 @@ Vec
 <
 String
 >
+u64
+u32
 ]
 ;
 impl

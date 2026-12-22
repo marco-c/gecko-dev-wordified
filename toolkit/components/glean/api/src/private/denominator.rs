@@ -500,7 +500,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 {
 #
@@ -662,7 +662,7 @@ IntLikeMetricMarker
 :
 <
 DenominatorMetric
-i32
+u32
 >
 :
 :
@@ -695,7 +695,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -774,7 +774,7 @@ DenominatorMetric
 type
 Output
 =
-i32
+u32
 ;
 pub
 fn
@@ -793,7 +793,7 @@ String
 >
 Option
 <
-i32
+u32
 >
 {
 match

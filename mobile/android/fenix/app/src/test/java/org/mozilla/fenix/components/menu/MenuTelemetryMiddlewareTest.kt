@@ -4271,7 +4271,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 event
 .
 testGetValue

@@ -271,13 +271,13 @@ meta
 CommonMetricData
 range_min
 :
-i64
+u64
 range_max
 :
-i64
+u64
 bucket_count
 :
-i64
+u64
 histogram_type
 :
 HistogramType
@@ -767,7 +767,7 @@ CustomDistributionMetric
 {
 pub
 fn
-accumulate_samples_signed
+accumulate_samples
 (
 &
 self
@@ -775,7 +775,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 {
@@ -936,7 +936,7 @@ DistributionMetricMarker
 :
 <
 CustomDistributionMetric
-i64
+u64
 >
 :
 :
@@ -957,13 +957,13 @@ marker_samples
 }
 pub
 fn
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 &
 self
 sample
 :
-i64
+u64
 )
 {
 #
@@ -1107,7 +1107,7 @@ DistributionMetricMarker
 :
 <
 CustomDistributionMetric
-i64
+u64
 >
 :
 :
@@ -1138,7 +1138,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -1348,7 +1348,7 @@ a_custom_dist
 ;
 metric
 .
-accumulate_samples_signed
+accumulate_samples
 (
 vec
 !
@@ -1416,7 +1416,7 @@ a_custom_dist
 ;
 parent_metric
 .
-accumulate_samples_signed
+accumulate_samples
 (
 vec
 !
@@ -1455,7 +1455,7 @@ true
 ;
 child_metric
 .
-accumulate_samples_signed
+accumulate_samples
 (
 vec
 !

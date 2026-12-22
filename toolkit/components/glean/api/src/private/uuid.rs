@@ -1045,7 +1045,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self

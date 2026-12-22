@@ -556,6 +556,10 @@ quotaBytes
 toMegabytesToTwoSignificantFigures
 (
 )
+.
+toULong
+(
+)
 )
 ListenToPage
 .
@@ -568,6 +572,10 @@ freeBytes
 toMegabytesToTwoSignificantFigures
 (
 )
+.
+toULong
+(
+)
 )
 ListenToPage
 .
@@ -578,6 +586,10 @@ accumulate
 allocatableBytes
 .
 toMegabytesToTwoSignificantFigures
+(
+)
+.
+toULong
 (
 )
 )
@@ -595,6 +607,10 @@ accumulate
 it
 .
 toMegabytesToTwoSignificantFigures
+(
+)
+.
+toULong
 (
 )
 )

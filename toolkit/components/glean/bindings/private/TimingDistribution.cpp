@@ -3201,7 +3201,7 @@ AccumulateSamples
 const
 nsTArray
 <
-int64_t
+uint64_t
 >
 &
 aSamples
@@ -3226,7 +3226,7 @@ GleanTimingDistribution
 :
 AccumulateSingleSample
 (
-int64_t
+uint64_t
 aSample
 )
 {

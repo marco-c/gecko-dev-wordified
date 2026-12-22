@@ -584,7 +584,7 @@ eBaseOrLabeled
 :
 Add
 (
-int32_t
+uint32_t
 aAmount
 )
 const
@@ -597,14 +597,6 @@ ScalarIdForMetric
 mId
 )
 ;
-if
-(
-aAmount
->
-=
-0
-)
-{
 if
 (
 scalarId
@@ -941,7 +933,6 @@ aAmount
 ;
 }
 }
-}
 fog_counter_add
 (
 mId
@@ -964,7 +955,7 @@ eDualLabeled
 :
 Add
 (
-int32_t
+uint32_t
 aAmount
 )
 const
@@ -1167,7 +1158,7 @@ Result
 <
 Maybe
 <
-int32_t
+uint32_t
 >
 nsCString
 >
@@ -1223,7 +1214,7 @@ aPingName
 return
 Maybe
 <
-int32_t
+uint32_t
 >
 (
 )
@@ -1262,7 +1253,7 @@ Result
 <
 Maybe
 <
-int32_t
+uint32_t
 >
 nsCString
 >
@@ -1318,7 +1309,7 @@ aPingName
 return
 Maybe
 <
-int32_t
+uint32_t
 >
 (
 )
@@ -1402,7 +1393,7 @@ GleanCounter
 :
 Add
 (
-int32_t
+uint32_t
 aAmount
 )
 {
@@ -1490,7 +1481,7 @@ dom
 :
 Nullable
 <
-int32_t
+uint32_t
 >
 GleanCounter
 :
@@ -1511,7 +1502,7 @@ dom
 :
 Nullable
 <
-int32_t
+uint32_t
 >
 ret
 ;
@@ -1519,7 +1510,7 @@ Result
 <
 Maybe
 <
-int32_t
+uint32_t
 >
 nsCString
 >

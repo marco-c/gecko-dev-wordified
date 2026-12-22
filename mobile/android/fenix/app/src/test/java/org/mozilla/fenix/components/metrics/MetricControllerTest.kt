@@ -7728,7 +7728,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 BrowserSearch
 .
 adClicks
@@ -7819,7 +7819,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 BrowserSearch
 .
 withAds
@@ -7898,7 +7898,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 BrowserSearch
 .
 inContent
@@ -7931,7 +7931,7 @@ process
 }
 assertEquals
 (
-2
+2u
 BrowserSearch
 .
 inContent
@@ -8403,7 +8403,7 @@ process
 }
 assertEquals
 (
-1
+1u
 BrowserThumbnails
 .
 captureAttempted
@@ -8613,7 +8613,7 @@ process
 }
 assertEquals
 (
-1
+1u
 BrowserThumbnails
 .
 captureResult
@@ -8812,7 +8812,7 @@ distribution
 )
 assertEquals
 (
-1L
+1uL
 distribution
 .
 count
@@ -9172,7 +9172,7 @@ process
 }
 assertEquals
 (
-1L
+1uL
 SessionStorage
 .
 saveDuration
@@ -9186,7 +9186,7 @@ count
 )
 assertEquals
 (
-900L
+900uL
 SessionStorage
 .
 saveFileSize
@@ -9200,7 +9200,7 @@ sum
 )
 assertEquals
 (
-300L
+300uL
 SessionStorage
 .
 saveBytesPerTab
@@ -9385,7 +9385,7 @@ process
 }
 assertEquals
 (
-2048L
+2048uL
 SessionStorage
 .
 engineStateLength
@@ -9399,7 +9399,7 @@ sum
 )
 assertEquals
 (
-1L
+1uL
 SessionStorage
 .
 historyEntries
@@ -9413,7 +9413,7 @@ count
 )
 assertEquals
 (
-12L
+12uL
 SessionStorage
 .
 historyEntries
@@ -9516,7 +9516,7 @@ distribution
 )
 assertEquals
 (
-1L
+1uL
 distribution
 .
 count

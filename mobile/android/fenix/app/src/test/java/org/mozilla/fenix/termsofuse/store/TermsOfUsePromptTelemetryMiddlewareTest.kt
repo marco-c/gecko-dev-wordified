@@ -276,7 +276,7 @@ testGetValue
 )
 assertEquals
 (
-5L
+5uL
 TermsOfUse
 .
 version
@@ -372,7 +372,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 TermsOfUse
 .
 remindMeLaterCount
@@ -470,7 +470,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 TermsOfUse
 .
 dismissCount
@@ -568,7 +568,7 @@ testGetValue
 )
 assertEquals
 (
-1
+1u
 TermsOfUse
 .
 impressionCount

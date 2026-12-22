@@ -343,7 +343,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 {
 match
@@ -696,7 +696,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -770,7 +770,7 @@ DualLabeledCounterSubMetric
 type
 Output
 =
-i32
+u32
 ;
 /
 /
@@ -879,7 +879,7 @@ String
 >
 Option
 <
-i32
+u32
 >
 {
 match

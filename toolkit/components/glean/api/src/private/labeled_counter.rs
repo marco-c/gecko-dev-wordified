@@ -427,7 +427,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 {
 match
@@ -513,7 +513,7 @@ IntLikeMetricMarker
 :
 <
 LabeledCounterMetric
-i32
+u32
 >
 :
 :
@@ -761,7 +761,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -835,7 +835,7 @@ LabeledCounterMetric
 type
 Output
 =
-i32
+u32
 ;
 /
 /
@@ -944,7 +944,7 @@ String
 >
 Option
 <
-i32
+u32
 >
 {
 match

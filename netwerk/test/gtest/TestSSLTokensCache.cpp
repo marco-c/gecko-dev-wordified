@@ -1976,7 +1976,7 @@ PR_Now
 (
 )
 ;
-int32_t
+uint32_t
 before
 =
 evictionCount
@@ -2140,7 +2140,7 @@ evictionCount
 )
 -
 before
-1
+1u
 )
 ;
 }

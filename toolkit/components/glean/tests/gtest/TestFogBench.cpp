@@ -157,7 +157,7 @@ empty
 }
 ;
 static
-int
+uint32_t
 gBenchIterations
 =
 50000
@@ -195,7 +195,7 @@ before
 after
 values
 .
-int
+uint32_t
 oldValue
 =
 test_only
@@ -218,7 +218,7 @@ valueOr
 ;
 for
 (
-int
+uint32_t
 i
 =
 0
@@ -308,7 +308,7 @@ before
 after
 values
 .
-int
+uint32_t
 oldValue
 =
 test_only
@@ -339,7 +339,7 @@ valueOr
 ;
 for
 (
-int
+uint32_t
 i
 =
 0

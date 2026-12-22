@@ -543,7 +543,7 @@ ReviewPromptShown
 )
 assertEquals
 (
-1
+1u
 counter
 .
 testGetValue
@@ -598,7 +598,7 @@ ReviewPromptShown
 )
 assertEquals
 (
-1
+1u
 counter
 .
 testGetValue
@@ -652,7 +652,7 @@ ReviewPromptShown
 )
 assertEquals
 (
-1
+1u
 counter
 .
 testGetValue

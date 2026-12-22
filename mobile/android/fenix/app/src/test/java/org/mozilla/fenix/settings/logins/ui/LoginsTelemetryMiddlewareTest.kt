@@ -526,7 +526,7 @@ assertTrue
 snapshotSaveAddTapped
 =
 =
-1
+1u
 )
 }
 Test
@@ -1250,7 +1250,7 @@ testGetValue
 !
 assertEquals
 (
-1
+1u
 snapshotDeletedLogin
 )
 }

@@ -512,7 +512,7 @@ QuantityMetric
 using
 Output
 =
-int64_t
+uint64_t
 ;
 }
 ;
@@ -534,7 +534,7 @@ eBaseOrLabeled
 using
 Output
 =
-int32_t
+uint32_t
 ;
 }
 ;

@@ -1148,7 +1148,7 @@ tab
 )
 assertEquals
 (
-1
+1u
 RecentSyncedTabs
 .
 recentSyncedTabOpened
@@ -1202,7 +1202,7 @@ handleSyncedTabShowAllClicked
 )
 assertEquals
 (
-1
+1u
 RecentSyncedTabs
 .
 showAllSyncedTabsClicked

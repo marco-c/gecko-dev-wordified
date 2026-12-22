@@ -454,7 +454,7 @@ markers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 timeToFirstAudio
@@ -706,7 +706,7 @@ size
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 timeToFirstAudio
@@ -1058,7 +1058,7 @@ isEmpty
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 timeToFirstAudio
@@ -1172,7 +1172,7 @@ markers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 chunkGapDuration
@@ -2309,7 +2309,7 @@ markers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 seekLatencyQueued
@@ -2449,7 +2449,7 @@ markers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 seekLatency
@@ -2696,7 +2696,7 @@ markers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 seekLatencyQueued
@@ -3198,7 +3198,7 @@ PlaybackWaiting
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 audioRanOut
@@ -3263,7 +3263,7 @@ PlaybackWaiting
 )
 assertEquals
 (
-1
+1u
 ListenToPage
 .
 audioRanOut
@@ -3346,7 +3346,7 @@ PlaybackWaiting
 )
 assertEquals
 (
-2
+2u
 ListenToPage
 .
 audioRanOut
@@ -3788,7 +3788,7 @@ phaseMarkers
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 extractionDuration
@@ -3802,7 +3802,7 @@ count
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 preparationDuration
@@ -3816,7 +3816,7 @@ count
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 openingSynthesisDuration
@@ -3830,7 +3830,7 @@ count
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 playbackStartDuration
@@ -5658,7 +5658,7 @@ value
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 audioCacheSize
@@ -5686,11 +5686,11 @@ in
 .
 assertEquals
 (
-3L
+3uL
 *
-1024
+1024uL
 *
-1024
+1024uL
 ListenToPage
 .
 audioCacheSize
@@ -5735,7 +5735,7 @@ audioReclaimedFact
 )
 assertEquals
 (
-2
+2u
 ListenToPage
 .
 chunkAudioReclaimed
@@ -6063,7 +6063,7 @@ null
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 chunkSynthesisDuration
@@ -6215,7 +6215,7 @@ isEmpty
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 chunkSynthesisDuration
@@ -6559,7 +6559,7 @@ ChunkSynthesis
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 openingChunkAudioSize
@@ -6587,9 +6587,9 @@ in
 .
 assertEquals
 (
-117L
+117uL
 *
-1024
+1024uL
 ListenToPage
 .
 openingChunkAudioSize
@@ -6650,9 +6650,9 @@ ChunkSynthesis
 )
 assertEquals
 (
-2_813L
+2_813uL
 *
-1024
+1024uL
 ListenToPage
 .
 chunkAudioSize
@@ -6785,7 +6785,7 @@ testGetValue
 )
 assertEquals
 (
-1L
+1uL
 ListenToPage
 .
 chunkSynthesisDuration

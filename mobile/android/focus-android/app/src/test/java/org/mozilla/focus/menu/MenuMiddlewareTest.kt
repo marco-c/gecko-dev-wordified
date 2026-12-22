@@ -1780,7 +1780,7 @@ dismissCount
 )
 assertEquals
 (
-1
+1u
 Browser
 .
 reportSiteIssueCounter
@@ -2223,7 +2223,7 @@ dismissCount
 )
 assertEquals
 (
-1
+1u
 Shortcuts
 .
 shortcutAddedCounter
@@ -2297,7 +2297,7 @@ dismissCount
 )
 assertEquals
 (
-1
+1u
 Shortcuts
 .
 shortcutRemovedCounter

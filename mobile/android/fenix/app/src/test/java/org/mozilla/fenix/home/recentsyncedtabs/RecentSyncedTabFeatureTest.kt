@@ -1384,7 +1384,7 @@ advanceUntilIdle
 )
 assertEquals
 (
-0
+0u
 RecentSyncedTabs
 .
 recentSyncedTabTimeToLoad
@@ -2451,7 +2451,7 @@ advanceUntilIdle
 )
 assertEquals
 (
-1
+1u
 RecentSyncedTabs
 .
 recentSyncedTabShown
@@ -2760,7 +2760,7 @@ advanceUntilIdle
 )
 assertEquals
 (
-1
+1u
 RecentSyncedTabs
 .
 latestSyncedTabIsStale

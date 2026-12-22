@@ -269,7 +269,7 @@ counters
 HashMap
 <
 BaseMetricId
-i32
+u32
 >
 pub
 custom_samples
@@ -279,7 +279,7 @@ HashMap
 BaseMetricId
 Vec
 <
-i64
+u64
 >
 >
 pub
@@ -293,7 +293,7 @@ HashMap
 String
 Vec
 <
-i64
+u64
 >
 >
 >
@@ -303,7 +303,7 @@ denominators
 HashMap
 <
 BaseMetricId
-i32
+u32
 >
 pub
 events
@@ -325,7 +325,7 @@ BaseMetricId
 HashMap
 <
 String
-i32
+u32
 >
 >
 pub
@@ -340,7 +340,7 @@ HashMap
 String
 String
 )
-i32
+u32
 >
 >
 pub
@@ -375,7 +375,7 @@ numerators
 HashMap
 <
 BaseMetricId
-i32
+u32
 >
 pub
 quantities
@@ -383,7 +383,7 @@ quantities
 HashMap
 <
 BaseMetricId
-i64
+u64
 >
 pub
 rates
@@ -392,8 +392,8 @@ HashMap
 <
 BaseMetricId
 (
-i32
-i32
+u32
+u32
 )
 >
 pub
@@ -2411,7 +2411,7 @@ id
 {
 metric
 .
-accumulate_samples_signed
+accumulate_samples
 (
 samples
 )
@@ -2439,7 +2439,7 @@ id
 {
 metric
 .
-accumulate_samples_signed
+accumulate_samples
 (
 samples
 )
@@ -2536,7 +2536,7 @@ get
 label
 )
 .
-accumulate_samples_signed
+accumulate_samples
 (
 samples
 )
@@ -2569,7 +2569,7 @@ id
 label
 )
 .
-accumulate_samples_signed
+accumulate_samples
 (
 samples
 )

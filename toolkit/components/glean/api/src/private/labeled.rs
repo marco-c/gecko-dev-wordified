@@ -976,7 +976,7 @@ LabeledCounterMetric
 type
 Output
 =
-i32
+u32
 ;
 type
 GleanMetric
@@ -2012,7 +2012,7 @@ LabeledQuantityMetric
 type
 Output
 =
-i64
+u64
 ;
 type
 GleanMetric
@@ -3271,7 +3271,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 if
 need_ipc

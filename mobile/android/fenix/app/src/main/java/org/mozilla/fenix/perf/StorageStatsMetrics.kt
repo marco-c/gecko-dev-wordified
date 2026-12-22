@@ -683,6 +683,10 @@ dataDirBytes
 accumulate
 (
 justDataDirBytes
+.
+toULong
+(
+)
 )
 Metrics
 .
@@ -693,6 +697,10 @@ accumulate
 storageStats
 .
 appBytes
+.
+toULong
+(
+)
 )
 Metrics
 .
@@ -703,6 +711,10 @@ accumulate
 storageStats
 .
 cacheBytes
+.
+toULong
+(
+)
 )
 }
 }

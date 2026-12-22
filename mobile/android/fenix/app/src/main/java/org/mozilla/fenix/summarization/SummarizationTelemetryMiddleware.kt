@@ -1675,6 +1675,7 @@ duration
 .
 accumulateSingleSample
 (
+(
 SystemClock
 .
 uptimeMillis
@@ -1682,6 +1683,11 @@ uptimeMillis
 )
 -
 it
+)
+.
+toULong
+(
+)
 )
 durationStartMillis
 =

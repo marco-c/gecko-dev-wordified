@@ -619,9 +619,9 @@ unknown
 "
 )
 )
-2
+2u
 else
-1
+1u
 assertEquals
 (
 "
@@ -740,7 +740,7 @@ advanceUntilIdle
 )
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType

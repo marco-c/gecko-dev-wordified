@@ -317,7 +317,7 @@ mockContext
 )
 assertEquals
 (
-100
+100uL
 Metrics
 .
 appBytes
@@ -332,7 +332,7 @@ sum
 )
 assertEquals
 (
-200
+200uL
 Metrics
 .
 cacheBytes
@@ -347,7 +347,7 @@ sum
 )
 assertEquals
 (
-800
+800uL
 Metrics
 .
 dataDirBytes

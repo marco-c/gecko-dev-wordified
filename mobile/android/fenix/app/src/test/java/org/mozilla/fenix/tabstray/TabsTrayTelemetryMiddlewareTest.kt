@@ -553,7 +553,7 @@ testGetValue
 )
 assertEquals
 (
-2L
+2u
 Metrics
 .
 inactiveTabsCount
@@ -1116,7 +1116,7 @@ tab_count
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 bookmarksAdd
@@ -1234,7 +1234,7 @@ tab_count
 )
 assertEquals
 (
-2
+2u
 Metrics
 .
 bookmarksAdd
@@ -3412,7 +3412,7 @@ AddToNewTabGroup
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode
@@ -3471,7 +3471,7 @@ NewTabGroupFabClicked
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode
@@ -3530,7 +3530,7 @@ NewTabGroupMenuClicked
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode
@@ -3683,7 +3683,7 @@ target_id
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode

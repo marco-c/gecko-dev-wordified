@@ -3039,7 +3039,7 @@ privacyReportNotificationWorkerRunCount
 .
 add
 (
-4
+4u
 )
 val
 job
@@ -3084,7 +3084,7 @@ testGetValue
 )
 assertEquals
 (
-5
+5u
 TrackingProtection
 .
 privacyReportNotificationWorkerRunCount
@@ -3108,7 +3108,7 @@ join
 )
 assertEquals
 (
-5
+5u
 TrackingProtection
 .
 privacyReportNotificationWorkerRunCount

@@ -92,7 +92,7 @@ id
 u32
 amount
 :
-i32
+u32
 )
 {
 with_metric
@@ -172,7 +172,7 @@ nsACString
 )
 -
 >
-i32
+u32
 {
 with_metric
 !

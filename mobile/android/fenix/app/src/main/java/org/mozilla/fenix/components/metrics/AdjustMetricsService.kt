@@ -1216,6 +1216,7 @@ adjustAttributionTime
 .
 accumulateSingleSample
 (
+(
 SystemClock
 .
 uptimeMillis
@@ -1223,6 +1224,11 @@ uptimeMillis
 )
 -
 startTime
+)
+.
+toULong
+(
+)
 )
 if
 (

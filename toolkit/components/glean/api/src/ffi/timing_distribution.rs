@@ -263,7 +263,7 @@ samples
 &
 ThinVec
 <
-i64
+u64
 >
 )
 {
@@ -327,7 +327,7 @@ id
 u32
 sample
 :
-i64
+u64
 )
 {
 with_metric

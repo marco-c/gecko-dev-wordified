@@ -306,7 +306,7 @@ LabeledCustomDistributionMetric
 {
 pub
 fn
-accumulate_samples_signed
+accumulate_samples
 (
 &
 self
@@ -314,7 +314,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 {
@@ -332,7 +332,7 @@ p
 >
 p
 .
-accumulate_samples_signed
+accumulate_samples
 (
 samples
 )
@@ -376,7 +376,7 @@ DistributionMetricMarker
 :
 <
 LabeledCustomDistributionMetric
-i64
+u64
 >
 :
 :
@@ -518,13 +518,13 @@ map
 }
 pub
 fn
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 &
 self
 sample
 :
-i64
+u64
 )
 {
 match
@@ -541,7 +541,7 @@ p
 >
 p
 .
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 sample
 )
@@ -585,7 +585,7 @@ DistributionMetricMarker
 :
 <
 LabeledCustomDistributionMetric
-i64
+u64
 >
 :
 :
@@ -744,7 +744,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -1039,7 +1039,7 @@ a_label
 "
 )
 .
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 1
 )
@@ -1112,7 +1112,7 @@ get
 label
 )
 .
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 3
 )
@@ -1240,7 +1240,7 @@ BaseMetricId
 ;
 child_metric
 .
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 42
 )

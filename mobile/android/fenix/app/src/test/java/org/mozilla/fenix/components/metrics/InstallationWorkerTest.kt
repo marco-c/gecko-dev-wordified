@@ -461,7 +461,7 @@ testBeforeNextSubmit
 {
 assertEquals
 (
-1L
+1uL
 Installation
 .
 installCounter
@@ -557,7 +557,7 @@ testBeforeNextSubmit
 {
 assertEquals
 (
-3L
+3uL
 Installation
 .
 installCounter

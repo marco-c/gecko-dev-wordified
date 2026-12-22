@@ -2366,7 +2366,7 @@ len
 (
 )
 as
-i64
+u64
 ;
 match
 self
@@ -2396,6 +2396,7 @@ ClientAuthRememberList
 "
 =
 >
+{
 data_storage
 :
 :
@@ -2405,6 +2406,7 @@ set
 (
 num_entries
 )
+}
 "
 SiteSecurityServiceState
 "
@@ -3329,7 +3331,7 @@ len
 (
 )
 as
-i64
+u64
 ;
 match
 self
@@ -3359,6 +3361,7 @@ ClientAuthRememberList
 "
 =
 >
+{
 data_storage
 :
 :
@@ -3368,6 +3371,7 @@ set
 (
 num_entries
 )
+}
 "
 SiteSecurityServiceState
 "

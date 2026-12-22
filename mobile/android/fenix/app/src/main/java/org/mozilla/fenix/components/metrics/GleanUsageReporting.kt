@@ -190,6 +190,10 @@ setRawNanos
 duration
 .
 inWholeNanoseconds
+.
+toULong
+(
+)
 )
 }
 override

@@ -644,7 +644,7 @@ set
 self
 value
 :
-i64
+u64
 )
 {
 match
@@ -722,7 +722,7 @@ IntLikeMetricMarker
 :
 <
 QuantityMetric
-i64
+u64
 >
 :
 :
@@ -923,7 +923,7 @@ IntLikeMetricMarker
 :
 <
 QuantityMetric
-i64
+u64
 >
 :
 :
@@ -1112,7 +1112,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self
@@ -1177,7 +1177,7 @@ QuantityMetric
 type
 Output
 =
-i64
+u64
 ;
 /
 /
@@ -1283,7 +1283,7 @@ String
 >
 Option
 <
-i64
+u64
 >
 {
 match

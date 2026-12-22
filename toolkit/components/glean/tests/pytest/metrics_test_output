@@ -15089,7 +15089,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -15257,7 +15257,7 @@ Option
 HashMap
 <
 String
-i32
+u32
 >
 >
 {
@@ -15375,7 +15375,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -15661,7 +15661,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -15947,7 +15947,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -16115,7 +16115,7 @@ Option
 HashMap
 <
 String
-i64
+u64
 >
 >
 {
@@ -16233,7 +16233,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -16519,7 +16519,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric
@@ -16805,7 +16805,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 <
 LabeledMetric

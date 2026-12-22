@@ -806,6 +806,10 @@ label
 add
 (
 count
+.
+toUInt
+(
+)
 )
 nimbusEventStore
 .

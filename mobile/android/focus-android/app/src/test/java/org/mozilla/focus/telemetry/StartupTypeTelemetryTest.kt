@@ -673,6 +673,10 @@ label
 label
 "
 expected
+.
+toUInt
+(
+)
 PerfStartup
 .
 startupType
@@ -784,7 +788,7 @@ advanceUntilIdle
 )
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType
@@ -840,7 +844,7 @@ onResume
 completes
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType
@@ -923,7 +927,7 @@ onResume
 completes
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType
@@ -981,7 +985,7 @@ onResume
 completes
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType
@@ -1064,7 +1068,7 @@ onResume
 completes
 assertEquals
 (
-1
+1u
 PerfStartup
 .
 startupType
@@ -1137,7 +1141,7 @@ onResume
 completes
 assertEquals
 (
-2
+2u
 PerfStartup
 .
 startupType

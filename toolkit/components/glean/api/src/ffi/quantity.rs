@@ -91,7 +91,7 @@ id
 u32
 value
 :
-i64
+u64
 )
 {
 with_metric
@@ -169,7 +169,7 @@ nsACString
 )
 -
 >
-i64
+u64
 {
 with_metric
 !

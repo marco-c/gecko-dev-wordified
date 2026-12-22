@@ -126,7 +126,7 @@ positive
 void
 Add
 (
-int32_t
+uint32_t
 aAmount
 =
 1

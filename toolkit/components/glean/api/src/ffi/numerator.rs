@@ -92,7 +92,7 @@ id
 u32
 amount
 :
-i32
+u32
 )
 {
 with_metric
@@ -173,12 +173,12 @@ num
 :
 &
 mut
-i32
+u32
 den
 :
 &
 mut
-i32
+u32
 )
 {
 let

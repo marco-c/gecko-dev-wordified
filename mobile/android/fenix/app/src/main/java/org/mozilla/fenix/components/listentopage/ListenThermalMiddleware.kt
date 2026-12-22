@@ -999,6 +999,10 @@ add
 ended
 .
 throttlingEntries
+.
+toUInt
+(
+)
 )
 }
 logger

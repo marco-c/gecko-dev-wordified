@@ -1182,7 +1182,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 {
@@ -1263,7 +1263,7 @@ Some
 TDMPayload
 :
 :
-from_samples_signed
+from_samples
 (
 &
 samples
@@ -1515,7 +1515,7 @@ Some
 TDMPayload
 :
 :
-from_samples_unsigned
+from_samples
 (
 &
 samples
@@ -1543,7 +1543,7 @@ accumulate_single_sample
 self
 sample
 :
-i64
+u64
 )
 {
 #
@@ -2218,7 +2218,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 self
 .

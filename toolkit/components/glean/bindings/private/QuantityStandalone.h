@@ -122,7 +122,7 @@ set
 void
 Set
 (
-int64_t
+uint64_t
 aValue
 )
 const

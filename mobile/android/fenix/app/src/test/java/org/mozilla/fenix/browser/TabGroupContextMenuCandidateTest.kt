@@ -1481,7 +1481,7 @@ access_point
 )
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode

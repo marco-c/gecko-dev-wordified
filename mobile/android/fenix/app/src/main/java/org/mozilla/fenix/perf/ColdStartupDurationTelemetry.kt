@@ -630,6 +630,10 @@ accumulateSamples
 listOf
 (
 durationMillis
+.
+toULong
+(
+)
 )
 )
 logger

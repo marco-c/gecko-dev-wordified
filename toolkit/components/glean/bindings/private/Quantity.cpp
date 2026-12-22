@@ -151,7 +151,7 @@ QuantityStandalone
 :
 Set
 (
-int64_t
+uint64_t
 aValue
 )
 const
@@ -164,14 +164,6 @@ ScalarIdForMetric
 mId
 )
 ;
-if
-(
-aValue
->
-=
-0
-)
-{
 uint32_t
 theValue
 =
@@ -322,7 +314,6 @@ theValue
 )
 ;
 }
-}
 fog_quantity_set
 (
 mId
@@ -334,7 +325,7 @@ Result
 <
 Maybe
 <
-int64_t
+uint64_t
 >
 nsCString
 >
@@ -384,7 +375,7 @@ aPingName
 return
 Maybe
 <
-int64_t
+uint64_t
 >
 (
 )
@@ -454,7 +445,7 @@ GleanQuantity
 :
 Set
 (
-int64_t
+uint64_t
 aValue
 )
 {
@@ -471,7 +462,7 @@ dom
 :
 Nullable
 <
-int64_t
+uint64_t
 >
 GleanQuantity
 :
@@ -492,7 +483,7 @@ dom
 :
 Nullable
 <
-int64_t
+uint64_t
 >
 ret
 ;

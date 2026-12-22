@@ -771,7 +771,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 {
@@ -816,7 +816,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 match
 self

@@ -458,7 +458,7 @@ AccumulateSamples
 const
 nsTArray
 <
-int64_t
+uint64_t
 >
 &
 aSamples
@@ -467,7 +467,7 @@ aSamples
 void
 AccumulateSingleSample
 (
-int64_t
+uint64_t
 aSample
 )
 ;

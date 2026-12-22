@@ -308,7 +308,7 @@ it
 .
 installCount
 .
-toLong
+toULong
 (
 )
 )

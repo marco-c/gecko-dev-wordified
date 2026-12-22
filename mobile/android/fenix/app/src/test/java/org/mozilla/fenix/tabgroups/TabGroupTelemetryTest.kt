@@ -1537,7 +1537,7 @@ label
 {
 assertEquals
 (
-1
+1u
 Metrics
 .
 tabGroupCreationMode

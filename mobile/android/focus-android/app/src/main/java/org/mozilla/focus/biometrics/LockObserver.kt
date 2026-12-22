@@ -348,7 +348,7 @@ privateTabs
 .
 size
 .
-toLong
+toULong
 (
 )
 TabCount

@@ -577,7 +577,7 @@ inactiveTabs
 .
 size
 .
-toLong
+toULong
 (
 )
 )

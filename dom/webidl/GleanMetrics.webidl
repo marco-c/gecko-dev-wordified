@@ -1,40 +1,5 @@
 /
 *
--
-*
--
-Mode
-:
-IDL
-;
-tab
--
-width
-:
-2
-;
-indent
--
-tabs
--
-mode
-:
-nil
-;
-c
--
-basic
--
-offset
-:
-2
--
-*
--
-*
-/
-/
-*
 This
 Source
 Code
@@ -662,6 +627,7 @@ undefined
 add
 (
 optional
+unsigned
 long
 aAmount
 =
@@ -806,6 +772,7 @@ value
 Throws
 ChromeOnly
 ]
+unsigned
 long
 ?
 testGetValue
@@ -1119,6 +1086,7 @@ accumulateSamples
 (
 sequence
 <
+unsigned
 long
 long
 >
@@ -1196,6 +1164,7 @@ InvalidValue
 undefined
 accumulateSingleSample
 (
+unsigned
 long
 long
 aSample
@@ -1717,6 +1686,7 @@ accumulateSamples
 (
 sequence
 <
+unsigned
 long
 long
 >
@@ -1775,6 +1745,7 @@ InvalidValue
 undefined
 accumulateSingleSample
 (
+unsigned
 long
 long
 aSample
@@ -3360,6 +3331,7 @@ to
 undefined
 set
 (
+unsigned
 long
 long
 aValue
@@ -3500,6 +3472,7 @@ value
 Throws
 ChromeOnly
 ]
+unsigned
 long
 long
 ?
@@ -3566,6 +3539,7 @@ undefined
 add
 (
 optional
+unsigned
 long
 aAmount
 =
@@ -3710,6 +3684,7 @@ value
 Throws
 ChromeOnly
 ]
+unsigned
 long
 ?
 testGetValue
@@ -3728,10 +3703,12 @@ dictionary
 GleanRateData
 {
 required
+unsigned
 long
 numerator
 ;
 required
+unsigned
 long
 denominator
 ;
@@ -3788,6 +3765,7 @@ undefined
 addToNumerator
 (
 optional
+unsigned
 long
 aAmount
 =
@@ -4004,6 +3982,7 @@ undefined
 addToNumerator
 (
 optional
+unsigned
 long
 aAmount
 =
@@ -4046,6 +4025,7 @@ undefined
 addToDenominator
 (
 optional
+unsigned
 long
 aAmount
 =
