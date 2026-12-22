@@ -27952,6 +27952,13 @@ version
 .
 0
 "
+dependencies
+=
+[
+"
+crc32fast
+"
+]
 [
 [
 package
