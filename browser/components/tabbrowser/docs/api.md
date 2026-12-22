@@ -174,9 +174,12 @@ exclude
 members
 :
 Tabbrowser
+_adjustFocusAfterTabSwitch
+_adjustFocusBeforeTabSwitch
 _callProgressListeners
 _endRemoveTab
 _findTabToBlurTo
+_getSwitcher
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
 _tabAttrModified
