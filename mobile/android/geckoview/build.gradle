@@ -3190,9 +3190,7 @@ Generated
 }
 version
 =
-getVersionNumber
-(
-)
+versionNumber
 println
 (
 "
