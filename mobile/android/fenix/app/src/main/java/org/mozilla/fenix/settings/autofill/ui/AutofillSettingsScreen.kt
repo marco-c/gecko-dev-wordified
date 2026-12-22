@@ -1138,7 +1138,7 @@ store
 .
 dispatch
 (
-AddAddressClicked
+ManageAddressesClicked
 )
 }
 )
