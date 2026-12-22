@@ -22367,7 +22367,7 @@ template
 typename
 LanesT
 >
-static
+constexpr
 bool
 LanesAllEqual
 (
