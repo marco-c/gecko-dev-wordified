@@ -59,8 +59,6 @@ import
 json
 import
 os
-import
-pathlib
 from
 collections
 import
@@ -4874,12 +4872,14 @@ _l10n_manifest_data
             
 )
             
-write_l10n_manifest
-(
-manifest
-pathlib
+with
+self
 .
-Path
+_write_file
+(
+mozpath
+.
+join
 (
 topobjdir
 "
@@ -4890,6 +4890,15 @@ manifest
 json
 "
 )
+)
+as
+fh
+:
+                
+write_l10n_manifest
+(
+manifest
+fh
 )
         
 test_crates
