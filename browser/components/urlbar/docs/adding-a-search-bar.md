@@ -221,6 +221,7 @@ hooks
 sapInit
 sapConnectedCallback
 sapDisconnectedCallback
+sapBeforeLoad
 handleEmptyValueNavigation
 )
 or

@@ -245,6 +245,13 @@ sjs
 ]
 [
 "
+browser_typedURL
+.
+js
+"
+]
+[
+"
 browser_undo_history
 .
 js
