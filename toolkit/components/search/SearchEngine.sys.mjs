@@ -3548,14 +3548,8 @@ locale
 .
 acceptLanguages
 .
-replace
+join
 (
-/
-\
-s
-+
-/
-g
 "
 "
 )

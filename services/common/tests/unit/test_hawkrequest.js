@@ -363,7 +363,6 @@ languages
 zu
 -
 NP
-;
 vo
 "
 /
@@ -380,7 +379,6 @@ k
 fa
 -
 CG
-;
 ik
 "
 /
@@ -1111,6 +1109,9 @@ Services
 locale
 .
 acceptLanguages
+[
+0
+]
 ;
 Assert
 .

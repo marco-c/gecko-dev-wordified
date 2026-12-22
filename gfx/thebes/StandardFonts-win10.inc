@@ -2221,7 +2221,7 @@ StartsWith
 "
 en
 -
-il
+IL
 "
 MatchSetting
 :
@@ -2295,7 +2295,7 @@ pmingliu
 "
 zh
 -
-hant
+Hant
 "
 MatchSetting
 :
@@ -2312,7 +2312,7 @@ simhei
 "
 zh
 -
-hans
+Hans
 "
 MatchSetting
 :
