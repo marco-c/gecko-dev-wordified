@@ -3189,6 +3189,15 @@ if
 self
 .
 style_fully_invalid
+|
+|
+change_kind
+=
+=
+RuleChangeKind
+:
+:
+StyleRuleDeclarations
 {
 return
 ;
