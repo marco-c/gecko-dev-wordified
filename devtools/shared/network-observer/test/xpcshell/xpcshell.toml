@@ -28,6 +28,13 @@ files
 "
 [
 "
+test_fetch_streaming_upload
+.
+js
+"
+]
+[
+"
 test_network_helper
 .
 js
