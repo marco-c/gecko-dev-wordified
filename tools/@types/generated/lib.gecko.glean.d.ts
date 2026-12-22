@@ -96735,6 +96735,10 @@ stateWriteFailure
 :
 GleanCounter
 ;
+statusErrorCode
+:
+GleanDualLabeledCounter
+;
 statusErrorCodeCompleteStage
 :
 GleanCustomDistribution
