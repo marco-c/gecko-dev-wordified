@@ -74,11 +74,11 @@ custom_context
 "
 release
 -
-level
+context
 "
 )
 def
-release_level_context
+release_context
 (
 config
 task

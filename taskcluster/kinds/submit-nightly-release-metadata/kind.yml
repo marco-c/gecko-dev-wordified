@@ -93,17 +93,6 @@ task
 -
 defaults
 :
-run
--
-on
--
-repo
--
-type
-:
-[
-hg
-]
 description
 :
 Submit
@@ -142,7 +131,7 @@ custom
 -
 release
 -
-level
+context
 substitution
 -
 fields
