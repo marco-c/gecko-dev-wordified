@@ -1960,7 +1960,6 @@ styles
 )
 :
 Fold
-TopSites
 CardSections
 and
 DSCard
@@ -1973,18 +1972,9 @@ SCSS
 and
 drop
 those
-three
+two
 imports
 .
-import
-"
-.
-/
-nova
-/
-TopSites
-"
-;
 import
 "
 .
