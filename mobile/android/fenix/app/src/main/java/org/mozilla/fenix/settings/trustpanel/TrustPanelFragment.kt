@@ -1797,9 +1797,13 @@ padding
 (
 top
 =
-8
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static100
 bottom
 =
 5

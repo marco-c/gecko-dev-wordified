@@ -1309,9 +1309,13 @@ Modifier
 .
 width
 (
-8
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static100
 )
 )
 FilledButton
