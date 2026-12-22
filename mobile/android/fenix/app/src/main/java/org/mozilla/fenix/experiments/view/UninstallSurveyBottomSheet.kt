@@ -764,9 +764,13 @@ Modifier
 .
 height
 (
-24
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static300
 )
 )
 UninstallSurveyFooter

@@ -1034,9 +1034,13 @@ Arrangement
 .
 spacedBy
 (
-8
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static100
 )
 verticalAlignment
 =
