@@ -3318,6 +3318,15 @@ en
 -
 US
 "
+appLocales
+:
+[
+"
+en
+-
+US
+"
+]
 }
 obs
 :
