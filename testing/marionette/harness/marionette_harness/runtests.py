@@ -566,8 +566,6 @@ Success
 "
 "
     
-logger
-=
 mozlog
 .
 commandline
@@ -627,7 +625,32 @@ as
 e
 :
         
+#
+Use
+the
+harness
 logger
+once
+set
+up
+so
+every
+-
+-
+log
+-
+*
+output
+gets
+the
+error
+.
+        
+mozlog
+.
+get_default_logger
+(
+)
 .
 error
 (
