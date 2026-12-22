@@ -716,7 +716,7 @@ return
 title
 }
 }
-private
+internal
 const
 val
 MENU_ITEM_DISABLED_ALPHA
