@@ -63,6 +63,11 @@ TestAppDateTimeFormat
 cpp
 "
 "
+TestEncodingToLang
+.
+cpp
+"
+"
 TestLocaleService
 .
 cpp
