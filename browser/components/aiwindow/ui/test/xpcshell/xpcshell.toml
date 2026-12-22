@@ -166,6 +166,13 @@ js
 ]
 [
 "
+test_SmartActionsPageInfo
+.
+js
+"
+]
+[
+"
 test_SmartWindowAvailability
 .
 js
