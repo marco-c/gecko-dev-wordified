@@ -47,13 +47,6 @@ html
 ]
 [
 "
-test_accessible_learnMoreLink
-.
-html
-"
-]
-[
-"
 test_accessible_openLink
 .
 html

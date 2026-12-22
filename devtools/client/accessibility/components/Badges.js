@@ -493,8 +493,10 @@ getStr
 (
 "
 accessibility
-.
+-
 badges
+-
+label
 "
 )
 }

@@ -385,8 +385,12 @@ getStr
 (
 "
 accessibility
-.
+-
 pick
+-
+button
+-
+tooltip
 "
 )
 ;

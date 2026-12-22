@@ -375,10 +375,10 @@ getStr
 (
 "
 accessibility
-.
+-
 checks
-.
-empty2
+-
+empty
 "
 )
 )

@@ -326,8 +326,12 @@ getStr
 (
 "
 accessibility
-.
+-
+sidebar
+-
 checks
+-
+header
 "
 )
 id
@@ -375,8 +379,12 @@ getStr
 (
 "
 accessibility
-.
+-
+sidebar
+-
 properties
+-
+header
 "
 )
 id
