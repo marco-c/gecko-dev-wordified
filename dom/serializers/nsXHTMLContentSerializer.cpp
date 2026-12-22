@@ -907,10 +907,14 @@ GetNameSpaceID
 (
 )
 ;
+NS_ENSURE_TRUE
+(
 MaybeSerializeIsValue
 (
 aElement
 aStr
+)
+false
 )
 ;
 /

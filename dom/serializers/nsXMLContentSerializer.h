@@ -2318,6 +2318,11 @@ return
 mPreLevel
 ;
 }
+[
+[
+nodiscard
+]
+]
 bool
 MaybeSerializeIsValue
 (

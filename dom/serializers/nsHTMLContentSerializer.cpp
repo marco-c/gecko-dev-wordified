@@ -520,10 +520,14 @@ nsAString
 aStr
 )
 {
+NS_ENSURE_TRUE
+(
 MaybeSerializeIsValue
 (
 aElement
 aStr
+)
+false
 )
 ;
 const
