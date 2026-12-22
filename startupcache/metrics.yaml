@@ -275,6 +275,16 @@ cgi
 id
 =
 1754639
+-
+https
+:
+/
+/
+bugzil
+.
+la
+/
+2089168
 data_reviews
 :
 -
@@ -400,8 +410,3 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-h
-#
-STARTUP_CACHE_REQUESTS
