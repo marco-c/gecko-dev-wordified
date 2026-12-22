@@ -2338,6 +2338,9 @@ buttonTextColor
 WallpaperTheme
 .
 buttonTextColor
+isPerDeviceSyncCopyEnabled
+=
+isPerDeviceSyncCopyEnabled
 onRecentSyncedTabClick
 =
 interactor

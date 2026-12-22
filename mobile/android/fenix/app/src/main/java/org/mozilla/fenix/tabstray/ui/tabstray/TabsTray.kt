@@ -2198,6 +2198,13 @@ state
 state
 .
 sync
+isPerDeviceSyncCopyEnabled
+=
+state
+.
+config
+.
+isPerDeviceSyncCopyEnabled
 onTabClick
 =
 onSyncedTabClick

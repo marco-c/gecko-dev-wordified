@@ -497,6 +497,13 @@ action
 state
 .
 storedSecurityCode
+isPerDeviceSyncCopyEnabled
+=
+action
+.
+state
+.
+isPerDeviceSyncCopyEnabled
 )
 else
 -

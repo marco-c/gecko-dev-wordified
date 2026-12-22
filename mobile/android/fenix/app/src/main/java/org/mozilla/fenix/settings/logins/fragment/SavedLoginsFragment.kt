@@ -604,6 +604,13 @@ LoginsSortOrder
 .
 Alphabetical
 )
+isPerDeviceSyncCopyEnabled
+=
+requireComponents
+.
+settings
+.
+syncPerDeviceEnabled
 )
 )
 {
