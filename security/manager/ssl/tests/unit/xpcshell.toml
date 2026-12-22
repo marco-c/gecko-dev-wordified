@@ -230,6 +230,12 @@ test_mldsa
 *
 "
 "
+test_mldsa87
+/
+*
+*
+"
+"
 test_mldsa_verification
 /
 *
@@ -1370,6 +1376,13 @@ js
 [
 "
 test_mldsa
+.
+js
+"
+]
+[
+"
+test_mldsa87
 .
 js
 "
