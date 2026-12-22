@@ -3178,8 +3178,6 @@ nothing
 "
 sidebar
 -
-syncedtabs
--
 tab
 -
 group

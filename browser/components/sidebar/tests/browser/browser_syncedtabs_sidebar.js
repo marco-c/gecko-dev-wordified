@@ -5973,8 +5973,6 @@ l10nId
 "
 sidebar
 -
-syncedtabs
--
 tab
 -
 group
