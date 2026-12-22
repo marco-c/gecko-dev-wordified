@@ -518,7 +518,7 @@ symbols
 /
 commit
 /
-390b8c4be82c720dd3977ff205fb34bd7d0e00ba
+ec2cb17536c014ee226882c2cf464611f10c4907
 const
 WASM_MODULE_URL
 =
@@ -541,7 +541,7 @@ get
 -
 symbols
 /
-390b8c4be82c720dd3977ff205fb34bd7d0e00ba
+ec2cb17536c014ee226882c2cf464611f10c4907
 .
 wasm
 "
@@ -552,11 +552,9 @@ WASM_MODULE_INTEGRITY
 "
 sha384
 -
-P8j6U9jY
+ZM
 +
-M4zSfJKXb1ECjsTPkzQ0hAvgb4zv3gHvlg
-+
-THRtVpOrDSywHJBhin00
+EMY88o9csFbSuRXNiypNYCXvJbEXlloyMwfZfd7pLj7nwa6cIjaSVMxmPLOz7
 "
 ;
 const

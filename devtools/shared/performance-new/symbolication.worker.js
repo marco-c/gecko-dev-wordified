@@ -1962,7 +1962,11 @@ module
 await
 wasm_bindgen
 (
+{
+module_or_path
+:
 module
+}
 )
 ;
 const
