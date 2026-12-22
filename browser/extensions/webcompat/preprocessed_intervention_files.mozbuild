@@ -2079,6 +2079,17 @@ hide_preloader
 css
 "
 "
+bug2051947
+-
+musejapan
+.
+jp
+-
+fix_product_name_wrapping
+.
+css
+"
+"
 bug2052761
 -
 knixteen
