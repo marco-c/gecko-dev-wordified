@@ -294,7 +294,7 @@ FillPlaceholderCanvas
 uint8_t
 *
 randomData
-uint32_t
+size_t
 size
 uint8_t
 *
@@ -317,12 +317,12 @@ size
 return
 ;
 }
-auto
+size_t
 remaining_to_fill
 =
 size
 ;
-auto
+size_t
 index
 =
 0
@@ -334,7 +334,7 @@ remaining_to_fill
 0
 )
 {
-auto
+size_t
 bytes_to_write
 =
 (
@@ -497,7 +497,7 @@ inline
 void
 GeneratePlaceholderCanvasData
 (
-uint32_t
+size_t
 size
 uint8_t
 *
