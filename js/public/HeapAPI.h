@@ -300,7 +300,7 @@ ArenaSize
 if
 defined
 (
-XP_DARWIN
+__APPLE__
 )
 &
 &
