@@ -270,7 +270,7 @@ aFlags
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 aFlags
@@ -290,7 +290,7 @@ aFlags
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 aFlags
@@ -716,7 +716,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 alignment
@@ -736,7 +736,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 alignment

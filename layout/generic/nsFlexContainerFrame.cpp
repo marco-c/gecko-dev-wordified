@@ -736,7 +736,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 case
 StyleBoxAlign
@@ -772,7 +772,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 ;
 }
 MOZ_ASSERT_UNREACHABLE
@@ -887,7 +887,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 }
 ;
 case
@@ -915,7 +915,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 }
 ;
 case
@@ -963,7 +963,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 }
 ;
 }
@@ -10492,7 +10492,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 /
@@ -10602,7 +10602,7 @@ return
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 if
@@ -11261,7 +11261,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 /
@@ -11288,7 +11288,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 alignment
@@ -11315,7 +11315,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 alignment
@@ -11459,7 +11459,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 &
 &
 alignment
@@ -11468,7 +11468,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 "
 AbsoluteContainingBlock
 doesn
@@ -20113,7 +20113,7 @@ mAlignSelf
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 MOZ_ASSERT
@@ -30132,7 +30132,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 /
@@ -30455,7 +30455,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -30682,12 +30682,12 @@ IsMainAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 :
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -30717,12 +30717,12 @@ IsMainAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 :
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 ;
 }
 /
@@ -30787,7 +30787,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 /
@@ -30820,7 +30820,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 /
@@ -31998,7 +31998,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -32042,7 +32042,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -32192,12 +32192,12 @@ IsCrossAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 :
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -32227,12 +32227,12 @@ IsCrossAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 :
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 ;
 }
 /
@@ -32350,7 +32350,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 /
@@ -32383,7 +32383,7 @@ primary
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 /
@@ -34451,7 +34451,7 @@ alignSelf
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 /
@@ -34613,12 +34613,12 @@ IsCrossAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 :
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 else
@@ -34644,12 +34644,12 @@ IsCrossAxisReversed
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 :
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 ;
 }
 /
@@ -34738,7 +34738,7 @@ alignSelf
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 ;
 }
 if
@@ -34749,7 +34749,7 @@ alignSelf
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 /
@@ -34776,7 +34776,7 @@ alignSelf
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 mPosition
@@ -35226,7 +35226,7 @@ edge
 (
 as
 in
-FLEX_END
+FLOW_END
 case
 )
 .

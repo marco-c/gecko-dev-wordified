@@ -23397,7 +23397,7 @@ alignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 |
 |
 alignment

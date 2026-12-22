@@ -33791,7 +33791,7 @@ aAlignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 return
@@ -33818,7 +33818,7 @@ aAlignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 return
@@ -52028,7 +52028,7 @@ selfAlignment
 StyleAlignFlags
 :
 :
-FLEX_START
+FLOW_START
 )
 {
 validCombo
@@ -52065,7 +52065,7 @@ selfAlignment
 StyleAlignFlags
 :
 :
-FLEX_END
+FLOW_END
 )
 {
 validCombo
