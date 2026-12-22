@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-463
+484
 *
 pdfjsBuild
 =
-79cabe365
+89c957dbc
 *
 /
 /
