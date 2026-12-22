@@ -99,6 +99,11 @@ LargestContentfulPaint
 h
 "
 "
+PaintTimingInfo
+.
+h
+"
+"
 Performance
 .
 h
