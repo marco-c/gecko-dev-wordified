@@ -693,6 +693,24 @@ port
                 
 self
 .
+assertTrue
+(
+os
+.
+path
+.
+isfile
+(
+self
+.
+marionette
+.
+port_file
+)
+)
+                
+self
+.
 assertEqual
 (
                     
@@ -706,11 +724,18 @@ Marionette
 .
 read_active_port
 (
+                        
 self
 .
 marionette
 .
 profile_path
+self
+.
+marionette
+.
+port_file
+                    
 )
                 
 )
