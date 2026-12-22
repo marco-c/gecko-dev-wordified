@@ -4037,6 +4037,13 @@ bug
 ]
 [
 "
+test_ext_webRequest_streaming_upload
+.
+js
+"
+]
+[
+"
 test_ext_webRequest_style_cache
 .
 js
