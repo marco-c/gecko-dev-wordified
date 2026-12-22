@@ -99,7 +99,7 @@ mjs
 ;
 const
 {
-SEARCH_THE_WEB
+SearchTheWebTool
 }
 =
 ChromeUtils
@@ -122,7 +122,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+SearchTheWebTool
 .
 sys
 .
@@ -870,7 +872,9 @@ name
 GetNavigationInfoTool
 .
 name
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 ]
 )
 {
@@ -1075,7 +1079,9 @@ cfg
 =
 getActionLogConfigForTool
 (
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 {
 }
 )
@@ -1229,7 +1235,9 @@ pending
 =
 getActionLogConfigForTool
 (
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 {
 pending
 :
@@ -1281,7 +1289,9 @@ completed
 =
 getActionLogConfigForTool
 (
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 {
 could_answer
 :
@@ -2363,7 +2373,9 @@ row
 =
 buildActionLogRow
 (
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 {
 l10nId
 :
@@ -2420,7 +2432,9 @@ row
 =
 buildActionLogRow
 (
-SEARCH_THE_WEB
+SearchTheWebTool
+.
+name
 {
 l10nId
 :
