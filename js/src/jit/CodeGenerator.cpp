@@ -18159,7 +18159,7 @@ volatileRegs
 using
 Fn
 =
-RegExpRunStatus
+int32_t
 (
 *
 )
@@ -19215,7 +19215,9 @@ int32_t
 RegExpRunStatus
 :
 :
-Success_NotFound
+NotFound
+(
+)
 )
 )
 notFound
@@ -19238,6 +19240,8 @@ RegExpRunStatus
 :
 :
 Error
+(
+)
 )
 )
 failure
