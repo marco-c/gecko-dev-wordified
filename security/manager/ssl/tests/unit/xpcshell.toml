@@ -152,6 +152,12 @@ test_certDB_import
 *
 "
 "
+test_client_auth_ca_names
+/
+*
+*
+"
+"
 test_content_signing
 /
 *
@@ -762,6 +768,13 @@ js
 [
 "
 test_cert_version
+.
+js
+"
+]
+[
+"
+test_client_auth_ca_names
 .
 js
 "

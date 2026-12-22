@@ -666,7 +666,6 @@ NotFetched
 )
 {
 }
-static
 void
 FindCertsWithSubject
 (

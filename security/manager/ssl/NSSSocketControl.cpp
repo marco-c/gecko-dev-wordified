@@ -4479,7 +4479,7 @@ move
 (
 request
 .
-mServerCertificate
+mPeerCertChain
 )
 std
 :

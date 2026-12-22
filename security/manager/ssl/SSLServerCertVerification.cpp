@@ -5624,7 +5624,6 @@ return
 aCertVerificationError
 ;
 }
-static
 nsTArray
 <
 nsTArray
