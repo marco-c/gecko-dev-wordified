@@ -3545,6 +3545,13 @@ shared
 ]
 )
 ;
+gBrowser
+.
+updateTabSharingIndicator
+(
+tab
+)
+;
 }
 }
 ;

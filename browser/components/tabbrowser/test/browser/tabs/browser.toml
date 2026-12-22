@@ -2920,6 +2920,13 @@ js
 ]
 [
 "
+browser_tab_sharing_indicator
+.
+js
+"
+]
+[
+"
 browser_tab_splitview
 .
 js
