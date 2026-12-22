@@ -7149,7 +7149,7 @@ hide
 -
 for
 -
-small
+s
 "
 index
 =
@@ -7188,7 +7188,7 @@ hide
 -
 for
 -
-small
+s
 "
 )
 )
@@ -7584,21 +7584,6 @@ makeRows
 TopSitesRows
 :
 2
-Prefs
-:
-{
-values
-:
-{
-"
-nova
-.
-enabled
-"
-:
-true
-}
-}
 }
 )
 ;
@@ -7646,8 +7631,6 @@ not
 toHaveClass
 (
 "
-nova
--
 hide
 -
 for
@@ -9358,8 +9341,6 @@ should
 add
 a
 className
-nova
--
 hide
 -
 for
@@ -9480,8 +9461,6 @@ querySelectorAll
 "
 li
 .
-nova
--
 hide
 -
 for
