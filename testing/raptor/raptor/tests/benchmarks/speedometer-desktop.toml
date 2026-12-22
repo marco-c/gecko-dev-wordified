@@ -28,10 +28,11 @@ gecko_profile_interval
 gecko_profile_features
 =
 "
-stackwalk
+ipcmessages
 js
-processcpu
 nomarkerstacks
+processcpu
+stackwalk
 "
 gecko_profile_threads
 =
