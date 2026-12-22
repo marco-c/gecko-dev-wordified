@@ -1592,7 +1592,6 @@ join
 aichat
 bookmarks
 history
-opentabs
 passwords
 syncedtabs
 "
@@ -1988,7 +1987,6 @@ join
 aichat
 bookmarks
 history
-opentabs
 passwords
 syncedtabs
 "
@@ -2138,7 +2136,6 @@ join
 aichat
 bookmarks
 history
-opentabs
 passwords
 syncedtabs
 "

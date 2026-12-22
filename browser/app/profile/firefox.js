@@ -28407,7 +28407,7 @@ openTabsPanel
 .
 enabled
 "
-false
+true
 )
 ;
 pref

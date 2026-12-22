@@ -262,6 +262,13 @@ js
 ]
 [
 "
+test_profileDataUpgrade_sidebarOpenTabs
+.
+js
+"
+]
+[
+"
 test_profileDataUpgrade_smartwindow
 .
 js

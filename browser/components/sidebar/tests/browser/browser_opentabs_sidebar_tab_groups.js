@@ -55,16 +55,6 @@ sidebar
 .
 openTabsPanel
 .
-enabled
-"
-true
-]
-[
-"
-sidebar
-.
-openTabsPanel
-.
 sortOption
 "
 "
