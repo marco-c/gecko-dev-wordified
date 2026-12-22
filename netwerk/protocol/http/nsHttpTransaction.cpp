@@ -16214,6 +16214,16 @@ nsACString
 line
 )
 {
+if
+(
+LOG1_ENABLED
+(
+)
+)
+{
+nsAutoCString
+sanitized
+;
 LOG1
 (
 (
@@ -16231,7 +16241,11 @@ n
 "
 PromiseFlatCString
 (
+SanitizeHeaderLineForLog
+(
 line
+sanitized
+)
 )
 .
 get
@@ -16240,6 +16254,7 @@ get
 )
 )
 ;
+}
 nsresult
 rv
 =

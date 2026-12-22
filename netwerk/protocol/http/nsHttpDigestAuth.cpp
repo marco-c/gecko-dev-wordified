@@ -1699,7 +1699,16 @@ n
 "
 PromiseFlatCString
 (
+SanitizeHeaderValueForLog
+(
+"
+www
+-
+authenticate
+"
+_ns
 aChallenge
+)
 )
 .
 get

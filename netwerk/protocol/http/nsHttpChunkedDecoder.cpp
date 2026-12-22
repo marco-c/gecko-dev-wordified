@@ -1380,6 +1380,16 @@ IsEmpty
 )
 )
 {
+if
+(
+LOG_ENABLED
+(
+)
+)
+{
+nsAutoCString
+sanitized
+;
 LOG
 (
 (
@@ -1394,7 +1404,11 @@ n
 "
 PromiseFlatCString
 (
+SanitizeHeaderLineForLog
+(
 line
+sanitized
+)
 )
 .
 get
@@ -1403,6 +1417,7 @@ get
 )
 )
 ;
+}
 /
 /
 allocate

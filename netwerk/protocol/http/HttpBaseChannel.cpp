@@ -13650,7 +13650,14 @@ flatHeader
 get
 (
 )
+PromiseFlatCString
+(
+SanitizeHeaderValueForLog
+(
+flatHeader
 flatValue
+)
+)
 .
 get
 (
@@ -14175,7 +14182,11 @@ get
 )
 PromiseFlatCString
 (
+SanitizeHeaderValueForLog
+(
+header
 value
+)
 )
 .
 get
