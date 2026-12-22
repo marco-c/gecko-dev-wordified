@@ -94,6 +94,9 @@ agents
 "
 search
 "
+"
+tools
+"
 ]
 BROWSER_CHROME_MANIFESTS
 +

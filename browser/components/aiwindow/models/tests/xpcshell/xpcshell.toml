@@ -213,6 +213,13 @@ js
 ]
 [
 "
+test_ToolBroker
+.
+js
+"
+]
+[
+"
 test_ToolDefinitions
 .
 js
