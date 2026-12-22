@@ -2197,7 +2197,7 @@ nsGkAtoms
 :
 :
 img
-ATK_ROLE_IMAGE
+ATK_ROLE_IMAGE_MAP
 "
 AXImageMap
 "
