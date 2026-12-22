@@ -4693,12 +4693,7 @@ true
 if
 (
 !
-mLoader
--
->
-LoaderPrincipal
-(
-)
+mLoaderPrincipal
 -
 >
 Subsumes
@@ -4774,12 +4769,7 @@ true
 ;
 mFinalURISameOrigin
 =
-mLoader
--
->
-LoaderPrincipal
-(
-)
+mLoaderPrincipal
 -
 >
 IsSameOrigin
