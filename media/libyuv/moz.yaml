@@ -354,3 +354,7 @@ patch
 05_include_win_sources_on_all_platforms
 .
 patch
+-
+06_disable_gcc_amx_old_binutils
+.
+patch
