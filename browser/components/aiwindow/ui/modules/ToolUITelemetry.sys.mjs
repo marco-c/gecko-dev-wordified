@@ -1097,10 +1097,6 @@ tab_mention
 "
 description
 "
-|
-"
-unsupported
-"
 }
 data
 .
@@ -1285,10 +1281,6 @@ tab_mention
 |
 "
 description
-"
-|
-"
-unsupported
 "
 }
 data
