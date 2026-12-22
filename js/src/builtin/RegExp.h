@@ -437,6 +437,8 @@ HandleString
 input
 int32_t
 lastIndex
+bool
+useGlobalModeCache
 int32_t
 *
 result

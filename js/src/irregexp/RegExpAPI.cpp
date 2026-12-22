@@ -3936,13 +3936,7 @@ Bug
 )
 global_cache_mode
 =
-JS
-:
-:
-Prefs
-:
-:
-experimental_regexp_global_mode_cache
+IsRegExpGlobalModeCacheEnabled
 (
 )
 &

@@ -537,6 +537,17 @@ invalid_reg
 static
 constexpr
 Register
+RegExpUseGlobalModeCacheReg
+{
+Registers
+:
+:
+invalid_reg
+}
+;
+static
+constexpr
+Register
 BailoutStubHandlerReg
 {
 Registers

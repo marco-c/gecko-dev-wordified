@@ -36885,6 +36885,7 @@ cx
 regexpRooted
 inputRooted
 lastIndex
+false
 &
 result
 )
