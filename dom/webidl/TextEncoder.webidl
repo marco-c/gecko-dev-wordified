@@ -293,9 +293,6 @@ encodeInto
 (
 JSString
 source
-[
-AllowShared
-]
 Uint8Array
 destination
 )
