@@ -1768,6 +1768,11 @@ AV_FUNC_AVUTIL_ALL
 )
 AV_FUNC
 (
+av_opt_get
+AV_FUNC_AVUTIL_ALL
+)
+AV_FUNC
+(
 av_opt_set_double
 AV_FUNC_AVUTIL_ALL
 )
@@ -2138,6 +2143,12 @@ MOZ_WIDGET_ANDROID
 AV_FUNC
 (
 av_mediacodec_release_buffer
+AV_FUNC_AVCODEC_ALL
+)
+;
+AV_FUNC
+(
+av_mediacodec_render_buffer_at_time
 AV_FUNC_AVCODEC_ALL
 )
 ;
