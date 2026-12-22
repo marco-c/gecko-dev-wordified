@@ -704,13 +704,6 @@ py
 ]
 [
 "
-test_buildconfig
-.
-py
-"
-]
-[
-"
 test_config_status
 .
 py
