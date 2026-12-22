@@ -118,6 +118,11 @@ TestCopyPlane
 cpp
 "
 "
+TestDisplayPrimaries
+.
+cpp
+"
+"
 TestDrawEventRecording
 .
 cpp

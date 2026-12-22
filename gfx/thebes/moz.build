@@ -351,6 +351,11 @@ D3D11Checks
 h
 "
 "
+DisplayPrimaries
+.
+h
+"
+"
 FontData
 .
 h
@@ -912,6 +917,11 @@ cpp
 "
 "
 COLRFonts
+.
+cpp
+"
+"
+DisplayPrimaries
 .
 cpp
 "
