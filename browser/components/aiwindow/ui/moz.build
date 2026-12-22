@@ -1098,6 +1098,15 @@ mjs
 "
 modules
 /
+StarterSlots
+.
+sys
+.
+mjs
+"
+"
+modules
+/
 TabManagementService
 .
 sys

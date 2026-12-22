@@ -209,6 +209,13 @@ js
 ]
 [
 "
+test_StarterSlots
+.
+js
+"
+]
+[
+"
 test_TabManagementService
 .
 js
