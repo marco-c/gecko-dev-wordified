@@ -2891,6 +2891,8 @@ assertEquals
 LoginsSnackbarState
 .
 ImportSucceeded
+(
+)
 result
 .
 loginsSnackbarState
