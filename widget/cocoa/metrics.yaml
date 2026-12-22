@@ -213,6 +213,16 @@ bugzil
 la
 /
 1215818
+-
+https
+:
+/
+/
+bugzil
+.
+la
+/
+2089162
 data_reviews
 :
 -
@@ -237,9 +247,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-WIDGET_IME_NAME_ON_MAC
 mac_application_menu_opened
 :
 type
