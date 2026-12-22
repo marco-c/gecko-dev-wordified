@@ -158,13 +158,10 @@ BaseAlloc
 =
 default
 ;
+MFBT_API
 void
 Init
 (
-)
-MOZ_REQUIRES
-(
-gInitLock
 )
 ;
 /
