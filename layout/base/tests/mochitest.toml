@@ -156,6 +156,13 @@ html
 ]
 [
 "
+test_border_radius_too_large_warning
+.
+html
+"
+]
+[
+"
 test_bug66619
 .
 html
