@@ -670,7 +670,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GeneratePageTool
 .
 sys
 .

@@ -35,7 +35,7 @@ strict
 ;
 const
 {
-GENERATE_AITAB
+GeneratePageTool
 }
 =
 ChromeUtils
@@ -58,7 +58,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GeneratePageTool
 .
 sys
 .
@@ -789,7 +791,9 @@ toolCalls
 id
 :
 {
-GENERATE_AITAB
+GeneratePageTool
+.
+name
 }
 _0
 function
@@ -797,7 +801,9 @@ function
 {
 name
 :
-GENERATE_AITAB
+GeneratePageTool
+.
+name
 arguments
 :
 JSON

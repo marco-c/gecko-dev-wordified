@@ -228,7 +228,7 @@ sys
 .
 mjs
 "
-GENERATE_AITAB
+GeneratePageTool
 :
 "
 moz
@@ -246,7 +246,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GeneratePageTool
 .
 sys
 .
@@ -1188,7 +1190,9 @@ toolName
 :
 lazy
 .
-GENERATE_AITAB
+GeneratePageTool
+.
+name
 toolParams
 }
 )
@@ -1451,7 +1455,9 @@ toolName
 :
 lazy
 .
-GENERATE_AITAB
+GeneratePageTool
+.
+name
 toolParams
 }
 )
@@ -10738,7 +10744,9 @@ toolName
 :
 lazy
 .
-GENERATE_AITAB
+GeneratePageTool
+.
+name
 toolParams
 :
 {

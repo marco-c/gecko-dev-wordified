@@ -87,6 +87,13 @@ sys
 mjs
 "
 "
+GeneratePageTool
+.
+sys
+.
+mjs
+"
+"
 GetNavigationInfoTool
 .
 sys
