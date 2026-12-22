@@ -1356,11 +1356,6 @@ GetEditProfileContent
 "
 Profiles
 :
-UpdateProfileTheme
-"
-"
-Profiles
-:
 UpdateProfileAvatar
 "
 "
@@ -1418,11 +1413,6 @@ RPMSendQuery
 Profiles
 :
 GetNewProfileContent
-"
-"
-Profiles
-:
-UpdateProfileTheme
 "
 "
 Profiles
