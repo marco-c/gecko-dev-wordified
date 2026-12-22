@@ -4358,19 +4358,19 @@ GlinterNit
 [
 ]
     
-pings
+all_pings
 =
 {
 }
     
-metrics
+all_metrics
 =
 {
 }
     
 for
 key
-item
+category
 in
 objects
 .
@@ -4388,37 +4388,95 @@ pings
 "
 :
             
-pings
+all_pings
 .
 update
 (
-item
+category
 )
+            
+continue
         
-elif
+#
+Metric
+names
+are
+only
+unique
+within
+a
+category
+so
 key
-=
-=
-"
-tags
-"
-:
-            
-pass
+the
+metrics
         
-else
+#
+by
+their
+identifier
+.
+Anything
+that
+is
+not
+a
+metric
+(
+tags
+flows
+)
+is
+        
+#
+left
+out
 :
-            
+the
+checks
+below
+only
+know
+how
+to
+handle
 metrics
 .
-update
+        
+for
+item
+in
+category
+.
+values
+(
+)
+:
+            
+if
+isinstance
 (
 item
+metrics
+.
+Metric
 )
+:
+                
+all_metrics
+[
+item
+.
+identifier
+(
+)
+]
+=
+item
     
 if
 not
-pings
+all_pings
 :
         
 return
@@ -4427,7 +4485,7 @@ return
     
 if
 not
-metrics
+all_metrics
 :
         
 return
@@ -4457,8 +4515,8 @@ check_func
 (
 check_name
 check_type
-pings
-metrics
+all_pings
+all_metrics
 parser_config
 )
         
