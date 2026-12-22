@@ -1988,10 +1988,6 @@ override
 void
 UpdateSrcStreamVideoPrincipal
 (
-const
-PrincipalHandle
-&
-aPrincipalHandle
 )
 ;
 /
