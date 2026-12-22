@@ -33,3 +33,17 @@ grizzly_requirements
 .
 txt
 "
+[
+"
+test_android
+.
+py
+"
+]
+subsuite
+=
+"
+fuzzing
+-
+android
+"
