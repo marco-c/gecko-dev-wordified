@@ -445,6 +445,13 @@ nsIAccessibleRole
 ROLE_LISTITEM_MARKER
 ;
 const
+ROLE_LOG
+=
+nsIAccessibleRole
+.
+ROLE_LOG
+;
+const
 ROLE_MARK
 =
 nsIAccessibleRole

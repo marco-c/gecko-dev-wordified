@@ -2096,8 +2096,8 @@ log
 roles
 :
 :
-NOTHING
-kUseNativeRole
+LOG
+kUseMapRole
 eNoValue
 eNoAction
 ePoliteLiveAttr
