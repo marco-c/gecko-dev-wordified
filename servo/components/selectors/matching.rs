@@ -108,6 +108,7 @@ LocalName
 MatchesFeaturelessHost
 NthSelectorData
 RelativeSelectorMatchHint
+ScopeMatchesFeaturelessHost
 }
 ;
 use
@@ -7125,7 +7126,7 @@ Impl
 >
 scope_matches_featureless_host
 :
-bool
+ScopeMatchesFeaturelessHost
 )
 -
 >
@@ -7159,6 +7160,12 @@ Component
 ImplicitScope
 if
 scope_matches_featureless_host
+=
+=
+ScopeMatchesFeaturelessHost
+:
+:
+Yes
 =
 >
 {
@@ -7538,13 +7545,10 @@ selector_iter
 clone
 (
 )
-/
-*
-scope_matches_featureless_host
-=
-*
-/
-true
+ScopeMatchesFeaturelessHost
+:
+:
+Yes
 )
 =
 =
