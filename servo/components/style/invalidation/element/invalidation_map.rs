@@ -5104,17 +5104,6 @@ match
 *
 pc
 {
-#
-[
-cfg
-(
-feature
-=
-"
-gecko
-"
-)
-]
 NonTSPseudoClass
 :
 :
