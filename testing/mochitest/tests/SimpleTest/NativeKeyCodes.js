@@ -4825,16 +4825,3 @@ GDK_KEY_Return
 GDK_KEY_Return
 )
 ;
-const
-GDK_KEY_Multi_key
-=
-0xff20
-;
-_defineConstant
-(
-"
-GDK_KEY_Multi_key
-"
-GDK_KEY_Multi_key
-)
-;
