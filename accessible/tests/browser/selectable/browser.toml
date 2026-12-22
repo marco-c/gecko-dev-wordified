@@ -71,6 +71,13 @@ true
 ]
 [
 "
+browser_customizable_select
+.
+js
+"
+]
+[
+"
 browser_test_aria_select
 .
 js

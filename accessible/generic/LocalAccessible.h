@@ -4759,8 +4759,9 @@ aAppendEventData
 false
 )
 ;
+virtual
 void
-MaybeQueueCacheUpdateForStyleChanges
+ComputedStyleChanged
 (
 )
 ;
@@ -6556,7 +6557,7 @@ cases
 we
 call
 into
-MaybeQueueCacheUpdateForStyleChanges
+ComputedStyleChanged
 .
 There
 we

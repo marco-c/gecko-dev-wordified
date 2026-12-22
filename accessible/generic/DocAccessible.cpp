@@ -11743,7 +11743,7 @@ frame
 acc
 -
 >
-MaybeQueueCacheUpdateForStyleChanges
+ComputedStyleChanged
 (
 )
 ;
