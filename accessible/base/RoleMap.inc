@@ -2461,7 +2461,7 @@ DEFINITION_LIST
 definitionlist
 "
 nullptr
-ATK_ROLE_LIST
+ATK_ROLE_DESCRIPTION_LIST
 NSAccessibilityListRole
 "
 AXDefinitionList
