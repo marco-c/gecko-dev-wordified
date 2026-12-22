@@ -2198,7 +2198,11 @@ onUserClick
 >
 window
 .
-gMainPane
+browsingContext
+.
+topChromeWindow
+.
+gProfiles
 .
 manageProfiles
 (
