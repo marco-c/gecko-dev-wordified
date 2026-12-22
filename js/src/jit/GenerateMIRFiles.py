@@ -990,6 +990,10 @@ GeneratorResumeState
 "
     
 "
+WasmInstanceScratchWords
+"
+    
+"
 Any
 "
 }
@@ -1430,6 +1434,8 @@ bailout_kind
 can_produce_float32
     
 is_consistent_float32_use
+    
+compute_wasm_ref_type
     
 print_opcode
     
@@ -3465,6 +3471,28 @@ n
 "
     
 if
+compute_wasm_ref_type
+:
+        
+code
++
+=
+"
+wasm
+:
+:
+MaybeRefType
+computeWasmRefType
+(
+)
+const
+override
+;
+\
+n
+"
+    
+if
 print_opcode
 or
 get_extras
@@ -4567,6 +4595,52 @@ True
 False
 )
             
+compute_wasm_ref_type
+=
+op
+.
+get
+(
+"
+compute_wasm_ref_type
+"
+None
+)
+            
+assert
+compute_wasm_ref_type
+in
+(
+None
+"
+custom
+"
+)
+            
+assert
+not
+(
+compute_wasm_ref_type
+and
+wasm_ref_type
+)
+(
+                
+f
+"
+{
+name
+}
+:
+wasm_ref_type
+and
+compute_wasm_ref_type
+are
+exclusive
+"
+            
+)
+            
 print_opcode
 =
 op
@@ -4665,6 +4739,8 @@ bailout_kind
 can_produce_float32
                 
 is_consistent_float32_use
+                
+compute_wasm_ref_type
                 
 print_opcode
                 
