@@ -2238,6 +2238,13 @@ JsonSlurper
 (
 )
 def
+machEnvContents
+=
+readFileContents
+(
+machEnvFile
+)
+def
 json
 try
 {
@@ -2245,9 +2252,9 @@ json
 =
 slurper
 .
-parse
+parseText
 (
-machEnvFile
+machEnvContents
 )
 }
 catch
@@ -2270,9 +2277,7 @@ to
 parse
 :
 {
-machEnvFile
-.
-text
+machEnvContents
 }
 "
 )
