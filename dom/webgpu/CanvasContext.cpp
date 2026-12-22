@@ -2110,9 +2110,6 @@ true
 GetCookieJarSettings
 (
 )
-PrincipalOrNull
-(
-)
 &
 *
 out_format
@@ -2255,9 +2252,6 @@ true
 aMimeType
 aEncoderOptions
 GetCookieJarSettings
-(
-)
-PrincipalOrNull
 (
 )
 aStream

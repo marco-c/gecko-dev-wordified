@@ -8919,9 +8919,6 @@ premultAlpha
 GetCookieJarSettings
 (
 )
-PrincipalOrNull
-(
-)
 out_format
 )
 ;
@@ -9100,9 +9097,6 @@ premultAlpha
 mimeType
 encoderOptions
 GetCookieJarSettings
-(
-)
-PrincipalOrNull
 (
 )
 out_stream
@@ -22356,9 +22350,6 @@ RandomizeElements
 GetCookieJarSettings
 (
 )
-PrincipalOrNull
-(
-)
 destView
 -
 >
@@ -33499,9 +33490,6 @@ nsRFPService
 RandomizeElements
 (
 GetCookieJarSettings
-(
-)
-PrincipalOrNull
 (
 )
 range

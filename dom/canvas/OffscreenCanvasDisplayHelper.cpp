@@ -4021,7 +4021,6 @@ nsRFPService
 RandomizePixels
 (
 cookieJarSettings
-principal
 aData
 aSize
 .
