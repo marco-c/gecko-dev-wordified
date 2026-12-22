@@ -1841,17 +1841,6 @@ cpu
 -
 detect
 "
-realtime_only
-=
-"
--
--
-enable
--
-realtime
--
-only
-"
 disable_sve
 =
 "
@@ -2012,9 +2001,6 @@ all_platforms
 {
 runtime_cpu_detect
 }
-{
-realtime_only
-}
 "
 gen_config_files
 linux
@@ -2032,9 +2018,6 @@ linux
 gcc
 {
 all_platforms
-}
-{
-realtime_only
 }
 {
 disable_sve
@@ -2079,9 +2062,6 @@ vs15
 all_platforms
 }
 {
-realtime_only
-}
-{
 disable_sve
 }
 "
@@ -2107,9 +2087,6 @@ all_platforms
 }
 {
 runtime_cpu_detect
-}
-{
-realtime_only
 }
 "
 gen_config_files

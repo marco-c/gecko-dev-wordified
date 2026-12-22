@@ -191,13 +191,6 @@ cpu
 detect
 -
 -
-enable
--
-realtime
--
-only
--
--
 log
 =
 config
