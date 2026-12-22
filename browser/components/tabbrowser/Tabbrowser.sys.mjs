@@ -5359,15 +5359,6 @@ modal
 open
 "
 )
-|
-|
-this
-.
-documentGlobal
-.
-gNavToolbox
-.
-collapsed
 )
 {
 return
