@@ -479,6 +479,15 @@ reasons
 .
 ftl
 "
+"
+devtools
+/
+client
+/
+debugger
+.
+ftl
+"
 ]
 )
 ;
