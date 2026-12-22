@@ -1654,14 +1654,6 @@ macros
 :
 -
 MOZ_THREAD_LOCAL
-types
-:
--
-ThreadLocal
--
-ThreadLocalKeyStorage
--
-ThreadLocalNativeStorage
 ThreadSafety
 .
 h

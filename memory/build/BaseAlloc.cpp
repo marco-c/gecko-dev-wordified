@@ -489,6 +489,10 @@ BaseAlloc
 Init
 (
 )
+MOZ_REQUIRES
+(
+gInitLock
+)
 {
 mMutex
 .
