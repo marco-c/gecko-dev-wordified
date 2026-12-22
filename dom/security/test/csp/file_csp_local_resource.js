@@ -1,0 +1,6 @@
+window
+.
+localScriptLoaded
+=
+true
+;
