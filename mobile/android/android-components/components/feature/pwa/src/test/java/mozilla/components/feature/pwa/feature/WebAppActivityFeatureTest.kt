@@ -558,9 +558,9 @@ fullscreen
 {
 when
 (
-window
+decorView
 .
-insetsController
+windowInsetsController
 )
 .
 thenReturn
