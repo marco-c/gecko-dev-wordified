@@ -2794,10 +2794,10 @@ servo
 crate
 :
 :
-gecko
+queries
 :
 :
-media_features
+values
 :
 :
 PrefersContrast
