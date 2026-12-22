@@ -292,10 +292,9 @@ HandleChangedSurface
 (
 uint64_t
 aID
-const
 Maybe
 <
-SurfaceDescriptorDMABuf
+SurfaceTransferWaylandBuffer
 >
 &
 aDesc

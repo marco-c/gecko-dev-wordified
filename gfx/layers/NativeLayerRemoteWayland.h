@@ -571,6 +571,17 @@ FlushDirtyLayerInfoToCommandQueue
 ;
 protected
 :
+void
+ExportFrontBufferSurface
+(
+Maybe
+<
+SurfaceTransferWaylandBuffer
+>
+&
+aDesc
+)
+;
 Maybe
 <
 NativeLayerWaylandSurfaceHandler
