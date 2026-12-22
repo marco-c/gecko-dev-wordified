@@ -977,13 +977,6 @@ _linkage
         
 self
 .
-_rust_tests
-=
-[
-]
-        
-self
-.
 _static_linking_shared
 =
 set
@@ -1700,20 +1693,6 @@ objs
 yield
 o
         
-for
-o
-in
-emit_objs
-(
-self
-.
-_rust_tests
-)
-:
-            
-yield
-o
-        
 #
 Yield
 one
@@ -1946,11 +1925,12 @@ variable
 )
     
 def
-_add_rust_tests
+_add_linkage
 (
 self
 context
 obj
+variable
 )
 :
         
@@ -1963,19 +1943,8 @@ append
 (
 context
 obj
-"
-USE_LIBS
-"
+variable
 )
-)
-        
-self
-.
-_rust_tests
-.
-append
-(
-obj
 )
     
 def
@@ -14400,11 +14369,17 @@ _SharedStateUpdate
                 
 TreeMetadataEmitter
 .
-_add_rust_tests
+_add_linkage
 context
 rust_tests_obj
+"
+USE_LIBS
+"
             
 )
+            
+yield
+rust_tests_obj
         
 for
 obj
