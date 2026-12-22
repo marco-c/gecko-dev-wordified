@@ -17391,7 +17391,7 @@ proxyInfo
 *
 param
 {
-nsIProtocolProxyChannelFilter
+nsIProxyProtocolFilterResult
 }
 callback
 *
