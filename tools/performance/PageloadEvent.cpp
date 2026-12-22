@@ -3308,8 +3308,9 @@ sPageLoadEventCounter
 10
 )
 {
-NS_SUCCEEDED
 (
+void
+)
 NS_DispatchToMainThreadQueue
 (
 NS_NewRunnableFunction
@@ -3342,7 +3343,6 @@ EventQueuePriority
 :
 :
 Idle
-)
 )
 ;
 sPageLoadEventCounter
@@ -3971,8 +3971,9 @@ preserving
 /
 reasons
 .
-NS_SUCCEEDED
 (
+void
+)
 NS_DispatchToMainThreadQueue
 (
 NS_NewRunnableFunction
@@ -4005,7 +4006,6 @@ EventQueuePriority
 :
 :
 Idle
-)
 )
 ;
 }
