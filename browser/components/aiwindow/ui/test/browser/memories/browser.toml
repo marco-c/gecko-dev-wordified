@@ -49,6 +49,13 @@ js
 ]
 [
 "
+browser_aiwindow_memories_add_memory_tool
+.
+js
+"
+]
+[
+"
 browser_aiwindow_memories_toggle_prefs
 .
 js

@@ -242,10 +242,6 @@ Map
 return
 {
 securityProperties
-messages
-:
-[
-]
 stashPendingBrowserActionTelemetry
 (
 toolCallId
