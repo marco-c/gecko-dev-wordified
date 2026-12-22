@@ -230,6 +230,12 @@ valid
 -
 moz
 -
+activehyperlinktext
+"
+"
+-
+moz
+-
 buttonactivetext
 "
 "
