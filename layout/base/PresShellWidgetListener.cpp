@@ -1539,9 +1539,9 @@ rootContext
 NotifyPaintTimingPresentedForSubtree
 (
 aTransactionId
-TimeStamp
-(
-)
+aTimings
+.
+mPresentationTime
 )
 ;
 }

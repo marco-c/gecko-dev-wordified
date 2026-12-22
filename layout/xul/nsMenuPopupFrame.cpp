@@ -18524,9 +18524,9 @@ rootPc
 NotifyPaintTimingPresentedForSubtree
 (
 aTransactionId
-TimeStamp
-(
-)
+aTimings
+.
+mPresentationTime
 )
 ;
 }

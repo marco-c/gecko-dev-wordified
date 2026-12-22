@@ -2318,6 +2318,14 @@ aRenderStart
 TimeStamp
 &
 aCompositeEnd
+const
+TimeStamp
+&
+aPresentationTime
+=
+TimeStamp
+(
+)
 wr
 :
 :

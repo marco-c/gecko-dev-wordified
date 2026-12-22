@@ -499,6 +499,7 @@ layers
 CompositeTimings
 mCompositeStart
 mCompositeEnd
+mPresentationTime
 )
 ;
 DEFINE_IPC_SERIALIZER_WITH_FIELDS

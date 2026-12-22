@@ -10616,6 +10616,10 @@ aRenderStart
 TimeStamp
 &
 aCompositeEnd
+const
+TimeStamp
+&
+aPresentationTime
 wr
 :
 :
@@ -10826,6 +10830,7 @@ CompositeTimings
 {
 aCompositeStart
 aCompositeEnd
+aPresentationTime
 }
 )
 ;
