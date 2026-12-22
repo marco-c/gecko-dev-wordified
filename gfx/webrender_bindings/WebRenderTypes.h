@@ -726,10 +726,13 @@ HasAlphaChannel
 ;
 }
 inline
+Maybe
+<
 gfx
 :
 :
 SurfaceFormat
+>
 ImageFormatToSurfaceFormat
 (
 ImageFormat
@@ -748,6 +751,8 @@ ImageFormat
 RGBA8
 :
 return
+Some
+(
 gfx
 :
 :
@@ -755,6 +760,7 @@ SurfaceFormat
 :
 :
 R8G8B8A8
+)
 ;
 case
 ImageFormat
@@ -763,6 +769,8 @@ ImageFormat
 BGRA8
 :
 return
+Some
+(
 gfx
 :
 :
@@ -770,6 +778,7 @@ SurfaceFormat
 :
 :
 B8G8R8A8
+)
 ;
 case
 ImageFormat
@@ -778,6 +787,8 @@ ImageFormat
 R8
 :
 return
+Some
+(
 gfx
 :
 :
@@ -785,6 +796,7 @@ SurfaceFormat
 :
 :
 A8
+)
 ;
 case
 ImageFormat
@@ -793,6 +805,8 @@ ImageFormat
 R16
 :
 return
+Some
+(
 gfx
 :
 :
@@ -800,6 +814,7 @@ SurfaceFormat
 :
 :
 A16
+)
 ;
 case
 ImageFormat
@@ -808,6 +823,8 @@ ImageFormat
 RG8
 :
 return
+Some
+(
 gfx
 :
 :
@@ -815,6 +832,7 @@ SurfaceFormat
 :
 :
 R8G8
+)
 ;
 case
 ImageFormat
@@ -823,6 +841,8 @@ ImageFormat
 RG16
 :
 return
+Some
+(
 gfx
 :
 :
@@ -830,17 +850,14 @@ SurfaceFormat
 :
 :
 R16G16
+)
 ;
 default
 :
 return
-gfx
-:
-:
-SurfaceFormat
-:
-:
-UNKNOWN
+Nothing
+(
+)
 ;
 }
 }
