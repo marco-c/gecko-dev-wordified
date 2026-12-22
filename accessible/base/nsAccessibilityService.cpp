@@ -527,7 +527,7 @@ mozilla
 /
 dom
 /
-HTMLOptGroupElement
+HTMLButtonElement
 .
 h
 "
@@ -538,7 +538,7 @@ mozilla
 /
 dom
 /
-HTMLButtonElement
+HTMLOptGroupElement
 .
 h
 "
