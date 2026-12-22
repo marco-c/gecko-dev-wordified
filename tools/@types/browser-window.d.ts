@@ -387,17 +387,6 @@ BrowserCommands
 ;
 declare
 var
-CustomTitlebar
-:
-BrowserWindow
-[
-"
-CustomTitlebar
-"
-]
-;
-declare
-var
 SidebarController
 :
 BrowserWindow
