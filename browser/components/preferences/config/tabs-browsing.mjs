@@ -107,6 +107,7 @@ AI_CONTROL_LINK_PREVIEWS
 AI_CONTROL_SIDEBAR_CHATBOT
 AI_CONTROL_SMART_TAB_GROUPS
 CHATBOT_PROVIDER
+canShowAiFeature
 }
 from
 "
@@ -2211,8 +2212,6 @@ aiControlSmartTabGroups
 {
 return
 (
-window
-.
 canShowAiFeature
 (
 aiControlSmartTabGroups
@@ -3373,8 +3372,6 @@ aiControlLinkPreviews
 {
 return
 (
-window
-.
 canShowAiFeature
 (
 aiControlLinkPreviews
@@ -3786,8 +3783,6 @@ aiControlSidebarChatbot
 )
 =
 >
-window
-.
 canShowAiFeature
 (
 aiControlSidebarChatbot

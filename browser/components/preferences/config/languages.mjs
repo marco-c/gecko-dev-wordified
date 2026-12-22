@@ -104,6 +104,7 @@ import
 {
 AI_CONTROL_DEFAULT
 AI_CONTROL_TRANSLATIONS
+canShowAiFeature
 }
 from
 "
@@ -164,12 +165,6 @@ gotoPref
 /
 /
 preferences
-.
-js
-canShowAiFeature
-/
-/
-main
 .
 js
 }
