@@ -6348,6 +6348,9 @@ async_input_default
 =
 (
 "
+touch
+"
+"
 wheel
 "
 )
