@@ -203,7 +203,9 @@ BRANCH
 nightly
 WORKFLOW_ID
 :
-nightly
+smart
+-
+window
 .
 yml
 BUILD_TASK_ID
@@ -262,6 +264,7 @@ on
 releases
 :
 [
+nightly
 ]
 scopes
 :
@@ -287,6 +290,7 @@ Start
 Desktop
 Test
 Eng
+SmartWin
 tests
 via
 GHA
@@ -300,10 +304,12 @@ kind
 other
 tier
 :
-2
+3
 symbol
 :
 dte
+-
+sw
 run
 :
 checkout
