@@ -1121,6 +1121,13 @@ bool
 false
 )
 \
+_
+(
+WaylandWideGamutOutput
+bool
+false
+)
+\
 GFX_VARS_LIST_ANDROID
 (
 _
