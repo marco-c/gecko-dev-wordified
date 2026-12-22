@@ -5640,6 +5640,9 @@ const
 void
 ApplyLineClamp
 (
+BlockReflowState
+&
+aState
 LineClampTarget
 aLineClampTarget
 nsBlockFrame
@@ -5667,6 +5670,9 @@ nscoord
 >
 ApplySmallestLineClamp
 (
+BlockReflowState
+&
+aState
 Maybe
 <
 nsBlockFrame
