@@ -46,7 +46,7 @@ await
 openPreferencesViaOpenPreferencesAPI
 (
 "
-paneGeneral
+paneSync
 "
 {
 leaveOpen
@@ -109,7 +109,7 @@ await
 openPreferencesViaOpenPreferencesAPI
 (
 "
-paneGeneral
+paneSync
 "
 {
 leaveOpen

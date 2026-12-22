@@ -54,7 +54,9 @@ section
 of
 *
 the
-General
+Account
+and
+sync
 pane
 of
 about
@@ -98,7 +100,7 @@ about
 :
 preferences
 #
-general
+sync
 "
 }
 async

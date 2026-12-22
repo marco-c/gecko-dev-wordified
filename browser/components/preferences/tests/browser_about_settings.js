@@ -105,7 +105,7 @@ await
 openPreferences
 (
 "
-paneGeneral
+paneSync
 "
 )
 ;
@@ -121,7 +121,7 @@ about
 :
 settings
 #
-general
+sync
 "
 "
 openPreferences

@@ -1831,7 +1831,7 @@ win
 gotoPref
 (
 "
-paneGeneral
+paneSync
 "
 )
 ;
@@ -1847,7 +1847,9 @@ default
 outside
 Settings
 while
-General
+Account
+and
+sync
 is
 shown
 .

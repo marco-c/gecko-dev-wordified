@@ -161,7 +161,7 @@ await
 openPreferencesViaOpenPreferencesAPI
 (
 "
-general
+sync
 "
 {
 leaveOpen

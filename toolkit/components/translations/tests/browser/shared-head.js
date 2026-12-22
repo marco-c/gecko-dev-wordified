@@ -6553,6 +6553,7 @@ document
 "
 paneshown
 "
+false
 event
 =
 >
@@ -6566,7 +6567,7 @@ category
 =
 =
 "
-paneGeneral
+paneLanguages
 "
 )
 ;
