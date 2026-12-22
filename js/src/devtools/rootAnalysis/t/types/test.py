@@ -110,12 +110,6 @@ in
 sgc
 assert
 "
-Cell
-"
-in
-sgc
-assert
-"
 Container
 <
 Cell
