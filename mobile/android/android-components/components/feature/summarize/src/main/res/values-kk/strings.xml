@@ -372,6 +372,7 @@ mozac_summarize_shake_consent_on_device_message
 %
 s
 .
+.
 <
 /
 string
@@ -515,6 +516,7 @@ mozac_summarize_download_nano_consent_message
 >
 %
 s
+.
 .
 <
 /
@@ -1196,6 +1198,7 @@ name
 mozac_summarize_settings_gestures
 "
 >
+-
 <
 /
 string
