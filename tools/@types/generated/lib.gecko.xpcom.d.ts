@@ -267339,6 +267339,12 @@ OutParam
 <
 i32
 >
+attrs
+:
+OutParam
+<
+any
+>
 )
 :
 void
