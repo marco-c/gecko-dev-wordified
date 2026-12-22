@@ -792,6 +792,11 @@ string
 string
 >
 ;
+readonly
+l10n
+:
+Localization
+;
 getText
 (
 nodeId
