@@ -220,9 +220,6 @@ recordTelemetry
 -
 >
 Unit
-=
-{
-}
 )
 :
 IntentProcessor
