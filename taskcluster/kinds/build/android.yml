@@ -1346,11 +1346,6 @@ worker
 :
 env
 :
-MOZ_RUST_ARTIFACT_HASHES
-:
-"
-1
-"
 TOOLTOOL_MANIFEST
 :
 "
@@ -2572,11 +2567,6 @@ worker
 :
 env
 :
-MOZ_RUST_ARTIFACT_HASHES
-:
-"
-1
-"
 TOOLTOOL_MANIFEST
 :
 "
@@ -3993,11 +3983,6 @@ worker
 :
 env
 :
-MOZ_RUST_ARTIFACT_HASHES
-:
-"
-1
-"
 TOOLTOOL_MANIFEST
 :
 "
