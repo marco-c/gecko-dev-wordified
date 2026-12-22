@@ -100,13 +100,11 @@ src
 /
 /
 /
-browser
+toolkit
 /
 components
 /
-aiwindow
-/
-models
+ai
 /
 AITask
 .

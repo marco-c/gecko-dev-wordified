@@ -146,13 +146,6 @@ MOZ_SRC_FILES
 =
 [
 "
-AITask
-.
-sys
-.
-mjs
-"
-"
 AuthProvider
 .
 sys

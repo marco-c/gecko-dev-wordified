@@ -86,6 +86,13 @@ sys
 .
 mjs
 "
+"
+AITask
+.
+sys
+.
+mjs
+"
 ]
 XPCSHELL_TESTS_MANIFESTS
 +
