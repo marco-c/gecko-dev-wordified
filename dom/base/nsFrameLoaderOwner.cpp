@@ -2894,6 +2894,17 @@ mFrameLoader
 =
 aNewFrameLoader
 ;
+mFrameLoader
+-
+>
+MaybeUpdatePrimaryBrowserParent
+(
+nsFrameLoader
+:
+:
+eBrowserParentChanged
+)
+;
 if
 (
 auto
