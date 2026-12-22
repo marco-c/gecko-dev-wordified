@@ -234,6 +234,17 @@ blinterp
 -
 eager
 "
+"
+-
+-
+regexp
+-
+warmup
+-
+threshold
+=
+10
+"
 ]
     
 ]

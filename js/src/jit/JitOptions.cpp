@@ -1538,7 +1538,7 @@ code
 SET_DEFAULT
 (
 regexpWarmUpThreshold
-10
+0
 )
 ;
 /
