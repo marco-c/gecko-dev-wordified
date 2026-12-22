@@ -1350,8 +1350,6 @@ windowsvsyncthread
 -
 winwindowocclusioncalc
 -
-wifi_tickler
--
 worker_launcher
 -
 wrrenderbackend
