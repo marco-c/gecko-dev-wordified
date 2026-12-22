@@ -123,7 +123,7 @@ include
 "
 src
 /
-base
+core
 /
 SkVx
 .
