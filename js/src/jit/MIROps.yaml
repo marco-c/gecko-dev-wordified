@@ -5386,13 +5386,6 @@ false
 -
 name
 :
-ToBigInt
-gen_boilerplate
-:
-false
--
-name
-:
 ToInt64
 gen_boilerplate
 :

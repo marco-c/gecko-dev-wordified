@@ -3967,15 +3967,6 @@ ThrowWithStackOperation
 \
 _
 (
-ToBigInt
-js
-:
-:
-ToBigInt
-)
-\
-_
-(
 ToStringSlow
 js
 :
