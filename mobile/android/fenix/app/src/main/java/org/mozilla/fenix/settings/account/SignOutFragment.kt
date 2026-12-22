@@ -426,6 +426,13 @@ onCancel
 :
 :
 dismiss
+isPerDeviceSyncCopyEnabled
+=
+requireComponents
+.
+settings
+.
+syncPerDeviceEnabled
 )
 }
 }

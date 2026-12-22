@@ -3913,6 +3913,11 @@ homepageAsNewTabEnabled
 settings
 .
 enableHomepageAsNewTab
+isPerDeviceSyncCopyEnabled
+=
+settings
+.
+syncPerDeviceEnabled
 )
 )
 ?
@@ -4202,6 +4207,11 @@ TabsTrayState
 .
 TabsTrayConfig
 (
+isPerDeviceSyncCopyEnabled
+=
+settings
+.
+syncPerDeviceEnabled
 tabGroupsDragAndDropEnabled
 =
 settings

@@ -207,6 +207,11 @@ String
 =
 "
 "
+isPerDeviceSyncCopyEnabled
+:
+Boolean
+=
+false
 )
 :
 CreditCardEditorState
@@ -262,5 +267,8 @@ showSecurityCodeError
 storedSecurityCode
 =
 storedSecurityCode
+isPerDeviceSyncCopyEnabled
+=
+isPerDeviceSyncCopyEnabled
 )
 }
