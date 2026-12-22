@@ -97,6 +97,13 @@ js
 ]
 [
 "
+browser_searchFormTelemetry
+.
+js
+"
+]
+[
+"
 browser_searchTelemetry
 .
 js
