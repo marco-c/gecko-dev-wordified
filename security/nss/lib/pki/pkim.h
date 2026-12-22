@@ -1875,9 +1875,7 @@ label
 *
 /
 NSS_EXTERN
-NSSCertificate
-*
-*
+void
 nssTrustDomain_GetCertsForNicknameFromCache
 (
 NSSTrustDomain
@@ -1889,7 +1887,7 @@ NSSUTF8
 nickname
 nssList
 *
-certListOpt
+certList
 )
 ;
 /
@@ -1907,9 +1905,7 @@ address
 *
 /
 NSS_EXTERN
-NSSCertificate
-*
-*
+void
 nssTrustDomain_GetCertsForEmailAddressFromCache
 (
 NSSTrustDomain
@@ -1920,7 +1916,7 @@ NSSASCII7
 email
 nssList
 *
-certListOpt
+certList
 )
 ;
 /
@@ -1937,9 +1933,7 @@ subject
 *
 /
 NSS_EXTERN
-NSSCertificate
-*
-*
+void
 nssTrustDomain_GetCertsForSubjectFromCache
 (
 NSSTrustDomain
@@ -1950,7 +1944,7 @@ NSSDER
 subject
 nssList
 *
-certListOpt
+certList
 )
 ;
 /
@@ -2059,7 +2053,7 @@ arg
 )
 ;
 NSS_EXTERN
-void
+PRStatus
 nssCertificateList_AddReferences
 (
 nssList

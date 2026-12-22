@@ -2083,8 +2083,6 @@ SEC_GeneralizedTimeTemplate
 SEC_ASN1_OPTIONAL
 |
 SEC_ASN1_POINTER
-|
-SEC_ASN1_XTRN
 offsetof
 (
 NSSCMSRecipientKeyIdentifier
@@ -2421,8 +2419,6 @@ SEC_GeneralizedTimeTemplate
 SEC_ASN1_OPTIONAL
 |
 SEC_ASN1_POINTER
-|
-SEC_ASN1_XTRN
 offsetof
 (
 NSSCMSKEKIdentifier
