@@ -85,7 +85,7 @@ parcelize
 }
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -378,7 +378,7 @@ true
 '
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -400,7 +400,7 @@ VCS_HASH
 "
 "
 +
-gradle
+project
 .
 mozconfig
 .
@@ -647,7 +647,7 @@ disableDebugSigning
 &
 &
 !
-gradle
+project
 .
 hasProperty
 (
@@ -660,7 +660,7 @@ disableDebugSigning
 &
 &
 !
-gradle
+project
 .
 mozconfig
 .
@@ -692,7 +692,7 @@ debug
 }
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -704,7 +704,7 @@ debuggable
 )
 |
 |
-gradle
+project
 .
 mozconfig
 .
@@ -5060,7 +5060,7 @@ with
 {
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -5081,9 +5081,9 @@ url
 def
 url
 =
-gradle
+project
 .
-getProperty
+property
 (
 "
 localProperties

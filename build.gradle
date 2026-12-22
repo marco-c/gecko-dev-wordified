@@ -20,7 +20,7 @@ buildscript
 {
 repositories
 {
-gradle
+project
 .
 mozconfig
 .
@@ -40,7 +40,7 @@ url
 repository
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -527,7 +527,7 @@ lint
 }
 if
 (
-gradle
+project
 .
 mozconfig
 .

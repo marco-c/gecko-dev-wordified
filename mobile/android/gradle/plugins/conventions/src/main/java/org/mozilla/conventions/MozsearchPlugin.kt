@@ -598,8 +598,6 @@ mozconfig
 =
 project
 .
-gradle
-.
 extensions
 .
 extraProperties

@@ -209,7 +209,7 @@ overhead
 .
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -792,7 +792,7 @@ builds
 .
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -814,7 +814,7 @@ VCS_HASH
 "
 "
 +
-gradle
+project
 .
 mozconfig
 .
@@ -888,7 +888,7 @@ disableDebugSigning
 &
 &
 !
-gradle
+project
 .
 hasProperty
 (
@@ -901,7 +901,7 @@ disableDebugSigning
 &
 &
 !
-gradle
+project
 .
 mozconfig
 .
@@ -933,7 +933,7 @@ debug
 }
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -945,7 +945,7 @@ debuggable
 )
 |
 |
-gradle
+project
 .
 mozconfig
 .
@@ -1973,7 +1973,7 @@ x86_64
 "
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -2724,7 +2724,7 @@ versionCodeOverride
 else
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -2743,9 +2743,9 @@ version
 def
 versionName
 =
-gradle
+project
 .
-getProperty
+property
 (
 "
 localProperties
@@ -3292,7 +3292,7 @@ parse
 (
 getBuildId
 (
-gradle
+project
 .
 mozconfig
 .
@@ -3594,7 +3594,7 @@ GPS_INTEGRITY_TOKEN
 }
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -3615,9 +3615,9 @@ url
 def
 url
 =
-gradle
+project
 .
-getProperty
+property
 (
 "
 localProperties
@@ -3665,7 +3665,7 @@ official
 )
 |
 |
-gradle
+project
 .
 hasProperty
 (
@@ -3834,7 +3834,7 @@ null
 '
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -3855,9 +3855,9 @@ url
 def
 url
 =
-gradle
+project
 .
-getProperty
+property
 (
 "
 localProperties
@@ -3913,7 +3913,7 @@ disableLeakCanary
 )
 |
 |
-gradle
+project
 .
 hasProperty
 (
@@ -3979,7 +3979,7 @@ secretSettings
 def
 secretSettingsOverrides
 =
-gradle
+project
 .
 ext
 .

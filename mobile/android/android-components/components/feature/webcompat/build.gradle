@@ -331,7 +331,7 @@ extension
 =
 "
 {
-gradle
+project
 .
 mozconfig
 .
@@ -353,7 +353,7 @@ generated
 =
 "
 {
-gradle
+project
 .
 mozconfig
 .
@@ -488,8 +488,6 @@ libs
 androidx
 .
 core
-.
-ktx
 implementation
 libs
 .

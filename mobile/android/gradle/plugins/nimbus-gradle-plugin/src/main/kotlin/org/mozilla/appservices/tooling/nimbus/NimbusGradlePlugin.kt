@@ -478,8 +478,6 @@ mozconfig
 =
 project
 .
-gradle
-.
 extensions
 .
 extraProperties
@@ -866,8 +864,6 @@ applicationServicesDir
 set
 (
 project
-.
-gradle
 .
 extensions
 .
@@ -1334,8 +1330,6 @@ String
 {
 (
 project
-.
-gradle
 .
 extensions
 .

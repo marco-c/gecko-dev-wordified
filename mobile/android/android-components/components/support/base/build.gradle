@@ -89,7 +89,7 @@ ApplicationServicesConfig
 version
 if
 (
-gradle
+project
 .
 hasProperty
 (
@@ -109,8 +109,10 @@ version
 {
 appServicesVersion
 =
-gradle
-[
+project
+.
+property
+(
 "
 localProperties
 .
@@ -122,7 +124,7 @@ services
 .
 version
 "
-]
+)
 }
 buildConfigField
 (
@@ -226,7 +228,7 @@ get
 )
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -248,7 +250,7 @@ VCS_HASH
 "
 "
 +
-gradle
+project
 .
 mozconfig
 .

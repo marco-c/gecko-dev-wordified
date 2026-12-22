@@ -337,7 +337,7 @@ allprojects
 {
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -956,7 +956,7 @@ coverage
 )
 |
 |
-gradle
+project
 .
 mozconfig
 .

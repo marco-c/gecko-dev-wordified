@@ -519,7 +519,7 @@ getAppVersionWithoutMilestone
 )
 {
 return
-gradle
+project
 .
 mozconfig
 .
@@ -588,7 +588,7 @@ parts
 +
 getBuildId
 (
-gradle
+project
 .
 mozconfig
 .
@@ -609,7 +609,7 @@ getOrNull
 if
 (
 !
-gradle
+project
 .
 mozconfig
 .
@@ -619,7 +619,7 @@ MOZILLA_OFFICIAL
 &
 &
 !
-gradle
+project
 .
 mozconfig
 .
@@ -682,7 +682,7 @@ simplicity
 .
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -702,7 +702,7 @@ suffix
 "
 -
 {
-gradle
+project
 .
 mozconfig
 .
@@ -733,7 +733,7 @@ getArtifactSuffix
 if
 (
 !
-gradle
+project
 .
 mozconfig
 .
@@ -752,7 +752,7 @@ omni
 }
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -762,7 +762,7 @@ MOZILLA_OFFICIAL
 &
 &
 !
-gradle
+project
 .
 mozconfig
 .
@@ -841,7 +841,7 @@ id
 "
 -
 {
-gradle
+project
 .
 mozconfig
 .

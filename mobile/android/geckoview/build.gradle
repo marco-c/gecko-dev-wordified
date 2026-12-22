@@ -3466,7 +3466,7 @@ scm
 {
 if
 (
-gradle
+project
 .
 mozconfig
 .
@@ -3525,7 +3525,7 @@ commit
 def
 sourceRepo
 =
-gradle
+project
 .
 mozconfig
 .
@@ -3571,7 +3571,7 @@ sourceRepo
 "
 url
 =
-gradle
+project
 .
 mozconfig
 .
@@ -3580,7 +3580,7 @@ source_repo
 MOZ_SOURCE_URL
 tag
 =
-gradle
+project
 .
 mozconfig
 .

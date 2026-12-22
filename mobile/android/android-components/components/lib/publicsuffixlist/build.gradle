@@ -141,7 +141,7 @@ file
 (
 "
 {
-gradle
+project
 .
 mozconfig
 .

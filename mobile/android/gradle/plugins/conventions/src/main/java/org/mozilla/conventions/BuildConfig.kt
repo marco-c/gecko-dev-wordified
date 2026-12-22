@@ -661,8 +661,6 @@ task
 .
 project
 .
-gradle
-.
 extensions
 .
 extraProperties
