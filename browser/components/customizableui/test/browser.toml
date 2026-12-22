@@ -1927,6 +1927,13 @@ js
 ]
 [
 "
+browser_toolbar_context_menu_smart_actions
+.
+js
+"
+]
+[
+"
 browser_touchbar_customization
 .
 js
