@@ -1580,10 +1580,6 @@ return
 class_data
 -
 >
-full
-(
-)
-.
 descriptor_methods
 (
 )

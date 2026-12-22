@@ -1177,7 +1177,6 @@ CleanupList
 (
 )
 ;
-inline
 void
 CacheSerialArena
 (

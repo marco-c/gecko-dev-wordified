@@ -194,6 +194,9 @@ namespace
 protobuf
 {
 namespace
+io
+{
+namespace
 internal
 {
 struct
@@ -204,9 +207,6 @@ StreamContext
 /
 namespace
 internal
-namespace
-io
-{
 /
 /
 A

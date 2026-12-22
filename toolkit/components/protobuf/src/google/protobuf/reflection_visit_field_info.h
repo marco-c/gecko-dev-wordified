@@ -85,6 +85,17 @@ google
 /
 protobuf
 /
+class_data
+.
+h
+"
+#
+include
+"
+google
+/
+protobuf
+/
 descriptor
 .
 h

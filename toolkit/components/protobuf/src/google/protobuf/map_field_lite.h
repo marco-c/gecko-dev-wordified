@@ -604,9 +604,15 @@ map_
 }
 private
 :
-typedef
+using
+InternalArenaConstructable_
+=
 void
+;
+using
 DestructorSkippable_
+=
+void
 ;
 /
 /

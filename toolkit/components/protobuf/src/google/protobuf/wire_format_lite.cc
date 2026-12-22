@@ -4160,12 +4160,12 @@ n
 -
 32
 ;
-uint32_t
+size_t
 sum
 =
 vectorN
 ;
-uint32_t
+size_t
 msb_sum
 =
 0

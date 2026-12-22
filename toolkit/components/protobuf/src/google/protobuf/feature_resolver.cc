@@ -1525,6 +1525,17 @@ full_name
 )
 ;
 }
+/
+/
+Nested
+extensions
+on
+feature
+extension
+messages
+are
+forbidden
+.
 if
 (
 extension

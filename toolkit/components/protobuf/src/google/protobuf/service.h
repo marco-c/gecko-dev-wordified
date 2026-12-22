@@ -771,6 +771,11 @@ GOOGLE_PROTOBUF_SERVICE_H__
 #
 include
 <
+functional
+>
+#
+include
+<
 string
 >
 #
@@ -981,7 +986,6 @@ Service
 {
 public
 :
-inline
 Service
 (
 )
@@ -1366,6 +1370,8 @@ about
 the
 error
 .
+/
+/
 virtual
 void
 CallMethod
@@ -1692,7 +1698,6 @@ RpcController
 {
 public
 :
-inline
 RpcController
 (
 )
@@ -2457,7 +2462,6 @@ RpcChannel
 {
 public
 :
-inline
 RpcChannel
 (
 )

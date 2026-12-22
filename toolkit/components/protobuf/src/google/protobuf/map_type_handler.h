@@ -751,7 +751,7 @@ kWireType
 \
 static
 inline
-int
+size_t
 ByteSize
 (
 const
@@ -948,7 +948,8 @@ Type
 >
 \
 inline
-int
+size_t
+\
 MapTypeHandler
 <
 WireFormatLite
@@ -973,11 +974,6 @@ value
 {
 \
 return
-static_cast
-<
-int
->
-(
 WireFormatLite
 :
 :
@@ -987,7 +983,6 @@ DeclaredType
 Size
 (
 value
-)
 )
 ;
 \
@@ -1055,7 +1050,8 @@ Type
 >
 \
 inline
-int
+size_t
+\
 MapTypeHandler
 <
 WireFormatLite
@@ -2229,7 +2225,10 @@ and
 size_t
 inner_length
 =
+size_t
+{
 2
+}
 +
 KeyTypeHandler
 :

@@ -1960,7 +1960,6 @@ absl
 MutexLock
 lock
 (
-&
 p
 -
 >
@@ -2313,7 +2312,6 @@ absl
 MutexLock
 lock
 (
-&
 p
 -
 >
@@ -3119,7 +3117,6 @@ absl
 MutexLock
 lock
 (
-&
 p
 .
 mutex
@@ -4206,6 +4203,7 @@ cpp_type
 }
 template
 class
+PROTOBUF_EXPORT_TEMPLATE_DEFINE
 MapIteratorBase
 <
 /
@@ -4219,6 +4217,7 @@ false
 ;
 template
 class
+PROTOBUF_EXPORT_TEMPLATE_DEFINE
 MapIteratorBase
 <
 /

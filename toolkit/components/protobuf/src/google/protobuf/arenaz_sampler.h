@@ -298,10 +298,6 @@ PrepareForSampling
 int64_t
 stride
 )
-ABSL_EXCLUSIVE_LOCKS_REQUIRED
-(
-init_mu
-)
 ;
 /
 /

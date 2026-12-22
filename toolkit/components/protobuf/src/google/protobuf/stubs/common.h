@@ -303,7 +303,7 @@ micro
 #
 define
 GOOGLE_PROTOBUF_VERSION
-7036000
+7037000
 /
 /
 A

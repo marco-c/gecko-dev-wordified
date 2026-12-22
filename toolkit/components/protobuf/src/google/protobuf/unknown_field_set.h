@@ -1088,16 +1088,13 @@ static
 void
 MergeToInternalMetadata
 (
+MessageLite
+&
+message
 const
 UnknownFieldSet
 &
 other
-internal
-:
-:
-InternalMetadata
-*
-metadata
 )
 ;
 /
@@ -1688,7 +1685,6 @@ PROTOBUF_FUTURE_ADD_EARLY_NODISCARD
 bool
 ParseFromString
 (
-const
 absl
 :
 :

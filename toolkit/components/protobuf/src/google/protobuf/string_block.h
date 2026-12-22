@@ -1018,6 +1018,12 @@ p
 StringBlock
 (
 next
+/
+*
+heap_allocated
+=
+*
+/
 false
 RoundedSize
 (
@@ -1165,6 +1171,12 @@ p
 StringBlock
 (
 next
+/
+*
+heap_allocated
+=
+*
+/
 true
 size
 next_size
