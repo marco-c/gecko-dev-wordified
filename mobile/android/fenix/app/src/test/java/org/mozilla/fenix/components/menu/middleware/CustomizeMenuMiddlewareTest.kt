@@ -2562,7 +2562,10 @@ items
 of
 the
 tools
-section
+and
+new
+tab
+sections
 can
 be
 edited
@@ -2598,6 +2601,7 @@ assertEquals
 setOf
 (
 TOOLS_GROUP_ID
+TABS_CONTROLS_GROUP_ID
 )
 it
 .
