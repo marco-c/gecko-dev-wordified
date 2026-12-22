@@ -7173,17 +7173,6 @@ Ok
 }
 }
 }
-#
-[
-cfg
-(
-feature
-=
-"
-gecko
-"
-)
-]
 pub
 mod
 marker
