@@ -82,6 +82,32 @@ of
 Talos
 test
 classes
+PAGELOAD_PROFILE_FEATURES
+=
+"
+ipcmessages
+js
+processcpu
+stackwalk
+screenshots
+memory
+"
+JS_PROFILE_FEATURES
+=
+"
+ipcmessages
+js
+processcpu
+"
+GRAPHICS_PROFILE_THREADS
+=
+"
+GeckoMain
+Compositor
+Renderer
+SwComposite
+RenderBackend
+"
 def
 register_test
 (
@@ -1059,6 +1085,10 @@ startup
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 cycles
 =
 20
@@ -1132,6 +1162,10 @@ ts_paint_webext
 ts_paint
 )
 :
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 webextensions
 =
@@ -1209,6 +1243,10 @@ exist
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 url
 =
@@ -1313,6 +1351,10 @@ enabled
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 url
 =
 None
@@ -1385,6 +1427,10 @@ startup_about_home_paint_realworld_webextensions
 ts_paint
 )
 :
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 url
 =
@@ -1537,6 +1583,10 @@ sessionRestored
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 extensions
 =
@@ -1724,6 +1774,10 @@ sessionRestored
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 timeout
 =
 300
@@ -1820,6 +1874,10 @@ sessionRestored
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 profile_path
 =
@@ -2297,6 +2355,10 @@ performance
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 extensions
 =
 [
@@ -2643,6 +2705,10 @@ load
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 extensions
 =
 [
@@ -2840,6 +2906,10 @@ process
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 extensions
 =
@@ -3191,6 +3261,10 @@ iframes
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 preferences
 =
 {
@@ -3503,6 +3577,10 @@ intervals
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -3938,6 +4016,10 @@ name
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -4107,6 +4189,10 @@ setTimeout
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -4242,6 +4328,10 @@ setTimeout
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -4384,6 +4474,10 @@ videoFrame
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -4524,6 +4618,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -4666,6 +4764,10 @@ videoFrame
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -4807,6 +4909,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -4951,6 +5057,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -5095,6 +5205,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -5383,6 +5497,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -5528,6 +5646,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -5818,6 +5940,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -5962,6 +6088,10 @@ videoFrame
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -6136,6 +6266,10 @@ question
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 resolution
 =
@@ -6453,6 +6587,10 @@ webpages
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 tpcycles
 =
 1
@@ -6562,6 +6700,10 @@ tp5o
 )
 :
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 webextensions
 =
 "
@@ -6624,6 +6766,10 @@ pageset
 "
 "
 "
+    
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
     
 tpmanifest
 =
@@ -6825,6 +6971,10 @@ pageset
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 preferences
 =
 {
@@ -6957,6 +7107,10 @@ harness
 "
 "
     
+gecko_profile_features
+=
+JS_PROFILE_FEATURES
+    
 tpmanifest
 =
 "
@@ -7040,6 +7194,10 @@ test
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -7315,6 +7473,10 @@ benchmark
 "
 "
     
+gecko_profile_features
+=
+JS_PROFILE_FEATURES
+    
 gecko_profile_interval
 =
 2
@@ -7404,6 +7566,10 @@ benchmark
 "
 "
 "
+    
+gecko_profile_features
+=
+JS_PROFILE_FEATURES
     
 gecko_profile_interval
 =
@@ -7570,6 +7736,10 @@ only
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -7718,6 +7888,10 @@ only
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -7812,6 +7986,10 @@ performance
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -7901,6 +8079,10 @@ thing
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =
@@ -8100,6 +8282,10 @@ skip
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 preferences
 =
 {
@@ -8225,6 +8411,10 @@ regressions
 "
 "
     
+gecko_profile_features
+=
+PAGELOAD_PROFILE_FEATURES
+    
 tpmanifest
 =
 "
@@ -8334,6 +8524,10 @@ WebkitBenchmark
 )
 :
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 #
 MotionMark
 benchmark
@@ -8371,6 +8565,10 @@ motionmark_webgl
 WebkitBenchmark
 )
 :
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 #
 MotionMark
@@ -8420,6 +8618,10 @@ WebkitBenchmark
 )
 :
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 #
 ARES
 -
@@ -8468,6 +8670,10 @@ WebkitBenchmark
 )
 :
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 #
 MotionMark
 benchmark
@@ -8505,6 +8711,10 @@ JetStream
 WebkitBenchmark
 )
 :
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 #
 JetStream
@@ -8814,6 +9024,10 @@ compositor
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -8964,6 +9178,10 @@ frames
 "
 "
     
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
+    
 tpmanifest
 =
 "
@@ -9107,6 +9325,10 @@ busy
 "
 "
 "
+    
+gecko_profile_threads
+=
+GRAPHICS_PROFILE_THREADS
     
 tpmanifest
 =

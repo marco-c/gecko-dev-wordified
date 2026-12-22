@@ -270,10 +270,10 @@ get
 gecko_profile_features
 "
 "
+ipcmessages
 js
+processcpu
 stackwalk
-screenshots
-memory
 "
         
 )

@@ -13962,34 +13962,6 @@ still
 producing
 useful
 profiles
-:
-the
-platform
-        
-#
-defaults
-minus
-stackwalk
-and
-fileioall
-(
-both
-too
-expensive
-)
-        
-#
-plus
-ipcmessages
-and
-memory
-so
-IPC
-and
-memory
-tracks
-show
-up
 .
         
 #
@@ -14052,9 +14024,7 @@ MOZ_PROFILER_STARTUP_FEATURES
 "
                 
 "
-java
 js
-screenshots
 processcpu
 ipcmessages
 memory

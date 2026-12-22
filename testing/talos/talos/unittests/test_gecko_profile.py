@@ -287,10 +287,10 @@ gecko_profile_features
 "
 :
 "
+ipcmessages
 js
+processcpu
 stackwalk
-screenshots
-memory
 "
         
 "
@@ -590,10 +590,10 @@ MOZ_PROFILER_STARTUP_FEATURES
 "
 :
 "
+ipcmessages
 js
+processcpu
 stackwalk
-screenshots
-memory
 "
         
 "
