@@ -2423,15 +2423,19 @@ None
 import
 threading
             
-context
-.
-_telemetry_init_done
+telemetry_init_done
 =
 threading
 .
 Event
 (
 )
+            
+context
+.
+_telemetry_init_done
+=
+telemetry_init_done
             
 context
 .
@@ -2490,9 +2494,7 @@ e
 finally
 :
                     
-context
-.
-_telemetry_init_done
+telemetry_init_done
 .
 set
 (

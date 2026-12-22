@@ -56,6 +56,10 @@ MPL
 import
 os
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -870,8 +874,11 @@ record_is_employee_telemetry_setting
 initialize_telemetry_setting
 (
 settings
+Path
+(
 "
 "
+)
 )
         
 return
@@ -1154,8 +1161,11 @@ record_mock
 initialize_telemetry_setting
 (
 settings
+Path
+(
 "
 "
+)
 )
         
 assert

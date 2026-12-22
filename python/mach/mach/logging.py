@@ -770,6 +770,10 @@ if
 s
 is
 None
+or
+color
+is
+None
 :
         
 return
@@ -3288,6 +3292,13 @@ continue
             
 if
 terminal
+and
+self
+.
+terminal_handler
+is
+not
+None
 :
                 
 logger

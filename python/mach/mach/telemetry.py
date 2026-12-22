@@ -2140,7 +2140,7 @@ initialize_telemetry_setting
 settings
 topsrcdir
 :
-str
+Path
 )
 :
     
@@ -2199,20 +2199,6 @@ opt
 -
 in
 .
-    
-if
-topsrcdir
-is
-not
-None
-:
-        
-topsrcdir
-=
-Path
-(
-topsrcdir
-)
     
 if
 os

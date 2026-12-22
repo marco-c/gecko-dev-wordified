@@ -2940,10 +2940,7 @@ is_set_up
 initialize_telemetry_setting
 (
 settings
-str
-(
 checkout_root
-)
 )
         
 self

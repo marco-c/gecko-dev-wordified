@@ -506,6 +506,12 @@ sending
         
 return
     
+assert
+_is_unmodified_mach_core_thread
+is
+not
+None
+    
 _is_unmodified_mach_core_thread
 .
 join

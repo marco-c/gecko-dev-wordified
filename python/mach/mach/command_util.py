@@ -4283,11 +4283,9 @@ suggested_command
 command_reference
 =
 MACH_COMMANDS
-.
-get
-(
+[
 command
-)
+]
         
 setattr
 (

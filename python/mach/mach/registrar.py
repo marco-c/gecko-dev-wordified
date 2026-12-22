@@ -223,6 +223,7 @@ raise
 MachError
 (
                 
+f
 "
 Cannot
 register
@@ -233,11 +234,10 @@ without
 a
 category
 :
-%
-s
-"
-%
+{
 name
+}
+"
             
 )
         
@@ -266,23 +266,21 @@ an
 undefined
 "
                 
+f
 "
 category
 :
-%
-s
+{
+name
+}
 -
 >
-%
-s
-"
-%
-(
-name
+{
 handler
 .
 category
-)
+}
+"
             
 )
         
@@ -392,19 +390,19 @@ conditions
 part
 =
 [
+f
 "
-%
-s
-"
-%
+{
 getattr
 (
 c
-"
+'
 __name__
-"
+'
 c
 )
+}
+"
 ]
             
 if
@@ -760,7 +758,10 @@ monotonic
 )
         
 if
-profile_command
+profile
+is
+not
+None
 :
             
 profile

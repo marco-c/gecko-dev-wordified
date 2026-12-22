@@ -1301,7 +1301,11 @@ win_to_msys_path
 (
 path
 :
+Union
+[
+str
 Path
+]
 )
 :
     
@@ -1324,7 +1328,7 @@ style
 "
     
 drive
-path
+rest
 =
 os
 .
@@ -1335,7 +1339,7 @@ splitdrive
 path
 )
     
-path
+msys_path
 =
 "
 /
@@ -1343,7 +1347,7 @@ path
 .
 join
 (
-path
+rest
 .
 split
 (
@@ -1359,7 +1363,7 @@ drive
 :
         
 if
-path
+msys_path
 [
 0
 ]
@@ -1370,15 +1374,15 @@ path
 "
 :
             
-path
+msys_path
 =
-path
+msys_path
 [
 1
 :
 ]
         
-path
+msys_path
 =
 f
 "
@@ -1393,14 +1397,14 @@ drive
 }
 /
 {
-path
+msys_path
 }
 "
     
 return
 PurePosixPath
 (
-path
+msys_path
 )
 def
 to_optional_path

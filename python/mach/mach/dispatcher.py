@@ -62,6 +62,10 @@ operator
 import
 itemgetter
 from
+typing
+import
+Any
+from
 mozshellutil
 import
 split
@@ -1505,6 +1509,12 @@ do
 .
         
 parser_args
+:
+dict
+[
+str
+Any
+]
 =
 {
             
@@ -2851,6 +2861,12 @@ output
 .
         
 parser_args
+:
+dict
+[
+str
+Any
+]
 =
 {
             
