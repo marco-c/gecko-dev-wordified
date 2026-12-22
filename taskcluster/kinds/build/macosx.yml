@@ -5834,6 +5834,13 @@ aarch64
 shippable
 /
 opt
+use
+-
+cs
+-
+pgo
+:
+true
 attributes
 :
 reproducible

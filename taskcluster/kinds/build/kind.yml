@@ -77,6 +77,12 @@ fetch
 generate
 -
 profile
+-
+generate
+-
+cs
+-
+profile
 transforms
 :
 -

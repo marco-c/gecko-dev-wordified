@@ -607,6 +607,33 @@ TASKCLUSTER_INSTANCE_TYPE
 ]
 )
     
+if
+os
+.
+environ
+.
+get
+(
+"
+MOZ_CS_PGO
+"
+)
+=
+=
+"
+1
+"
+:
+        
+extra_options
+.
+append
+(
+"
+cs
+"
+)
+    
 return
 {
         

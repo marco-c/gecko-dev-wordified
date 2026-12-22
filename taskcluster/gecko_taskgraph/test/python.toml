@@ -176,6 +176,13 @@ py
 ]
 [
 "
+test_transforms_profile_inputs
+.
+py
+"
+]
+[
+"
 test_transforms_raptor
 .
 py

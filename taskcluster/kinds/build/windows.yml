@@ -3436,6 +3436,13 @@ use
 pgo
 :
 true
+use
+-
+cs
+-
+pgo
+:
+true
 index
 :
 product
