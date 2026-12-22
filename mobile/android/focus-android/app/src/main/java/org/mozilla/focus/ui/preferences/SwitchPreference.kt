@@ -294,7 +294,7 @@ ui
 theme
 .
 focusDimensions
-private
+internal
 val
 WidgetFrameMinWidth
 =
@@ -624,7 +624,7 @@ switchPreferenceColors
 }
 }
 Composable
-private
+internal
 fun
 switchPreferenceColors
 (
