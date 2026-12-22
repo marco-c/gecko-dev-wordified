@@ -705,6 +705,10 @@ _semaphore
     
 if
 version
+is
+None
+or
+version
 >
 =
 (
@@ -724,6 +728,8 @@ jobserver
 (
 jobs
 make
+=
+None
 )
 :
     
@@ -744,6 +750,7 @@ MAKEFLAGS
     
 version
 =
+(
 make_version
 (
 make
@@ -752,6 +759,11 @@ or
 (
 0
 )
+)
+if
+make
+else
+None
     
 flags
 sep
@@ -851,12 +863,18 @@ jobs
 =
 2
 and
+(
+version
+is
+None
+or
 version
 >
 =
 (
 4
 2
+)
 )
 :
             
