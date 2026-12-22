@@ -2376,6 +2376,31 @@ kwargs
 )
     
 def
+setUp
+(
+self
+)
+:
+        
+super
+(
+)
+.
+setUp
+(
+)
+        
+self
+.
+marionette
+.
+test_name
+=
+self
+.
+test_name
+    
+def
 tearDown
 (
 self
@@ -2427,6 +2452,14 @@ marionette
 start_session
 (
 )
+        
+self
+.
+marionette
+.
+test_name
+=
+None
         
 super
 (

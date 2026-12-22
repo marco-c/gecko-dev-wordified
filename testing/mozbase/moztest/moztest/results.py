@@ -897,11 +897,10 @@ __str__
 (
 )
     
-staticmethod
-    
 def
 calculate_result
 (
+self
 expected
 actual
 )

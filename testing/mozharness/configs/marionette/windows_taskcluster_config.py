@@ -1226,10 +1226,4 @@ True
 }
     
 ]
-    
-"
-structured_output
-"
-:
-True
 }
