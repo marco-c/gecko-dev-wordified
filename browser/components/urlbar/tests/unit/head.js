@@ -7656,6 +7656,13 @@ optional
 :
 true
 }
+showUrlOnHover
+:
+{
+optional
+:
+true
+}
 bestMatchType
 :
 {

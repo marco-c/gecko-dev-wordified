@@ -11612,6 +11612,9 @@ type
 string
 "
 }
+reasonL10n
+:
+L10N_SCHEMA
 requestId
 :
 {
