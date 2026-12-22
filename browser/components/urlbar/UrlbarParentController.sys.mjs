@@ -230,6 +230,26 @@ mjs
 *
 import
 {
+OpenLinkInWhere
+}
+from
+"
+resource
+:
+/
+/
+/
+modules
+/
+URILoadingHelper
+.
+sys
+.
+mjs
+"
+*
+import
+{
 UrlbarLoadRequest
 LoadURLParams
 }
@@ -2200,7 +2220,7 @@ resolve
 *
 param
 {
-string
+OpenLinkInWhere
 }
 details
 .
@@ -2211,8 +2231,6 @@ the
 result
 will
 open
-per
-openTrustedLinkIn
 .
 *
 param
@@ -4650,7 +4668,7 @@ url
 *
 param
 {
-string
+OpenLinkInWhere
 }
 where
 *
@@ -5597,7 +5615,7 @@ searchTerms
 *
 param
 {
-string
+OpenLinkInWhere
 }
 where
 *
@@ -5847,7 +5865,7 @@ engineId
 *
 param
 {
-string
+OpenLinkInWhere
 }
 where
 *
@@ -6870,7 +6888,7 @@ load
 *
 param
 {
-string
+OpenLinkInWhere
 }
 loadData
 .
@@ -6879,8 +6897,6 @@ where
 Where
 to
 open
-per
-openTrustedLinkIn
 .
 *
 param
@@ -8333,7 +8349,7 @@ loaded
 *
 param
 {
-string
+OpenLinkInWhere
 }
 loadData
 .
@@ -8342,8 +8358,6 @@ where
 Where
 to
 open
-per
-openTrustedLinkIn
 .
 *
 param

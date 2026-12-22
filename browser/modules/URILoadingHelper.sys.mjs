@@ -5464,7 +5464,7 @@ load
 *
 param
 {
-string
+OpenLinkInWhere
 }
 where
 *
@@ -5616,7 +5616,7 @@ load
 *
 param
 {
-string
+OpenLinkInWhere
 }
 where
 *
