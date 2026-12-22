@@ -213,7 +213,8 @@ mockShellService
 _isDefault
 :
 isDefault
-isDefaultBrowser
+async
+isDefaultBrowserAsync
 (
 )
 {

@@ -240,6 +240,10 @@ locked
 isDefaultBrowser
 .
 value
+!
+=
+=
+false
 }
 )
 ;
@@ -275,6 +279,10 @@ canCheck
 isDefaultBrowser
 .
 value
+=
+=
+=
+true
 &
 &
 Services
@@ -341,10 +349,13 @@ DefaultBrowserHelper
 canCheck
 &
 &
-!
 isDefaultBrowser
 .
 value
+=
+=
+=
+false
 &
 &
 Services

@@ -12060,6 +12060,10 @@ canCheck
 isDefaultBrowser
 .
 value
+=
+=
+=
+true
 )
 }
 )
@@ -12131,10 +12135,13 @@ DefaultBrowserHelper
 canCheck
 &
 &
-!
 isDefaultBrowser
 .
 value
+=
+=
+=
+false
 &
 &
 Services
