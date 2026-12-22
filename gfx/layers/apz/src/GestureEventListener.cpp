@@ -2219,7 +2219,7 @@ mLastTouchInput
 mScreenOffset
 currentFocus
 currentSpan
-mPreviousSpan
+currentSpan
 mLastTouchInput
 .
 modifiers

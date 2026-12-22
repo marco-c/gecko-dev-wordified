@@ -578,6 +578,8 @@ param
 aSpanChange
 For
 the
+START
+or
 END
 event
 this
@@ -587,9 +589,6 @@ always
 .
 *
 For
-the
-START
-or
 a
 SCALE
 event
@@ -599,9 +598,9 @@ the
 difference
 in
 span
-*
 between
 the
+*
 previous
 state
 and
