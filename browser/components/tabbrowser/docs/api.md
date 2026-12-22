@@ -174,6 +174,7 @@ exclude
 members
 :
 Tabbrowser
+_endRemoveTab
 _findTabToBlurTo
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
