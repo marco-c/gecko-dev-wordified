@@ -360,9 +360,10 @@ r
 >
 v
 .
-onloadedmetadata
-=
+requestVideoFrameCallback
+(
 r
+)
 )
 ;
 await
