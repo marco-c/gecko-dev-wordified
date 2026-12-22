@@ -11263,7 +11263,7 @@ IntrinsicIsTypedArrayConstructor
 #
 ifdef
 NIGHTLY_BUILD
-JS_FN
+JS_INLINABLE_FN
 (
 "
 MaybeAcquireGlobalRegExpCache
@@ -11271,6 +11271,7 @@ MaybeAcquireGlobalRegExpCache
 MaybeAcquireGlobalRegExpCache
 1
 0
+MaybeAcquireGlobalRegExpCache
 )
 #
 endif
@@ -11493,7 +11494,7 @@ RegExpMatcher
 #
 ifdef
 NIGHTLY_BUILD
-JS_FN
+JS_INLINABLE_FN
 (
 "
 RegExpReleaseGlobalCache
@@ -11501,6 +11502,7 @@ RegExpReleaseGlobalCache
 RegExpReleaseGlobalCache
 0
 0
+RegExpReleaseGlobalCache
 )
 #
 endif
