@@ -290,6 +290,13 @@ js
 ]
 [
 "
+browser_profiler_playing_marker
+.
+js
+"
+]
+[
+"
 browser_rdd_pref_change_new_content_process
 .
 js

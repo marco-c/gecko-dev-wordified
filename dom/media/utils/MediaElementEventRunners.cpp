@@ -927,6 +927,10 @@ PlayPromise
 aPromises
 nsresult
 aError
+const
+nsAString
+&
+aEventName
 )
 :
 nsMediaEventRunner
@@ -935,6 +939,7 @@ nsMediaEventRunner
 nsResolveOrRejectPendingPlayPromisesRunner
 "
 aElement
+aEventName
 )
 mPromises
 (
@@ -1053,11 +1058,7 @@ IsCancelled
 {
 FireEvent
 (
-u
-"
-playing
-"
-_ns
+mEventName
 )
 ;
 }
