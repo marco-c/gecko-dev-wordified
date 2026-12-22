@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-484
+463
 *
 pdfjsBuild
 =
-89c957dbc
+79cabe365
 *
 /
 export
@@ -189,6 +189,9 @@ rich
 text
 "
 ]
+;
+export
+const
 __webpack_esm_modules__
 =
 {

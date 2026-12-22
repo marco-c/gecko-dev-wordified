@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-484
+463
 *
 pdfjsBuild
 =
-89c957dbc
+79cabe365
 *
 /
 export
@@ -187,6 +187,9 @@ __webpack_esm_ids__
 openjpeg
 "
 ]
+;
+export
+const
 __webpack_esm_modules__
 =
 {
