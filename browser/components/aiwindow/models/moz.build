@@ -131,6 +131,15 @@ eval
 .
 toml
 "
+"
+tests
+/
+browser_perf
+/
+perftest
+.
+toml
+"
 ]
 MOZ_SRC_FILES
 +
