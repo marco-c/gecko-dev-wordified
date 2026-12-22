@@ -55,6 +55,16 @@ sidebar
 .
 openTabsPanel
 .
+enabled
+"
+true
+]
+[
+"
+sidebar
+.
+openTabsPanel
+.
 hoverPreview
 .
 enabled
