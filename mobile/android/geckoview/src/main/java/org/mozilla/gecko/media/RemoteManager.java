@@ -105,13 +105,6 @@ android
 .
 os
 .
-DeadObjectException
-;
-import
-android
-.
-os
-.
 IBinder
 ;
 import
@@ -1218,9 +1211,6 @@ final
 CodecProxy
 proxy
 )
-throws
-DeadObjectException
-RemoteException
 {
 if
 (
