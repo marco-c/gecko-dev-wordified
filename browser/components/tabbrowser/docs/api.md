@@ -182,6 +182,7 @@ _findTabToBlurTo
 _getSwitcher
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
+_isBusy
 _tabAttrModified
 #
 #
