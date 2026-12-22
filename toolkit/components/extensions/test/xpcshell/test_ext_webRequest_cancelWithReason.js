@@ -294,6 +294,13 @@ reason
 =
 request
 .
+QueryInterface
+(
+Ci
+.
+nsIChannel
+)
+.
 loadInfo
 .
 requestBlockingReason
