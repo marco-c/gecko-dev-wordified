@@ -329,6 +329,16 @@ bugzil
 la
 /
 1682571
+-
+https
+:
+/
+/
+bugzil
+.
+la
+/
+2089157
 data_reviews
 :
 -
@@ -361,9 +371,6 @@ com
 expires
 :
 never
-telemetry_mirror
-:
-PREFERENCES_PREFS_FILE_WAS_INVALID
 prefs_file_first_parse_error
 :
 type
