@@ -6692,17 +6692,6 @@ nsIContent
 RequiresDoneCreatingElement
 (
 nodeInfo
--
->
-NamespaceID
-(
-)
-nodeInfo
--
->
-NameAtom
-(
-)
 )
 )
 {
