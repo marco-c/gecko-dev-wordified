@@ -2410,6 +2410,10 @@ repack
 -
 linux64
 -
+mozmake
+-
+linux64
+-
 node
 -
 terser
@@ -2829,6 +2833,10 @@ linux64
 jdk
 -
 repack
+-
+linux64
+-
+mozmake
 -
 linux64
 -

@@ -247,11 +247,6 @@ type
 file
 run
 :
-clone
--
-with
-:
-hg
 using
 :
 mozharness
@@ -375,6 +370,10 @@ clang
 macosx64
 -
 cbindgen
+-
+macosx64
+-
+mozmake
 -
 macosx64
 -
@@ -521,6 +520,10 @@ clang
 macosx64
 -
 cbindgen
+-
+macosx64
+-
+mozmake
 -
 macosx64
 -
@@ -681,6 +684,10 @@ cbindgen
 -
 macosx64
 -
+mozmake
+-
+macosx64
+-
 nasm
 -
 macosx64
@@ -817,6 +824,10 @@ rust
 macosx64
 -
 cbindgen
+-
+macosx64
+-
+mozmake
 -
 macosx64
 -

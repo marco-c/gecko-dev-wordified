@@ -364,8 +364,10 @@ platform
 :
 default
 :
-[
-]
+-
+linux64
+-
+mozmake
 macosx64
 .
 *
@@ -378,6 +380,10 @@ libdmg
 linux64
 -
 hfsplus
+-
+linux64
+-
+mozmake
 win
 .
 *
@@ -386,6 +392,10 @@ win
 linux64
 -
 7zz
+-
+linux64
+-
+mozmake
 -
 linux64
 -

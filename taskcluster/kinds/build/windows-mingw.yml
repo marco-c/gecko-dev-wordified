@@ -106,11 +106,6 @@ MOZ_AUTOMATION_PACKAGE_TESTS
 "
 run
 :
-clone
--
-with
-:
-hg
 using
 :
 mozharness
@@ -208,6 +203,10 @@ sccache
 linux64
 -
 cbindgen
+-
+linux64
+-
+mozmake
 -
 linux64
 -

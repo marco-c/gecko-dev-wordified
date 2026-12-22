@@ -1495,6 +1495,10 @@ toolchain
 -
 linux64
 -
+mozmake
+-
+linux64
+-
 node
 -
 node
@@ -1748,6 +1752,10 @@ fetches
 :
 toolchain
 :
+-
+linux64
+-
+mozmake
 -
 linux64
 -
