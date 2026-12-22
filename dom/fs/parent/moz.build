@@ -120,6 +120,11 @@ FileSystemSnapshot
 h
 "
 "
+FileSystemSnapshotGroup
+.
+h
+"
+"
 FileSystemWritableFileStreamParent
 .
 h
@@ -186,6 +191,11 @@ cpp
 "
 "
 FileSystemSnapshot
+.
+cpp
+"
+"
+FileSystemSnapshotGroup
 .
 cpp
 "
