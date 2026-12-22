@@ -33,15 +33,6 @@ exclude
 "
 lib
 /
-ActivityStream
-.
-sys
-.
-mjs
-"
-"
-lib
-/
 NewTabContentPing
 .
 sys
