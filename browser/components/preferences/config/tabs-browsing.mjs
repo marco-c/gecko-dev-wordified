@@ -3794,7 +3794,7 @@ lazy
 .
 GenAI
 .
-canOfferChatbot
+canShowChatEntrypoint
 onUserChange
 (
 checked
