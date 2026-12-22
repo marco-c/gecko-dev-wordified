@@ -90,6 +90,11 @@ TestFileSystemOrphanCleanup
 cpp
 "
 "
+TestFileSystemSnapshot
+.
+cpp
+"
+"
 TestFileSystemUsageTracking
 .
 cpp
