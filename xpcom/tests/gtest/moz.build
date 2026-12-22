@@ -183,6 +183,11 @@ TestInputStreamLengthHelper
 cpp
 "
 "
+TestInputStreamLengthWrapper
+.
+cpp
+"
+"
 TestJSHolderMap
 .
 cpp
