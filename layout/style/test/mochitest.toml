@@ -2253,6 +2253,13 @@ html
 ]
 [
 "
+test_invalidation_stylesheet_nested_declarations
+.
+html
+"
+]
+[
+"
 test_keyframes_rules
 .
 html

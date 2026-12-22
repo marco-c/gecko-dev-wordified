@@ -544,7 +544,7 @@ void
 ServoStyleRuleMap
 :
 :
-RuleRemoved
+RuleWillBeRemoved
 (
 StyleSheet
 &

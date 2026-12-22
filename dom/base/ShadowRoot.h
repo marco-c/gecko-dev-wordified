@@ -1052,7 +1052,7 @@ Rule
 )
 ;
 void
-RuleRemoved
+RuleWillBeRemoved
 (
 StyleSheet
 &

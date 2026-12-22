@@ -261,6 +261,11 @@ uint32_t
 aIndex
 )
 ;
+[
+[
+nodiscard
+]
+]
 nsresult
 DeleteRule
 (

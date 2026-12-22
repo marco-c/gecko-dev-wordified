@@ -6569,7 +6569,7 @@ void
 ServoStyleSet
 :
 :
-RuleRemoved
+RuleWillBeRemoved
 (
 StyleSheet
 &
@@ -6590,7 +6590,7 @@ mStyleRuleMap
 mStyleRuleMap
 -
 >
-RuleRemoved
+RuleWillBeRemoved
 (
 aSheet
 aRule
