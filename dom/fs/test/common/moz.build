@@ -101,6 +101,11 @@ test_fileSystemDirectoryHandle
 js
 "
 "
+test_getLiveFile
+.
+js
+"
+"
 test_syncAccessHandle
 .
 js
