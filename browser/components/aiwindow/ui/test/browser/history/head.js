@@ -791,7 +791,9 @@ return
 async
 (
 toolParams
+{
 conversation
+}
 )
 =
 >
@@ -833,6 +835,9 @@ setPrivateData
 ;
 return
 {
+result
+:
+{
 searchTerm
 :
 "
@@ -848,6 +853,7 @@ length
 results
 :
 fakeResults
+}
 }
 ;
 }

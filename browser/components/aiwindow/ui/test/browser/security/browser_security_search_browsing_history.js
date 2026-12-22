@@ -97,7 +97,7 @@ engine
 /
 const
 {
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
 }
 =
 ChromeUtils
@@ -120,7 +120,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+SearchBrowsingHistoryTool
 .
 sys
 .
@@ -738,7 +740,9 @@ testWindow
 .
 engine
 conversation
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 {
 searchTerm
 :
@@ -1511,7 +1515,9 @@ testWindow
 .
 engine
 conversation
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 {
 searchTerm
 :
@@ -1985,7 +1991,9 @@ testWindow
 .
 engine
 conversation
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 {
 searchTerm
 :
@@ -2299,7 +2307,9 @@ testWindow
 .
 engine
 conversation
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 {
 searchTerm
 :
@@ -2601,7 +2611,9 @@ testWindow
 .
 engine
 conversation
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 {
 searchTerm
 :
@@ -3613,7 +3625,9 @@ name
 =
 =
 =
-SEARCH_BROWSING_HISTORY
+SearchBrowsingHistoryTool
+.
+name
 )
 ;
 Assert

@@ -411,7 +411,7 @@ into
 the
 pool
 (
-Tools
+SearchBrowsingHistoryTool
 .
 sys
 .
