@@ -665,6 +665,13 @@ js
 ]
 [
 "
+browser_editCreditCardDialog_label
+.
+js
+"
+]
+[
+"
 browser_insecure_form
 .
 js
