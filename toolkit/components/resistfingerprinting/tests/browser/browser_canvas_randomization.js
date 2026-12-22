@@ -3210,6 +3210,13 @@ closeWindow
 privateWindow
 )
 ;
+await
+SpecialPowers
+.
+popPrefEnv
+(
+)
+;
 }
 add_setup
 (
