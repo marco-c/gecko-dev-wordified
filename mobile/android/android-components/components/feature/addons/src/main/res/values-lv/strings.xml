@@ -3788,10 +3788,7 @@ name
 mozac_feature_addons_details
 "
 >
-S
-k
-ka
-inform
+Inform
 cija
 <
 /
@@ -7585,11 +7582,10 @@ name
 mozac_feature_addons_status_see_details
 "
 >
-S
-k
-ka
+Apskat
+t
 inform
-cija
+ciju
 <
 /
 string
