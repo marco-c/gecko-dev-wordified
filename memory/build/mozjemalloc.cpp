@@ -24726,9 +24726,6 @@ arena_t
 (
 )
 {
-size_t
-i
-;
 MaybeMutexAutoLock
 lock
 (
@@ -24832,6 +24829,7 @@ kChunkSize
 }
 for
 (
+size_t
 i
 =
 0
