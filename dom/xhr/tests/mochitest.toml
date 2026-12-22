@@ -530,6 +530,13 @@ html
 ]
 [
 "
+test_XHR_preload_finished
+.
+html
+"
+]
+[
+"
 test_XHR_system
 .
 html
