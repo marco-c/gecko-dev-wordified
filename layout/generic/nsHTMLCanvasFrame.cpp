@@ -1588,7 +1588,6 @@ ReflowChildFlags
 :
 Default
 childStatus
-nullptr
 )
 ;
 FinishReflowChild
