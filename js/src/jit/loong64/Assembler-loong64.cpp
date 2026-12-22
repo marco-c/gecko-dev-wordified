@@ -23262,7 +23262,7 @@ expandable
 =
 true
 ;
-uint32_t
+uint16_t
 data
 =
 0
@@ -23324,7 +23324,7 @@ data
 (
 static_cast
 <
-uint32_t
+uint16_t
 >
 (
 set
@@ -23343,13 +23343,7 @@ std
 :
 make_optional
 (
-static_cast
-<
-uint16_t
->
-(
 data
-)
 )
 :
 std
