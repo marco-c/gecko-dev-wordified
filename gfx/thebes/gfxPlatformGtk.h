@@ -379,6 +379,11 @@ aOut
 )
 override
 ;
+void
+MaybeDisableDmabufFeaturesAndVars
+(
+)
+;
 bool
 CheckDmabuf
 (
