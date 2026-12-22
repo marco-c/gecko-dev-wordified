@@ -1295,10 +1295,10 @@ webauthn_related_origin_create_message
 %
 1
 s
-will
+m
+chte
 einen
-Zugangsschl
-ssel
+Passkey
 f
 r
 %
@@ -1362,10 +1362,10 @@ webauthn_related_origin_use_message
 %
 1
 s
-will
+m
+chte
 einen
-Zugangsschl
-ssel
+Passkey
 f
 r
 %
