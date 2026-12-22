@@ -8284,6 +8284,10 @@ ToType
 }
 template
 <
+bool
+AllowLargeTypedArrays
+=
+false
 typename
 T
 typename
@@ -8340,7 +8344,11 @@ aTypedArray
 return
 aTypedArray
 .
+template
 ProcessData
+<
+AllowLargeTypedArrays
+>
 (
 std
 :
@@ -8360,6 +8368,10 @@ aProcessor
 }
 template
 <
+bool
+AllowLargeTypedArrays
+=
+false
 typename
 T
 typename
@@ -8416,7 +8428,11 @@ aTypedArray
 return
 aTypedArray
 .
+template
 ProcessFixedData
+<
+AllowLargeTypedArrays
+>
 (
 std
 :
