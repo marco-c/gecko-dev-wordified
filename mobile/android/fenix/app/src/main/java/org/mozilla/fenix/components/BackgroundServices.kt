@@ -1049,6 +1049,11 @@ syncDecouplingEnabled
 settings
 .
 syncDecouplingEnabled
+perDeviceSyncing
+=
+settings
+.
+syncPerDeviceEnabled
 )
 }
 /

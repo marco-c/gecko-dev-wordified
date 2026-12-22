@@ -1393,9 +1393,6 @@ initDispatcher
 newDispatcher
 (
 syncDispatcher
-syncConfig
-.
-supportedEngines
 )
 )
 logger
@@ -1458,12 +1455,9 @@ abstract
 fun
 createDispatcher
 (
-supportedEngines
+syncConfig
 :
-Set
-<
-SyncEngine
->
+SyncConfig
 )
 :
 SyncDispatcher
@@ -1484,12 +1478,6 @@ currentDispatcher
 :
 SyncDispatcher
 ?
-supportedEngines
-:
-Set
-<
-SyncEngine
->
 )
 :
 SyncDispatcher
@@ -1559,7 +1547,7 @@ account
 return
 createDispatcher
 (
-supportedEngines
+syncConfig
 )
 }
 private
