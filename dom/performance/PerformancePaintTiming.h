@@ -256,6 +256,7 @@ GetPaintTimingInfo
 (
 )
 const
+override
 {
 return
 mPaintTimingInfo

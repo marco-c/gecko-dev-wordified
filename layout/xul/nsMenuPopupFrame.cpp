@@ -18514,4 +18514,15 @@ aTransactionId
 aCompositeEnd
 )
 ;
+rootPc
+-
+>
+NotifyPaintTimingPresentedForSubtree
+(
+aTransactionId
+TimeStamp
+(
+)
+)
+;
 }

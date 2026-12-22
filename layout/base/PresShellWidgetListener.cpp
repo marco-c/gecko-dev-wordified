@@ -1529,6 +1529,17 @@ aTransactionId
 aCompositeEnd
 )
 ;
+rootContext
+-
+>
+NotifyPaintTimingPresentedForSubtree
+(
+aTransactionId
+TimeStamp
+(
+)
+)
+;
 }
 mozilla
 :

@@ -468,6 +468,7 @@ GetPaintTimingInfo
 (
 )
 const
+override
 {
 return
 mPaintTimingInfo
@@ -576,6 +577,11 @@ QueueEntry
 (
 )
 ;
+void
+ReportLCPToNavigationTimings
+(
+)
+;
 private
 :
 ~
@@ -584,11 +590,6 @@ LargestContentfulPaint
 )
 =
 default
-;
-void
-ReportLCPToNavigationTimings
-(
-)
 ;
 RefPtr
 <
