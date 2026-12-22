@@ -1106,6 +1106,11 @@ mPrefersContrast
 =
 false
 ;
+bool
+mPrefersReducedMotion
+=
+false
+;
 /
 /
 Transparent
