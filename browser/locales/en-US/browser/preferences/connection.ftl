@@ -101,17 +101,6 @@ key
 w
 connection
 -
-disable
--
-extension
-=
-.
-label
-=
-Disable
-Extension
-connection
--
 proxy
 -
 configure
