@@ -206,9 +206,6 @@ expiry_default
 :
 [
 "
-IDLE_NOTIFY_IDLE_MS
-"
-"
 FX_THUMBNAILS_BG_CAPTURE_DONE_REASON_2
 "
 "
