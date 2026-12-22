@@ -2218,7 +2218,7 @@ sUnhandledExceptionFilter
 js
 :
 :
-SetJitExceptionHandler
+SetWin64JitExceptionHandler
 (
 JitExceptionHandler
 )
