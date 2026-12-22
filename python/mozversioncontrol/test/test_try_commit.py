@@ -591,6 +591,25 @@ read_text
 working
 patch
 "
+        
+if
+bookmarked
+:
+            
+assert
+vcs
+.
+_resolve_to_commit
+(
+"
+working
+-
+patch
+"
+)
+=
+=
+original_head
     
 assert
 vcs
