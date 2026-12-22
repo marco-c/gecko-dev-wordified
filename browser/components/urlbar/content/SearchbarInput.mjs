@@ -418,10 +418,16 @@ searchMode
 null
 ;
 }
-initSapContextMenuItems
+initContextMenuItems
 (
 )
 {
+super
+.
+initContextMenuItems
+(
+)
+;
 /
 /
 The
