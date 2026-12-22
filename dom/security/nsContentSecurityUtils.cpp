@@ -10043,7 +10043,7 @@ screenshots
 -
 preview
 .
-html
+xhtml
 "
 _ns
 "
