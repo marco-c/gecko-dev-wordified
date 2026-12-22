@@ -76,7 +76,6 @@ b
 /
 Color
 is
-is
 limited
 to
 32bit
