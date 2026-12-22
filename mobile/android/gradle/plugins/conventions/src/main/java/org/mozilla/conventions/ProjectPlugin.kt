@@ -682,14 +682,6 @@ java
 )
 mozilla
 .
-androidComponentsProject
-.
-convention
-(
-false
-)
-mozilla
-.
 ktfmtSourcePaths
 .
 convention

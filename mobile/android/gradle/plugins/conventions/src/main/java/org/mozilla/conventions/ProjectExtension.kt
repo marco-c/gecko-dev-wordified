@@ -96,13 +96,6 @@ interface
 ProjectExtension
 {
 val
-androidComponentsProject
-:
-Property
-<
-Boolean
->
-val
 ktfmtSourcePaths
 :
 ListProperty
