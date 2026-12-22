@@ -112,6 +112,28 @@ config
 params
         
 )
+        
+"
+scope
+-
+prefix
+"
+:
+config
+.
+graph_config
+[
+"
+scriptworker
+"
+]
+[
+"
+scope
+-
+prefix
+"
+]
     
 }
 def
