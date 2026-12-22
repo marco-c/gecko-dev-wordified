@@ -2672,9 +2672,13 @@ padding
 (
 horizontal
 =
-4
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static50
 )
 .
 testTag

@@ -704,9 +704,13 @@ Modifier
 .
 height
 (
-16
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static200
 )
 )
 }
