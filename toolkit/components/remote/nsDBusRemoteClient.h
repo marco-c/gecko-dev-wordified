@@ -63,9 +63,6 @@ DBusRemoteClient_h_
 define
 DBusRemoteClient_h_
 #
-ifdef
-MOZ_ENABLE_DBUS
-#
 include
 <
 gio
@@ -83,8 +80,6 @@ GRefPtr
 .
 h
 "
-#
-endif
 #
 include
 "
