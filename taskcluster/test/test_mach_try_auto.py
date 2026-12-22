@@ -34,15 +34,14 @@ util
 .
 bugbug
 import
+(
+    
+get_confidence_threshold
+    
+get_selection_parameters
+    
 push_schedules
-from
-gecko_taskgraph
-.
-util
-.
-chunking
-import
-BugbugLoader
+)
 from
 mozunit
 import
@@ -232,12 +231,30 @@ head_rev
 ]
 )
     
+confidence_threshold
+_
+=
+get_selection_parameters
+(
+params
+)
+    
+threshold
+=
+get_confidence_threshold
+(
+data
+"
+groups
+"
+confidence_threshold
+)
+    
 important_manifests
 =
 {
         
 m
-        
 for
 m
 c
@@ -256,14 +273,11 @@ groups
 items
 (
 )
-        
 if
 c
 >
 =
-BugbugLoader
-.
-CONFIDENCE_THRESHOLD
+threshold
     
 }
     

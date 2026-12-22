@@ -120,17 +120,15 @@ CT_MEDIUM
     
 CT_VERY_HIGH
     
-CT_VERY_LOW
-    
 SUPPORTED_PROJECTS
     
 BugbugTimeoutException
     
-PushDataUnavailable
-    
 get_confidence_threshold
     
 get_push_schedules
+    
+get_selection_parameters
 )
 from
 gecko_taskgraph
@@ -789,77 +787,54 @@ max_tasks
 10
 }
 )
-register_strategy
-(
-    
-"
-bugbug
--
-reduced
--
-manifests
--
-fallback
--
-low
-"
-args
-=
-(
-CT_LOW
-False
-True
-FALLBACK
-)
-)
-register_strategy
-(
-    
-"
-bugbug
--
-reduced
--
-manifests
--
-fallback
-"
-args
-=
-(
-CT_MEDIUM
-False
-True
-FALLBACK
-)
-)
-register_strategy
-(
-    
-"
-bugbug
--
-reduced
--
-manifests
--
-fallback
--
-last
--
-10
--
+#
+Uses
+the
+confidence
+threshold
+and
+number
+of
 pushes
-"
+in
+the
+taskgraph
+parameters
+#
+like
+the
+manifest
+loader
+so
+that
+the
+manifests
+it
+selects
+are
+in
+the
+tasks
+.
+register_strategy
+(
     
+"
+bugbug
+-
+reduced
+-
+manifests
+-
+fallback
+"
 args
 =
 (
-CT_VERY_LOW
+None
 False
 True
 FALLBACK
-10
 )
 )
 class
@@ -914,6 +889,26 @@ task
 to
 be
 scheduled
+or
+None
+to
+use
+the
+            
+ones
+of
+the
+bugbug_confidence_threshold
+and
+bugbug_num_pushes
+            
+taskgraph
+parameters
+(
+instead
+of
+num_pushes
+)
 .
         
 tasks_only
@@ -1213,6 +1208,54 @@ timedout
 False
     
 def
+_get_selection_parameters
+(
+self
+params
+)
+:
+        
+"
+"
+"
+Return
+the
+confidence
+threshold
+and
+number
+of
+pushes
+to
+use
+.
+"
+"
+"
+        
+if
+self
+.
+confidence_threshold
+is
+None
+:
+            
+return
+get_selection_parameters
+(
+params
+)
+        
+return
+self
+.
+confidence_threshold
+self
+.
+num_pushes
+    
+def
 _get_data
 (
 self
@@ -1238,12 +1281,20 @@ consider
 "
 "
         
+_
+num_pushes
+=
+self
+.
+_get_selection_parameters
+(
+params
+)
+        
 return
 get_push_schedules
 (
 params
-self
-.
 num_pushes
 )
     
@@ -1252,6 +1303,7 @@ _get_selectable_groups
 (
 self
 data
+confidence_threshold
 )
 :
         
@@ -1301,8 +1353,6 @@ data
 "
 groups
 "
-self
-.
 confidence_threshold
         
 )
@@ -1515,6 +1565,7 @@ _store_importance
 data
 test_manifests
 importance
+confidence_threshold
 )
 :
         
@@ -1530,6 +1581,32 @@ optimizers
 can
 access
 it
+.
+Manifests
+        
+selected
+at
+a
+threshold
+lower
+than
+the
+low
+one
+are
+at
+least
+of
+low
+        
+importance
+so
+that
+they
+run
+on
+some
+configuration
 .
 "
 "
@@ -1569,7 +1646,11 @@ in
 (
 CT_HIGH
 CT_MEDIUM
+min
+(
 CT_LOW
+confidence_threshold
+)
 )
         
 )
@@ -1718,7 +1799,6 @@ except
 (
 BugbugTimeoutException
 RetryError
-PushDataUnavailable
 )
 :
             
@@ -1747,6 +1827,16 @@ params
 importance
 )
         
+confidence_threshold
+_
+=
+self
+.
+_get_selection_parameters
+(
+params
+)
+        
 key
 =
 "
@@ -1765,15 +1855,11 @@ tasks_threshold
 =
 get_confidence_threshold
 (
-            
 data
 "
 tasks
 "
-self
-.
 confidence_threshold
-        
 )
         
 tasks
@@ -1956,7 +2042,10 @@ self
 .
 _get_selectable_groups
 (
+            
 data
+confidence_threshold
+        
 )
         
 confidences
@@ -2097,6 +2186,7 @@ _store_importance
 data
 test_manifests
 importance
+confidence_threshold
 )
         
 return
@@ -2220,6 +2310,16 @@ push
 return
 removed
         
+confidence_threshold
+_
+=
+self
+.
+_get_selection_parameters
+(
+params
+)
+        
 for
 label
 in
@@ -2232,6 +2332,7 @@ _store_importance
 (
                 
 data
+                
 graph
 .
 tasks
@@ -2245,10 +2346,13 @@ attributes
 test_manifests
 "
 ]
+                
 args
 [
 label
 ]
+                
+confidence_threshold
             
 )
         
@@ -2431,6 +2535,16 @@ them
 "
 "
         
+confidence_threshold
+_
+=
+self
+.
+_get_selection_parameters
+(
+params
+)
+        
 selectable_groups
 groups_threshold
 =
@@ -2438,7 +2552,10 @@ self
 .
 _get_selectable_groups
 (
+            
 data
+confidence_threshold
+        
 )
         
 selected_groups
