@@ -518,6 +518,17 @@ browser_about
 -
 devtools
 -
+toolbox_onboarding
+.
+js
+"
+]
+[
+"
+browser_about
+-
+devtools
+-
 toolbox_reload
 .
 js

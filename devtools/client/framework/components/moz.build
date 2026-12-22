@@ -76,6 +76,11 @@ MeatballMenu
 js
 "
 "
+OnboardingPage
+.
+js
+"
+"
 ToolboxController
 .
 js
