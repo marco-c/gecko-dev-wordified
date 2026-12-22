@@ -677,6 +677,15 @@ false
 }
 )
 }
+&
+keys_crvs
+=
+P
+-
+256
+P
+-
+384
 )
 ;
 const
