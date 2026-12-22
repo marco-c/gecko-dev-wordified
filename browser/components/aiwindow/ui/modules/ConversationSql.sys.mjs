@@ -320,6 +320,8 @@ conv_id
 =
 :
 conv_id
+RETURNING
+conv_id
 ;
 ;
 /
