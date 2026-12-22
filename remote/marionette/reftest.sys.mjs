@@ -5033,7 +5033,6 @@ capture
 canvas
 (
 win
-win
 .
 docShell
 .
