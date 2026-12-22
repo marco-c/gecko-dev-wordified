@@ -141,6 +141,18 @@ mozbuild
 dirutils
 import
 ensureParentDir
+try
+:
+    
+import
+psutil
+except
+Exception
+:
+    
+psutil
+=
+None
 MOZBUILD_METRICS_PATH
 =
 os
@@ -9375,20 +9387,6 @@ OSError
 :
         
 pass
-    
-try
-:
-        
-import
-psutil
-    
-except
-Exception
-:
-        
-psutil
-=
-None
     
 if
 psutil
