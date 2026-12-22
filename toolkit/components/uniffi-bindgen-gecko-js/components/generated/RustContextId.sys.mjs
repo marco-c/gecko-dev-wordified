@@ -664,12 +664,6 @@ creationTimestampS
 *
 param
 {
-boolean
-}
-runningInTestAutomation
-*
-param
-{
 ContextIdCallback
 }
 callback
@@ -685,7 +679,6 @@ init
 (
 initContextId
 creationTimestampS
-runningInTestAutomation
 callback
 )
 {
@@ -701,13 +694,6 @@ FfiConverterInt64
 checkType
 (
 creationTimestampS
-)
-;
-FfiConverterBoolean
-.
-checkType
-(
-runningInTestAutomation
 )
 ;
 FfiConverterTypeContextIdCallback
@@ -739,12 +725,6 @@ FfiConverterInt64
 lower
 (
 creationTimestampS
-)
-FfiConverterBoolean
-.
-lower
-(
-runningInTestAutomation
 )
 FfiConverterTypeContextIdCallback
 .

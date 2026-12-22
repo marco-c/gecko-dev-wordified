@@ -1140,11 +1140,6 @@ to_string
 (
 )
 0
-cfg
-!
-(
-test
-)
 Box
 :
 :
@@ -3446,7 +3441,6 @@ to_string
 (
 )
 0
-false
 Box
 :
 :
