@@ -5807,6 +5807,8 @@ a
 roiling
 cloud
 of
+"
+"
 vengeance
 .
 The
@@ -5820,6 +5822,8 @@ razed
 and
 they
 shall
+"
+"
 be
 scorched
 to
