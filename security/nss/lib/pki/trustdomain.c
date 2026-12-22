@@ -1384,6 +1384,9 @@ return
 NULL
 ;
 }
+(
+void
+)
 nssTrustDomain_GetCertsForSubjectFromCache
 (
 td

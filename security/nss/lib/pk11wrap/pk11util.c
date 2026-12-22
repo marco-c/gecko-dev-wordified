@@ -6048,10 +6048,10 @@ called
 /
 series
 =
-PK11_GetSlotSeries
-(
 slot
-)
+-
+>
+series
 ;
 present
 =
