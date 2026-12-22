@@ -595,7 +595,7 @@ win11
 -
 64
 -
-24h2
+25h2
 -
 source
 worker
@@ -700,7 +700,7 @@ win11
 -
 64
 -
-24h2
+25h2
 -
 source
 worker
@@ -754,6 +754,9 @@ on
 projects
 :
 [
+mozilla
+-
+central
 ]
 fetches
 :
@@ -784,7 +787,7 @@ win11
 -
 64
 -
-24h2
+25h2
 -
 source
 worker
@@ -836,6 +839,9 @@ on
 projects
 :
 [
+mozilla
+-
+central
 ]
 fetches
 :
@@ -889,7 +895,7 @@ win11
 -
 64
 -
-24h2
+25h2
 -
 source
 worker
@@ -943,6 +949,9 @@ on
 projects
 :
 [
+mozilla
+-
+central
 ]
 fetches
 :
