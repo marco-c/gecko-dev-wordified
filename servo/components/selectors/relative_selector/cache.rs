@@ -305,6 +305,7 @@ parser
 :
 {
 RelativeSelector
+RelativeSelectorAnchorMatchesFeaturelessHost
 SelectorKey
 }
 ;
@@ -424,6 +425,9 @@ OpaqueElement
 selector
 :
 SelectorKey
+featureless
+:
+RelativeSelectorAnchorMatchesFeaturelessHost
 }
 impl
 Key
@@ -447,6 +451,9 @@ RelativeSelector
 <
 Impl
 >
+featureless
+:
+RelativeSelectorAnchorMatchesFeaturelessHost
 )
 -
 >
@@ -467,6 +474,7 @@ selector
 .
 selector
 )
+featureless
 }
 }
 }
@@ -538,6 +546,9 @@ RelativeSelector
 <
 Impl
 >
+featureless
+:
+RelativeSelectorAnchorMatchesFeaturelessHost
 matched
 :
 RelativeSelectorCachedMatch
@@ -556,6 +567,7 @@ new
 (
 anchor
 selector
+featureless
 )
 matched
 )
@@ -597,6 +609,9 @@ RelativeSelector
 <
 Impl
 >
+featureless
+:
+RelativeSelectorAnchorMatchesFeaturelessHost
 )
 -
 >
@@ -619,6 +634,7 @@ new
 (
 element
 selector
+featureless
 )
 )
 .

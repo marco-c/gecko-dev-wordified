@@ -5872,6 +5872,7 @@ derive
 (
 Clone
 Copy
+Hash
 PartialEq
 Eq
 )
