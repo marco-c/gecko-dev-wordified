@@ -13337,7 +13337,7 @@ stub
 (
 GetOpenTabsTool
 "
-execute
+run
 "
 )
 .
