@@ -4888,6 +4888,14 @@ onToken
 =
 [
 aTokenCallback
+=
+std
+:
+:
+move
+(
+aTokenCallback
+)
 ]
 (
 nsCString
