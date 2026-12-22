@@ -3369,7 +3369,7 @@ is
 released
 .
 void
-DisposeArena
+RemoveArena
 (
 RefPtr
 <
@@ -3436,7 +3436,7 @@ Remove
 aArena
 )
 ;
-mNumOperationsDisposedArenas
+mNumOperationsRemovedArenas
 +
 =
 aArena
@@ -4116,11 +4116,11 @@ active
 /
 /
 +
-disposed
+removed
 arenas
 .
 uint64_t
-OperationsDisposedArenas
+OperationsRemovedArenas
 (
 )
 MOZ_REQUIRES
@@ -4129,7 +4129,7 @@ mLock
 )
 {
 return
-mNumOperationsDisposedArenas
+mNumOperationsRemovedArenas
 ;
 }
 /
@@ -4766,7 +4766,7 @@ been
 destroyed
 .
 uint64_t
-mNumOperationsDisposedArenas
+mNumOperationsRemovedArenas
 =
 0
 ;
@@ -29612,7 +29612,7 @@ num_operations
 =
 gArenas
 .
-OperationsDisposedArenas
+OperationsRemovedArenas
 (
 )
 ;
@@ -30542,7 +30542,7 @@ aArenaId
 ;
 gArenas
 .
-DisposeArena
+RemoveArena
 (
 arena
 )
