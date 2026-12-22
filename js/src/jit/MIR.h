@@ -4647,7 +4647,7 @@ const
 endif
 /
 /
-Also
+Used
 for
 LICM
 .
@@ -4700,7 +4700,7 @@ worthwhile
 .
 virtual
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -17700,7 +17700,7 @@ numActualArgs_
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -18354,7 +18354,7 @@ true
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -18590,7 +18590,7 @@ false
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -18778,7 +18778,7 @@ false
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -18979,7 +18979,7 @@ false
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -19226,7 +19226,7 @@ true
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -19463,7 +19463,7 @@ true
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -21567,7 +21567,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -22125,7 +22125,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -22339,7 +22339,7 @@ NumNonArgumentOperands
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -29046,7 +29046,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -29475,7 +29475,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -30070,7 +30070,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -32437,7 +32437,7 @@ isUnsigned
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -33127,7 +33127,7 @@ None
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -36393,7 +36393,7 @@ false
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -36721,7 +36721,7 @@ true
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -42003,7 +42003,7 @@ Float16
 #
 endif
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -42217,7 +42217,7 @@ ObjectFields
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -44062,7 +44062,7 @@ preserveWrapper_
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -45241,7 +45241,7 @@ toGetDOMProperty
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -45358,7 +45358,7 @@ res
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const

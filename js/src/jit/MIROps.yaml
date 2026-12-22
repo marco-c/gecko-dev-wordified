@@ -1520,7 +1520,7 @@ ObjectFields
 Element
 #
 #
-possibly_calls
+probably_calls
 #
 =
 =
@@ -1539,11 +1539,85 @@ possibly_calls
 #
 Defines
 if
-a
+an
 opcode
-can
-possibly
+is
+likely
+to
+generate
+a
 call
+on
+the
+fast
+path
+.
+This
+has
+minor
+#
+effects
+on
+LICM
+.
+When
+generate_lir
+is
+true
+this
+also
+sets
+the
+'
+isCall
+'
+flag
+on
+#
+the
+LIR
+op
+which
+implies
+that
+it
+will
+clobber
+all
+registers
+.
+The
+register
+#
+allocator
+will
+save
+and
+restore
+all
+live
+registers
+around
+the
+op
+.
+If
+an
+opcode
+#
+only
+generates
+a
+call
+on
+a
+rare
+fallback
+path
+this
+should
+be
+omitted
 .
 #
 -
@@ -1557,15 +1631,11 @@ default
 no
 code
 generated
-opcode
-does
-not
-call
 #
 -
 true
 :
-possiblyCalls
+probablyCalls
 returns
 true
 #
@@ -2715,7 +2785,7 @@ alias_set
 store
 :
 ExceptionState
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -2738,7 +2808,7 @@ alias_set
 store
 :
 ExceptionState
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -2851,7 +2921,7 @@ alias_set
 store
 :
 ExceptionState
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -2908,7 +2978,7 @@ Object
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -2962,7 +3032,7 @@ Object
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -2981,7 +3051,7 @@ JSObject
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 -
@@ -2997,7 +3067,7 @@ JSObject
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 -
@@ -3018,7 +3088,7 @@ JSObject
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3045,7 +3115,7 @@ JSObject
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3219,7 +3289,7 @@ Value
 result_type
 :
 None
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3243,7 +3313,7 @@ name
 :
 PropertyName
 *
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3264,7 +3334,7 @@ Value
 value
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3889,7 +3959,7 @@ alias_set
 load
 :
 Any
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -3925,7 +3995,7 @@ Object
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 can_recover
@@ -4353,7 +4423,7 @@ Shape
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -5678,7 +5748,7 @@ Value
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -5701,7 +5771,7 @@ uint32_t
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -5880,7 +5950,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 can_recover
@@ -7025,7 +7095,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7753,7 +7823,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7796,7 +7866,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7839,7 +7909,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7882,7 +7952,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7925,7 +7995,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -7951,7 +8021,7 @@ String
 movable
 :
 true
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -8021,7 +8091,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8062,7 +8132,7 @@ if_operands_equal
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8083,7 +8153,7 @@ String
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 #
@@ -8140,7 +8210,7 @@ Object
 folds_to
 :
 custom
-possibly_calls
+probably_calls
 :
 true
 #
@@ -8466,7 +8536,7 @@ alias_set
 store
 :
 ExceptionState
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8502,7 +8572,7 @@ alias_set
 store
 :
 ExceptionState
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8552,7 +8622,7 @@ bool
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -8576,7 +8646,7 @@ Int32
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8618,7 +8688,7 @@ Int32
 result_type
 :
 Int32
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8690,7 +8760,7 @@ String
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8711,7 +8781,7 @@ String
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8732,7 +8802,7 @@ String
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 -
@@ -8870,7 +8940,7 @@ JSObject
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8896,7 +8966,7 @@ ImportPhase
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -8936,7 +9006,7 @@ uint8_t
 result_type
 :
 None
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -10087,7 +10157,7 @@ store
 :
 -
 UnboxedElement
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -10148,7 +10218,7 @@ store
 :
 -
 UnboxedElement
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -10577,7 +10647,7 @@ Heap
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -10629,7 +10699,7 @@ Heap
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -10681,7 +10751,7 @@ Object
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 #
@@ -10787,7 +10857,7 @@ String
 result_type
 :
 String
-possibly_calls
+probably_calls
 :
 true
 folds_to
@@ -10872,7 +10942,7 @@ Shape
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12019,7 +12089,7 @@ jsid
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12043,7 +12113,7 @@ Value
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12069,7 +12139,7 @@ bool
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 -
@@ -12092,7 +12162,7 @@ jsid
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12121,7 +12191,7 @@ arguments
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12144,7 +12214,7 @@ arguments
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12191,7 +12261,7 @@ instruction
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 congruent_to
@@ -12233,7 +12303,7 @@ Value
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12297,7 +12367,7 @@ ObjectFields
 FixedSlot
 -
 DynamicSlot
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12327,7 +12397,7 @@ true
 folds_to
 :
 custom
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12366,7 +12436,7 @@ PropertyKey
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -12442,7 +12512,7 @@ ObjectFields
 FixedSlot
 -
 DynamicSlot
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -13742,7 +13812,7 @@ uint32_t
 preserveWrapper
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -13816,7 +13886,7 @@ PropertyName
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -13842,7 +13912,7 @@ PropertyName
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -13869,7 +13939,7 @@ bool
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -13895,7 +13965,7 @@ bool
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -13928,7 +13998,7 @@ arguments
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 -
@@ -13955,7 +14025,7 @@ setterRealm
 :
 Realm
 *
-possibly_calls
+probably_calls
 :
 true
 -
@@ -14027,7 +14097,7 @@ Value
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -14685,7 +14755,7 @@ arguments
 completionKind
 :
 uint8_t
-possibly_calls
+probably_calls
 :
 true
 -
@@ -14795,7 +14865,7 @@ JSOffThreadAtom
 result_type
 :
 Symbol
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -15162,7 +15232,7 @@ Shape
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -15749,7 +15819,7 @@ true
 congruent_to
 :
 if_operands_equal
-possibly_calls
+probably_calls
 :
 true
 #
@@ -15860,7 +15930,7 @@ Value
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -15881,7 +15951,7 @@ Object
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -15907,7 +15977,7 @@ int32_t
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16123,7 +16193,7 @@ Value
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16144,7 +16214,7 @@ Object
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16162,7 +16232,7 @@ Value
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16385,7 +16455,7 @@ Value
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16538,7 +16608,7 @@ null
 guard
 :
 true
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16559,7 +16629,7 @@ Value
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -16674,7 +16744,7 @@ BuiltinObjectKind
 result_type
 :
 Object
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -17105,7 +17175,7 @@ true
 movable
 :
 true
-possibly_calls
+probably_calls
 :
 true
 congruent_to
@@ -17459,7 +17529,7 @@ arguments
 strict
 :
 bool
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -17499,7 +17569,7 @@ Int32
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -17520,7 +17590,7 @@ Int32
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -17544,7 +17614,7 @@ Value
 result_type
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -17592,7 +17662,7 @@ true
 congruent_to
 :
 if_operands_equal
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -17634,7 +17704,7 @@ true
 congruent_to
 :
 if_operands_equal
-possibly_calls
+probably_calls
 :
 true
 folds_to
@@ -17673,7 +17743,7 @@ true
 congruent_to
 :
 if_operands_equal
-possibly_calls
+probably_calls
 :
 true
 folds_to
@@ -18132,7 +18202,7 @@ alias_set
 load
 :
 MapOrSetHashTable
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18153,7 +18223,7 @@ Value
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18171,7 +18241,7 @@ Object
 key
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18334,7 +18404,7 @@ alias_set
 load
 :
 MapOrSetHashTable
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18471,7 +18541,7 @@ alias_set
 load
 :
 MapOrSetHashTable
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18492,7 +18562,7 @@ Value
 result_type
 :
 Boolean
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18513,7 +18583,7 @@ Value
 value
 :
 Value
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18610,7 +18680,7 @@ true
 #
 ifdef
 JS_CODEGEN_X86
-possibly_calls
+probably_calls
 :
 true
 lir_temps
@@ -18652,7 +18722,7 @@ true
 #
 ifdef
 JS_CODEGEN_X86
-possibly_calls
+probably_calls
 :
 true
 #
@@ -18685,7 +18755,7 @@ MapOrSetHashTable
 movable
 :
 false
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18836,7 +18906,7 @@ Double
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18926,7 +18996,7 @@ none
 folds_to
 :
 custom
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -18989,7 +19059,7 @@ DateParse
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -19022,7 +19092,7 @@ DateParse
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -19055,7 +19125,7 @@ DateParse
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -19088,7 +19158,7 @@ DateParse
 alias_set
 :
 none
-possibly_calls
+probably_calls
 :
 true
 generate_lir
@@ -20273,7 +20343,7 @@ CallSiteDesc
 type_policy
 :
 none
-possibly_calls
+probably_calls
 :
 true
 alias_set
@@ -21324,7 +21394,7 @@ arguments
 hint
 :
 uint8_t
-possibly_calls
+probably_calls
 :
 true
 generate_lir

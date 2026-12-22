@@ -334,13 +334,13 @@ instruction
 in
 the
 loop
-possiblyCalls
+probablyCalls
 (
 )
 .
 static
 bool
-LoopContainsPossibleCall
+LoopContainsProbableCall
 (
 MIRGraph
 &
@@ -430,7 +430,7 @@ if
 ins
 -
 >
-possiblyCalls
+probablyCalls
 (
 )
 )
@@ -442,7 +442,7 @@ JitSpew
 (
 JitSpew_LICM
 "
-Possible
+Probable
 call
 found
 at
@@ -2071,7 +2071,7 @@ hoisting
 bool
 hasCalls
 =
-LoopContainsPossibleCall
+LoopContainsProbableCall
 (
 graph
 header

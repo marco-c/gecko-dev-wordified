@@ -1409,7 +1409,7 @@ alias_set
     
 might_alias
     
-possibly_calls
+probably_calls
     
 compute_range
     
@@ -3098,11 +3098,11 @@ n
 "
     
 if
-possibly_calls
+probably_calls
 :
         
 if
-possibly_calls
+probably_calls
 =
 =
 "
@@ -3115,7 +3115,7 @@ code
 =
 "
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -3133,7 +3133,7 @@ code
 =
 "
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -4198,20 +4198,20 @@ custom
 "
 )
             
-possibly_calls
+probably_calls
 =
 op
 .
 get
 (
 "
-possibly_calls
+probably_calls
 "
 None
 )
             
 assert
-possibly_calls
+probably_calls
 in
 (
 None
@@ -4592,7 +4592,7 @@ alias_set
                 
 might_alias
                 
-possibly_calls
+probably_calls
                 
 compute_range
                 

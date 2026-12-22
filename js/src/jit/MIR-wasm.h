@@ -9640,7 +9640,7 @@ prePadBlock
 )
 ;
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -9839,7 +9839,7 @@ stackArgAreaSizeUnaligned
 )
 ;
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -9957,7 +9957,7 @@ nullptr
 )
 ;
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -10631,7 +10631,7 @@ toWasmStackResultArea
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
@@ -13086,7 +13086,7 @@ funcExport_
 ;
 }
 bool
-possiblyCalls
+probablyCalls
 (
 )
 const
