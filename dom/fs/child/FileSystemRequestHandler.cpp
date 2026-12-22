@@ -3139,8 +3139,6 @@ const
 FileSystemEntryMetadata
 &
 aFile
-bool
-aLive
 RefPtr
 <
 Promise
@@ -3245,7 +3243,6 @@ aFile
 entryId
 (
 )
-aLive
 )
 onResolve
 =

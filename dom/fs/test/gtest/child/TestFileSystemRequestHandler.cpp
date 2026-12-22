@@ -1702,12 +1702,6 @@ GetFile
 (
 mManager
 mEntry
-/
-*
-aLive
-*
-/
-false
 promise
 IgnoredErrorResult
 (
@@ -1767,12 +1761,6 @@ GetFile
 (
 mManager
 mEntry
-/
-*
-aLive
-*
-/
-false
 GetSimplePromise
 (
 )

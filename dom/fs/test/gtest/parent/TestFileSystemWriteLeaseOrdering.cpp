@@ -2546,12 +2546,6 @@ RecvGetFile
 (
 {
 file
-/
-*
-live
-*
-/
-false
 }
 [
 done
