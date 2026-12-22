@@ -523,6 +523,8 @@ EntryId
 aEntryId
 bool
 aCreate
+bool
+aLive
 )
 ;
 RefPtr

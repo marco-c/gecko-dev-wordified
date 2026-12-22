@@ -493,6 +493,8 @@ const
 FileSystemEntryMetadata
 &
 aFile
+bool
+aLive
 RefPtr
 <
 Promise
