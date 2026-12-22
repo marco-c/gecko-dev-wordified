@@ -171,7 +171,7 @@ div
 >
 async
 function
-testManyShowEvents
+testCSSVisibilityChange
 (
 browser
 )

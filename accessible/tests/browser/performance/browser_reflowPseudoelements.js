@@ -122,7 +122,7 @@ style
 >
 async
 function
-testRemoveManySpellingErrors
+testReflowPseudoelements
 (
 browser
 )

@@ -83,7 +83,7 @@ addAccessibleTask
 (
 async
 function
-testManyShowEvents
+testAddManyIds
 (
 browser
 )
