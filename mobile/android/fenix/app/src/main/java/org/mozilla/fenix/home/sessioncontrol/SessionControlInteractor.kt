@@ -2272,4 +2272,16 @@ handleSportsWidgetGetStartedClicked
 (
 )
 }
+override
+fun
+onSportsWidgetOnboardingCloseClicked
+(
+)
+{
+sportsWidgetController
+.
+handleSportsWidgetOnboardingCloseClicked
+(
+)
+}
 }

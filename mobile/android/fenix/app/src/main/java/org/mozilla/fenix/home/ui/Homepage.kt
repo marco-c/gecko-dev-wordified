@@ -2230,6 +2230,12 @@ interactor
 :
 :
 onSportsWidgetGetStartedClicked
+onOnboardingCloseClicked
+=
+interactor
+:
+:
+onSportsWidgetOnboardingCloseClicked
 )
 }
 MaybeAddSetupChecklist
