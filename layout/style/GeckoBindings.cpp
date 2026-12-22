@@ -3663,6 +3663,11 @@ UpdateAnimationsTasks
 CSSTransitions
 )
 {
+MOZ_ASSERT
+(
+aOldComputedData
+)
+;
 presContext
 -
 >
@@ -3682,6 +3687,7 @@ Element
 element
 )
 pseudoRequest
+*
 aOldComputedData
 *
 aComputedData

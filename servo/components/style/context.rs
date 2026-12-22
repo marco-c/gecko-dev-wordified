@@ -3443,9 +3443,7 @@ of
 its
 Keyframe
 .
-May
-be
-None
+Required
 if
 |
 tasks
@@ -3455,16 +3453,6 @@ includes
 /
 /
 CSSTransitions
-only
-to
-check
-whether
-to
-terminate
-for
-display
-:
-none
 .
 before_change_style
 :
