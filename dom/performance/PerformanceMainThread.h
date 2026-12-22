@@ -72,6 +72,13 @@ h
 #
 include
 "
+PaintTimingInfo
+.
+h
+"
+#
+include
+"
 Performance
 .
 h
@@ -250,8 +257,11 @@ mPaintedRegionArea
 nsString
 mIdentifier
 ;
-TimeStamp
-mFirstRenderTime
+RefPtr
+<
+PaintTimingInfo
+>
+mFirstPaintTimingInfo
 ;
 RefPtr
 <

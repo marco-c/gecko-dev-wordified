@@ -17858,7 +17858,7 @@ contentful
 paint
 "
 _ns
-nowTime
+mPaintTimingInfo
 )
 ;
 perf

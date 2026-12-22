@@ -224,6 +224,11 @@ LargestContentfulPaint
 cpp
 "
 "
+PaintTimingInfo
+.
+cpp
+"
+"
 Performance
 .
 cpp
