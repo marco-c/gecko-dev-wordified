@@ -291,6 +291,10 @@ base
 -
 linux64
 -
+mozmake
+-
+linux64
+-
 dump_syms
 -
 linux64
@@ -516,6 +520,10 @@ base
 -
 linux64
 -
+mozmake
+-
+linux64
+-
 dump_syms
 -
 linux64
@@ -734,6 +742,10 @@ linux64
 cbindgen
 -
 base
+-
+linux64
+-
+mozmake
 -
 linux64
 -
@@ -960,6 +972,10 @@ linux64
 cbindgen
 -
 base
+-
+linux64
+-
+mozmake
 -
 linux64
 -

@@ -253,6 +253,10 @@ fetches
 toolchain
 :
 -
+linux64
+-
+mozmake
+-
 terser
 tasks
 :
