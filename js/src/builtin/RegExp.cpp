@@ -12325,13 +12325,7 @@ Bug
 bool
 useCache
 =
-JS
-:
-:
-Prefs
-:
-:
-experimental_regexp_global_mode_cache
+IsRegExpGlobalModeCacheEnabled
 (
 )
 &
@@ -12539,6 +12533,8 @@ HandleString
 input
 int32_t
 lastIndex
+bool
+useGlobalModeCache
 int32_t
 *
 result
@@ -12588,7 +12584,7 @@ cx
 regexp
 input
 lastIndex
-false
+useGlobalModeCache
 result
 )
 ;
