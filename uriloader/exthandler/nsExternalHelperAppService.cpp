@@ -3059,6 +3059,12 @@ htm
 "
 }
 {
+TEXT_HTML
+"
+shtml
+"
+}
+{
 IMAGE_GIF
 "
 gif
