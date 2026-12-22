@@ -75,6 +75,11 @@ globals
 globals
 .
 node
+sourceType
+:
+"
+module
+"
 }
 }
 ]
