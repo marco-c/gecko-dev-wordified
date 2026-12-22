@@ -166,6 +166,10 @@ AcornPaddingRule
 (
 config
 )
+AcornSpacingRule
+(
+config
+)
 AcornThemeUsageRule
 (
 config
