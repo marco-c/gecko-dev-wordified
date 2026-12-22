@@ -288,6 +288,15 @@ mozilla
 .
 gecko
 .
+CrashReport
+;
+import
+org
+.
+mozilla
+.
+gecko
+.
 GeckoAppShell
 ;
 import

@@ -272,6 +272,15 @@ mozilla
 .
 gecko
 .
+CrashReport
+;
+import
+org
+.
+mozilla
+.
+gecko
+.
 util
 .
 ProxySelector
