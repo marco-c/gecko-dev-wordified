@@ -889,6 +889,40 @@ method_name
 }
     
 def
+_log_test_end
+(
+self
+test
+status
+*
+*
+kwargs
+)
+:
+        
+self
+.
+logger
+.
+test_end
+(
+test
+.
+id
+(
+)
+status
+group
+=
+self
+.
+group
+*
+*
+kwargs
+)
+    
+def
 addError
 (
 self
@@ -941,16 +975,10 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
             
 test
-.
-id
-(
-)
             
 "
 ERROR
@@ -984,12 +1012,6 @@ test
 extra
 =
 extra
-            
-group
-=
-self
-.
-group
         
 )
     
@@ -1028,16 +1050,10 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
             
 test
-.
-id
-(
-)
             
 "
 FAIL
@@ -1071,12 +1087,6 @@ test
 extra
 =
 extra
-            
-group
-=
-self
-.
-group
         
 )
     
@@ -1099,16 +1109,9 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
-            
 test
-.
-id
-(
-)
 "
 PASS
 "
@@ -1120,12 +1123,6 @@ PASS
 extra
 =
 extra
-group
-=
-self
-.
-group
-        
 )
     
 def
@@ -1163,16 +1160,10 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
             
 test
-.
-id
-(
-)
             
 "
 FAIL
@@ -1206,12 +1197,6 @@ test
 extra
 =
 extra
-            
-group
-=
-self
-.
-group
         
 )
     
@@ -1249,16 +1234,9 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
-            
 test
-.
-id
-(
-)
 "
 PASS
 "
@@ -1270,12 +1248,6 @@ FAIL
 extra
 =
 extra
-group
-=
-self
-.
-group
-        
 )
     
 def
@@ -1313,41 +1285,23 @@ test
         
 self
 .
-logger
-.
-test_end
+_log_test_end
 (
-            
 test
-.
-id
-(
-)
-            
 "
 SKIP
 "
-            
 message
 =
 reason
-            
 expected
 =
 "
 PASS
 "
-            
 extra
 =
 extra
-            
-group
-=
-self
-.
-group
-        
 )
 class
 StructuredTestRunner
