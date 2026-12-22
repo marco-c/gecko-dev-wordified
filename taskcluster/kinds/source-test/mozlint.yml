@@ -2233,9 +2233,6 @@ js
 (
 TSC
 )
-tier
-:
-2
 run
 :
 using
