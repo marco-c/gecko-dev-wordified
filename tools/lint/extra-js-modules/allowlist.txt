@@ -3489,17 +3489,6 @@ toolkit
 /
 components
 /
-mozprotocol
-/
-MozProtocolHandler
-.
-sys
-.
-mjs
-toolkit
-/
-components
-/
 narrate
 /
 NarrateControls
