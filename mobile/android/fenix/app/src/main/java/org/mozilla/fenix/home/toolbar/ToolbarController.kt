@@ -188,8 +188,15 @@ Events
 .
 SearchBarTappedExtra
 (
+source
+=
 "
 HOME
+"
+placement
+=
+"
+middle
 "
 )
 )

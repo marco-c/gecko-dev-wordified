@@ -2290,8 +2290,15 @@ Events
 .
 SearchBarTappedExtra
 (
+source
+=
 "
 HOME
+"
+placement
+=
+"
+toolbar
 "
 )
 )

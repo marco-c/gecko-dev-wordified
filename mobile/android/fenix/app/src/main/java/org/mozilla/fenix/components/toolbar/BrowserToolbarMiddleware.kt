@@ -3841,6 +3841,8 @@ Events
 .
 SearchBarTappedExtra
 (
+source
+=
 "
 BROWSER
 "
