@@ -1693,6 +1693,7 @@ if
 PushNameOrDescriptionChangeToRelations
 (
 target
+nullptr
 RelationType
 :
 :
@@ -1703,6 +1704,7 @@ LABEL_FOR
 PushNameOrDescriptionChangeToRelations
 (
 target
+nullptr
 RelationType
 :
 :
