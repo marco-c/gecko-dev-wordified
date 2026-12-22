@@ -509,13 +509,9 @@ val
 mimeType
 =
 "
-text
+*
 /
-comma
--
-separated
--
-values
+*
 "
 override
 suspend
