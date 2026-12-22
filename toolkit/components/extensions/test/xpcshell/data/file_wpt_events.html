@@ -130,6 +130,9 @@ data
 )
 }
 ;
+let
+timeoutId
+;
 window
 .
 subscribe
@@ -244,6 +247,13 @@ events
 explicit
 timeout
 .
+clearTimeout
+(
+timeoutId
+)
+;
+timeoutId
+=
 setTimeout
 (
 (
