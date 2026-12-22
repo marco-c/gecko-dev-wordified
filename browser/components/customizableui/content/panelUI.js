@@ -2163,7 +2163,7 @@ aEvent
 {
 this
 .
-_ensureShortcutsShown
+ensureShortcutsShown
 (
 )
 ;
@@ -3927,7 +3927,7 @@ return
 }
 this
 .
-_ensureShortcutsShown
+ensureShortcutsShown
 (
 viewNode
 )
@@ -8510,7 +8510,7 @@ iconAnchor
 candidate
 ;
 }
-_ensureShortcutsShown
+ensureShortcutsShown
 (
 view
 =

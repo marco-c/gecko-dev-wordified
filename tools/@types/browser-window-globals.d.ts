@@ -906,7 +906,7 @@ Promise
 void
 >
 ;
-_ensureShortcutsShown
+ensureShortcutsShown
 (
 view
 ?
