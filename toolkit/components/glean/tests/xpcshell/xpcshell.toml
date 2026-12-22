@@ -8,13 +8,6 @@ appdir
 "
 browser
 "
-head
-=
-"
-head
-.
-js
-"
 [
 "
 test_AttributionDistribution
@@ -615,9 +608,6 @@ js
 head
 =
 "
-head
-.
-js
 head_ProfilerMarkers
 .
 js
@@ -632,9 +622,6 @@ js
 head
 =
 "
-head
-.
-js
 head_ProfilerMarkers
 .
 js
