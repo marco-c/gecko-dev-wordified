@@ -42,15 +42,6 @@ mjs
 "
 lib
 /
-ExternalComponentsFeed
-.
-sys
-.
-mjs
-"
-"
-lib
-/
 NewTabAttributionService
 .
 sys
