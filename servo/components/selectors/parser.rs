@@ -5811,6 +5811,7 @@ enum
 ScopeMatchesFeaturelessHost
 {
 No
+Maybe
 Yes
 }
 impl
@@ -5873,6 +5874,7 @@ derive
 Clone
 Copy
 Hash
+Default
 PartialEq
 Eq
 )
@@ -5881,6 +5883,10 @@ pub
 enum
 RelativeSelectorAnchorMatchesFeaturelessHost
 {
+#
+[
+default
+]
 No
 Yes
 }

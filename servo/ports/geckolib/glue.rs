@@ -52950,7 +52950,11 @@ inherit_relative_selector_search_direction
 (
 element
 .
-parent_element
+as_node
+(
+)
+.
+parent_element_or_host
 (
 )
 element
@@ -53443,7 +53447,7 @@ inherit_relative_selector_search_direction
 (
 first_node
 .
-parent_element
+parent_element_or_host
 (
 )
 first_node
@@ -53735,7 +53739,11 @@ inherit_relative_selector_search_direction
 (
 element
 .
-parent_element
+as_node
+(
+)
+.
+parent_element_or_host
 (
 )
 prev_sibling
