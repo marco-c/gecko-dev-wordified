@@ -148,8 +148,6 @@ import
 collections
 .
 abc
-import
-sys
 from
 configparser
 import
@@ -833,25 +831,20 @@ kwargs
         
 except
 KeyError
+as
+e
 :
             
-exc_class
-exc
-tb
-=
-sys
-.
-exc_info
-(
-)
-            
 raise
-exc
-.
-with_traceback
+AttributeError
 (
-tb
+*
+e
+.
+args
 )
+from
+e
     
 return
 _
