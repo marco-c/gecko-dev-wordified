@@ -152,7 +152,7 @@ USVString
 decode
 (
 optional
-BufferSource
+AllowSharedBufferSource
 input
 optional
 TextDecodeOptions
