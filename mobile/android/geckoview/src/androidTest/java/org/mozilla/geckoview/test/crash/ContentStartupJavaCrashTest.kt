@@ -284,9 +284,9 @@ setEvalNextJavaException
 (
 GeckoRuntime
 .
-CRASHED_PROCESS_VISIBILITY_MAIN
+CRASHED_PROCESS_VISIBILITY_FOREGROUND_CHILD
 "
-main
+content
 "
 null
 "
