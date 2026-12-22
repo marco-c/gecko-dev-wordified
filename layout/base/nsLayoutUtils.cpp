@@ -51063,6 +51063,12 @@ imgWidth
 =
 kFallbackIntrinsicWidthInPixels
 ;
+result
+.
+mUsedFallbackWidth
+=
+true
+;
 }
 rv
 =
@@ -51166,6 +51172,12 @@ sizes
 imgHeight
 =
 kFallbackIntrinsicHeightInPixels
+;
+result
+.
+mUsedFallbackHeight
+=
+true
 ;
 }
 }
