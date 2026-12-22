@@ -4435,9 +4435,10 @@ annotations
 .
 jar
 dependsOn
-rootProject
-.
+"
+:
 verifyGleanVersion
+"
 }
 /
 /
