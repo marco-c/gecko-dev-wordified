@@ -146,6 +146,13 @@ MOZ_SRC_FILES
 =
 [
 "
+AccessService
+.
+sys
+.
+mjs
+"
+"
 AuthProvider
 .
 sys
@@ -203,6 +210,13 @@ mjs
 "
 "
 Message
+.
+sys
+.
+mjs
+"
+"
+MLPAErrors
 .
 sys
 .
