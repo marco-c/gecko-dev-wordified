@@ -93,6 +93,8 @@ build
 -
 linux64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -133,6 +135,8 @@ build
 -
 linux64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -172,6 +176,10 @@ new
 build
 -
 macosx64
+-
+x64
+-
+shippable
 -
 reproduced
 /
@@ -215,6 +223,10 @@ build
 -
 macosx64
 -
+x64
+-
+shippable
+-
 reproduced
 /
 opt
@@ -262,6 +274,8 @@ build
 macosx64
 -
 aarch64
+-
+shippable
 -
 reproduced
 /
@@ -310,6 +324,8 @@ build
 macosx64
 -
 aarch64
+-
+shippable
 -
 reproduced
 /
@@ -365,6 +381,8 @@ build
 android
 -
 arm
+-
+shippable
 -
 reproduced
 /
@@ -436,6 +454,8 @@ build
 android
 -
 arm
+-
+shippable
 -
 reproduced
 /
@@ -595,6 +615,8 @@ android
 -
 aarch64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -665,6 +687,8 @@ build
 android
 -
 aarch64
+-
+shippable
 -
 reproduced
 /
@@ -798,6 +822,8 @@ android
 -
 x86_64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -868,6 +894,8 @@ build
 android
 -
 x86_64
+-
+shippable
 -
 reproduced
 /
@@ -1001,6 +1029,8 @@ build
 -
 linux64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -1038,6 +1068,10 @@ new
 build
 -
 macosx64
+-
+x64
+-
+shippable
 -
 reproduced
 /
@@ -1085,6 +1119,8 @@ macosx64
 -
 aarch64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -1130,6 +1166,8 @@ build
 android
 -
 arm
+-
+shippable
 -
 reproduced
 /
@@ -1177,6 +1215,8 @@ android
 -
 aarch64
 -
+shippable
+-
 reproduced
 /
 opt
@@ -1222,6 +1262,8 @@ build
 android
 -
 x86_64
+-
+shippable
 -
 reproduced
 /
