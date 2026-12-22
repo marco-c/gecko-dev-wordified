@@ -396,13 +396,6 @@ address
 args
 .
 address
-isPerDeviceSyncCopyEnabled
-=
-requireComponents
-.
-settings
-.
-syncPerDeviceEnabled
 )
 )
 {

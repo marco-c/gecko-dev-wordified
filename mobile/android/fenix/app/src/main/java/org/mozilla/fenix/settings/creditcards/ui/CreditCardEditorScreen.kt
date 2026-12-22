@@ -853,11 +853,6 @@ showDeleteDialog
 {
 DeleteCreditCardDialog
 (
-isPerDeviceSyncCopyEnabled
-=
-state
-.
-isPerDeviceSyncCopyEnabled
 onCancel
 =
 {

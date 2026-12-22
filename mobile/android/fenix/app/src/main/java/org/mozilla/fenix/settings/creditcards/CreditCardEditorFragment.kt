@@ -423,13 +423,6 @@ requireComponents
 settings
 .
 isCreditCardSecurityCodeEnabled
-isPerDeviceSyncCopyEnabled
-=
-requireComponents
-.
-settings
-.
-syncPerDeviceEnabled
 )
 middleware
 =
