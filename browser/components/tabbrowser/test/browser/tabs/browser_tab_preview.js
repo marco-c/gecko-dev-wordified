@@ -4938,11 +4938,6 @@ gBrowser
 removeAllTabsBut
 (
 initialTab
-{
-skipWarnAboutClosingTabs
-:
-true
-}
 )
 ;
 await
