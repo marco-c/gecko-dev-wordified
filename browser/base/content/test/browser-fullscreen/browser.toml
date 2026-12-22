@@ -637,6 +637,13 @@ Bug
 ]
 [
 "
+browser_fullscreen_urlbar_focused
+.
+js
+"
+]
+[
+"
 browser_fullscreen_warning
 .
 js
