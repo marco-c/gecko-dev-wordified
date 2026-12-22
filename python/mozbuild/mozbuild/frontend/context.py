@@ -5854,21 +5854,6 @@ flag_variables
 (
             
 (
-"
-LIBRARY_DEFINES
-"
-None
-(
-"
-WASM_CXXFLAGS
-"
-"
-WASM_CFLAGS
-"
-)
-)
-            
-(
                 
 "
 BASE_INCLUDES
@@ -6046,30 +6031,6 @@ WASM_CFLAGS
 "
 )
             
-)
-            
-(
-"
-MOZBUILD_CFLAGS
-"
-None
-(
-"
-WASM_CFLAGS
-"
-)
-)
-            
-(
-"
-MOZBUILD_CXXFLAGS
-"
-None
-(
-"
-WASM_CXXFLAGS
-"
-)
 )
             
 (
