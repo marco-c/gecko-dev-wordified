@@ -729,7 +729,12 @@ kind
 )
 const
 ;
-void
+[
+[
+nodiscard
+]
+]
+bool
 adjustTruncatedInputs
 (
 MDefinition
