@@ -203,7 +203,9 @@ block
 ;
 margin
 -
-left
+inline
+-
+start
 :
 5ch
 ;
@@ -249,7 +251,9 @@ width
 ;
 margin
 -
-left
+inline
+-
+start
 :
 -
 5ch
@@ -258,7 +262,7 @@ text
 -
 align
 :
-right
+end
 ;
 color
 :

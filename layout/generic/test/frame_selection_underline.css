@@ -146,7 +146,9 @@ decoration
 {
 margin
 -
-left
+inline
+-
+start
 :
 0
 .
@@ -237,7 +239,11 @@ span
 #
 leftspacer
 {
-left
+inset
+-
+inline
+-
+start
 :
 0
 .
@@ -248,7 +254,11 @@ span
 #
 rightspacer
 {
-right
+inset
+-
+inline
+-
+end
 :
 0
 ;
