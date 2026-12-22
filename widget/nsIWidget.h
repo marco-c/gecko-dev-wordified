@@ -444,6 +444,9 @@ TOUCH_INJECT_MAX_POINTS
 /
 forward
 declarations
+struct
+JSContext
+;
 class
 nsIBidiKeyboard
 ;
@@ -13639,6 +13642,9 @@ AttachGtkIMEEmulator
 nsIGtkIMContextEmulator
 *
 aEmulator
+JSContext
+*
+aCx
 )
 {
 MOZ_ASSERT_UNREACHABLE

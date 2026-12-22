@@ -6755,6 +6755,9 @@ AttachGtkIMEEmulator
 nsIGtkIMContextEmulator
 *
 aEmulator
+JSContext
+*
+aCx
 nsIGtkIMETester
 *
 *
@@ -6823,6 +6826,7 @@ widget
 AttachGtkIMEEmulator
 (
 aEmulator
+aCx
 )
 ;
 if

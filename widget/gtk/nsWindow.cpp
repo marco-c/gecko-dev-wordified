@@ -48862,6 +48862,9 @@ AttachGtkIMEEmulator
 nsIGtkIMContextEmulator
 *
 aEmulator
+JSContext
+*
+aCx
 )
 {
 MOZ_ASSERT
@@ -48890,6 +48893,7 @@ AttachEmulator
 (
 *
 aEmulator
+aCx
 )
 ;
 }

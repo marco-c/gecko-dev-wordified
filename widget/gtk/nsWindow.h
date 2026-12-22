@@ -1946,6 +1946,9 @@ AttachGtkIMEEmulator
 nsIGtkIMContextEmulator
 *
 aEmulator
+JSContext
+*
+aCx
 )
 final
 ;

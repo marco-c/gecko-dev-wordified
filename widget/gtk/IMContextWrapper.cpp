@@ -25156,6 +25156,9 @@ AttachEmulator
 nsIGtkIMContextEmulator
 &
 aEmulator
+JSContext
+*
+aCx
 )
 {
 MOZ_ASSERT
@@ -25218,6 +25221,7 @@ mMultiContext
 ConnectEmulator
 (
 aEmulator
+aCx
 )
 ;
 if
@@ -25231,6 +25235,7 @@ mSimpleContext
 ConnectEmulator
 (
 aEmulator
+aCx
 )
 ;
 }

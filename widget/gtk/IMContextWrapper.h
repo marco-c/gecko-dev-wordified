@@ -1356,6 +1356,9 @@ AttachEmulator
 nsIGtkIMContextEmulator
 &
 aEmulator
+JSContext
+*
+aCx
 )
 ;
 void
