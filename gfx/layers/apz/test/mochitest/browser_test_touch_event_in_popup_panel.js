@@ -218,6 +218,14 @@ enabled
 "
 true
 ]
+[
+"
+ui
+.
+touchDeviceSupportPresent
+"
+1
+]
 ]
 }
 )
