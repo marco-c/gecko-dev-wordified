@@ -829,9 +829,13 @@ Modifier
 .
 height
 (
-4
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static50
 )
 )
 Text

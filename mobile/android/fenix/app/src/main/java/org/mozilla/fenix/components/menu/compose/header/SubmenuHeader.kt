@@ -532,9 +532,13 @@ Modifier
 .
 width
 (
-4
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static50
 )
 )
 Column

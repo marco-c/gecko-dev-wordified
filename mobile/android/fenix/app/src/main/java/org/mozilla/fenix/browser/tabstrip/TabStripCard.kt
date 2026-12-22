@@ -433,9 +433,13 @@ dp
 .
 padding
 (
-8
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static100
 )
 contentAlignment
 =

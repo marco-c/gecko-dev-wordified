@@ -1680,9 +1680,13 @@ Modifier
 .
 width
 (
-24
+FirefoxTheme
 .
-dp
+layout
+.
+space
+.
+static300
 )
 )
 IconButton
