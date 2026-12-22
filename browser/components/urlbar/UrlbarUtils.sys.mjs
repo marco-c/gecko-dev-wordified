@@ -11223,6 +11223,15 @@ string
 descriptionL10n
 :
 L10N_SCHEMA
+subtitle
+:
+{
+type
+:
+"
+string
+"
+}
 engine
 :
 {
