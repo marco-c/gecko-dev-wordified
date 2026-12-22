@@ -1080,6 +1080,17 @@ code
 offset
 )
 ;
+(
+inst
++
+kInstrSize
+)
+-
+>
+SetNop
+(
+)
+;
 DEBUG_PRINTF
 (
 "
