@@ -1768,6 +1768,11 @@ AV_FUNC_AVUTIL_ALL
 )
 AV_FUNC
 (
+av_opt_get
+AV_FUNC_AVUTIL_ALL
+)
+AV_FUNC
+(
 av_opt_set_double
 AV_FUNC_AVUTIL_ALL
 )
