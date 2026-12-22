@@ -4767,6 +4767,10 @@ destroyed
 .
 uint64_t
 mNumOperationsRemovedArenas
+MOZ_GUARDED_BY
+(
+mLock
+)
 =
 0
 ;
