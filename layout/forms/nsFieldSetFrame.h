@@ -79,6 +79,12 @@ h
 namespace
 mozilla
 {
+enum
+class
+PaintBorderFlags
+:
+uint8_t
+;
 class
 ScrollContainerFrame
 ;
@@ -265,9 +271,11 @@ override
 ImgDrawResult
 PaintBorder
 (
-nsDisplayListBuilder
-*
-aBuilder
+mozilla
+:
+:
+PaintBorderFlags
+aFlags
 gfxContext
 &
 aRenderingContext
