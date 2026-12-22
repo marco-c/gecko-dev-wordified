@@ -6035,6 +6035,12 @@ libs
 .
 androidx
 .
+navigationevent
+implementation
+libs
+.
+androidx
+.
 paging
 implementation
 libs
@@ -6449,6 +6455,14 @@ compose
 ui
 .
 test
+testImplementation
+libs
+.
+androidx
+.
+navigationevent
+.
+compose
 testImplementation
 libs
 .
