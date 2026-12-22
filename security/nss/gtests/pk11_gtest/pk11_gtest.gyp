@@ -277,6 +277,11 @@ pk11_keygen
 cc
 '
 '
+pk11_length_unittest
+.
+cc
+'
+'
 pk11_mldsa_unittest
 .
 cc

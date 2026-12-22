@@ -7802,10 +7802,11 @@ parsedTicket
 timestamp
 +
 (
+PRTime
+)
 ssl_ticket_lifetime
 *
 PR_USEC_PER_SEC
-)
 ;
 if
 (

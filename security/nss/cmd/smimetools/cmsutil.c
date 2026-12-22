@@ -8156,7 +8156,7 @@ signOptions
 .
 encryptionKeyPreferenceNick
 =
-strdup
+PORT_Strdup
 (
 optstate
 -
@@ -10132,6 +10132,13 @@ nickname
 )
 ;
 }
+PORT_Free
+(
+signOptions
+.
+encryptionKeyPreferenceNick
+)
+;
 if
 (
 (

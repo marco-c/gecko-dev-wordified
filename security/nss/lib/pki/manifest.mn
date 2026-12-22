@@ -140,11 +140,6 @@ c
 (
 NULL
 )
-#
-DEFINES
-=
--
-DDEBUG_CACHE
 REQUIRES
 =
 nspr

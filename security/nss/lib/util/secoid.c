@@ -12604,7 +12604,7 @@ ret
 SECOidData
 *
 )
-PL_HashTableLookup
+PL_HashTableLookupConst
 (
 dynOidHash
 key

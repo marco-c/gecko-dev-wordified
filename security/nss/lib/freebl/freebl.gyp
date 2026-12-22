@@ -4267,9 +4267,6 @@ mingw
 defines
 below
 '
-NSS_BEVAND_ARCFOUR
-'
-'
 MPI_AMD64
 '
 '
@@ -4776,9 +4773,6 @@ defines
 '
 :
 [
-'
-NSS_BEVAND_ARCFOUR
-'
 '
 MPI_AMD64
 '

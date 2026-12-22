@@ -1240,6 +1240,13 @@ restartTarget
 =
 NULL
 ;
+ss
+-
+>
+resumptionOutcome
+=
+ssl_resumption_outcome_unknown
+;
 /
 *
 *

@@ -12537,9 +12537,6 @@ tokenInfo
 ;
 return
 (
-slot
--
->
 tokenInfo
 .
 flags

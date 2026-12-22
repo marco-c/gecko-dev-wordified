@@ -507,6 +507,16 @@ PRBool
 enabled
 )
 ;
+SECStatus
+SSLInt_UpdateTrafficKeys
+(
+PRFileDesc
+*
+fd
+SSLSecretDirection
+dir
+)
+;
 #
 endif
 /
