@@ -74,7 +74,6 @@ schema
 {
 DashboardBuilder
 Panel
-TimeSeriesPanel
 }
 sql
 :
@@ -635,10 +634,10 @@ let
 mut
 p
 =
-TimeSeriesPanel
+Panel
 :
 :
-new_grouped
+new_grouped_timeseries
 (
 application
 .
@@ -728,8 +727,4 @@ true
 }
 }
 p
-.
-into
-(
-)
 }

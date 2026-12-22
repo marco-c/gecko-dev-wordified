@@ -67,3 +67,10 @@ crate
 mod
 error
 ;
+pub
+(
+crate
+)
+mod
+packaged
+;

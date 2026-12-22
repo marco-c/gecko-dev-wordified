@@ -21859,7 +21859,7 @@ UniFFIScaffolding
 .
 callSync
 (
-400
+403
 /
 /
 uniffi_search_fn_constructor_searchengineselector_new
@@ -21944,7 +21944,7 @@ UniFFIScaffolding
 .
 callSync
 (
-401
+404
 /
 /
 uniffi_search_fn_method_searchengineselector_filter_engine_configuration
@@ -22048,7 +22048,7 @@ UniFFIScaffolding
 .
 callSync
 (
-402
+405
 /
 /
 uniffi_search_fn_method_searchengineselector_filter_engine_configuration_v3
@@ -22119,7 +22119,7 @@ UniFFIScaffolding
 .
 callSync
 (
-403
+406
 /
 /
 uniffi_search_fn_method_searchengineselector_set_config_overrides
@@ -22237,7 +22237,7 @@ UniFFIScaffolding
 .
 callSync
 (
-404
+407
 /
 /
 uniffi_search_fn_method_searchengineselector_set_search_config
@@ -22355,7 +22355,7 @@ UniFFIScaffolding
 .
 callSync
 (
-405
+408
 /
 /
 uniffi_search_fn_method_searchengineselector_set_search_config_v3
@@ -22517,7 +22517,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-406
+409
 /
 /
 uniffi_search_fn_method_searchengineselector_use_remote_settings_server
@@ -22625,7 +22625,7 @@ UniFFIScaffolding
 .
 callSync
 (
-407
+410
 /
 /
 uniffi_search_fn_method_searchengineselector_use_remote_settings_server_v3

@@ -280,6 +280,11 @@ telemetry
 -
 submission
 "
+"
+telemetry
+-
+rust
+"
 ]
 }
 suggest
@@ -547,7 +552,7 @@ sym
 version
 =
 "
-71
+72
 "
 }
 mozilla
@@ -620,7 +625,7 @@ sym
 version
 =
 "
-71
+72
 "
 features
 =

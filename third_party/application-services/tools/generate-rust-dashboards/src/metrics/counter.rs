@@ -74,7 +74,6 @@ schema
 {
 DashboardBuilder
 Panel
-TimeSeriesPanel
 }
 sql
 :
@@ -523,10 +522,10 @@ default
 )
 }
 ;
-TimeSeriesPanel
+Panel
 :
 :
-new
+new_timeseries
 (
 application
 .
@@ -548,9 +547,5 @@ count
 /
 day
 "
-)
-.
-into
-(
 )
 }

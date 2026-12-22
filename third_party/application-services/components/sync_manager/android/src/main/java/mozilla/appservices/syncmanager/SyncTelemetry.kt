@@ -1623,7 +1623,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 /
@@ -1681,7 +1681,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -1704,7 +1704,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -1727,7 +1727,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -1750,7 +1750,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -1773,7 +1773,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches
@@ -1887,7 +1887,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 incoming
@@ -1910,7 +1910,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -1933,7 +1933,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -1956,7 +1956,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -1979,7 +1979,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -2002,7 +2002,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches
@@ -2055,6 +2055,10 @@ add
 problemInfo
 .
 count
+.
+toUInt
+(
+)
 )
 }
 }
@@ -2147,7 +2151,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 /
@@ -2205,7 +2209,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -2228,7 +2232,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -2251,7 +2255,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -2274,7 +2278,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -2297,7 +2301,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches
@@ -2411,7 +2415,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 /
@@ -2469,7 +2473,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -2492,7 +2496,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -2515,7 +2519,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -2538,7 +2542,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -2561,7 +2565,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches
@@ -2675,7 +2679,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 /
@@ -2733,7 +2737,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -2756,7 +2760,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -2779,7 +2783,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -2802,7 +2806,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -2825,7 +2829,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches
@@ -2939,7 +2943,7 @@ base
 .
 applied
 >
-0
+0U
 )
 {
 /
@@ -2997,7 +3001,7 @@ base
 .
 failedToApply
 >
-0
+0U
 )
 {
 incoming
@@ -3020,7 +3024,7 @@ base
 .
 reconciled
 >
-0
+0U
 )
 {
 incoming
@@ -3043,7 +3047,7 @@ base
 .
 uploaded
 >
-0
+0U
 )
 {
 outgoing
@@ -3066,7 +3070,7 @@ base
 .
 failedToUpload
 >
-0
+0U
 )
 {
 outgoing
@@ -3089,7 +3093,7 @@ base
 .
 outgoingBatches
 >
-0
+0U
 )
 {
 outgoingBatches

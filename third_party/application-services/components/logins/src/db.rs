@@ -8471,7 +8471,7 @@ add
 (
 local_deleted
 as
-i32
+u32
 )
 ;
 glean_metrics
@@ -8486,7 +8486,7 @@ add
 (
 mirror_deleted
 as
-i32
+u32
 )
 ;
 Ok

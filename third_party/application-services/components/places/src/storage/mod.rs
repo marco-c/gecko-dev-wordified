@@ -2000,7 +2000,7 @@ get_db_size
 1024
 )
 as
-i64
+u64
 )
 ;
 Ok

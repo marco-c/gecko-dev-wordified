@@ -48,7 +48,7 @@ glean
 version
 =
 "
-71
+72
 "
 optional
 =
@@ -62,7 +62,7 @@ sym
 version
 =
 "
-71
+72
 "
 }
 [
@@ -93,7 +93,7 @@ glean
 tag
 =
 "
-v71
+v72
 .
 0
 .

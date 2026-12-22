@@ -193,7 +193,7 @@ UniFFIScaffolding
 .
 callSync
 (
-73
+74
 /
 /
 uniffi_suggest_fn_func_raw_suggestion_url_matches
@@ -21997,7 +21997,7 @@ UniFFIScaffolding
 .
 callSync
 (
-408
+411
 /
 /
 uniffi_suggest_fn_constructor_suggeststore_new
@@ -22065,7 +22065,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-409
+412
 /
 /
 uniffi_suggest_fn_method_suggeststore_any_dismissed_suggestions
@@ -22124,7 +22124,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-410
+413
 /
 /
 uniffi_suggest_fn_method_suggeststore_clear
@@ -22177,7 +22177,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-411
+414
 /
 /
 uniffi_suggest_fn_method_suggeststore_clear_dismissed_suggestions
@@ -22292,7 +22292,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-412
+415
 /
 /
 uniffi_suggest_fn_method_suggeststore_dismiss_by_key
@@ -22379,7 +22379,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-413
+416
 /
 /
 uniffi_suggest_fn_method_suggeststore_dismiss_by_suggestion
@@ -22481,7 +22481,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-414
+417
 /
 /
 uniffi_suggest_fn_method_suggeststore_dismiss_suggestion
@@ -22582,7 +22582,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-415
+418
 /
 /
 uniffi_suggest_fn_method_suggeststore_fetch_geoname_alternates
@@ -22726,7 +22726,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-416
+419
 /
 /
 uniffi_suggest_fn_method_suggeststore_fetch_geonames
@@ -22811,7 +22811,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-417
+420
 /
 /
 uniffi_suggest_fn_method_suggeststore_fetch_global_config
@@ -22903,7 +22903,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-418
+421
 /
 /
 uniffi_suggest_fn_method_suggeststore_fetch_provider_config
@@ -22991,7 +22991,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-419
+422
 /
 /
 uniffi_suggest_fn_method_suggeststore_ingest
@@ -23111,7 +23111,7 @@ UniFFIScaffolding
 .
 callSync
 (
-420
+423
 /
 /
 uniffi_suggest_fn_method_suggeststore_interrupt
@@ -23240,7 +23240,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-421
+424
 /
 /
 uniffi_suggest_fn_method_suggeststore_is_dismissed_by_key
@@ -23371,7 +23371,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-422
+425
 /
 /
 uniffi_suggest_fn_method_suggeststore_is_dismissed_by_suggestion
@@ -23466,7 +23466,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-423
+426
 /
 /
 uniffi_suggest_fn_method_suggeststore_query
@@ -23553,7 +23553,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-424
+427
 /
 /
 uniffi_suggest_fn_method_suggeststore_query_with_metrics
@@ -24383,7 +24383,7 @@ UniFFIScaffolding
 .
 callSync
 (
-425
+428
 /
 /
 uniffi_suggest_fn_constructor_suggeststorebuilder_new
@@ -24426,7 +24426,7 @@ UniFFIScaffolding
 .
 callSync
 (
-426
+429
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_build
@@ -24513,7 +24513,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-427
+430
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_cache_path
@@ -24582,7 +24582,7 @@ UniFFIScaffolding
 .
 callSync
 (
-428
+431
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_data_path
@@ -24728,7 +24728,7 @@ UniFFIScaffolding
 .
 callSync
 (
-429
+432
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_load_extension
@@ -24803,7 +24803,7 @@ UniFFIScaffolding
 .
 callSync
 (
-430
+433
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_remote_settings_bucket_name
@@ -24876,7 +24876,7 @@ UniFFIScaffolding
 .
 callSync
 (
-431
+434
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_remote_settings_server
@@ -24945,7 +24945,7 @@ UniFFIScaffolding
 .
 callSync
 (
-432
+435
 /
 /
 uniffi_suggest_fn_method_suggeststorebuilder_remote_settings_service

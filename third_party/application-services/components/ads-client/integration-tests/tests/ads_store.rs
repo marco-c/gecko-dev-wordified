@@ -346,7 +346,7 @@ clear_test_dbs
 &
 [
 "
-good_path
+good_path_adsstore
 .
 db
 "
@@ -552,4 +552,5 @@ sqlite
 database
 "
 )
+;
 }

@@ -1087,7 +1087,7 @@ clear_test_dbs
 &
 [
 "
-good_path
+good_path_httpstore
 .
 db
 "

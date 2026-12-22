@@ -257,6 +257,11 @@ telemetry
 -
 submission
 "
+"
+telemetry
+-
+rust
+"
 ]
 }
 rust
@@ -577,7 +582,7 @@ sym
 version
 =
 "
-71
+72
 "
 }
 uniffi
@@ -760,7 +765,7 @@ sym
 version
 =
 "
-71
+72
 "
 features
 =

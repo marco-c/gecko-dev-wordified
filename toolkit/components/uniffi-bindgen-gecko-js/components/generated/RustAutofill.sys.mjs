@@ -19982,7 +19982,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-99
+102
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_apply
@@ -20064,7 +20064,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-100
+103
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_ensure_current_sync_id
@@ -20132,7 +20132,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-101
+104
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_last_sync
@@ -20185,7 +20185,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-102
+105
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_reset
@@ -20245,7 +20245,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-103
+106
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_reset_sync_id
@@ -20330,7 +20330,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-104
+107
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_set_uploaded
@@ -20411,7 +20411,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-105
+108
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_store_incoming
@@ -20468,7 +20468,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-106
+109
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_sync_finished
@@ -20529,7 +20529,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-107
+110
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_sync_id
@@ -20582,7 +20582,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-108
+111
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_sync_started
@@ -20633,7 +20633,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-109
+112
 /
 /
 uniffi_autofill_fn_method_addressesbridgedengine_wipe
@@ -21463,7 +21463,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-110
+113
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_apply
@@ -21545,7 +21545,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-111
+114
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_ensure_current_sync_id
@@ -21613,7 +21613,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-112
+115
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_last_sync
@@ -21666,7 +21666,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-113
+116
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_reset
@@ -21726,7 +21726,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-114
+117
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_reset_sync_id
@@ -21811,7 +21811,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-115
+118
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_set_uploaded
@@ -21892,7 +21892,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-116
+119
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_store_incoming
@@ -21949,7 +21949,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-117
+120
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_sync_finished
@@ -22010,7 +22010,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-118
+121
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_sync_id
@@ -22063,7 +22063,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-119
+122
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_sync_started
@@ -22114,7 +22114,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-120
+123
 /
 /
 uniffi_autofill_fn_method_creditcardsbridgedengine_wipe
@@ -27087,7 +27087,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-121
+124
 /
 /
 uniffi_autofill_fn_constructor_store_new
@@ -27169,7 +27169,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-122
+125
 /
 /
 uniffi_autofill_fn_method_store_add_address
@@ -27251,7 +27251,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-123
+126
 /
 /
 uniffi_autofill_fn_method_store_add_address_with_meta
@@ -27333,7 +27333,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-124
+127
 /
 /
 uniffi_autofill_fn_method_store_add_credit_card
@@ -27415,7 +27415,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-125
+128
 /
 /
 uniffi_autofill_fn_method_store_add_credit_card_with_meta
@@ -27509,7 +27509,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-126
+129
 /
 /
 uniffi_autofill_fn_method_store_add_many_address_tombstones
@@ -27603,7 +27603,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-127
+130
 /
 /
 uniffi_autofill_fn_method_store_add_many_addresses_with_meta
@@ -27697,7 +27697,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-128
+131
 /
 /
 uniffi_autofill_fn_method_store_add_many_credit_card_tombstones
@@ -27791,7 +27791,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-129
+132
 /
 /
 uniffi_autofill_fn_method_store_add_many_credit_cards_with_meta
@@ -27873,7 +27873,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-130
+133
 /
 /
 uniffi_autofill_fn_method_store_add_passport
@@ -27973,7 +27973,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-131
+134
 /
 /
 uniffi_autofill_fn_method_store_addresses_bridged_engine
@@ -28028,7 +28028,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-132
+135
 /
 /
 uniffi_autofill_fn_method_store_count_all_addresses
@@ -28090,7 +28090,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-133
+136
 /
 /
 uniffi_autofill_fn_method_store_count_all_credit_cards
@@ -28152,7 +28152,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-134
+137
 /
 /
 uniffi_autofill_fn_method_store_count_all_passports
@@ -28247,7 +28247,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-135
+138
 /
 /
 uniffi_autofill_fn_method_store_credit_cards_bridged_engine
@@ -28316,7 +28316,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-136
+139
 /
 /
 uniffi_autofill_fn_method_store_delete_address
@@ -28431,7 +28431,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-137
+140
 /
 /
 uniffi_autofill_fn_method_store_delete_all_addresses
@@ -28540,7 +28540,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-138
+141
 /
 /
 uniffi_autofill_fn_method_store_delete_all_credit_cards
@@ -28614,7 +28614,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-139
+142
 /
 /
 uniffi_autofill_fn_method_store_delete_credit_card
@@ -28696,7 +28696,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-140
+143
 /
 /
 uniffi_autofill_fn_method_store_delete_passport
@@ -28778,7 +28778,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-141
+144
 /
 /
 uniffi_autofill_fn_method_store_get_address
@@ -28850,7 +28850,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-142
+145
 /
 /
 uniffi_autofill_fn_method_store_get_all_addresses
@@ -28916,7 +28916,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-143
+146
 /
 /
 uniffi_autofill_fn_method_store_get_all_credit_cards
@@ -28982,7 +28982,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-144
+147
 /
 /
 uniffi_autofill_fn_method_store_get_all_passports
@@ -29058,7 +29058,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-145
+148
 /
 /
 uniffi_autofill_fn_method_store_get_credit_card
@@ -29169,7 +29169,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-146
+149
 /
 /
 uniffi_autofill_fn_method_store_get_credit_card_candidate
@@ -29251,7 +29251,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-147
+150
 /
 /
 uniffi_autofill_fn_method_store_get_passport
@@ -29361,7 +29361,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-148
+151
 /
 /
 uniffi_autofill_fn_method_store_list_credit_card_candidates
@@ -29414,7 +29414,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-149
+152
 /
 /
 uniffi_autofill_fn_method_store_register_with_sync_manager
@@ -29487,7 +29487,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-150
+153
 /
 /
 uniffi_autofill_fn_method_store_run_maintenance
@@ -29538,7 +29538,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-151
+154
 /
 /
 uniffi_autofill_fn_method_store_scrub_encrypted_data
@@ -29670,7 +29670,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-152
+155
 /
 /
 uniffi_autofill_fn_method_store_scrub_undecryptable_credit_card_data_for_remote_replacement
@@ -29723,7 +29723,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-153
+156
 /
 /
 uniffi_autofill_fn_method_store_shutdown
@@ -29781,7 +29781,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-154
+157
 /
 /
 uniffi_autofill_fn_method_store_touch_address
@@ -29852,7 +29852,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-155
+158
 /
 /
 uniffi_autofill_fn_method_store_touch_credit_card
@@ -29923,7 +29923,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-156
+159
 /
 /
 uniffi_autofill_fn_method_store_touch_passport
@@ -30008,7 +30008,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-157
+160
 /
 /
 uniffi_autofill_fn_method_store_update_address
@@ -30085,7 +30085,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-158
+161
 /
 /
 uniffi_autofill_fn_method_store_update_address_with_meta
@@ -30170,7 +30170,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-159
+162
 /
 /
 uniffi_autofill_fn_method_store_update_credit_card
@@ -30247,7 +30247,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-160
+163
 /
 /
 uniffi_autofill_fn_method_store_update_credit_card_with_meta
@@ -30332,7 +30332,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-161
+164
 /
 /
 uniffi_autofill_fn_method_store_update_passport

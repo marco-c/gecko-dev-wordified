@@ -95,6 +95,15 @@ yaml
 "
 components
 /
+remote_settings
+/
+metrics
+.
+yaml
+"
+"
+components
+/
 support
 /
 error

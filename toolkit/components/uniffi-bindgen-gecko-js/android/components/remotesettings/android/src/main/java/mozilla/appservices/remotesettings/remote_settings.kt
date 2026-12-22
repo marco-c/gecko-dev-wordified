@@ -12761,9 +12761,9 @@ Swift
 .
 *
 If
-glean
+telemetry
 -
-sym
+rust
 is
 enabled
 this
@@ -13868,9 +13868,9 @@ Swift
 .
 *
 If
-glean
+telemetry
 -
-sym
+rust
 is
 enabled
 this

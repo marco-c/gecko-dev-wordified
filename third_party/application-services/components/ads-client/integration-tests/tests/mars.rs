@@ -339,6 +339,8 @@ MozAdsRequestOptions
 {
 flags
 :
+Some
+(
 std
 :
 :
@@ -362,6 +364,7 @@ to_string
 true
 )
 ]
+)
 )
 .
 .
@@ -1834,7 +1837,10 @@ MozAdsRequestOptions
 {
 ohttp
 :
+Some
+(
 true
+)
 .
 .
 Default

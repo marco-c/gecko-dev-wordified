@@ -160,7 +160,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-69
+70
 /
 /
 uniffi_logins_fn_func_create_login_store_with_nss_keymanager
@@ -273,7 +273,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-70
+71
 /
 /
 uniffi_logins_fn_func_create_login_store_with_static_key_manager
@@ -346,7 +346,7 @@ UniFFIScaffolding
 .
 callSync
 (
-71
+72
 /
 /
 uniffi_logins_fn_func_record_key_regeneration_event
@@ -11734,7 +11734,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-365
+368
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_apply
@@ -11816,7 +11816,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-366
+369
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_ensure_current_sync_id
@@ -11884,7 +11884,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-367
+370
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_last_sync
@@ -11937,7 +11937,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-368
+371
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_reset
@@ -11988,7 +11988,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-369
+372
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_reset_last_sync
@@ -12048,7 +12048,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-370
+373
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_reset_sync_id
@@ -12133,7 +12133,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-371
+374
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_set_uploaded
@@ -12214,7 +12214,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-372
+375
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_store_incoming
@@ -12271,7 +12271,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-373
+376
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_sync_finished
@@ -12332,7 +12332,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-374
+377
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_sync_id
@@ -12385,7 +12385,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-375
+378
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_sync_started
@@ -12436,7 +12436,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-376
+379
 /
 /
 uniffi_logins_fn_method_loginsbridgedengine_wipe
@@ -15966,7 +15966,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-326
+329
 /
 /
 uniffi_logins_fn_constructor_loginstore_new
@@ -16048,7 +16048,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-327
+330
 /
 /
 uniffi_logins_fn_method_loginstore_add
@@ -16142,7 +16142,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-328
+331
 /
 /
 uniffi_logins_fn_method_loginstore_add_many
@@ -16236,7 +16236,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-329
+332
 /
 /
 uniffi_logins_fn_method_loginstore_add_many_with_meta
@@ -16318,7 +16318,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-330
+333
 /
 /
 uniffi_logins_fn_method_loginstore_add_or_update
@@ -16400,7 +16400,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-331
+334
 /
 /
 uniffi_logins_fn_method_loginstore_add_with_meta
@@ -16539,7 +16539,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-332
+335
 /
 /
 uniffi_logins_fn_method_loginstore_are_potentially_vulnerable_passwords
@@ -16646,7 +16646,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-333
+336
 /
 /
 uniffi_logins_fn_method_loginstore_bridged_engine
@@ -16759,7 +16759,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-334
+337
 /
 /
 uniffi_logins_fn_method_loginstore_check_decryptability
@@ -16821,7 +16821,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-335
+338
 /
 /
 uniffi_logins_fn_method_loginstore_count
@@ -16897,7 +16897,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-336
+339
 /
 /
 uniffi_logins_fn_method_loginstore_count_by_form_action_origin
@@ -16979,7 +16979,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-337
+340
 /
 /
 uniffi_logins_fn_method_loginstore_count_by_origin
@@ -17061,7 +17061,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-338
+341
 /
 /
 uniffi_logins_fn_method_loginstore_delete
@@ -17144,7 +17144,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-339
+342
 /
 /
 uniffi_logins_fn_method_loginstore_delete_all
@@ -17229,7 +17229,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-340
+343
 /
 /
 uniffi_logins_fn_method_loginstore_delete_all_except_fxa
@@ -17313,7 +17313,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-341
+344
 /
 /
 uniffi_logins_fn_method_loginstore_delete_many
@@ -17438,7 +17438,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-342
+345
 /
 /
 uniffi_logins_fn_method_loginstore_delete_undecryptable_records_for_remote_replacement
@@ -17513,7 +17513,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-343
+346
 /
 /
 uniffi_logins_fn_method_loginstore_find_login_to_update
@@ -17596,7 +17596,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-344
+347
 /
 /
 uniffi_logins_fn_method_loginstore_get
@@ -17682,7 +17682,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-345
+348
 /
 /
 uniffi_logins_fn_method_loginstore_get_by_base_domain
@@ -17798,7 +17798,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-346
+349
 /
 /
 uniffi_logins_fn_method_loginstore_get_many
@@ -17880,7 +17880,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-347
+350
 /
 /
 uniffi_logins_fn_method_loginstore_has_logins_by_base_domain
@@ -17948,7 +17948,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-348
+351
 /
 /
 uniffi_logins_fn_method_loginstore_is_empty
@@ -18087,7 +18087,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-349
+352
 /
 /
 uniffi_logins_fn_method_loginstore_is_potentially_vulnerable_password
@@ -18159,7 +18159,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-350
+353
 /
 /
 uniffi_logins_fn_method_loginstore_list
@@ -18256,7 +18256,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-351
+354
 /
 /
 uniffi_logins_fn_method_loginstore_list_candidates
@@ -18436,7 +18436,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-352
+355
 /
 /
 uniffi_logins_fn_method_loginstore_list_candidates_by_origin
@@ -18526,7 +18526,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-353
+356
 /
 /
 uniffi_logins_fn_method_loginstore_record_breach_alert_dismissal
@@ -18625,7 +18625,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-354
+357
 /
 /
 uniffi_logins_fn_method_loginstore_record_breach_alert_dismissal_time
@@ -18757,7 +18757,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-355
+358
 /
 /
 uniffi_logins_fn_method_loginstore_record_potentially_vulnerable_passwords
@@ -18814,7 +18814,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-356
+359
 /
 /
 uniffi_logins_fn_method_loginstore_register_with_sync_manager
@@ -18858,7 +18858,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-357
+360
 /
 /
 uniffi_logins_fn_method_loginstore_reset
@@ -18913,7 +18913,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-358
+361
 /
 /
 uniffi_logins_fn_method_loginstore_reset_all_breaches
@@ -19010,7 +19010,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-359
+362
 /
 /
 uniffi_logins_fn_method_loginstore_run_maintenance
@@ -19067,7 +19067,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-360
+363
 /
 /
 uniffi_logins_fn_method_loginstore_shutdown
@@ -19125,7 +19125,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-361
+364
 /
 /
 uniffi_logins_fn_method_loginstore_touch
@@ -19219,7 +19219,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-362
+365
 /
 /
 uniffi_logins_fn_method_loginstore_update
@@ -19400,7 +19400,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-363
+366
 /
 /
 uniffi_logins_fn_method_loginstore_wipe_local
@@ -19461,7 +19461,7 @@ UniFFIScaffolding
 .
 callAsyncWrapper
 (
-364
+367
 /
 /
 uniffi_logins_fn_method_loginstore_wipe_local_except_fxa
