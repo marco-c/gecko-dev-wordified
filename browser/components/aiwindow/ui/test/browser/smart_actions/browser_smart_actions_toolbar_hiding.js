@@ -149,8 +149,9 @@ it
 (
 "
 shows
-Page
-Suggestions
+the
+suggestions
+toolbar
 below
 the
 bookmarks
@@ -228,8 +229,9 @@ getBoundingClientRect
 .
 bottom
 "
-Page
-Suggestions
+The
+suggestions
+toolbar
 follows
 the
 bookmarks

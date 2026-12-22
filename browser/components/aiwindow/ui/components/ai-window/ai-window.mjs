@@ -15206,8 +15206,7 @@ as
 when
 the
 same
-Page
-Suggestions
+suggested
 chat
 is
 picked

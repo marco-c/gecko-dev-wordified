@@ -972,6 +972,15 @@ mjs
 "
 modules
 /
+SmartActionsMenu
+.
+sys
+.
+mjs
+"
+"
+modules
+/
 SmartActionsPageInfo
 .
 sys
