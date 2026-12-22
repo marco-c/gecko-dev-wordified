@@ -442,6 +442,13 @@ py
 ]
 [
 "
+test_typescript_typelibs
+.
+py
+"
+]
+[
+"
 test_updatebot
 .
 py

@@ -176,6 +176,13 @@ third_party
 /
 python
 /
+ply
+vendored
+:
+third_party
+/
+python
+/
 propcache
 vendored
 :
