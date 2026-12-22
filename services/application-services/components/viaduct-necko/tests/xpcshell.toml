@@ -19,3 +19,10 @@ test_viaduct_necko_backend
 js
 "
 ]
+[
+"
+test_viaduct_necko_errors
+.
+js
+"
+]
