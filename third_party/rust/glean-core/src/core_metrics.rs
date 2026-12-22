@@ -320,7 +320,7 @@ windows_build_number
 :
 Option
 <
-i64
+u64
 >
 /
 /

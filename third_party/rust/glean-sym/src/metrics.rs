@@ -239,6 +239,10 @@ crate
 struct
 PingType
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -1089,6 +1093,10 @@ pub
 struct
 CounterMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -1296,7 +1304,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 -
 >
@@ -1446,7 +1454,7 @@ String
 >
 Option
 <
-i32
+u32
 >
 {
 #
@@ -1587,7 +1595,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -1748,6 +1756,10 @@ pub
 struct
 TimespanMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -2306,7 +2318,7 @@ set_raw_nanos
 self
 elapsed
 :
-i64
+u64
 )
 -
 >
@@ -2456,7 +2468,7 @@ String
 >
 Option
 <
-i64
+u64
 >
 {
 #
@@ -2597,7 +2609,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -2758,6 +2770,10 @@ pub
 struct
 BooleanMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -3256,7 +3272,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -3417,6 +3433,10 @@ pub
 struct
 StringMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -3915,7 +3935,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -4076,6 +4096,10 @@ pub
 struct
 StringListMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -4721,7 +4745,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -4882,6 +4906,10 @@ pub
 struct
 UrlMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -5380,7 +5408,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -5541,6 +5569,10 @@ pub
 struct
 UuidMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -6143,7 +6175,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -6304,6 +6336,10 @@ pub
 struct
 QuantityMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -6511,7 +6547,7 @@ set
 self
 value
 :
-i64
+u64
 )
 -
 >
@@ -6661,7 +6697,7 @@ String
 >
 Option
 <
-i64
+u64
 >
 {
 #
@@ -6802,7 +6838,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -6963,6 +6999,10 @@ pub
 struct
 TimingDistributionMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -7594,7 +7634,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 -
@@ -7736,7 +7776,7 @@ accumulate_single_sample
 self
 sample
 :
-i64
+u64
 )
 -
 >
@@ -8027,7 +8067,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -8188,6 +8228,10 @@ pub
 struct
 MemoryDistributionMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -8431,7 +8475,7 @@ accumulate
 self
 sample
 :
-i64
+u64
 )
 -
 >
@@ -8574,7 +8618,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 -
@@ -8866,7 +8910,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -9027,6 +9071,10 @@ pub
 struct
 CustomDistributionMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -9120,13 +9168,13 @@ meta
 CommonMetricData
 range_min
 :
-i64
+u64
 range_max
 :
-i64
+u64
 bucket_count
 :
-i64
+u64
 histogram_type
 :
 HistogramType
@@ -9380,7 +9428,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 -
@@ -9522,7 +9570,7 @@ accumulate_single_sample
 self
 sample
 :
-i64
+u64
 )
 -
 >
@@ -9813,7 +9861,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -9974,6 +10022,10 @@ pub
 struct
 DatetimeMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -10657,7 +10709,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -10821,6 +10873,10 @@ crate
 struct
 EventMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -11373,7 +11429,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -11534,6 +11590,10 @@ pub
 struct
 RateMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -11741,7 +11801,7 @@ add_to_numerator
 self
 amount
 :
-i32
+u32
 )
 -
 >
@@ -11882,7 +11942,7 @@ add_to_denominator
 self
 amount
 :
-i32
+u32
 )
 -
 >
@@ -12173,7 +12233,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -12334,6 +12394,10 @@ pub
 struct
 DenominatorMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -12580,7 +12644,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 -
 >
@@ -12730,7 +12794,7 @@ String
 >
 Option
 <
-i32
+u32
 >
 {
 #
@@ -12871,7 +12935,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -13032,6 +13096,10 @@ pub
 struct
 NumeratorMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -13239,7 +13307,7 @@ add_to_numerator
 self
 amount
 :
-i32
+u32
 )
 -
 >
@@ -13530,7 +13598,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -13691,6 +13759,10 @@ pub
 struct
 TextMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -14189,7 +14261,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -14350,6 +14422,10 @@ pub
 struct
 ObjectMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -14848,7 +14924,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -15114,6 +15190,10 @@ pub
 struct
 DualLabeledCounterMetric
 {
+pub
+(
+crate
+)
 handle
 :
 u64
@@ -15540,10 +15620,10 @@ crate
 util
 :
 :
-LocalTryLift
+LiftFromHandle
 :
 :
-try_lift
+lift_from_handle
 (
 res
 )
@@ -15612,7 +15692,7 @@ collections
 HashMap
 <
 String
-i32
+u32
 >
 >
 >
@@ -15755,7 +15835,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 #
 [
@@ -16147,7 +16227,7 @@ handle
 u64
 amount
 :
-i32
+u32
 call_status
 :
 &
@@ -16219,7 +16299,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_timespanmetric
@@ -16346,7 +16426,7 @@ handle
 u64
 elapsed
 :
-i64
+u64
 call_status
 :
 &
@@ -16418,7 +16498,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_booleanmetric
@@ -16545,7 +16625,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_stringmetric
@@ -16675,7 +16755,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_stringlistmetric
@@ -16833,7 +16913,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_urlmetric
@@ -16963,7 +17043,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_uuidmetric
@@ -17117,7 +17197,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_quantitymetric
@@ -17172,7 +17252,7 @@ handle
 u64
 value
 :
-i64
+u64
 call_status
 :
 &
@@ -17244,7 +17324,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_timingdistributionmetric
@@ -17413,7 +17493,7 @@ handle
 u64
 sample
 :
-i64
+u64
 call_status
 :
 &
@@ -17485,7 +17565,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_memorydistributionmetric
@@ -17546,7 +17626,7 @@ handle
 u64
 sample
 :
-i64
+u64
 call_status
 :
 &
@@ -17646,7 +17726,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_customdistributionmetric
@@ -17680,13 +17760,13 @@ uniffi
 RustBuffer
 range_min
 :
-i64
+u64
 range_max
 :
-i64
+u64
 bucket_count
 :
-i64
+u64
 histogram_type
 :
 uniffi
@@ -17744,7 +17824,7 @@ handle
 u64
 sample
 :
-i64
+u64
 call_status
 :
 &
@@ -17816,7 +17896,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_datetimemetric
@@ -17982,7 +18062,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_eventmetric
@@ -18118,7 +18198,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_ratemetric
@@ -18173,7 +18253,7 @@ handle
 u64
 amount
 :
-i32
+u32
 call_status
 :
 &
@@ -18198,7 +18278,7 @@ handle
 u64
 amount
 :
-i32
+u32
 call_status
 :
 &
@@ -18270,7 +18350,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_denominatormetric
@@ -18331,7 +18411,7 @@ handle
 u64
 amount
 :
-i32
+u32
 call_status
 :
 &
@@ -18403,7 +18483,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_numeratormetric
@@ -18458,7 +18538,7 @@ handle
 u64
 amount
 :
-i32
+u32
 call_status
 :
 &
@@ -18530,7 +18610,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_textmetric
@@ -18660,7 +18740,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_clone_objectmetric
@@ -18790,7 +18870,7 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 fn
 uniffi_glean_core_fn_method_objectmetric_record_schema_error
@@ -18902,10 +18982,7 @@ RustCallStatus
 )
 -
 >
-uniffi
-:
-:
-RustBuffer
+u64
 ;
 fn
 uniffi_glean_core_fn_method_duallabeledcountermetric_test_get_value
@@ -18962,6 +19039,6 @@ RustCallStatus
 )
 -
 >
-i32
+u32
 ;
 }

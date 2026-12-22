@@ -987,7 +987,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 crate
 :

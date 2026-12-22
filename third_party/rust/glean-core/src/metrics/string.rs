@@ -871,7 +871,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 crate
 :
@@ -935,7 +935,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 test_get_num_recorded_errors
 (

@@ -935,7 +935,7 @@ F
 )
 -
 >
-i32
+u32
 where
 F
 :
@@ -1503,7 +1503,7 @@ storage
 pub
 migrated_metrics
 :
-i32
+u32
 /
 /
 /
@@ -1530,7 +1530,7 @@ migration
 pub
 failed_metrics
 :
-i32
+u32
 /
 /
 /
@@ -1548,7 +1548,7 @@ run
 pub
 metrics_in_sql
 :
-i32
+u32
 /
 /
 /
@@ -1731,6 +1731,8 @@ migrated_metrics
 let
 mut
 failed_metrics
+:
+u32
 =
 0
 ;

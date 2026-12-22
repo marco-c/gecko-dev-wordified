@@ -112,7 +112,7 @@ sym
 version
 =
 "
-71
+72
 .
 0
 .
@@ -206,6 +206,11 @@ features
 active
 =
 [
+"
+dep
+:
+libloading
+"
 ]
 [
 lib
@@ -257,6 +262,9 @@ version
 .
 0
 "
+optional
+=
+true
 [
 dependencies
 .

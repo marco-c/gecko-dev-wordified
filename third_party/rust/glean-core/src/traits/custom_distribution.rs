@@ -268,7 +268,7 @@ of
 them
 .
 fn
-accumulate_samples_signed
+accumulate_samples
 (
 &
 self
@@ -276,7 +276,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 ;
@@ -403,13 +403,13 @@ InvalidValue
 ]
 .
 fn
-accumulate_single_sample_signed
+accumulate_single_sample
 (
 &
 self
 sample
 :
-i64
+u64
 )
 ;
 /
@@ -494,6 +494,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }

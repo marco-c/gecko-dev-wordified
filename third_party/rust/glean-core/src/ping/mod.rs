@@ -4264,6 +4264,14 @@ RemoteSettingsConfig
 {
 metrics_enabled
 pings_enabled
+flows_enabled
+:
+Default
+:
+:
+default
+(
+)
 event_threshold
 :
 Some

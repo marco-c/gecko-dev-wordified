@@ -1331,7 +1331,7 @@ record_error
 Error
 (
 String
-i32
+u32
 )
 }
 #

@@ -125,7 +125,7 @@ TestGetValue
 <
 Output
 =
-i32
+u32
 >
 {
 /
@@ -197,7 +197,7 @@ add
 self
 amount
 :
-i32
+u32
 )
 ;
 /
@@ -284,6 +284,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }

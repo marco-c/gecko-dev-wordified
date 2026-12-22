@@ -141,7 +141,7 @@ String
 HashMap
 <
 String
-i32
+u32
 >
 >
 >
@@ -404,6 +404,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }

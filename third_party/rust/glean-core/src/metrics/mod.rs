@@ -704,8 +704,8 @@ values
 :
 HashMap
 <
-i64
-i64
+u64
+u64
 >
 /
 /
@@ -724,7 +724,7 @@ distribution
 pub
 sum
 :
-i64
+u64
 /
 /
 /
@@ -747,7 +747,7 @@ skip
 pub
 count
 :
-i64
+u64
 }
 /
 /
@@ -886,7 +886,7 @@ information
 .
 Counter
 (
-i32
+u32
 )
 /
 /
@@ -1006,7 +1006,7 @@ information
 .
 Quantity
 (
-i64
+u64
 )
 /
 /
@@ -1206,8 +1206,8 @@ information
 .
 Rate
 (
-i32
-i32
+u32
+u32
 )
 /
 /

@@ -203,7 +203,7 @@ add_to_numerator
 self
 amount
 :
-i32
+u32
 )
 ;
 /
@@ -290,6 +290,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }

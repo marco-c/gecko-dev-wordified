@@ -1839,7 +1839,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 crate
 :
@@ -1895,7 +1895,7 @@ String
 HashMap
 <
 String
-i32
+u32
 >
 >
 ;
@@ -1915,15 +1915,10 @@ String
 >
 Option
 <
-HashMap
-<
-String
-HashMap
-<
-String
-i32
->
->
+Self
+:
+:
+Output
 >
 {
 let
@@ -1936,7 +1931,7 @@ String
 HashMap
 <
 String
-i32
+u32
 >
 >
 =

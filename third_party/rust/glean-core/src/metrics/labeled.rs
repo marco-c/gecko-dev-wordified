@@ -515,13 +515,13 @@ cmd
 CommonMetricData
 range_min
 :
-i64
+u64
 range_max
 :
-i64
+u64
 bucket_count
 :
-i64
+u64
 histogram_type
 :
 HistogramType
@@ -2565,7 +2565,7 @@ ErrorType
 )
 -
 >
-i32
+u32
 {
 crate
 :
@@ -3620,7 +3620,7 @@ OTHER_LABEL
 false
 }
 else
-if
+{
 label
 .
 len
@@ -3628,12 +3628,6 @@ len
 )
 >
 MAX_LABEL_LENGTH
-{
-true
-}
-else
-{
-false
 }
 ;
 if

@@ -546,7 +546,7 @@ headers
 HeaderMap
 body_max_size
 :
-usize
+u64
 body_has_info_sections
 :
 Option
@@ -593,7 +593,7 @@ language_binding_name
 str
 body_max_size
 :
-usize
+u64
 )
 -
 >
@@ -1410,6 +1410,8 @@ len
 self
 .
 body_max_size
+as
+usize
 {
 return
 Err
@@ -1840,7 +1842,7 @@ language_binding_name
 str
 body_max_size
 :
-usize
+u64
 )
 -
 >

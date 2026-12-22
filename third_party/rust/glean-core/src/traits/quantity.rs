@@ -125,7 +125,7 @@ TestGetValue
 <
 Output
 =
-i64
+u64
 >
 {
 /
@@ -198,7 +198,7 @@ set
 self
 value
 :
-i64
+u64
 )
 ;
 /
@@ -285,6 +285,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }

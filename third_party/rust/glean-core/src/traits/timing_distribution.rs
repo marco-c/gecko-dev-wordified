@@ -667,7 +667,7 @@ samples
 :
 Vec
 <
-i64
+u64
 >
 )
 ;
@@ -919,7 +919,7 @@ accumulate_single_sample
 self
 sample
 :
-i64
+u64
 )
 ;
 /
@@ -1288,6 +1288,6 @@ ErrorType
 )
 -
 >
-i32
+u32
 ;
 }
