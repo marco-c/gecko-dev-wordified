@@ -22072,6 +22072,9 @@ workspace
 hack
 "
 "
+rust_minidump_writer_linux
+"
+"
 wast
 "
 ]
