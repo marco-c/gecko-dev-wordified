@@ -72,6 +72,7 @@ nsstring
 {
 nsACString
 nsCString
+nsString
 }
 ;
 use
@@ -518,6 +519,18 @@ parse_error
 &
 mut
 SpeculationRuleParseError
+mut
+warnings
+:
+Option
+<
+&
+mut
+ThinVec
+<
+nsString
+>
+>
 )
 -
 >
@@ -669,6 +682,9 @@ to_utf8
 document_base_url
 &
 base_url
+&
+mut
+warnings
 )
 {
 Ok
