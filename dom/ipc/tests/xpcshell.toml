@@ -38,6 +38,13 @@ js
 ]
 [
 "
+test_inprocess_actor_shutdown
+.
+js
+"
+]
+[
+"
 test_sharedMap
 .
 js
