@@ -21912,7 +21912,7 @@ info
 aFrame
 -
 >
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 aBuilder
 )
@@ -91040,6 +91040,17 @@ StylePointerEvents
 :
 :
 None
+|
+|
+!
+StyleVisibility
+(
+)
+-
+>
+IsVisible
+(
+)
 )
 {
 return
@@ -91047,7 +91058,7 @@ CompositorHitTestInvisibleToHit
 ;
 }
 return
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 aContext
 )
@@ -91057,7 +91068,7 @@ CompositorHitTestInfo
 nsIFrame
 :
 :
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 nsDisplayListBuilder
 *
@@ -91065,7 +91076,7 @@ aBuilder
 )
 {
 return
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 GetCompositorHitTestContext
 (
@@ -91078,7 +91089,7 @@ CompositorHitTestInfo
 nsIFrame
 :
 :
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 const
 CompositorHitTestContext
@@ -91189,12 +91200,7 @@ result
 if
 (
 !
-StyleVisibility
-(
-)
--
->
-IsVisible
+IsVisibleOrMayHaveVisibleDescendants
 (
 )
 )

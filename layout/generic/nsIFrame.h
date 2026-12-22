@@ -38672,7 +38672,14 @@ consider
 pointer
 -
 events
-style
+and
+visibility
+styles
+since
+descendants
+can
+override
+them
 .
 *
 This
@@ -38697,7 +38704,7 @@ gfx
 :
 :
 CompositorHitTestInfo
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 nsDisplayListBuilder
 *
@@ -38837,7 +38844,7 @@ gfx
 :
 :
 CompositorHitTestInfo
-GetCompositorHitTestInfoWithoutPointerEvents
+GetCompositorHitTestInfoForDescendants
 (
 const
 CompositorHitTestContext
