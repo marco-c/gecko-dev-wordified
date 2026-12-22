@@ -2240,6 +2240,9 @@ textureView
 ?
 .
 surfaceTexture
+?
+:
+return
 val
 size
 =
@@ -2248,7 +2251,6 @@ previewSize
 :
 return
 texture
-?
 .
 setDefaultBufferSize
 (
