@@ -65,9 +65,34 @@ paths
 )
 :
     
+"
+"
+"
+    
+Yield
+the
+path
+of
+every
+current
+loaded
+module
+that
+lives
+in
+one
+of
+paths
+.
+    
+"
+"
+"
+    
 paths
 =
-[
+tuple
+(
 os
 .
 path
@@ -91,7 +116,7 @@ for
 p
 in
 paths
-]
+)
     
 for
 name
@@ -106,7 +131,8 @@ items
 )
 :
         
-if
+path
+=
 getattr
 (
 module
@@ -115,27 +141,14 @@ __file__
 "
 None
 )
-is
-None
-:
-            
-continue
         
 if
-module
-.
-__file__
+path
 is
 None
 :
             
 continue
-        
-path
-=
-module
-.
-__file__
         
 if
 path
@@ -177,17 +190,10 @@ path
 )
         
 if
-any
-(
 path
 .
 startswith
 (
-p
-)
-for
-p
-in
 paths
 )
 :
