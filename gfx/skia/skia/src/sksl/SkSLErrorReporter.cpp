@@ -48,7 +48,7 @@ include
 "
 src
 /
-base
+core
 /
 SkStringView
 .

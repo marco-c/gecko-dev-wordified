@@ -114,8 +114,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -126,8 +124,6 @@ include
 include
 /
 private
-/
-base
 /
 SkCPUTypes
 .
@@ -140,8 +136,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -153,8 +147,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -164,7 +156,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

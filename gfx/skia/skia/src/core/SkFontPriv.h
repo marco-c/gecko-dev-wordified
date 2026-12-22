@@ -89,7 +89,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTemplates
 .
@@ -672,6 +681,8 @@ SkAutoToGlyphs
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkAutoToGlyphs
 (
 const

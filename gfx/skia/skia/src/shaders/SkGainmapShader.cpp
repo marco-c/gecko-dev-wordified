@@ -127,7 +127,7 @@ include
 /
 private
 /
-SkGainmapInfo
+SkAssert
 .
 h
 "
@@ -138,9 +138,7 @@ include
 /
 private
 /
-base
-/
-SkAssert
+SkGainmapInfo
 .
 h
 "

@@ -156,6 +156,7 @@ SkSurface_Base
 width
 height
 nullptr
+nullptr
 )
 {
 }

@@ -61,8 +61,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -70,9 +68,9 @@ h
 #
 include
 "
-src
+include
 /
-base
+private
 /
 SkEnumBitMask
 .

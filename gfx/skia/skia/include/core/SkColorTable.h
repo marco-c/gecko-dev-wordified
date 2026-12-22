@@ -67,8 +67,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h

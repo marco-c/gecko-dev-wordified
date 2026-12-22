@@ -107,7 +107,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUTF
 .

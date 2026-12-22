@@ -76,8 +76,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h

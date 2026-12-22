@@ -83,8 +83,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -95,8 +93,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTFitsIn
 .

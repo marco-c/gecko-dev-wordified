@@ -86,8 +86,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -97,7 +95,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

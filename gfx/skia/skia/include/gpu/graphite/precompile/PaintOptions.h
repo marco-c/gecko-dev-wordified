@@ -78,8 +78,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -90,8 +88,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTDArray
 .
@@ -153,11 +149,11 @@ PaintOptionsPriv
 class
 PaintParamsKeyBuilder
 ;
-struct
-RenderPassDesc
-;
 class
 UniquePaintParamsID
+;
+struct
+RenderPassDesc
 ;
 /
 *

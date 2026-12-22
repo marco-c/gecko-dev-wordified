@@ -901,12 +901,12 @@ Will
 never
 be
 zero
-has
 the
-low
+upper
 -
 2
 bits
+are
 always
 zero
 (
@@ -914,7 +914,7 @@ to
 store
 filltype
 )
-uint32_t
+uint64_t
 uniqueID
 (
 )
@@ -1368,7 +1368,7 @@ fVerbs
 SkRect
 fBounds
 ;
-uint32_t
+uint64_t
 fUniqueID
 ;
 /

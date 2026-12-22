@@ -39,8 +39,6 @@ include
 /
 private
 /
-base
-/
 SkFeatures
 .
 h

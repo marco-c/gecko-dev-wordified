@@ -71,6 +71,17 @@ SkRect
 .
 h
 "
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
 class
 SkArenaAlloc
 ;
@@ -97,6 +108,8 @@ rasterpipeline
 struct
 SkStageRec
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkRasterPipeline
 *
 fPipeline

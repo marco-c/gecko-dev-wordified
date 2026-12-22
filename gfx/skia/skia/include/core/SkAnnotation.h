@@ -51,6 +51,9 @@ SkTypes
 h
 "
 class
+SkCanvas
+;
+class
 SkData
 ;
 struct
@@ -58,9 +61,6 @@ SkPoint
 ;
 struct
 SkRect
-;
-class
-SkCanvas
 ;
 /
 *

@@ -52,8 +52,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -63,7 +61,7 @@ include
 "
 src
 /
-base
+core
 /
 SkMathPriv
 .

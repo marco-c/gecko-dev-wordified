@@ -158,8 +158,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -170,8 +168,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -1339,10 +1335,6 @@ const
 {
 return
 fPixmap
-.
-info
-(
-)
 .
 isEmpty
 (

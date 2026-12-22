@@ -95,8 +95,6 @@ include
 /
 private
 /
-base
-/
 SkTDArray
 .
 h
@@ -120,6 +118,17 @@ src
 core
 /
 SkReadBuffer
+.
+h
+"
+#
+include
+"
+src
+/
+core
+/
+SkSharedMutex
 .
 h
 "

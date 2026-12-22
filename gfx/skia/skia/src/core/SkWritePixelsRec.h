@@ -62,6 +62,17 @@ h
 "
 #
 include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
 <
 cstddef
 >
@@ -87,6 +98,8 @@ writePixels
 struct
 SkWritePixelsRec
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 /
 *
 *

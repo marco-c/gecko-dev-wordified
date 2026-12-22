@@ -81,8 +81,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -94,8 +92,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -106,8 +102,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

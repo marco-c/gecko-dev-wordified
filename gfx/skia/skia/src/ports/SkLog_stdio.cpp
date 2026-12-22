@@ -47,8 +47,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -59,8 +57,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFeatures
 .
@@ -73,8 +69,6 @@ include
 /
 private
 /
-base
-/
 SkLoadUserConfig
 .
 h
@@ -85,8 +79,6 @@ include
 include
 /
 private
-/
-base
 /
 SkLog
 .

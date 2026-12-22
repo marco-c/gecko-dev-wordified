@@ -37,7 +37,7 @@ include
 "
 src
 /
-base
+core
 /
 SkMSAN
 .

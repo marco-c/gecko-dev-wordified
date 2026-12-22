@@ -72,8 +72,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -2036,7 +2034,7 @@ colorMap
 "
 "
 uniform
-half2
+float2
 scale
 ;
 "

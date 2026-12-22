@@ -61,8 +61,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h

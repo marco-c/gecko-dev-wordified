@@ -49,11 +49,11 @@ SkSL
 class
 ErrorReporter
 ;
-struct
-NativeShader
-;
 class
 OutputStream
+;
+struct
+NativeShader
 ;
 enum
 class
@@ -90,6 +90,9 @@ bool
 )
 (
 ErrorReporter
+&
+const
+ShaderCaps
 &
 std
 :

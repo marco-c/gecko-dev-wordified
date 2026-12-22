@@ -90,8 +90,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -102,8 +100,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -116,9 +112,18 @@ include
 /
 private
 /
-base
-/
 SkNoncopyable
+.
+h
+"
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
 .
 h
 "
@@ -840,6 +845,8 @@ SkNoncopyable
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkAutoRasterClipValidate
 (
 const
@@ -1079,6 +1086,8 @@ SkAAClipBlitterWrapper
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkAAClipBlitterWrapper
 (
 )

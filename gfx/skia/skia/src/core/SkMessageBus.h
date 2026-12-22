@@ -73,8 +73,6 @@ include
 /
 private
 /
-base
-/
 SkMutex
 .
 h
@@ -85,8 +83,6 @@ include
 include
 /
 private
-/
-base
 /
 SkNoncopyable
 .
@@ -99,8 +95,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -111,8 +105,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTDArray
 .

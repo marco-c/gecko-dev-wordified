@@ -54,7 +54,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .
@@ -70,9 +70,6 @@ include
 <
 optional
 >
-struct
-GrFPArgs
-;
 class
 GrFragmentProcessor
 ;
@@ -81,6 +78,9 @@ SkColorInfo
 ;
 class
 SkRuntimeEffect
+;
+struct
+GrFPArgs
 ;
 struct
 SkStageRec

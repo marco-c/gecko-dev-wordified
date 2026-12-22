@@ -169,8 +169,6 @@ include
 /
 private
 /
-base
-/
 SkAlign
 .
 h
@@ -181,8 +179,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTFitsIn
 .
@@ -195,8 +191,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -207,8 +201,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

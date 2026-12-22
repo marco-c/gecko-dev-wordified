@@ -76,10 +76,10 @@ class
 SkBlender
 ;
 class
-SkRasterPipeline
+SkPaint
 ;
 class
-SkPaint
+SkRasterPipeline
 ;
 /
 *

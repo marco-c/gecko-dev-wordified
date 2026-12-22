@@ -59,8 +59,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -72,7 +70,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTemplates
 .
@@ -1109,6 +1116,8 @@ SkMask
 kBW_Format
 >
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 AlphaIter
 (
 const
@@ -1339,6 +1348,8 @@ SkMask
 kA8_Format
 >
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 AlphaIter
 (
 const
@@ -1484,6 +1495,8 @@ SkMask
 kARGB32_Format
 >
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 AlphaIter
 (
 const
@@ -1632,6 +1645,8 @@ SkMask
 kLCD16_Format
 >
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 AlphaIter
 (
 const

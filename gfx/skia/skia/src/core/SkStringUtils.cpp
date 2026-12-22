@@ -62,8 +62,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -75,8 +73,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -86,7 +82,7 @@ include
 "
 src
 /
-base
+core
 /
 SkFloatBits
 .
@@ -97,7 +93,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUTF
 .

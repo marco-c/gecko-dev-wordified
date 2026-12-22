@@ -625,6 +625,7 @@ character
 const
 ;
 struct
+SK_API
 Request
 {
 struct

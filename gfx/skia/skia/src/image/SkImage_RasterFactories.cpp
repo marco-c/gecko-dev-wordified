@@ -127,8 +127,6 @@ include
 /
 private
 /
-base
-/
 SkMath
 .
 h

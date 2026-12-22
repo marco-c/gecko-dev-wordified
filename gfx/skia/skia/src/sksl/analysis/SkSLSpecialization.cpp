@@ -50,11 +50,9 @@ include
 "
 include
 /
-private
+core
 /
-base
-/
-SkAssert
+SkSpan
 .
 h
 "
@@ -65,9 +63,7 @@ include
 /
 private
 /
-base
-/
-SkSpan_impl
+SkAssert
 .
 h
 "

@@ -52,6 +52,17 @@ h
 #
 include
 "
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
 src
 /
 sksl
@@ -291,6 +302,8 @@ Variable
 struct
 IRHelpers
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 IRHelpers
 (
 const

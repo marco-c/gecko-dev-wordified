@@ -46,8 +46,6 @@ include
 /
 private
 /
-base
-/
 SkFeatures
 .
 h
@@ -97,8 +95,6 @@ include
 include
 /
 private
-/
-base
 /
 SkAPI
 .

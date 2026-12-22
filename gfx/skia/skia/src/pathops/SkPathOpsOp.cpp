@@ -95,8 +95,6 @@ include
 /
 private
 /
-base
-/
 SkMath
 .
 h
@@ -108,8 +106,6 @@ include
 /
 private
 /
-base
-/
 SkTDArray
 .
 h
@@ -119,7 +115,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .
@@ -1812,8 +1808,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMutex
 .

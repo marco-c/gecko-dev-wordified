@@ -52,8 +52,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -61,9 +59,9 @@ h
 #
 include
 "
-src
+include
 /
-base
+private
 /
 SkEnumBitMask
 .

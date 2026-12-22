@@ -59,8 +59,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -72,8 +70,6 @@ include
 /
 private
 /
-base
-/
 SkMath
 .
 h
@@ -84,8 +80,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

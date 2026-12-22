@@ -79,8 +79,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -92,9 +90,18 @@ include
 /
 private
 /
-base
-/
 SkMalloc
+.
+h
+"
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
 .
 h
 "
@@ -204,6 +211,8 @@ SkIntersections
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkIntersections
 (
 SkDEBUGCODE
@@ -310,6 +319,8 @@ TArray
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 explicit
 TArray
 (

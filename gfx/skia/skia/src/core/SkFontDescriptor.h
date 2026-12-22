@@ -112,8 +112,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -125,8 +123,6 @@ include
 /
 private
 /
-base
-/
 SkNoncopyable
 .
 h
@@ -137,8 +133,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTemplates
 .
@@ -632,6 +626,11 @@ SkStream
 SkFontDescriptor
 *
 result
+SkTypeface
+:
+:
+SkTypefaceStreamSanitizerProc
+sanitizer
 )
 ;
 bool

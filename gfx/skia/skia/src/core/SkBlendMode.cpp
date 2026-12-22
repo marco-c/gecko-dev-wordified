@@ -70,17 +70,6 @@ include
 "
 src
 /
-base
-/
-SkVx
-.
-h
-"
-#
-include
-"
-src
-/
 core
 /
 SkBlendModePriv
@@ -131,6 +120,22 @@ SkRasterPipelineOpList
 .
 h
 "
+#
+include
+"
+src
+/
+core
+/
+SkVx
+.
+h
+"
+#
+include
+<
+array
+>
 #
 include
 <
@@ -528,11 +533,17 @@ fDst
 ;
 static
 constexpr
-CoeffRec
+auto
 kCoeffs
-[
-]
 =
+std
+:
+:
+to_array
+<
+CoeffRec
+>
+(
 {
 /
 /
@@ -618,6 +629,7 @@ func
 -
 -
 -
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -631,6 +643,7 @@ kZero
 /
 /
 clear
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -644,6 +657,7 @@ kZero
 /
 /
 src
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -657,6 +671,7 @@ kOne
 /
 /
 dst
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -672,6 +687,7 @@ kISA
 src
 -
 over
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -687,6 +703,7 @@ kOne
 dst
 -
 over
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -702,6 +719,7 @@ kZero
 src
 -
 in
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -717,6 +735,7 @@ kSA
 dst
 -
 in
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -732,6 +751,7 @@ kZero
 src
 -
 out
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -747,6 +767,7 @@ kISA
 dst
 -
 out
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -762,6 +783,7 @@ kISA
 src
 -
 atop
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -777,6 +799,7 @@ kSA
 dst
 -
 atop
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -790,6 +813,7 @@ kISA
 /
 /
 xor
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -803,6 +827,7 @@ kOne
 /
 /
 plus
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -816,6 +841,7 @@ kSC
 /
 /
 modulate
+CoeffRec
 {
 SkBlendModeCoeff
 :
@@ -830,6 +856,7 @@ kISC
 /
 screen
 }
+)
 ;
 if
 (

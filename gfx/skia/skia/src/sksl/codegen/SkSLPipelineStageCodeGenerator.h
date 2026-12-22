@@ -57,11 +57,11 @@ string
 namespace
 SkSL
 {
-struct
-Program
-;
 class
 VarDeclaration
+;
+struct
+Program
 ;
 namespace
 PipelineStage

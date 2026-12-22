@@ -76,9 +76,9 @@ include
 "
 include
 /
-effects
+core
 /
-SkRuntimeEffect
+SkSpan
 .
 h
 "
@@ -87,11 +87,9 @@ include
 "
 include
 /
-private
+effects
 /
-base
-/
-SkSpan_impl
+SkRuntimeEffect
 .
 h
 "

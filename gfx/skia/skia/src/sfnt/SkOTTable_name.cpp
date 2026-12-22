@@ -49,31 +49,9 @@ include
 "
 src
 /
-base
+core
 /
 SkEndian
-.
-h
-"
-#
-include
-"
-src
-/
-base
-/
-SkTSearch
-.
-h
-"
-#
-include
-"
-src
-/
-base
-/
-SkUTF
 .
 h
 "
@@ -88,6 +66,33 @@ SkStringUtils
 .
 h
 "
+#
+include
+"
+src
+/
+core
+/
+SkTSearch
+.
+h
+"
+#
+include
+"
+src
+/
+core
+/
+SkUTF
+.
+h
+"
+#
+include
+<
+array
+>
 static
 SkUnichar
 next_unichar_UTF16BE
@@ -445,12 +450,16 @@ points
 *
 /
 static
-const
+constexpr
+std
+:
+:
+array
+<
 uint16_t
-UnicodeFromMacRoman
-[
 0x80
-]
+>
+UnicodeFromMacRoman
 =
 {
 0x00C4
@@ -649,8 +658,6 @@ i
 ;
 }
 }
-static
-const
 struct
 BCP47FromLanguageId
 {
@@ -663,31 +670,20 @@ char
 bcp47
 ;
 }
-/
-*
-*
-The
-Mac
-and
-Windows
-values
-do
-not
-conflict
-so
-this
-is
-currently
-one
-single
-table
-.
-*
-/
+;
+static
+constexpr
+auto
 BCP47FromLanguageID
-[
-]
 =
+std
+:
+:
+to_array
+<
+BCP47FromLanguageId
+>
+(
 {
 /
 *
@@ -736,6 +732,7 @@ entries
 .
 *
 /
+BCP47FromLanguageId
 {
 0
 "
@@ -745,6 +742,7 @@ en
 /
 /
 English
+BCP47FromLanguageId
 {
 1
 "
@@ -754,6 +752,7 @@ fr
 /
 /
 French
+BCP47FromLanguageId
 {
 2
 "
@@ -763,6 +762,7 @@ de
 /
 /
 German
+BCP47FromLanguageId
 {
 3
 "
@@ -772,6 +772,7 @@ it
 /
 /
 Italian
+BCP47FromLanguageId
 {
 4
 "
@@ -781,6 +782,7 @@ nl
 /
 /
 Dutch
+BCP47FromLanguageId
 {
 5
 "
@@ -790,6 +792,7 @@ sv
 /
 /
 Swedish
+BCP47FromLanguageId
 {
 6
 "
@@ -799,6 +802,7 @@ es
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 7
 "
@@ -808,6 +812,7 @@ da
 /
 /
 Danish
+BCP47FromLanguageId
 {
 8
 "
@@ -817,6 +822,7 @@ pt
 /
 /
 Portuguese
+BCP47FromLanguageId
 {
 9
 "
@@ -826,6 +832,7 @@ nb
 /
 /
 Norwegian
+BCP47FromLanguageId
 {
 10
 "
@@ -835,6 +842,7 @@ he
 /
 /
 Hebrew
+BCP47FromLanguageId
 {
 11
 "
@@ -844,6 +852,7 @@ ja
 /
 /
 Japanese
+BCP47FromLanguageId
 {
 12
 "
@@ -853,6 +862,7 @@ ar
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 13
 "
@@ -862,6 +872,7 @@ fi
 /
 /
 Finnish
+BCP47FromLanguageId
 {
 14
 "
@@ -871,6 +882,7 @@ el
 /
 /
 Greek
+BCP47FromLanguageId
 {
 15
 "
@@ -880,6 +892,7 @@ is
 /
 /
 Icelandic
+BCP47FromLanguageId
 {
 16
 "
@@ -889,6 +902,7 @@ mt
 /
 /
 Maltese
+BCP47FromLanguageId
 {
 17
 "
@@ -898,6 +912,7 @@ tr
 /
 /
 Turkish
+BCP47FromLanguageId
 {
 18
 "
@@ -907,6 +922,7 @@ hr
 /
 /
 Croatian
+BCP47FromLanguageId
 {
 19
 "
@@ -921,6 +937,7 @@ Chinese
 (
 Traditional
 )
+BCP47FromLanguageId
 {
 20
 "
@@ -930,6 +947,7 @@ ur
 /
 /
 Urdu
+BCP47FromLanguageId
 {
 21
 "
@@ -939,6 +957,7 @@ hi
 /
 /
 Hindi
+BCP47FromLanguageId
 {
 22
 "
@@ -948,6 +967,7 @@ th
 /
 /
 Thai
+BCP47FromLanguageId
 {
 23
 "
@@ -957,6 +977,7 @@ ko
 /
 /
 Korean
+BCP47FromLanguageId
 {
 24
 "
@@ -966,6 +987,7 @@ lt
 /
 /
 Lithuanian
+BCP47FromLanguageId
 {
 25
 "
@@ -975,6 +997,7 @@ pl
 /
 /
 Polish
+BCP47FromLanguageId
 {
 26
 "
@@ -984,6 +1007,7 @@ hu
 /
 /
 Hungarian
+BCP47FromLanguageId
 {
 27
 "
@@ -993,6 +1017,7 @@ et
 /
 /
 Estonian
+BCP47FromLanguageId
 {
 28
 "
@@ -1002,6 +1027,7 @@ lv
 /
 /
 Latvian
+BCP47FromLanguageId
 {
 29
 "
@@ -1011,6 +1037,7 @@ se
 /
 /
 Sami
+BCP47FromLanguageId
 {
 30
 "
@@ -1020,6 +1047,7 @@ fo
 /
 /
 Faroese
+BCP47FromLanguageId
 {
 31
 "
@@ -1032,6 +1060,7 @@ Farsi
 (
 Persian
 )
+BCP47FromLanguageId
 {
 32
 "
@@ -1041,6 +1070,7 @@ ru
 /
 /
 Russian
+BCP47FromLanguageId
 {
 33
 "
@@ -1055,6 +1085,7 @@ Chinese
 (
 Simplified
 )
+BCP47FromLanguageId
 {
 34
 "
@@ -1064,6 +1095,7 @@ nl
 /
 /
 Dutch
+BCP47FromLanguageId
 {
 35
 "
@@ -1076,6 +1108,7 @@ Irish
 (
 Gaelic
 )
+BCP47FromLanguageId
 {
 36
 "
@@ -1085,6 +1118,7 @@ sq
 /
 /
 Albanian
+BCP47FromLanguageId
 {
 37
 "
@@ -1094,6 +1128,7 @@ ro
 /
 /
 Romanian
+BCP47FromLanguageId
 {
 38
 "
@@ -1103,6 +1138,7 @@ cs
 /
 /
 Czech
+BCP47FromLanguageId
 {
 39
 "
@@ -1112,6 +1148,7 @@ sk
 /
 /
 Slovak
+BCP47FromLanguageId
 {
 40
 "
@@ -1121,6 +1158,7 @@ sl
 /
 /
 Slovenian
+BCP47FromLanguageId
 {
 41
 "
@@ -1130,6 +1168,7 @@ yi
 /
 /
 Yiddish
+BCP47FromLanguageId
 {
 42
 "
@@ -1139,6 +1178,7 @@ sr
 /
 /
 Serbian
+BCP47FromLanguageId
 {
 43
 "
@@ -1148,6 +1188,7 @@ mk
 /
 /
 Macedonian
+BCP47FromLanguageId
 {
 44
 "
@@ -1157,6 +1198,7 @@ bg
 /
 /
 Bulgarian
+BCP47FromLanguageId
 {
 45
 "
@@ -1166,6 +1208,7 @@ uk
 /
 /
 Ukrainian
+BCP47FromLanguageId
 {
 46
 "
@@ -1175,6 +1218,7 @@ be
 /
 /
 Byelorussian
+BCP47FromLanguageId
 {
 47
 "
@@ -1184,6 +1228,7 @@ uz
 /
 /
 Uzbek
+BCP47FromLanguageId
 {
 48
 "
@@ -1193,6 +1238,7 @@ kk
 /
 /
 Kazakh
+BCP47FromLanguageId
 {
 49
 "
@@ -1207,6 +1253,7 @@ Azerbaijani
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 50
 "
@@ -1221,6 +1268,7 @@ Azerbaijani
 (
 Arabic
 )
+BCP47FromLanguageId
 {
 51
 "
@@ -1230,6 +1278,7 @@ hy
 /
 /
 Armenian
+BCP47FromLanguageId
 {
 52
 "
@@ -1239,6 +1288,7 @@ ka
 /
 /
 Georgian
+BCP47FromLanguageId
 {
 53
 "
@@ -1248,6 +1298,7 @@ mo
 /
 /
 Moldavian
+BCP47FromLanguageId
 {
 54
 "
@@ -1257,6 +1308,7 @@ ky
 /
 /
 Kirghiz
+BCP47FromLanguageId
 {
 55
 "
@@ -1266,6 +1318,7 @@ tg
 /
 /
 Tajiki
+BCP47FromLanguageId
 {
 56
 "
@@ -1275,6 +1328,7 @@ tk
 /
 /
 Turkmen
+BCP47FromLanguageId
 {
 57
 "
@@ -1289,6 +1343,7 @@ Mongolian
 (
 Traditional
 )
+BCP47FromLanguageId
 {
 58
 "
@@ -1303,6 +1358,7 @@ Mongolian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 59
 "
@@ -1312,6 +1368,7 @@ ps
 /
 /
 Pashto
+BCP47FromLanguageId
 {
 60
 "
@@ -1321,6 +1378,7 @@ ku
 /
 /
 Kurdish
+BCP47FromLanguageId
 {
 61
 "
@@ -1330,6 +1388,7 @@ ks
 /
 /
 Kashmiri
+BCP47FromLanguageId
 {
 62
 "
@@ -1339,6 +1398,7 @@ sd
 /
 /
 Sindhi
+BCP47FromLanguageId
 {
 63
 "
@@ -1348,6 +1408,7 @@ bo
 /
 /
 Tibetan
+BCP47FromLanguageId
 {
 64
 "
@@ -1357,6 +1418,7 @@ ne
 /
 /
 Nepali
+BCP47FromLanguageId
 {
 65
 "
@@ -1366,6 +1428,7 @@ sa
 /
 /
 Sanskrit
+BCP47FromLanguageId
 {
 66
 "
@@ -1375,6 +1438,7 @@ mr
 /
 /
 Marathi
+BCP47FromLanguageId
 {
 67
 "
@@ -1384,6 +1448,7 @@ bn
 /
 /
 Bengali
+BCP47FromLanguageId
 {
 68
 "
@@ -1393,6 +1458,7 @@ as
 /
 /
 Assamese
+BCP47FromLanguageId
 {
 69
 "
@@ -1402,6 +1468,7 @@ gu
 /
 /
 Gujarati
+BCP47FromLanguageId
 {
 70
 "
@@ -1411,6 +1478,7 @@ pa
 /
 /
 Punjabi
+BCP47FromLanguageId
 {
 71
 "
@@ -1420,6 +1488,7 @@ or
 /
 /
 Oriya
+BCP47FromLanguageId
 {
 72
 "
@@ -1429,6 +1498,7 @@ ml
 /
 /
 Malayalam
+BCP47FromLanguageId
 {
 73
 "
@@ -1438,6 +1508,7 @@ kn
 /
 /
 Kannada
+BCP47FromLanguageId
 {
 74
 "
@@ -1447,6 +1518,7 @@ ta
 /
 /
 Tamil
+BCP47FromLanguageId
 {
 75
 "
@@ -1456,6 +1528,7 @@ te
 /
 /
 Telugu
+BCP47FromLanguageId
 {
 76
 "
@@ -1465,6 +1538,7 @@ si
 /
 /
 Sinhalese
+BCP47FromLanguageId
 {
 77
 "
@@ -1474,6 +1548,7 @@ my
 /
 /
 Burmese
+BCP47FromLanguageId
 {
 78
 "
@@ -1483,6 +1558,7 @@ km
 /
 /
 Khmer
+BCP47FromLanguageId
 {
 79
 "
@@ -1492,6 +1568,7 @@ lo
 /
 /
 Lao
+BCP47FromLanguageId
 {
 80
 "
@@ -1501,6 +1578,7 @@ vi
 /
 /
 Vietnamese
+BCP47FromLanguageId
 {
 81
 "
@@ -1510,6 +1588,7 @@ id
 /
 /
 Indonesian
+BCP47FromLanguageId
 {
 82
 "
@@ -1519,6 +1598,7 @@ tl
 /
 /
 Tagalog
+BCP47FromLanguageId
 {
 83
 "
@@ -1533,6 +1613,7 @@ Malay
 (
 Roman
 )
+BCP47FromLanguageId
 {
 84
 "
@@ -1547,6 +1628,7 @@ Malay
 (
 Arabic
 )
+BCP47FromLanguageId
 {
 85
 "
@@ -1556,6 +1638,7 @@ am
 /
 /
 Amharic
+BCP47FromLanguageId
 {
 86
 "
@@ -1565,6 +1648,7 @@ ti
 /
 /
 Tigrinya
+BCP47FromLanguageId
 {
 87
 "
@@ -1574,6 +1658,7 @@ om
 /
 /
 Oromo
+BCP47FromLanguageId
 {
 88
 "
@@ -1583,6 +1668,7 @@ so
 /
 /
 Somali
+BCP47FromLanguageId
 {
 89
 "
@@ -1592,6 +1678,7 @@ sw
 /
 /
 Swahili
+BCP47FromLanguageId
 {
 90
 "
@@ -1603,6 +1690,7 @@ rw
 Kinyarwanda
 /
 Ruanda
+BCP47FromLanguageId
 {
 91
 "
@@ -1612,6 +1700,7 @@ rn
 /
 /
 Rundi
+BCP47FromLanguageId
 {
 92
 "
@@ -1623,6 +1712,7 @@ ny
 Nyanja
 /
 Chewa
+BCP47FromLanguageId
 {
 93
 "
@@ -1632,6 +1722,7 @@ mg
 /
 /
 Malagasy
+BCP47FromLanguageId
 {
 94
 "
@@ -1641,6 +1732,7 @@ eo
 /
 /
 Esperanto
+BCP47FromLanguageId
 {
 128
 "
@@ -1650,6 +1742,7 @@ cy
 /
 /
 Welsh
+BCP47FromLanguageId
 {
 129
 "
@@ -1659,6 +1752,7 @@ eu
 /
 /
 Basque
+BCP47FromLanguageId
 {
 130
 "
@@ -1668,6 +1762,7 @@ ca
 /
 /
 Catalan
+BCP47FromLanguageId
 {
 131
 "
@@ -1677,6 +1772,7 @@ la
 /
 /
 Latin
+BCP47FromLanguageId
 {
 132
 "
@@ -1686,6 +1782,7 @@ qu
 /
 /
 Quechua
+BCP47FromLanguageId
 {
 133
 "
@@ -1695,6 +1792,7 @@ gn
 /
 /
 Guarani
+BCP47FromLanguageId
 {
 134
 "
@@ -1704,6 +1802,7 @@ ay
 /
 /
 Aymara
+BCP47FromLanguageId
 {
 135
 "
@@ -1713,6 +1812,7 @@ tt
 /
 /
 Tatar
+BCP47FromLanguageId
 {
 136
 "
@@ -1722,6 +1822,7 @@ ug
 /
 /
 Uighur
+BCP47FromLanguageId
 {
 137
 "
@@ -1731,6 +1832,7 @@ dz
 /
 /
 Dzongkha
+BCP47FromLanguageId
 {
 138
 "
@@ -1745,6 +1847,7 @@ Javanese
 (
 Roman
 )
+BCP47FromLanguageId
 {
 139
 "
@@ -1759,6 +1862,7 @@ Sundanese
 (
 Roman
 )
+BCP47FromLanguageId
 {
 140
 "
@@ -1768,6 +1872,7 @@ gl
 /
 /
 Galician
+BCP47FromLanguageId
 {
 141
 "
@@ -1777,6 +1882,7 @@ af
 /
 /
 Afrikaans
+BCP47FromLanguageId
 {
 142
 "
@@ -1786,6 +1892,7 @@ br
 /
 /
 Breton
+BCP47FromLanguageId
 {
 143
 "
@@ -1795,6 +1902,7 @@ iu
 /
 /
 Inuktitut
+BCP47FromLanguageId
 {
 144
 "
@@ -1807,6 +1915,7 @@ Scottish
 (
 Gaelic
 )
+BCP47FromLanguageId
 {
 145
 "
@@ -1819,6 +1928,7 @@ Manx
 (
 Gaelic
 )
+BCP47FromLanguageId
 {
 146
 "
@@ -1833,6 +1943,7 @@ Gaelic
 with
 Lenition
 )
+BCP47FromLanguageId
 {
 147
 "
@@ -1842,6 +1953,7 @@ to
 /
 /
 Tongan
+BCP47FromLanguageId
 {
 148
 "
@@ -1860,12 +1972,15 @@ ISO
 15924
 does
 not
+/
+/
 have
 an
 equivalent
 script
 name
 .
+BCP47FromLanguageId
 {
 149
 "
@@ -1875,6 +1990,7 @@ kl
 /
 /
 Greenlandic
+BCP47FromLanguageId
 {
 150
 "
@@ -1889,6 +2005,7 @@ Azerbaijani
 (
 Roman
 )
+BCP47FromLanguageId
 {
 151
 "
@@ -1979,6 +2096,7 @@ specification
 .
 *
 /
+BCP47FromLanguageId
 {
 0x0401
 "
@@ -1990,6 +2108,7 @@ SA
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x0402
 "
@@ -2001,6 +2120,7 @@ BG
 /
 /
 Bulgarian
+BCP47FromLanguageId
 {
 0x0403
 "
@@ -2012,6 +2132,7 @@ ES
 /
 /
 Catalan
+BCP47FromLanguageId
 {
 0x0404
 "
@@ -2026,6 +2147,7 @@ Chinese
 (
 Traditional
 )
+BCP47FromLanguageId
 {
 0x0405
 "
@@ -2037,6 +2159,7 @@ CZ
 /
 /
 Czech
+BCP47FromLanguageId
 {
 0x0406
 "
@@ -2048,6 +2171,7 @@ DK
 /
 /
 Danish
+BCP47FromLanguageId
 {
 0x0407
 "
@@ -2059,6 +2183,7 @@ DE
 /
 /
 German
+BCP47FromLanguageId
 {
 0x0408
 "
@@ -2070,6 +2195,7 @@ GR
 /
 /
 Greek
+BCP47FromLanguageId
 {
 0x0409
 "
@@ -2081,6 +2207,7 @@ US
 /
 /
 English
+BCP47FromLanguageId
 {
 0x040a
 "
@@ -2092,6 +2219,7 @@ ES_tradnl
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x040b
 "
@@ -2103,6 +2231,7 @@ FI
 /
 /
 Finnish
+BCP47FromLanguageId
 {
 0x040c
 "
@@ -2114,6 +2243,7 @@ FR
 /
 /
 French
+BCP47FromLanguageId
 {
 0x040d
 "
@@ -2125,6 +2255,7 @@ IL
 /
 /
 Hebrew
+BCP47FromLanguageId
 {
 0x040d
 "
@@ -2134,6 +2265,7 @@ he
 /
 /
 Hebrew
+BCP47FromLanguageId
 {
 0x040e
 "
@@ -2145,6 +2277,7 @@ HU
 /
 /
 Hungarian
+BCP47FromLanguageId
 {
 0x040e
 "
@@ -2154,6 +2287,7 @@ hu
 /
 /
 Hungarian
+BCP47FromLanguageId
 {
 0x040f
 "
@@ -2165,6 +2299,7 @@ IS
 /
 /
 Icelandic
+BCP47FromLanguageId
 {
 0x0410
 "
@@ -2176,6 +2311,7 @@ IT
 /
 /
 Italian
+BCP47FromLanguageId
 {
 0x0411
 "
@@ -2187,6 +2323,7 @@ JP
 /
 /
 Japanese
+BCP47FromLanguageId
 {
 0x0412
 "
@@ -2198,6 +2335,7 @@ KR
 /
 /
 Korean
+BCP47FromLanguageId
 {
 0x0413
 "
@@ -2209,6 +2347,7 @@ NL
 /
 /
 Dutch
+BCP47FromLanguageId
 {
 0x0414
 "
@@ -2224,6 +2363,7 @@ Norwegian
 Bokm
 l
 )
+BCP47FromLanguageId
 {
 0x0415
 "
@@ -2235,6 +2375,7 @@ PL
 /
 /
 Polish
+BCP47FromLanguageId
 {
 0x0416
 "
@@ -2246,6 +2387,7 @@ BR
 /
 /
 Portuguese
+BCP47FromLanguageId
 {
 0x0417
 "
@@ -2257,6 +2399,7 @@ CH
 /
 /
 Romansh
+BCP47FromLanguageId
 {
 0x0418
 "
@@ -2268,6 +2411,7 @@ RO
 /
 /
 Romanian
+BCP47FromLanguageId
 {
 0x0419
 "
@@ -2279,6 +2423,7 @@ RU
 /
 /
 Russian
+BCP47FromLanguageId
 {
 0x041a
 "
@@ -2290,6 +2435,7 @@ HR
 /
 /
 Croatian
+BCP47FromLanguageId
 {
 0x041b
 "
@@ -2301,6 +2447,7 @@ SK
 /
 /
 Slovak
+BCP47FromLanguageId
 {
 0x041c
 "
@@ -2312,6 +2459,7 @@ AL
 /
 /
 Albanian
+BCP47FromLanguageId
 {
 0x041d
 "
@@ -2323,6 +2471,7 @@ SE
 /
 /
 Swedish
+BCP47FromLanguageId
 {
 0x041e
 "
@@ -2334,6 +2483,7 @@ TH
 /
 /
 Thai
+BCP47FromLanguageId
 {
 0x041f
 "
@@ -2345,6 +2495,7 @@ TR
 /
 /
 Turkish
+BCP47FromLanguageId
 {
 0x0420
 "
@@ -2356,6 +2507,7 @@ PK
 /
 /
 Urdu
+BCP47FromLanguageId
 {
 0x0421
 "
@@ -2367,6 +2519,7 @@ ID
 /
 /
 Indonesian
+BCP47FromLanguageId
 {
 0x0422
 "
@@ -2378,6 +2531,7 @@ UA
 /
 /
 Ukrainian
+BCP47FromLanguageId
 {
 0x0423
 "
@@ -2389,6 +2543,7 @@ BY
 /
 /
 Belarusian
+BCP47FromLanguageId
 {
 0x0424
 "
@@ -2400,6 +2555,7 @@ SI
 /
 /
 Slovenian
+BCP47FromLanguageId
 {
 0x0425
 "
@@ -2411,6 +2567,7 @@ EE
 /
 /
 Estonian
+BCP47FromLanguageId
 {
 0x0426
 "
@@ -2422,6 +2579,7 @@ LV
 /
 /
 Latvian
+BCP47FromLanguageId
 {
 0x0427
 "
@@ -2433,6 +2591,7 @@ LT
 /
 /
 Lithuanian
+BCP47FromLanguageId
 {
 0x0428
 "
@@ -2449,6 +2608,7 @@ Tajik
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x0429
 "
@@ -2460,6 +2620,7 @@ IR
 /
 /
 Persian
+BCP47FromLanguageId
 {
 0x042a
 "
@@ -2471,6 +2632,7 @@ VN
 /
 /
 Vietnamese
+BCP47FromLanguageId
 {
 0x042b
 "
@@ -2482,6 +2644,7 @@ AM
 /
 /
 Armenian
+BCP47FromLanguageId
 {
 0x042c
 "
@@ -2498,6 +2661,7 @@ Azeri
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x042d
 "
@@ -2509,6 +2673,7 @@ ES
 /
 /
 Basque
+BCP47FromLanguageId
 {
 0x042e
 "
@@ -2521,6 +2686,7 @@ DE
 /
 Upper
 Sorbian
+BCP47FromLanguageId
 {
 0x042f
 "
@@ -2535,6 +2701,7 @@ Macedonian
 (
 FYROM
 )
+BCP47FromLanguageId
 {
 0x0432
 "
@@ -2546,6 +2713,7 @@ ZA
 /
 /
 Setswana
+BCP47FromLanguageId
 {
 0x0434
 "
@@ -2557,6 +2725,7 @@ ZA
 /
 /
 isiXhosa
+BCP47FromLanguageId
 {
 0x0435
 "
@@ -2568,6 +2737,7 @@ ZA
 /
 /
 isiZulu
+BCP47FromLanguageId
 {
 0x0436
 "
@@ -2579,6 +2749,7 @@ ZA
 /
 /
 Afrikaans
+BCP47FromLanguageId
 {
 0x0437
 "
@@ -2590,6 +2761,7 @@ GE
 /
 /
 Georgian
+BCP47FromLanguageId
 {
 0x0438
 "
@@ -2601,6 +2773,7 @@ FO
 /
 /
 Faroese
+BCP47FromLanguageId
 {
 0x0439
 "
@@ -2612,6 +2785,7 @@ IN
 /
 /
 Hindi
+BCP47FromLanguageId
 {
 0x043a
 "
@@ -2623,6 +2797,7 @@ MT
 /
 /
 Maltese
+BCP47FromLanguageId
 {
 0x043b
 "
@@ -2637,6 +2812,7 @@ Sami
 (
 Northern
 )
+BCP47FromLanguageId
 {
 0x043e
 "
@@ -2648,6 +2824,7 @@ MY
 /
 /
 Malay
+BCP47FromLanguageId
 {
 0x043f
 "
@@ -2659,6 +2836,7 @@ KZ
 /
 /
 Kazakh
+BCP47FromLanguageId
 {
 0x0440
 "
@@ -2670,6 +2848,7 @@ KG
 /
 /
 Kyrgyz
+BCP47FromLanguageId
 {
 0x0441
 "
@@ -2681,6 +2860,7 @@ KE
 /
 /
 Kiswahili
+BCP47FromLanguageId
 {
 0x0442
 "
@@ -2692,6 +2872,7 @@ TM
 /
 /
 Turkmen
+BCP47FromLanguageId
 {
 0x0443
 "
@@ -2708,6 +2889,7 @@ Uzbek
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x0443
 "
@@ -2717,6 +2899,7 @@ uz
 /
 /
 Uzbek
+BCP47FromLanguageId
 {
 0x0444
 "
@@ -2728,6 +2911,7 @@ RU
 /
 /
 Tatar
+BCP47FromLanguageId
 {
 0x0445
 "
@@ -2739,6 +2923,7 @@ IN
 /
 /
 Bengali
+BCP47FromLanguageId
 {
 0x0446
 "
@@ -2750,6 +2935,7 @@ IN
 /
 /
 Punjabi
+BCP47FromLanguageId
 {
 0x0447
 "
@@ -2761,6 +2947,7 @@ IN
 /
 /
 Gujarati
+BCP47FromLanguageId
 {
 0x0448
 "
@@ -2772,6 +2959,7 @@ IN
 /
 /
 Oriya
+BCP47FromLanguageId
 {
 0x0449
 "
@@ -2783,6 +2971,7 @@ IN
 /
 /
 Tamil
+BCP47FromLanguageId
 {
 0x044a
 "
@@ -2794,6 +2983,7 @@ IN
 /
 /
 Telugu
+BCP47FromLanguageId
 {
 0x044b
 "
@@ -2805,6 +2995,7 @@ IN
 /
 /
 Kannada
+BCP47FromLanguageId
 {
 0x044c
 "
@@ -2816,6 +3007,7 @@ IN
 /
 /
 Malayalam
+BCP47FromLanguageId
 {
 0x044d
 "
@@ -2827,6 +3019,7 @@ IN
 /
 /
 Assamese
+BCP47FromLanguageId
 {
 0x044e
 "
@@ -2838,6 +3031,7 @@ IN
 /
 /
 Marathi
+BCP47FromLanguageId
 {
 0x044f
 "
@@ -2849,6 +3043,7 @@ IN
 /
 /
 Sanskrit
+BCP47FromLanguageId
 {
 0x0450
 "
@@ -2863,6 +3058,7 @@ Mongolian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x0451
 "
@@ -2874,6 +3070,7 @@ CN
 /
 /
 Tibetan
+BCP47FromLanguageId
 {
 0x0452
 "
@@ -2885,6 +3082,7 @@ GB
 /
 /
 Welsh
+BCP47FromLanguageId
 {
 0x0453
 "
@@ -2896,6 +3094,7 @@ KH
 /
 /
 Khmer
+BCP47FromLanguageId
 {
 0x0454
 "
@@ -2907,6 +3106,7 @@ LA
 /
 /
 Lao
+BCP47FromLanguageId
 {
 0x0456
 "
@@ -2918,6 +3118,7 @@ ES
 /
 /
 Galician
+BCP47FromLanguageId
 {
 0x0457
 "
@@ -2929,6 +3130,7 @@ IN
 /
 /
 Konkani
+BCP47FromLanguageId
 {
 0x045a
 "
@@ -2940,6 +3142,7 @@ SY
 /
 /
 Syriac
+BCP47FromLanguageId
 {
 0x045b
 "
@@ -2951,6 +3154,7 @@ LK
 /
 /
 Sinhala
+BCP47FromLanguageId
 {
 0x045d
 "
@@ -2967,6 +3171,7 @@ Inuktitut
 (
 Syllabics
 )
+BCP47FromLanguageId
 {
 0x045e
 "
@@ -2978,6 +3183,7 @@ ET
 /
 /
 Amharic
+BCP47FromLanguageId
 {
 0x0461
 "
@@ -2989,6 +3195,7 @@ NP
 /
 /
 Nepali
+BCP47FromLanguageId
 {
 0x0462
 "
@@ -3000,6 +3207,7 @@ NL
 /
 /
 Frisian
+BCP47FromLanguageId
 {
 0x0463
 "
@@ -3011,6 +3219,7 @@ AF
 /
 /
 Pashto
+BCP47FromLanguageId
 {
 0x0464
 "
@@ -3022,6 +3231,7 @@ PH
 /
 /
 Filipino
+BCP47FromLanguageId
 {
 0x0465
 "
@@ -3033,6 +3243,7 @@ MV
 /
 /
 Divehi
+BCP47FromLanguageId
 {
 0x0468
 "
@@ -3049,6 +3260,7 @@ Hausa
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x046a
 "
@@ -3060,6 +3272,7 @@ NG
 /
 /
 Yoruba
+BCP47FromLanguageId
 {
 0x046b
 "
@@ -3071,6 +3284,7 @@ BO
 /
 /
 Quechua
+BCP47FromLanguageId
 {
 0x046c
 "
@@ -3084,6 +3298,7 @@ ZA
 Sesotho
 sa
 Leboa
+BCP47FromLanguageId
 {
 0x046d
 "
@@ -3095,6 +3310,7 @@ RU
 /
 /
 Bashkir
+BCP47FromLanguageId
 {
 0x046e
 "
@@ -3106,6 +3322,7 @@ LU
 /
 /
 Luxembourgish
+BCP47FromLanguageId
 {
 0x046f
 "
@@ -3117,6 +3334,7 @@ GL
 /
 /
 Greenlandic
+BCP47FromLanguageId
 {
 0x0470
 "
@@ -3128,6 +3346,7 @@ NG
 /
 /
 Igbo
+BCP47FromLanguageId
 {
 0x0478
 "
@@ -3139,6 +3358,7 @@ CN
 /
 /
 Yi
+BCP47FromLanguageId
 {
 0x047a
 "
@@ -3150,6 +3370,7 @@ CL
 /
 /
 Mapudungun
+BCP47FromLanguageId
 {
 0x047c
 "
@@ -3161,6 +3382,7 @@ CA
 /
 /
 Mohawk
+BCP47FromLanguageId
 {
 0x047e
 "
@@ -3172,6 +3394,7 @@ FR
 /
 /
 Breton
+BCP47FromLanguageId
 {
 0x0480
 "
@@ -3183,6 +3406,7 @@ CN
 /
 /
 Uyghur
+BCP47FromLanguageId
 {
 0x0481
 "
@@ -3194,6 +3418,7 @@ NZ
 /
 /
 Maori
+BCP47FromLanguageId
 {
 0x0482
 "
@@ -3205,6 +3430,7 @@ FR
 /
 /
 Occitan
+BCP47FromLanguageId
 {
 0x0483
 "
@@ -3216,6 +3442,7 @@ FR
 /
 /
 Corsican
+BCP47FromLanguageId
 {
 0x0484
 "
@@ -3227,6 +3454,7 @@ FR
 /
 /
 Alsatian
+BCP47FromLanguageId
 {
 0x0485
 "
@@ -3238,6 +3466,7 @@ RU
 /
 /
 Yakut
+BCP47FromLanguageId
 {
 0x0486
 "
@@ -3251,6 +3480,7 @@ GT
 K
 '
 iche
+BCP47FromLanguageId
 {
 0x0487
 "
@@ -3262,6 +3492,7 @@ RW
 /
 /
 Kinyarwanda
+BCP47FromLanguageId
 {
 0x0488
 "
@@ -3273,6 +3504,7 @@ SN
 /
 /
 Wolof
+BCP47FromLanguageId
 {
 0x048c
 "
@@ -3284,6 +3516,7 @@ AF
 /
 /
 Dari
+BCP47FromLanguageId
 {
 0x0491
 "
@@ -3296,6 +3529,7 @@ GB
 /
 Scottish
 Gaelic
+BCP47FromLanguageId
 {
 0x0801
 "
@@ -3307,6 +3541,7 @@ IQ
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x0804
 "
@@ -3321,6 +3556,7 @@ Chinese
 (
 Simplified
 )
+BCP47FromLanguageId
 {
 0x0807
 "
@@ -3332,6 +3568,7 @@ CH
 /
 /
 German
+BCP47FromLanguageId
 {
 0x0809
 "
@@ -3343,6 +3580,7 @@ GB
 /
 /
 English
+BCP47FromLanguageId
 {
 0x080a
 "
@@ -3354,6 +3592,7 @@ MX
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x080c
 "
@@ -3365,6 +3604,7 @@ BE
 /
 /
 French
+BCP47FromLanguageId
 {
 0x0810
 "
@@ -3376,6 +3616,7 @@ CH
 /
 /
 Italian
+BCP47FromLanguageId
 {
 0x0813
 "
@@ -3387,6 +3628,7 @@ BE
 /
 /
 Dutch
+BCP47FromLanguageId
 {
 0x0814
 "
@@ -3401,6 +3643,7 @@ Norwegian
 (
 Nynorsk
 )
+BCP47FromLanguageId
 {
 0x0816
 "
@@ -3412,6 +3655,7 @@ PT
 /
 /
 Portuguese
+BCP47FromLanguageId
 {
 0x081a
 "
@@ -3428,6 +3672,7 @@ Serbian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x081d
 "
@@ -3439,6 +3684,7 @@ FI
 /
 /
 Swedish
+BCP47FromLanguageId
 {
 0x082c
 "
@@ -3455,6 +3701,7 @@ Azeri
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x082e
 "
@@ -3467,6 +3714,7 @@ DE
 /
 Lower
 Sorbian
+BCP47FromLanguageId
 {
 0x082e
 "
@@ -3477,6 +3725,7 @@ dsb
 /
 Lower
 Sorbian
+BCP47FromLanguageId
 {
 0x083b
 "
@@ -3491,6 +3740,7 @@ Sami
 (
 Northern
 )
+BCP47FromLanguageId
 {
 0x083c
 "
@@ -3502,6 +3752,7 @@ IE
 /
 /
 Irish
+BCP47FromLanguageId
 {
 0x083e
 "
@@ -3513,6 +3764,7 @@ BN
 /
 /
 Malay
+BCP47FromLanguageId
 {
 0x0843
 "
@@ -3529,6 +3781,7 @@ Uzbek
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x0845
 "
@@ -3540,6 +3793,7 @@ BD
 /
 /
 Bengali
+BCP47FromLanguageId
 {
 0x0850
 "
@@ -3557,6 +3811,7 @@ Mongolian
 Traditional
 Mongolian
 )
+BCP47FromLanguageId
 {
 0x085d
 "
@@ -3573,6 +3828,7 @@ Inuktitut
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x085f
 "
@@ -3589,6 +3845,7 @@ Tamazight
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x086b
 "
@@ -3600,6 +3857,7 @@ EC
 /
 /
 Quechua
+BCP47FromLanguageId
 {
 0x0c01
 "
@@ -3611,6 +3869,7 @@ EG
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x0c04
 "
@@ -3625,6 +3884,7 @@ Chinese
 (
 Traditional
 )
+BCP47FromLanguageId
 {
 0x0c07
 "
@@ -3636,6 +3896,7 @@ AT
 /
 /
 German
+BCP47FromLanguageId
 {
 0x0c09
 "
@@ -3647,6 +3908,7 @@ AU
 /
 /
 English
+BCP47FromLanguageId
 {
 0x0c0a
 "
@@ -3658,6 +3920,7 @@ ES
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x0c0c
 "
@@ -3669,6 +3932,7 @@ CA
 /
 /
 French
+BCP47FromLanguageId
 {
 0x0c1a
 "
@@ -3685,6 +3949,7 @@ Serbian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x0c3b
 "
@@ -3699,6 +3964,7 @@ Sami
 (
 Northern
 )
+BCP47FromLanguageId
 {
 0x0c6b
 "
@@ -3710,6 +3976,7 @@ PE
 /
 /
 Quechua
+BCP47FromLanguageId
 {
 0x1001
 "
@@ -3721,6 +3988,7 @@ LY
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x1004
 "
@@ -3735,6 +4003,7 @@ Chinese
 (
 Simplified
 )
+BCP47FromLanguageId
 {
 0x1007
 "
@@ -3746,6 +4015,7 @@ LU
 /
 /
 German
+BCP47FromLanguageId
 {
 0x1009
 "
@@ -3757,6 +4027,7 @@ CA
 /
 /
 English
+BCP47FromLanguageId
 {
 0x100a
 "
@@ -3768,6 +4039,7 @@ GT
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x100c
 "
@@ -3779,6 +4051,7 @@ CH
 /
 /
 French
+BCP47FromLanguageId
 {
 0x101a
 "
@@ -3793,6 +4066,7 @@ Croatian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x103b
 "
@@ -3807,6 +4081,7 @@ Sami
 (
 Lule
 )
+BCP47FromLanguageId
 {
 0x1401
 "
@@ -3818,6 +4093,7 @@ DZ
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x1404
 "
@@ -3832,6 +4108,7 @@ Chinese
 (
 Traditional
 )
+BCP47FromLanguageId
 {
 0x1407
 "
@@ -3843,6 +4120,7 @@ LI
 /
 /
 German
+BCP47FromLanguageId
 {
 0x1409
 "
@@ -3854,6 +4132,7 @@ NZ
 /
 /
 English
+BCP47FromLanguageId
 {
 0x140a
 "
@@ -3865,6 +4144,7 @@ CR
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x140c
 "
@@ -3876,6 +4156,7 @@ LU
 /
 /
 French
+BCP47FromLanguageId
 {
 0x141a
 "
@@ -3892,6 +4173,7 @@ Bosnian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x141a
 "
@@ -3901,6 +4183,7 @@ bs
 /
 /
 Bosnian
+BCP47FromLanguageId
 {
 0x143b
 "
@@ -3915,6 +4198,7 @@ Sami
 (
 Lule
 )
+BCP47FromLanguageId
 {
 0x143b
 "
@@ -3927,6 +4211,7 @@ Sami
 (
 Lule
 )
+BCP47FromLanguageId
 {
 0x1801
 "
@@ -3938,6 +4223,7 @@ MA
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x1809
 "
@@ -3949,6 +4235,7 @@ IE
 /
 /
 English
+BCP47FromLanguageId
 {
 0x180a
 "
@@ -3960,6 +4247,7 @@ PA
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x180c
 "
@@ -3971,6 +4259,7 @@ MC
 /
 /
 French
+BCP47FromLanguageId
 {
 0x181a
 "
@@ -3987,6 +4276,7 @@ Serbian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x183b
 "
@@ -4001,6 +4291,7 @@ Sami
 (
 Southern
 )
+BCP47FromLanguageId
 {
 0x1c01
 "
@@ -4012,6 +4303,7 @@ TN
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x1c09
 "
@@ -4023,6 +4315,7 @@ ZA
 /
 /
 English
+BCP47FromLanguageId
 {
 0x1c0a
 "
@@ -4034,6 +4327,7 @@ DO
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x1c1a
 "
@@ -4050,6 +4344,7 @@ Serbian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x1c3b
 "
@@ -4064,6 +4359,7 @@ Sami
 (
 Southern
 )
+BCP47FromLanguageId
 {
 0x1c3b
 "
@@ -4076,6 +4372,7 @@ Sami
 (
 Southern
 )
+BCP47FromLanguageId
 {
 0x2001
 "
@@ -4087,6 +4384,7 @@ OM
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x2009
 "
@@ -4098,6 +4396,7 @@ JM
 /
 /
 English
+BCP47FromLanguageId
 {
 0x200a
 "
@@ -4109,6 +4408,7 @@ VE
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x201a
 "
@@ -4125,6 +4425,7 @@ Bosnian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x201a
 "
@@ -4139,6 +4440,7 @@ Bosnian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x203b
 "
@@ -4153,6 +4455,7 @@ Sami
 (
 Skolt
 )
+BCP47FromLanguageId
 {
 0x203b
 "
@@ -4165,6 +4468,7 @@ Sami
 (
 Skolt
 )
+BCP47FromLanguageId
 {
 0x2401
 "
@@ -4176,6 +4480,7 @@ YE
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x2409
 "
@@ -4187,6 +4492,7 @@ en
 /
 /
 English
+BCP47FromLanguageId
 {
 0x240a
 "
@@ -4198,6 +4504,7 @@ CO
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x241a
 "
@@ -4214,6 +4521,7 @@ Serbian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x243b
 "
@@ -4228,6 +4536,7 @@ Sami
 (
 Inari
 )
+BCP47FromLanguageId
 {
 0x2801
 "
@@ -4239,6 +4548,7 @@ SY
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x2809
 "
@@ -4250,6 +4560,7 @@ BZ
 /
 /
 English
+BCP47FromLanguageId
 {
 0x280a
 "
@@ -4261,6 +4572,7 @@ PE
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x281a
 "
@@ -4277,6 +4589,7 @@ Serbian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x2c01
 "
@@ -4288,6 +4601,7 @@ JO
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x2c09
 "
@@ -4299,6 +4613,7 @@ TT
 /
 /
 English
+BCP47FromLanguageId
 {
 0x2c0a
 "
@@ -4310,6 +4625,7 @@ AR
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x2c1a
 "
@@ -4326,6 +4642,7 @@ Serbian
 (
 Latin
 )
+BCP47FromLanguageId
 {
 0x3001
 "
@@ -4337,6 +4654,7 @@ LB
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x3009
 "
@@ -4348,6 +4666,7 @@ ZW
 /
 /
 English
+BCP47FromLanguageId
 {
 0x300a
 "
@@ -4359,6 +4678,7 @@ EC
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x301a
 "
@@ -4375,6 +4695,7 @@ Serbian
 (
 Cyrillic
 )
+BCP47FromLanguageId
 {
 0x3401
 "
@@ -4386,6 +4707,7 @@ KW
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x3409
 "
@@ -4397,6 +4719,7 @@ PH
 /
 /
 English
+BCP47FromLanguageId
 {
 0x340a
 "
@@ -4408,6 +4731,7 @@ CL
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x3801
 "
@@ -4419,6 +4743,7 @@ AE
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x380a
 "
@@ -4430,6 +4755,7 @@ UY
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x3c01
 "
@@ -4441,6 +4767,7 @@ BH
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x3c0a
 "
@@ -4452,6 +4779,7 @@ PY
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x4001
 "
@@ -4463,6 +4791,7 @@ QA
 /
 /
 Arabic
+BCP47FromLanguageId
 {
 0x4009
 "
@@ -4474,6 +4803,7 @@ IN
 /
 /
 English
+BCP47FromLanguageId
 {
 0x400a
 "
@@ -4485,6 +4815,7 @@ BO
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x4409
 "
@@ -4496,6 +4827,7 @@ MY
 /
 /
 English
+BCP47FromLanguageId
 {
 0x440a
 "
@@ -4507,6 +4839,7 @@ SV
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x4809
 "
@@ -4518,6 +4851,7 @@ SG
 /
 /
 English
+BCP47FromLanguageId
 {
 0x480a
 "
@@ -4529,6 +4863,7 @@ HN
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x4c0a
 "
@@ -4540,6 +4875,7 @@ NI
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x500a
 "
@@ -4551,6 +4887,7 @@ PR
 /
 /
 Spanish
+BCP47FromLanguageId
 {
 0x540a
 "
@@ -4563,6 +4900,7 @@ US
 /
 Spanish
 }
+)
 ;
 namespace
 {
@@ -5479,6 +5817,10 @@ BCP47FromLanguageIdLess
 >
 (
 BCP47FromLanguageID
+.
+data
+(
+)
 std
 :
 :

@@ -62,8 +62,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -98,6 +96,17 @@ src
 core
 /
 SkColorSpacePriv
+.
+h
+"
+#
+include
+"
+src
+/
+partition_alloc
+/
+raw_ptr_exclusion
 .
 h
 "
@@ -218,6 +227,7 @@ cicp_id
 SkColorSpacePrimaries
 sk_primaries
 ;
+RAW_PTR_EXCLUSION
 const
 skcms_Matrix3x3
 *
@@ -225,6 +235,12 @@ to_xyzd50
 =
 nullptr
 ;
+/
+/
+RAW_PTR_EXCLUSION
+:
+global
+.
 }
 ;
 const

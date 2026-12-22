@@ -45,8 +45,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -58,8 +56,6 @@ include
 /
 private
 /
-base
-/
 SkFeatures
 .
 h
@@ -70,8 +66,6 @@ include
 include
 /
 private
-/
-base
 /
 SkLog
 .
@@ -88,7 +82,7 @@ include
 "
 src
 /
-base
+core
 /
 SkLeanWindows
 .

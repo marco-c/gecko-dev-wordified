@@ -141,8 +141,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -152,7 +150,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

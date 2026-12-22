@@ -189,8 +189,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -256,10 +254,10 @@ pragma
 :
 keep
 class
-SkPaint
+GrSurfaceCharacterization
 ;
 class
-GrSurfaceCharacterization
+SkPaint
 ;
 namespace
 skgpu

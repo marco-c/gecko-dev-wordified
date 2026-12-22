@@ -57,9 +57,9 @@ h
 #
 include
 "
-src
+include
 /
-base
+private
 /
 SkEnumBitMask
 .
@@ -70,7 +70,7 @@ include
 "
 src
 /
-base
+core
 /
 SkSafeMath
 .

@@ -53,8 +53,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -65,8 +63,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFloatingPoint
 .
@@ -79,8 +75,6 @@ include
 /
 private
 /
-base
-/
 SkMalloc
 .
 h
@@ -92,7 +86,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTPin
 .
@@ -105,8 +108,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -116,7 +117,7 @@ include
 "
 src
 /
-base
+core
 /
 SkSafeMath
 .
@@ -127,7 +128,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUTF
 .
@@ -138,7 +139,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUtils
 .
@@ -199,6 +200,8 @@ kBufferSize
 struct
 StringBuffer
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 char
 *
 fText

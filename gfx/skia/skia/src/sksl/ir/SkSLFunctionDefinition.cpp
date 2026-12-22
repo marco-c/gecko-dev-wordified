@@ -72,7 +72,7 @@ include
 "
 src
 /
-base
+core
 /
 SkSafeMath
 .

@@ -81,8 +81,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -93,8 +91,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTypeTraits
 .

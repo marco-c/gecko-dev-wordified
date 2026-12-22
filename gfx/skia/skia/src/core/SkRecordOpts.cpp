@@ -106,8 +106,6 @@ include
 /
 private
 /
-base
-/
 SkMath
 .
 h
@@ -118,8 +116,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTemplates
 .

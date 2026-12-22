@@ -43,6 +43,17 @@ include
 <
 cstdint
 >
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
 namespace
 sktext
 {
@@ -83,6 +94,8 @@ clusters
 class
 SkClusterator
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 public
 :
 explicit

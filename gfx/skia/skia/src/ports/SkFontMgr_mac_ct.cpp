@@ -215,8 +215,6 @@ include
 /
 private
 /
-base
-/
 SkOnce
 .
 h
@@ -228,8 +226,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -239,7 +235,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUTF
 .

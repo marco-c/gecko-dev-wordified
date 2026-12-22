@@ -149,8 +149,6 @@ include
 /
 private
 /
-base
-/
 SkAlign
 .
 h
@@ -161,8 +159,6 @@ include
 include
 /
 private
-/
-base
 /
 SkAssert
 .
@@ -175,8 +171,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -186,7 +180,7 @@ include
 "
 src
 /
-base
+core
 /
 SkAutoMalloc
 .

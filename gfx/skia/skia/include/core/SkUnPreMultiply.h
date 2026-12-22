@@ -70,8 +70,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h

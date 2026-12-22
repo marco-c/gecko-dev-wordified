@@ -103,8 +103,6 @@ include
 /
 private
 /
-base
-/
 SkFloatingPoint
 .
 h
@@ -116,8 +114,6 @@ include
 /
 private
 /
-base
-/
 SkSafe32
 .
 h
@@ -128,8 +124,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTFitsIn
 .
@@ -165,11 +159,11 @@ include
 <
 optional
 >
-struct
-SkRect
-;
 class
 SkString
+;
+struct
+SkRect
 ;
 /
 *

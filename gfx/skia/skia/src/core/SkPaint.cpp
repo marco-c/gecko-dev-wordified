@@ -174,8 +174,6 @@ include
 /
 private
 /
-base
-/
 SkTPin
 .
 h
@@ -186,8 +184,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

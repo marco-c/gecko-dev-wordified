@@ -40,6 +40,17 @@ define
 SKSL_POOL
 #
 include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
 <
 cstddef
 >
@@ -485,6 +496,8 @@ AutoAttachPoolToThread
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 AutoAttachPoolToThread
 (
 Pool

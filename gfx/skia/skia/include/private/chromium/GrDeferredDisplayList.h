@@ -80,8 +80,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -100,6 +98,9 @@ GrSurfaceCharacterization
 h
 "
 class
+GrDeferredDisplayListPriv
+;
+class
 GrDirectContext
 ;
 class
@@ -107,9 +108,6 @@ GrRenderTargetProxy
 ;
 class
 GrRenderTask
-;
-class
-GrDeferredDisplayListPriv
 ;
 class
 SkSurface

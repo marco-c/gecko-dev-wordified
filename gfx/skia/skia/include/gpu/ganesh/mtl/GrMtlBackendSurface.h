@@ -60,8 +60,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -75,10 +73,10 @@ class
 GrBackendFormat
 ;
 class
-GrBackendTexture
+GrBackendRenderTarget
 ;
 class
-GrBackendRenderTarget
+GrBackendTexture
 ;
 namespace
 GrBackendFormats

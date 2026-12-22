@@ -91,8 +91,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -128,14 +126,14 @@ SkData
 class
 SkImageFilter
 ;
-struct
-SkIPoint
-;
 class
 SkPixmap
 ;
 class
 SkYUVAPixmaps
+;
+struct
+SkIPoint
 ;
 enum
 SkAlphaType

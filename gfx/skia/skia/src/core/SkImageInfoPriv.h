@@ -128,6 +128,12 @@ return
 kRGBA_SkColorChannelFlags
 ;
 case
+kBGR_888x_SkColorType
+:
+return
+kRGB_SkColorChannelFlags
+;
+case
 kRGBA_1010102_SkColorType
 :
 return
@@ -438,6 +444,12 @@ return
 2
 ;
 case
+kBGR_888x_SkColorType
+:
+return
+2
+;
+case
 kRGBA_1010102_SkColorType
 :
 return
@@ -715,6 +727,9 @@ case
 kBGRA_8888_SkColorType
 :
 case
+kBGR_888x_SkColorType
+:
+case
 kRGBA_1010102_SkColorType
 :
 case
@@ -848,6 +863,9 @@ kRGB_888x_SkColorType
 :
 case
 kBGRA_8888_SkColorType
+:
+case
+kBGR_888x_SkColorType
 :
 case
 kGray_8_SkColorType

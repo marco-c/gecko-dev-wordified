@@ -64,8 +64,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -75,7 +73,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

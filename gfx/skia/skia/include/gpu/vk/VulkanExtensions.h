@@ -69,8 +69,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -82,8 +80,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -94,8 +90,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTArray
 .

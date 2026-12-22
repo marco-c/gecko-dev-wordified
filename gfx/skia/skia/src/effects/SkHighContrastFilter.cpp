@@ -127,8 +127,6 @@ include
 /
 private
 /
-base
-/
 SkTPin
 .
 h

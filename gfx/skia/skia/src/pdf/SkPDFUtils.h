@@ -112,8 +112,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -125,8 +123,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -136,7 +132,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUTF
 .
@@ -147,7 +143,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUtils
 .
@@ -442,6 +438,16 @@ Discard
 Preserve
 }
 ;
+enum
+class
+EmptyArea
+:
+bool
+{
+Discard
+Preserve
+}
+;
 [
 [
 nodiscard
@@ -453,12 +459,9 @@ EmitPath
 const
 SkPath
 &
-SkPaint
-:
-:
-Style
 EmptyPath
 EmptyVerb
+EmptyArea
 SkWStream
 *
 content

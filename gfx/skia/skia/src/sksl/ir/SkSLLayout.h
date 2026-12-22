@@ -42,9 +42,9 @@ SKSL_LAYOUT
 #
 include
 "
-src
+include
 /
-base
+private
 /
 SkEnumBitMask
 .

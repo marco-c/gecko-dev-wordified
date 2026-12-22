@@ -53,8 +53,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -65,8 +63,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -79,8 +75,6 @@ include
 /
 private
 /
-base
-/
 SkMalloc
 .
 h
@@ -92,8 +86,6 @@ include
 /
 private
 /
-base
-/
 SkTFitsIn
 .
 h
@@ -104,8 +96,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .
@@ -119,6 +109,17 @@ src
 core
 /
 SkTraceEvent
+.
+h
+"
+#
+include
+"
+src
+/
+partition_alloc
+/
+raw_ptr
 .
 h
 "
@@ -446,8 +447,10 @@ SkDeflateWStream
 :
 Impl
 {
+raw_ptr
+<
 SkWStream
-*
+>
 fOut
 ;
 unsigned

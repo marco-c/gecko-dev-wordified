@@ -99,8 +99,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -111,8 +109,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMutex
 .
@@ -125,8 +121,6 @@ include
 /
 private
 /
-base
-/
 SkNoncopyable
 .
 h
@@ -138,8 +132,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -149,7 +141,7 @@ include
 "
 src
 /
-base
+core
 /
 SkSharedMutex
 .

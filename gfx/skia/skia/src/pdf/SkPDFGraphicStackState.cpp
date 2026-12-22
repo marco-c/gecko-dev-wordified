@@ -123,8 +123,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -824,6 +822,10 @@ SkPDFUtils
 :
 :
 EmptyVerb
+SkPDFUtils
+:
+:
+EmptyArea
 ;
 if
 (
@@ -834,10 +836,6 @@ SkPDFUtils
 EmitPath
 (
 clipPath
-SkPaint
-:
-:
-kFill_Style
 EmptyPath
 :
 :
@@ -846,6 +844,10 @@ EmptyVerb
 :
 :
 Discard
+EmptyArea
+:
+:
+Preserve
 wStream
 )
 )

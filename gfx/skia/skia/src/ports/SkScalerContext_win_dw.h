@@ -68,8 +68,6 @@ include
 /
 private
 /
-base
-/
 SkTDArray
 .
 h
@@ -118,10 +116,10 @@ dwrite_3
 h
 >
 class
-SkGlyph
+SkDescriptor
 ;
 class
-SkDescriptor
+SkGlyph
 ;
 interface
 IDWritePaintReader

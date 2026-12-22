@@ -62,8 +62,6 @@ include
 /
 private
 /
-base
-/
 SkMacros
 .
 h
@@ -74,8 +72,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMath
 .
@@ -88,8 +84,6 @@ include
 /
 private
 /
-base
-/
 SkTDArray
 .
 h
@@ -99,7 +93,7 @@ include
 "
 src
 /
-base
+core
 /
 SkTSort
 .

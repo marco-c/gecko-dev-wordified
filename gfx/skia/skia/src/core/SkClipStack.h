@@ -123,8 +123,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -135,8 +133,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -149,9 +145,18 @@ include
 /
 private
 /
-base
-/
 SkDeque
+.
+h
+"
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
 .
 h
 "
@@ -2210,6 +2215,8 @@ AutoRestore
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 AutoRestore
 (
 SkClipStack
@@ -3021,6 +3028,8 @@ Iter
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 enum
 IterStart
 {

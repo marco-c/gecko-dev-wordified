@@ -103,7 +103,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTArray
 .
@@ -697,6 +706,8 @@ SystemFontLoader
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 virtual
 ~
 SystemFontLoader

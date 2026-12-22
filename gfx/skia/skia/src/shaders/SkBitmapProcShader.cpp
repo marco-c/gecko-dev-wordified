@@ -84,8 +84,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -95,7 +93,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .
@@ -109,6 +107,17 @@ src
 core
 /
 SkBitmapProcState
+.
+h
+"
+#
+include
+"
+src
+/
+partition_alloc
+/
+raw_ptr
 .
 h
 "
@@ -417,8 +426,10 @@ n
 }
 private
 :
+raw_ptr
+<
 SkBitmapProcState
-*
+>
 fState
 ;
 uint32_t

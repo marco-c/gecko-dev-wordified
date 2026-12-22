@@ -248,8 +248,6 @@ include
 /
 private
 /
-base
-/
 SkFloatingPoint
 .
 h
@@ -261,8 +259,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -272,7 +268,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

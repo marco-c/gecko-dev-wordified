@@ -45,8 +45,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -57,8 +55,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMutex
 .
@@ -184,8 +180,10 @@ discardableFactory
 const
 override
 ;
+sk_sp
+<
 SkCachedData
-*
+>
 newCachedData
 (
 size_t

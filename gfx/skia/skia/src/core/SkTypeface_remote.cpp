@@ -72,8 +72,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -84,8 +82,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMalloc
 .

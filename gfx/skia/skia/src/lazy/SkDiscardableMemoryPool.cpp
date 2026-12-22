@@ -40,8 +40,6 @@ include
 /
 private
 /
-base
-/
 SkMalloc
 .
 h
@@ -53,8 +51,6 @@ include
 /
 private
 /
-base
-/
 SkMutex
 .
 h
@@ -65,8 +61,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTemplates
 .
@@ -90,7 +84,7 @@ include
 "
 src
 /
-base
+core
 /
 SkTInternalLList
 .

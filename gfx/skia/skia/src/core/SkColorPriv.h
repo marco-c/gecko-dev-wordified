@@ -81,8 +81,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -93,8 +91,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMath
 .
@@ -107,8 +103,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -120,8 +114,6 @@ include
 /
 private
 /
-base
-/
 SkTPin
 .
 h
@@ -132,8 +124,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

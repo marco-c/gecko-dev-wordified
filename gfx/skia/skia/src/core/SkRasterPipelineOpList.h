@@ -260,6 +260,10 @@ M
 (
 bilerp_clamp_8888
 )
+M
+(
+bilerp_clamp_8888_uniform_y
+)
 \
 M
 (

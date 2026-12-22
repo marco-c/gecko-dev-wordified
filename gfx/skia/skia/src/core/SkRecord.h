@@ -57,8 +57,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -70,8 +68,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -81,7 +77,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

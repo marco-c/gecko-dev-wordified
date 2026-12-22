@@ -69,8 +69,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -107,11 +105,11 @@ enum
 class
 SkTextureCompressionType
 ;
-struct
-GrContextOptions
-;
 class
 GrBackendFormat
+;
+struct
+GrContextOptions
 ;
 class
 GrContext_Base

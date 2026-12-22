@@ -105,8 +105,6 @@ include
 /
 private
 /
-base
-/
 SkTFitsIn
 .
 h
@@ -117,8 +115,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

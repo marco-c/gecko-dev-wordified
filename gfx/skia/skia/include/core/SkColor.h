@@ -81,8 +81,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -93,8 +91,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTPin
 .

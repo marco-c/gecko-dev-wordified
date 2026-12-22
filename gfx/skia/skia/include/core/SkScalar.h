@@ -48,8 +48,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -60,8 +58,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFloatingPoint
 .
@@ -690,19 +686,6 @@ SK_Scalar1
 (
 x
 )
-)
-#
-define
-SkScalarHalf
-(
-a
-)
-(
-(
-a
-)
-*
-SK_ScalarHalf
 )
 #
 define

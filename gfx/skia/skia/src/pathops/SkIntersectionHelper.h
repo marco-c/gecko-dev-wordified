@@ -53,6 +53,17 @@ h
 #
 include
 "
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
 src
 /
 pathops
@@ -93,6 +104,8 @@ SkIntersectionHelper
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 enum
 SegmentType
 {

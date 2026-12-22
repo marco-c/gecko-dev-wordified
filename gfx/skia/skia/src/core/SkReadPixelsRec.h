@@ -63,6 +63,17 @@ h
 "
 #
 include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
 <
 cstddef
 >
@@ -88,6 +99,8 @@ readPixels
 struct
 SkReadPixelsRec
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 /
 *
 *

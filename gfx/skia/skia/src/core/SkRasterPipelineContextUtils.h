@@ -43,7 +43,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .
@@ -54,7 +54,7 @@ include
 "
 src
 /
-base
+core
 /
 SkUtils
 .

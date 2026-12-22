@@ -56,7 +56,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTo
 .
@@ -126,6 +135,8 @@ SkVerticesPriv
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkVertices
 :
 :

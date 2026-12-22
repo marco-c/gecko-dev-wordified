@@ -51,8 +51,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h

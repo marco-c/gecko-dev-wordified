@@ -84,9 +84,18 @@ include
 /
 private
 /
-base
-/
 SkMalloc
+.
+h
+"
+#
+include
+"
+include
+/
+private
+/
+SkOnlyStackAllocatable
 .
 h
 "
@@ -95,7 +104,7 @@ include
 "
 src
 /
-base
+core
 /
 SkAutoMalloc
 .
@@ -106,7 +115,7 @@ include
 "
 src
 /
-base
+core
 /
 SkEndian
 .
@@ -750,6 +759,8 @@ fNumTables
 struct
 SfntHeader
 {
+SK_ONLY_STACK_ALLOCATABLE
+;
 SfntHeader
 (
 )

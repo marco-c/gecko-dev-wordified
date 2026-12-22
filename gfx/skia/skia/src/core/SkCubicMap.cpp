@@ -50,8 +50,6 @@ include
 /
 private
 /
-base
-/
 SkTPin
 .
 h
@@ -61,7 +59,7 @@ include
 "
 src
 /
-base
+core
 /
 SkVx
 .

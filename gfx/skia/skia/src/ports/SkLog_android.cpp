@@ -42,8 +42,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -55,8 +53,6 @@ include
 /
 private
 /
-base
-/
 SkFeatures
 .
 h
@@ -67,8 +63,6 @@ include
 include
 /
 private
-/
-base
 /
 SkLog
 .
@@ -255,18 +249,6 @@ switch
 priority
 )
 {
-case
-SkLogPriority
-:
-:
-kFatal
-:
-android_priority
-=
-ANDROID_LOG_FATAL
-;
-break
-;
 case
 SkLogPriority
 :

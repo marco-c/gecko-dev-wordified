@@ -79,10 +79,6 @@ cs
 m
 .
 fMat
-.
-data
-(
-)
 )
 ;
 return
@@ -108,10 +104,6 @@ cs
 m
 .
 fMat
-.
-data
-(
-)
 )
 ;
 return

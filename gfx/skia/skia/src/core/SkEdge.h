@@ -59,8 +59,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -71,8 +69,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -85,8 +81,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -97,8 +91,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMath
 .
@@ -1174,7 +1166,7 @@ fCLastX
 fCLastY
 ;
 uint8_t
-fCubicDShift
+fToFixedShift
 ;
 /
 /
@@ -1183,9 +1175,14 @@ to
 fCDxDt
 and
 fCDyDt
-only
 in
-cubic
+nextSegment
+(
+)
+to
+align
+to
+SkFixed
 #
 if
 defined

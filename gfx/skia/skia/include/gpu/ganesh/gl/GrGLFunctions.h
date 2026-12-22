@@ -66,8 +66,6 @@ include
 /
 private
 /
-base
-/
 SkTLogic
 .
 h

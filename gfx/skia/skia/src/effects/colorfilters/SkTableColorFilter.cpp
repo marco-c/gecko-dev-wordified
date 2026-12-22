@@ -106,7 +106,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

@@ -74,8 +74,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -86,8 +84,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMalloc
 .
@@ -100,8 +96,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -112,8 +106,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

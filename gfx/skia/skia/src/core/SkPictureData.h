@@ -189,8 +189,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -1338,12 +1336,6 @@ const
 SkSerialProcs
 &
 )
-;
-void
-initForPlayback
-(
-)
-const
 ;
 }
 ;

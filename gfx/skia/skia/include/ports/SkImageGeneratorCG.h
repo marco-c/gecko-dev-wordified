@@ -62,8 +62,6 @@ include
 /
 private
 /
-base
-/
 SkLoadUserConfig
 .
 h
@@ -119,8 +117,6 @@ include
 include
 /
 private
-/
-base
 /
 SkAPI
 .

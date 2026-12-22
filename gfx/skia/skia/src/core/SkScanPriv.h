@@ -55,6 +55,17 @@ h
 #
 include
 "
+include
+/
+private
+/
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
 src
 /
 core
@@ -100,6 +111,8 @@ SkScanClipper
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkScanClipper
 (
 SkBlitter

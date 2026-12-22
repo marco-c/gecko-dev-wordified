@@ -1797,6 +1797,17 @@ sources
 {
 }
   
+sources
+[
+'
+common
+'
+]
+=
+set
+(
+)
+  
 platform_args
 =
 {
@@ -2275,10 +2286,6 @@ SkCamera
 '
     
 '
-SkCapture
-'
-    
-'
 SkCanvasStack
 '
     
@@ -2296,10 +2303,6 @@ SkMultiPictureDocument
     
 '
 SkNullCanvas
-'
-    
-'
-SkNWayCanvas
 '
     
 '
@@ -2432,6 +2435,42 @@ src
 codec
 /
 SkEncodedInfo
+.
+cpp
+'
+      
+'
+skia
+/
+src
+/
+codec
+/
+SkHdrAgtm
+.
+cpp
+'
+      
+'
+skia
+/
+src
+/
+codec
+/
+SkHdrAgtmParse
+.
+cpp
+'
+      
+'
+skia
+/
+src
+/
+codec
+/
+SkHdrMetadata
 .
 cpp
 '
@@ -3291,6 +3330,12 @@ cpp
   
 '
 SkParsePath
+.
+cpp
+'
+  
+'
+SkRecordCanvas
 .
 cpp
 '

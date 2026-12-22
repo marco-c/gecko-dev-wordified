@@ -51,8 +51,6 @@ include
 /
 private
 /
-base
-/
 SkFloatingPoint
 .
 h
@@ -63,8 +61,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMath
 .
@@ -77,8 +73,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -88,7 +82,7 @@ include
 "
 src
 /
-base
+core
 /
 SkFloatBits
 .

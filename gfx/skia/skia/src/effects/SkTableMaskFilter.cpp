@@ -161,8 +161,6 @@ include
 /
 private
 /
-base
-/
 SkAlign
 .
 h
@@ -173,8 +171,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFixed
 .
@@ -187,8 +183,6 @@ include
 /
 private
 /
-base
-/
 SkFloatingPoint
 .
 h
@@ -199,8 +193,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTPin
 .

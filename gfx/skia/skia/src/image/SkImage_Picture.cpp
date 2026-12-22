@@ -171,8 +171,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -183,8 +181,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMutex
 .
@@ -197,8 +193,6 @@ include
 /
 private
 /
-base
-/
 SkTFitsIn
 .
 h
@@ -208,7 +202,7 @@ include
 "
 src
 /
-base
+core
 /
 SkTLazy
 .

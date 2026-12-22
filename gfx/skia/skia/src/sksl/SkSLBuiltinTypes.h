@@ -84,6 +84,14 @@ BuiltinTypes
 (
 )
 ;
+static
+const
+BuiltinTypes
+&
+Get
+(
+)
+;
 const
 std
 :

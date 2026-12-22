@@ -70,7 +70,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTDArray
 .
@@ -444,6 +453,8 @@ Iter
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 Iter
 (
 const

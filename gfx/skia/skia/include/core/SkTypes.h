@@ -88,8 +88,6 @@ include
 /
 private
 /
-base
-/
 SkFeatures
 .
 h
@@ -112,8 +110,6 @@ include
 include
 /
 private
-/
-base
 /
 SkLoadUserConfig
 .
@@ -142,8 +138,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -154,8 +148,6 @@ include
 include
 /
 private
-/
-base
 /
 SkAssert
 .
@@ -168,8 +160,6 @@ include
 /
 private
 /
-base
-/
 SkAttributes
 .
 h
@@ -180,8 +170,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .

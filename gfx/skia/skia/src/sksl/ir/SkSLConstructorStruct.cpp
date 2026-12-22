@@ -74,8 +74,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -86,8 +84,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .

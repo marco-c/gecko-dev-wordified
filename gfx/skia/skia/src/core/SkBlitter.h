@@ -103,8 +103,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -115,8 +113,6 @@ include
 include
 /
 private
-/
-base
 /
 SkCPUTypes
 .
@@ -129,8 +125,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -142,7 +136,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTo
 .
@@ -153,7 +156,7 @@ include
 "
 src
 /
-base
+core
 /
 SkAutoMalloc
 .
@@ -1539,6 +1542,8 @@ SkBlitter
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 void
 init
 (
@@ -1759,6 +1764,8 @@ SkBlitter
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 void
 init
 (
@@ -1944,6 +1951,8 @@ SkBlitter
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 void
 init
 (
@@ -2185,6 +2194,8 @@ SkBlitterClipper
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 SkBlitter
 *
 apply

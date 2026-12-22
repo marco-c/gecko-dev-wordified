@@ -37,7 +37,7 @@ include
 "
 src
 /
-base
+core
 /
 SkNoDestructor
 .
@@ -48,7 +48,7 @@ include
 "
 src
 /
-base
+core
 /
 SkStringView
 .

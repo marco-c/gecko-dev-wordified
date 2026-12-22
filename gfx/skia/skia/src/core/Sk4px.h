@@ -55,9 +55,9 @@ include
 "
 src
 /
-base
+core
 /
-SkVx
+SkColorData
 .
 h
 "
@@ -68,7 +68,7 @@ src
 /
 core
 /
-SkColorData
+SkVx
 .
 h
 "

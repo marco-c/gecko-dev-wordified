@@ -105,8 +105,14 @@ SkPixelStorage
 :
 SkPixelStorage
 (
+Type
+type
 )
 :
+fType
+(
+type
+)
 fID
 (
 NextId

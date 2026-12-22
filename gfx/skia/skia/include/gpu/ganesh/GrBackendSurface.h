@@ -91,8 +91,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -104,8 +102,6 @@ include
 /
 private
 /
-base
-/
 SkAnySubclass
 .
 h
@@ -116,8 +112,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -142,10 +136,10 @@ class
 GrBackendFormatData
 ;
 class
-GrBackendTextureData
+GrBackendRenderTargetData
 ;
 class
-GrBackendRenderTargetData
+GrBackendTextureData
 ;
 namespace
 skgpu

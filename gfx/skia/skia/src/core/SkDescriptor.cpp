@@ -61,8 +61,6 @@ include
 /
 private
 /
-base
-/
 SkAlign
 .
 h
@@ -74,8 +72,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -86,8 +82,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTo
 .
@@ -1388,6 +1382,10 @@ not
 /
 underflow
 .
+Also
+ensure
+alignment
+.
 if
 (
 descriptorHeader
@@ -1399,6 +1397,17 @@ getLength
 sizeof
 (
 SkDescriptor
+)
+|
+|
+!
+SkIsAlign4
+(
+descriptorHeader
+.
+getLength
+(
+)
 )
 )
 {
@@ -1490,6 +1499,10 @@ void
 ad
 .
 fDesc
+.
+get
+(
+)
 sizeof
 (
 SkDescriptor

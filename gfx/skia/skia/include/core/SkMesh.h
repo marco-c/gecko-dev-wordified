@@ -111,8 +111,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -123,8 +121,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTArray
 .

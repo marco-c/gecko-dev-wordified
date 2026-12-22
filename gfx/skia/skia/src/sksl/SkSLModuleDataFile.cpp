@@ -205,8 +205,6 @@ Error
 reading
 %
 s
-\
-n
 "
 modulePath
 .

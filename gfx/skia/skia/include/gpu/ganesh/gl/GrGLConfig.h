@@ -46,8 +46,6 @@ include
 /
 private
 /
-base
-/
 SkLoadUserConfig
 .
 h

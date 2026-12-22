@@ -95,8 +95,6 @@ include
 /
 private
 /
-base
-/
 SkFloatingPoint
 .
 h
@@ -129,10 +127,10 @@ class
 SkSpecialImage
 ;
 struct
-SkImageInfo
+SkIRect
 ;
 struct
-SkIRect
+SkImageInfo
 ;
 enum
 class

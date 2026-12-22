@@ -88,7 +88,7 @@ include
 "
 src
 /
-base
+core
 /
 SkAutoMalloc
 .

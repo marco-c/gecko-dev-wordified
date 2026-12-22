@@ -36,6 +36,12 @@ file
 #
 pragma
 once
+/
+/
+IWYU
+pragma
+:
+begin_exports
 #
 include
 "
@@ -48,3 +54,9 @@ h
 /
 /
 NO_G3_REWRITE
+/
+/
+IWYU
+pragma
+:
+end_exports

@@ -56,8 +56,6 @@ include
 /
 private
 /
-base
-/
 SkAPI
 .
 h
@@ -66,10 +64,10 @@ class
 SkColorSpace
 ;
 class
-SkShader
+SkImage
 ;
 class
-SkImage
+SkShader
 ;
 struct
 SkGainmapInfo

@@ -194,8 +194,6 @@ include
 /
 private
 /
-base
-/
 SkTPin
 .
 h
@@ -2782,7 +2780,11 @@ GradientType
 kNone
 )
 {
-return
+if
+(
+SkPDFIndirectReference
+gradientShader
+=
 SkPDFGradientShader
 :
 :
@@ -2793,7 +2795,12 @@ shader
 canvasTransform
 surfaceBBox
 )
+)
+{
+return
+gradientShader
 ;
+}
 }
 if
 (

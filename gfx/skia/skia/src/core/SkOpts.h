@@ -44,11 +44,9 @@ include
 "
 include
 /
-private
+core
 /
-base
-/
-SkSpan_impl
+SkSpan
 .
 h
 "

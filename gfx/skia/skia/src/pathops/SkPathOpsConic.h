@@ -68,8 +68,6 @@ include
 /
 private
 /
-base
-/
 SkDebug
 .
 h
@@ -79,7 +77,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

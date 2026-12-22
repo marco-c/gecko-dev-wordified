@@ -83,8 +83,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h

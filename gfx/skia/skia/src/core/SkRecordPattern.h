@@ -46,7 +46,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTLogic
 .
@@ -128,6 +137,8 @@ Is
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 Is
 (
 )
@@ -217,6 +228,8 @@ IsDraw
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 IsDraw
 (
 )
@@ -453,6 +466,8 @@ IsSingleDraw
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 IsSingleDraw
 (
 )
@@ -1046,6 +1061,8 @@ Rest
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 /
 /
 If

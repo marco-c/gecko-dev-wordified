@@ -119,8 +119,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -131,8 +129,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFloatingPoint
 .
@@ -145,8 +141,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -156,7 +150,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .

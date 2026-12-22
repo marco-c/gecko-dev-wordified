@@ -61,7 +61,7 @@ include
 "
 src
 /
-base
+core
 /
 SkNoDestructor
 .

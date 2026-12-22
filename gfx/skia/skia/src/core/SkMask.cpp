@@ -53,8 +53,6 @@ include
 /
 private
 /
-base
-/
 SkMalloc
 .
 h
@@ -65,8 +63,6 @@ include
 include
 /
 private
-/
-base
 /
 SkMath
 .
@@ -79,8 +75,6 @@ include
 /
 private
 /
-base
-/
 SkTFitsIn
 .
 h
@@ -92,8 +86,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -103,7 +95,7 @@ include
 "
 src
 /
-base
+core
 /
 SkSafeMath
 .
@@ -758,12 +750,18 @@ dst
 /
 /
 static
-const
-int
+constexpr
+auto
 gMaskFormatToShift
-[
-]
 =
+std
+:
+:
+to_array
+<
+int
+>
+(
 {
 ~
 0
@@ -795,6 +793,7 @@ LCD16
 /
 SDF
 }
+)
 ;
 static
 int

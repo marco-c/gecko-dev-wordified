@@ -183,8 +183,6 @@ include
 /
 private
 /
-base
-/
 SkAssert
 .
 h
@@ -195,8 +193,6 @@ include
 include
 /
 private
-/
-base
 /
 SkCPUTypes
 .
@@ -209,8 +205,6 @@ include
 /
 private
 /
-base
-/
 SkOnce
 .
 h
@@ -222,8 +216,6 @@ include
 /
 private
 /
-base
-/
 SkTemplates
 .
 h
@@ -233,7 +225,7 @@ include
 "
 src
 /
-base
+core
 /
 SkArenaAlloc
 .
@@ -1730,7 +1722,9 @@ i
 ctx
 )
 ;
+const
 auto
+&
 stage
 =
 debugStages
@@ -2518,6 +2512,9 @@ kRGBA_8888_SkColorType
 :
 case
 kBGRA_8888_SkColorType
+:
+case
+kBGR_888x_SkColorType
 :
 case
 kSRGBA_8888_SkColorType

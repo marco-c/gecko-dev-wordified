@@ -56,8 +56,6 @@ include
 /
 private
 /
-base
-/
 SkMutex
 .
 h
@@ -69,8 +67,6 @@ include
 /
 private
 /
-base
-/
 SkTArray
 .
 h
@@ -81,8 +77,6 @@ include
 include
 /
 private
-/
-base
 /
 SkThreadAnnotations
 .

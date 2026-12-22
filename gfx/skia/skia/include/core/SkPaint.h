@@ -92,8 +92,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -104,8 +102,6 @@ include
 include
 /
 private
-/
-base
 /
 SkFloatingPoint
 .
@@ -118,8 +114,6 @@ include
 /
 private
 /
-base
-/
 SkTo
 .
 h
@@ -130,8 +124,6 @@ include
 include
 /
 private
-/
-base
 /
 SkTypeTraits
 .

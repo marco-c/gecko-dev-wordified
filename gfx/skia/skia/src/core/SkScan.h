@@ -70,8 +70,6 @@ include
 /
 private
 /
-base
-/
 SkFixed
 .
 h
@@ -82,14 +80,14 @@ SkBlitter
 class
 SkPath
 ;
-struct
-SkPathRaw
-;
 class
 SkRasterClip
 ;
 class
 SkRegion
+;
+struct
+SkPathRaw
 ;
 /
 *

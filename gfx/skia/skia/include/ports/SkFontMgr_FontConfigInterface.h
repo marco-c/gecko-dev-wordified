@@ -67,10 +67,10 @@ include
 memory
 >
 class
-SkFontMgr
+SkFontConfigInterface
 ;
 class
-SkFontConfigInterface
+SkFontMgr
 ;
 class
 SkFontScanner

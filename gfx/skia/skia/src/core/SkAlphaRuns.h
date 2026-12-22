@@ -70,8 +70,6 @@ include
 /
 private
 /
-base
-/
 SkCPUTypes
 .
 h
@@ -82,8 +80,6 @@ include
 include
 /
 private
-/
-base
 /
 SkDebug
 .
@@ -96,7 +92,16 @@ include
 /
 private
 /
-base
+SkOnlyStackAllocatable
+.
+h
+"
+#
+include
+"
+include
+/
+private
 /
 SkTo
 .
@@ -146,6 +151,8 @@ SkAlphaRuns
 {
 public
 :
+SK_ONLY_STACK_ALLOCATABLE
+;
 int16_t
 *
 fRuns
