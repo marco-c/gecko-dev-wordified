@@ -810,6 +810,11 @@ createNotification
 (
 channelId
 )
+withContext
+(
+mainDispatcher
+)
+{
 if
 (
 SDK_INT
@@ -835,11 +840,6 @@ refreshNotification
 }
 )
 }
-withContext
-(
-mainDispatcher
-)
-{
 tryStartForeground
 (
 notificationId
