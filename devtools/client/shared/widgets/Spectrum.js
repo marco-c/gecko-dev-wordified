@@ -185,7 +185,7 @@ devtools
 /
 client
 /
-inspector
+colorpicker
 .
 ftl
 "
