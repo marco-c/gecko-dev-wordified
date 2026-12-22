@@ -3754,6 +3754,9 @@ cls
 env
 =
 None
+dry_run
+=
+False
 )
 :
         
@@ -3805,6 +3808,12 @@ b
 _directory_files_writer_count
 =
 1
+        
+backend
+.
+dry_run
+=
+dry_run
         
 backend
 .
