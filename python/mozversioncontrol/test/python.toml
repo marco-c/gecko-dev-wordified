@@ -113,6 +113,13 @@ py
 ]
 [
 "
+test_prepare_try_push
+.
+py
+"
+]
+[
+"
 test_push
 .
 py
