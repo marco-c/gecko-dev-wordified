@@ -133,6 +133,13 @@ js
 ]
 [
 "
+browser_embeds
+.
+js
+"
+]
+[
+"
 browser_multiple_relations_crash
 .
 js
