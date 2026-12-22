@@ -4197,11 +4197,14 @@ navigateToPage
 (
 )
 .
-disableInstalledExtension
+toggleInstalledExtension
 (
 extension
 .
 name
+enabled
+=
+false
 )
 /
 /
