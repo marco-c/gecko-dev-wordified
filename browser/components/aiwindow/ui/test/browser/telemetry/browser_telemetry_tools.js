@@ -316,8 +316,9 @@ get_page_content
 toolParams
 :
 {
-url
+url_list
 :
+[
 "
 https
 :
@@ -328,6 +329,7 @@ example
 com
 /
 "
+]
 }
 }
 )

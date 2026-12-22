@@ -108,6 +108,13 @@ sys
 mjs
 "
 "
+GetPageContentTool
+.
+sys
+.
+mjs
+"
+"
 GetSkillTool
 .
 sys

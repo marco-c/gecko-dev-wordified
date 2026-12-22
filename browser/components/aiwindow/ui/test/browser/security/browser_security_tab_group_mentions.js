@@ -1409,7 +1409,9 @@ testWindow
 .
 engine
 conversation
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 {
 url_list
 :
@@ -1492,7 +1494,9 @@ testWindow
 .
 engine
 conversation
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 {
 url_list
 :

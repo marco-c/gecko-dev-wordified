@@ -382,7 +382,6 @@ mjs
 import
 {
 GetPageContent
-GET_PAGE_CONTENT
 SEARCH_THE_WEB_PATH
 selectSearchTheWebPath
 }
@@ -1307,7 +1306,9 @@ function
 {
 name
 :
-GET_PAGE_CONTENT
+"
+get_page_content
+"
 description
 :
 "
@@ -3443,7 +3444,11 @@ name
 =
 =
 =
-GET_PAGE_CONTENT
+GET_PAGE_CONTENT_TOOL
+.
+function
+.
+name
 )
 :
 [

@@ -418,7 +418,7 @@ sys
 .
 mjs
 "
-GET_PAGE_CONTENT
+GetPageContentTool
 :
 "
 moz
@@ -436,7 +436,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GetPageContentTool
 .
 sys
 .

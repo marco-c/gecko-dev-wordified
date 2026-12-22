@@ -553,7 +553,7 @@ sys
 .
 mjs
 "
-GET_PAGE_CONTENT
+GetPageContentTool
 :
 "
 moz
@@ -571,7 +571,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GetPageContentTool
 .
 sys
 .
@@ -25610,7 +25612,9 @@ name
 =
 lazy
 .
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 )
 {
 return
@@ -25660,7 +25664,9 @@ name
 =
 lazy
 .
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 )
 ;
 if

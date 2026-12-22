@@ -74,7 +74,6 @@ mjs
 const
 {
 GetPageContent
-GET_PAGE_CONTENT
 RunSearch
 SEARCH_QUERY_ENDPOINT_PREF
 SEARCH_QUERY_APIKEY_PREF
@@ -1212,7 +1211,9 @@ function
 name
 )
 [
-GET_PAGE_CONTENT
+"
+get_page_content
+"
 ]
 "
 Only
@@ -1341,7 +1342,9 @@ function
 {
 name
 :
-GET_PAGE_CONTENT
+"
+get_page_content
+"
 arguments
 :
 JSON
@@ -4390,7 +4393,9 @@ function
 {
 name
 :
-GET_PAGE_CONTENT
+"
+get_page_content
+"
 arguments
 :
 JSON

@@ -396,7 +396,7 @@ mjs
 ;
 const
 {
-GET_PAGE_CONTENT
+GetPageContentTool
 }
 =
 ChromeUtils
@@ -419,7 +419,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GetPageContentTool
 .
 sys
 .
@@ -4159,7 +4161,9 @@ function
 {
 name
 :
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 arguments
 :
 JSON
@@ -4250,7 +4254,9 @@ toolMessage
 content
 .
 name
-GET_PAGE_CONTENT
+GetPageContentTool
+.
+name
 )
 ;
 Assert
