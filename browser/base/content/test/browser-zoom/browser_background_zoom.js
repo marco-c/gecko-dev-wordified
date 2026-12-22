@@ -315,6 +315,7 @@ selected
 Zoom
 tab
 1
+await
 FullZoom
 .
 enlarge
