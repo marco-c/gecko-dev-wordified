@@ -1970,7 +1970,7 @@ nsThreadManager
 :
 mCurThreadIndex
 (
-0
+UINT32_MAX
 )
 mMutex
 (
@@ -2079,12 +2079,15 @@ NS_OK
 ;
 }
 }
+unsigned
+curThreadIndex
+;
 if
 (
 PR_NewThreadPrivateIndex
 (
 &
-mCurThreadIndex
+curThreadIndex
 ReleaseThread
 )
 =
@@ -2096,6 +2099,10 @@ return
 NS_ERROR_FAILURE
 ;
 }
+mCurThreadIndex
+=
+curThreadIndex
+;
 #
 ifdef
 MOZ_CANARY
