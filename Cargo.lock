@@ -28515,6 +28515,9 @@ mozprofile
 plist
 "
 "
+tempfile
+"
+"
 thiserror
 1
 .
