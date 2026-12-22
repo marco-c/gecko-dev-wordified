@@ -723,3 +723,10 @@ browser_paymentsList_cvv
 js
 "
 ]
+[
+"
+browser_paymentsList_label
+.
+js
+"
+]
