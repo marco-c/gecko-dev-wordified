@@ -105,6 +105,13 @@ js
 ]
 [
 "
+browser_smart_actions_toolbar_journeys
+.
+js
+"
+]
+[
+"
 browser_smart_actions_toolbar_kinds
 .
 js
