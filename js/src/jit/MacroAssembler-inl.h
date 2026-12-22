@@ -7223,7 +7223,7 @@ FloatRegister
 reg
 )
 {
-Label
+NearLabel
 notNaN
 ;
 branchFloat
@@ -7266,7 +7266,7 @@ FloatRegister
 reg
 )
 {
-Label
+NearLabel
 notNaN
 ;
 branchDouble

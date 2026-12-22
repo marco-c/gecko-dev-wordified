@@ -10088,7 +10088,7 @@ strings
 are
 equal
 .
-Label
+NearLabel
 done
 ;
 move32
@@ -10208,7 +10208,7 @@ op
 )
 )
 ;
-Label
+NearLabel
 notPointerEqual
 ;
 /
@@ -10310,10 +10310,10 @@ bind
 notPointerEqual
 )
 ;
-Label
+NearLabel
 leftIsNotAtom
 ;
-Label
+NearLabel
 setNotEqualResult
 ;
 /
@@ -21884,7 +21884,7 @@ Label
 done
 )
 {
-Label
+NearLabel
 doneInner
 fatInline
 ;
@@ -33843,7 +33843,7 @@ Assembler
 :
 Zero
 ;
-Label
+NearLabel
 alignmentIsOffset
 end
 ;
@@ -41949,7 +41949,7 @@ spectreScratch
 =
 InvalidReg
 ;
-Label
+NearLabel
 done
 ;
 /
@@ -47127,7 +47127,7 @@ TrapSiteDesc
 trapSiteDesc
 )
 {
-Label
+NearLabel
 noTrap
 ;
 switch
@@ -47856,7 +47856,7 @@ path
 Label
 fastCall
 ;
-Label
+NearLabel
 done
 ;
 const
@@ -49024,7 +49024,7 @@ check
 Label
 fastCall
 ;
-Label
+NearLabel
 done
 ;
 const
@@ -49773,10 +49773,10 @@ TrapSiteDesc
 trapSiteDesc
 )
 {
-Label
+NearLabel
 ok
 ;
-Label
+NearLabel
 fail
 ;
 mov
@@ -52796,7 +52796,7 @@ Invalid
 )
 )
 ;
-Label
+NearLabel
 fallthrough
 ;
 Label
@@ -69494,7 +69494,7 @@ failure
 )
 ;
 }
-Label
+NearLabel
 skipIndices
 ;
 load32
@@ -69996,7 +69996,7 @@ Register
 temp
 )
 {
-Label
+NearLabel
 done
 ;
 Register
