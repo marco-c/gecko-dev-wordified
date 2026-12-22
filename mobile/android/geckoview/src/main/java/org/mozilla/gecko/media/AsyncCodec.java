@@ -163,7 +163,7 @@ IOException
 {
 return
 new
-LollipopAsyncCodec
+AsyncCodecImpl
 (
 name
 )
@@ -246,6 +246,11 @@ isTunneledPlaybackSupported
 final
 String
 mimeType
+)
+;
+boolean
+isHardwareAccelerated
+(
 )
 ;
 void
