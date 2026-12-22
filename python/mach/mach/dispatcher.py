@@ -384,6 +384,10 @@ CommandAction
 registrar
 =
 r
+                            
+context
+=
+context
 )
     
 Note
@@ -507,19 +511,15 @@ option_strings
         
 dest
         
+registrar
+        
+context
+        
 required
 =
 True
         
 default
-=
-None
-        
-registrar
-=
-None
-        
-context
 =
 None
     
