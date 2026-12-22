@@ -8071,8 +8071,6 @@ allocEntry
 BufferOffset
 allocLiteralLoadEntry
 (
-size_t
-numInst
 unsigned
 numPoolEntries
 PoolHintPun
@@ -8085,10 +8083,6 @@ const
 LiteralDoc
 &
 doc
-bool
-loadToPC
-=
-false
 )
 ;
 Instruction
@@ -8177,10 +8171,7 @@ void
 spewLiteralLoad
 (
 PoolHintPun
-&
 php
-bool
-loadToPC
 const
 Instruction
 *

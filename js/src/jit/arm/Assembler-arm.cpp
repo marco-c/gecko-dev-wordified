@@ -10818,8 +10818,6 @@ Assembler
 :
 allocLiteralLoadEntry
 (
-size_t
-numInst
 unsigned
 numPoolEntries
 PoolHintPun
@@ -10832,8 +10830,6 @@ const
 LiteralDoc
 &
 doc
-bool
-loadToPC
 )
 {
 uint8_t
@@ -10854,20 +10850,6 @@ MOZ_ASSERT
 inst
 )
 ;
-MOZ_ASSERT
-(
-numInst
-=
-=
-1
-)
-;
-/
-/
-Or
-fix
-the
-disassembly
 BufferOffset
 offs
 =
@@ -10875,7 +10857,13 @@ m_buffer
 .
 allocEntry
 (
+/
+*
 numInst
+=
+*
+/
+1
 numPoolEntries
 inst
 data
@@ -10912,7 +10900,6 @@ instruction
 spewLiteralLoad
 (
 php
-loadToPC
 instruction
 offs
 doc
@@ -10965,7 +10952,6 @@ dest
 return
 allocLiteralLoadEntry
 (
-1
 2
 php
 (
@@ -11063,7 +11049,6 @@ dest
 return
 allocLiteralLoadEntry
 (
-1
 1
 php
 (
@@ -20128,10 +20113,7 @@ Assembler
 spewLiteralLoad
 (
 PoolHintPun
-&
 php
-bool
-loadToPC
 const
 Instruction
 *
@@ -20209,7 +20191,6 @@ uint32_t
 inst
 ;
 PoolHintData
-&
 data
 =
 php
