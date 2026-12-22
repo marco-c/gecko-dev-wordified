@@ -3,6 +3,8 @@ jit
 -
 test
 |
+heavy
+;
 allow
 -
 oom
