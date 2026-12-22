@@ -195,6 +195,17 @@ already_AddRefed
 <
 Promise
 >
+GetLiveFile
+(
+ErrorResult
+&
+aError
+)
+;
+already_AddRefed
+<
+Promise
+>
 CreateWritable
 (
 const
