@@ -661,6 +661,15 @@ messageL10nId
 this
 .
 extensionMessageId
+?
+?
+"
+extension
+-
+controlling
+-
+feature
+"
 }
 .
 messageL10nArgs

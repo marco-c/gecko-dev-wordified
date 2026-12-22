@@ -821,7 +821,9 @@ property
 {
 string
 }
+[
 l10nId
+]
 A
 fluent
 id
