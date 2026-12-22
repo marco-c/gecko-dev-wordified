@@ -3369,6 +3369,16 @@ aCommonAncestor
 nullptr
 )
 ;
+static
+bool
+IsAccessibleCaretFrame
+(
+const
+nsIFrame
+*
+aFrame
+)
+;
 /
 *
 *
