@@ -80,6 +80,13 @@ MOZ_SRC_FILES
 =
 [
 "
+RunSearch
+.
+sys
+.
+mjs
+"
+"
 SearchProviders
 .
 sys

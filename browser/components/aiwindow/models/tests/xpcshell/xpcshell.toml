@@ -164,6 +164,13 @@ js
 ]
 [
 "
+test_RunSearch
+.
+js
+"
+]
+[
+"
 test_SearchBrowsingHistory
 .
 js
@@ -249,13 +256,6 @@ js
 [
 "
 test_Tools_ManageTabs
-.
-js
-"
-]
-[
-"
-test_Tools_RunSearch
 .
 js
 "

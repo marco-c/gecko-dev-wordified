@@ -267,7 +267,9 @@ aiwindow
 /
 models
 /
-Tools
+search
+/
+SearchProviders
 .
 sys
 .

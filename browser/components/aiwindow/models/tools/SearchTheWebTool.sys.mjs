@@ -159,7 +159,9 @@ aiwindow
 /
 models
 /
-Tools
+search
+/
+RunSearch
 .
 sys
 .
@@ -209,7 +211,9 @@ aiwindow
 /
 models
 /
-Tools
+search
+/
+SearchWorkflow
 .
 sys
 .
@@ -255,7 +259,9 @@ aiwindow
 /
 models
 /
-Tools
+search
+/
+SearchWorkflow
 .
 sys
 .
