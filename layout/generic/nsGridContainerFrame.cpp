@@ -2091,9 +2091,6 @@ containers
 struct
 Baselines
 {
-nsGridContainerFrame
-:
-:
 PerBaseline
 <
 Maybe
@@ -2103,9 +2100,6 @@ nscoord
 >
 mBlock
 ;
-nsGridContainerFrame
-:
-:
 PerBaseline
 <
 Maybe
