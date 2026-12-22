@@ -2391,6 +2391,7 @@ document
 .
 documentGlobal
 ;
+await
 SimpleTest
 .
 promiseFocus
