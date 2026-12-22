@@ -248,11 +248,6 @@ String
 mimeType
 )
 ;
-boolean
-isHardwareAccelerated
-(
-)
-;
 void
 start
 (
