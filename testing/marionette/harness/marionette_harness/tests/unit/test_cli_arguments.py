@@ -77,8 +77,6 @@ self
         
 super
 (
-TestCommandLineArguments
-self
 )
 .
 setUp
@@ -137,8 +135,6 @@ True
         
 super
 (
-TestCommandLineArguments
-self
 )
 .
 tearDown

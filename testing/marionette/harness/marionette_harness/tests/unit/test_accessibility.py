@@ -92,8 +92,6 @@ self
         
 super
 (
-TestAccessibility
-self
 )
 .
 setUp

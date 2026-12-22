@@ -149,8 +149,6 @@ pref
         
 super
 (
-TestPreferences
-self
 )
 .
 tearDown

@@ -199,8 +199,6 @@ self
         
 super
 (
-BaseNavigationTestCase
-self
 )
 .
 setUp
@@ -486,8 +484,6 @@ close_all_tabs
         
 super
 (
-BaseNavigationTestCase
-self
 )
 .
 tearDown
@@ -5816,8 +5812,6 @@ self
         
 super
 (
-TestTLSNavigation
-self
 )
 .
 setUp
@@ -5902,8 +5896,6 @@ pass
         
 super
 (
-TestTLSNavigation
-self
 )
 .
 tearDown
@@ -6456,8 +6448,6 @@ self
         
 super
 (
-TestPageLoadStrategy
-self
 )
 .
 setUp
@@ -6629,8 +6619,6 @@ start_session
         
 super
 (
-TestPageLoadStrategy
-self
 )
 .
 tearDown

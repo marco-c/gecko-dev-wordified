@@ -109,23 +109,6 @@ MarionetteTestCase
 :
     
 def
-setUp
-(
-self
-)
-:
-        
-super
-(
-TestNoSuchWindowContent
-self
-)
-.
-setUp
-(
-)
-    
-def
 tearDown
 (
 self
@@ -140,8 +123,6 @@ close_all_tabs
         
 super
 (
-TestNoSuchWindowContent
-self
 )
 .
 tearDown
@@ -685,8 +666,6 @@ self
         
 super
 (
-TestNoSuchWindowChrome
-self
 )
 .
 setUp
@@ -719,8 +698,6 @@ close_all_windows
         
 super
 (
-TestNoSuchWindowChrome
-self
 )
 .
 tearDown
@@ -743,8 +720,6 @@ self
         
 super
 (
-TestSwitchWindow
-self
 )
 .
 setUp
@@ -777,8 +752,6 @@ close_all_windows
         
 super
 (
-TestSwitchWindow
-self
 )
 .
 tearDown

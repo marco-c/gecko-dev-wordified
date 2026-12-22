@@ -133,8 +133,6 @@ self
         
 super
 (
-TestCapabilities
-self
 )
 .
 setUp
@@ -1250,11 +1248,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self

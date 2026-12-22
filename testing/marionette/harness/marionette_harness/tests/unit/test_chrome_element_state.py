@@ -113,8 +113,6 @@ self
         
 super
 (
-TestElementState
-self
 )
 .
 setUp
@@ -177,8 +175,6 @@ close_all_windows
         
 super
 (
-TestElementState
-self
 )
 .
 tearDown

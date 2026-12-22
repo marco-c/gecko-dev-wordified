@@ -78,8 +78,6 @@ self
         
 super
 (
-BaseWheelAction
-self
 )
 .
 setUp
@@ -153,8 +151,6 @@ release
         
 super
 (
-BaseWheelAction
-self
 )
 .
 tearDown

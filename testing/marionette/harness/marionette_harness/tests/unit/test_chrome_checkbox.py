@@ -112,8 +112,6 @@ self
         
 super
 (
-TestSelectedChrome
-self
 )
 .
 setUp
@@ -178,8 +176,6 @@ finally
             
 super
 (
-TestSelectedChrome
-self
 )
 .
 tearDown

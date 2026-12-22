@@ -116,8 +116,6 @@ self
         
 super
 (
-TestPointerActions
-self
 )
 .
 setUp
@@ -278,8 +276,6 @@ close_all_windows
         
 super
 (
-TestPointerActions
-self
 )
 .
 tearDown

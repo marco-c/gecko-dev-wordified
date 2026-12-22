@@ -12,23 +12,6 @@ MarionetteTestCase
 :
     
 def
-setUp
-(
-self
-)
-:
-        
-super
-(
-ChromeTests
-self
-)
-.
-setUp
-(
-)
-    
-def
 tearDown
 (
 self
@@ -43,8 +26,6 @@ close_all_windows
         
 super
 (
-ChromeTests
-self
 )
 .
 tearDown

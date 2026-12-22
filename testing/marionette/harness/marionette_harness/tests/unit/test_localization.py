@@ -127,8 +127,6 @@ self
         
 super
 (
-TestL10n
-self
 )
 .
 setUp

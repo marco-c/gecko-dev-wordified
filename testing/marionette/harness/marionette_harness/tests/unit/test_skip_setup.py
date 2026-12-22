@@ -84,11 +84,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 try
@@ -192,11 +193,12 @@ skip
 "
 )
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
     
 def

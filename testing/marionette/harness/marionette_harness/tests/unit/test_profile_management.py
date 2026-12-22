@@ -92,8 +92,6 @@ self
         
 super
 (
-BaseProfileManagement
-self
 )
 .
 setUp
@@ -151,8 +149,6 @@ True
         
 super
 (
-BaseProfileManagement
-self
 )
 .
 tearDown
@@ -212,8 +208,6 @@ self
         
 super
 (
-WorkspaceProfileManagement
-self
 )
 .
 setUp
@@ -300,8 +294,6 @@ True
         
 super
 (
-WorkspaceProfileManagement
-self
 )
 .
 tearDown
@@ -323,8 +315,6 @@ self
         
 super
 (
-ExternalProfileMixin
-self
 )
 .
 setUp
@@ -444,8 +434,6 @@ True
         
 super
 (
-ExternalProfileMixin
-self
 )
 .
 tearDown
@@ -1050,8 +1038,6 @@ self
         
 super
 (
-TestSwitchProfileWithoutWorkspace
-self
 )
 .
 setUp
@@ -1750,8 +1736,6 @@ self
         
 super
 (
-TestSwitchProfileWithWorkspace
-self
 )
 .
 setUp

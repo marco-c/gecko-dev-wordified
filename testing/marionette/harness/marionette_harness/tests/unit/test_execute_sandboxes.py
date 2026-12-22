@@ -71,23 +71,6 @@ MarionetteTestCase
 :
     
 def
-setUp
-(
-self
-)
-:
-        
-super
-(
-TestExecuteSandboxes
-self
-)
-.
-setUp
-(
-)
-    
-def
 test_execute_system_sandbox
 (
 self
@@ -645,8 +628,6 @@ self
         
 super
 (
-TestExecuteSandboxesChrome
-self
 )
 .
 setUp

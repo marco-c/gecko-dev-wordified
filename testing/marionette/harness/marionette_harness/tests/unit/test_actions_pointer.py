@@ -122,8 +122,6 @@ self
         
 super
 (
-BaseMouseAction
-self
 )
 .
 setUp
@@ -217,8 +215,6 @@ release
         
 super
 (
-BaseMouseAction
-self
 )
 .
 tearDown

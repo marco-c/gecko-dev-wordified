@@ -112,8 +112,6 @@ self
         
 super
 (
-TestElementSizeChrome
-self
 )
 .
 setUp
@@ -172,8 +170,6 @@ close_all_windows
         
 super
 (
-TestElementSizeChrome
-self
 )
 .
 tearDown

@@ -80,8 +80,6 @@ self
         
 super
 (
-TestReftest
-self
 )
 .
 setUp
@@ -266,8 +264,6 @@ enabled
         
 super
 (
-TestReftest
-self
 )
 .
 tearDown

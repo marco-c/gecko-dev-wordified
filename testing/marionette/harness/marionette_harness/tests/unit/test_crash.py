@@ -411,8 +411,6 @@ self
         
 super
 (
-BaseCrashTestCase
-self
 )
 .
 setUp
@@ -533,8 +531,6 @@ crash_count
         
 super
 (
-BaseCrashTestCase
-self
 )
 .
 tearDown
@@ -783,8 +779,6 @@ new_err
         
 super
 (
-TestCrash
-self
 )
 .
 setUp
@@ -800,8 +794,6 @@ self
         
 super
 (
-TestCrash
-self
 )
 .
 tearDown
@@ -1241,8 +1233,6 @@ self
         
 super
 (
-TestCrashInSetUp
-self
 )
 .
 setUp
@@ -1439,8 +1429,6 @@ finally
             
 super
 (
-TestCrashInTearDown
-self
 )
 .
 tearDown

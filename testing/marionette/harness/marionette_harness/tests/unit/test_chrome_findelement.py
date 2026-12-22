@@ -140,8 +140,6 @@ self
         
 super
 (
-TestElementsChrome
-self
 )
 .
 setUp
@@ -174,8 +172,6 @@ close_all_windows
         
 super
 (
-TestElementsChrome
-self
 )
 .
 tearDown

@@ -113,8 +113,6 @@ self
         
 super
 (
-TestGetCurrentUrlChrome
-self
 )
 .
 setUp
@@ -147,8 +145,6 @@ close_all_windows
         
 super
 (
-TestGetCurrentUrlChrome
-self
 )
 .
 tearDown

@@ -106,8 +106,6 @@ self
         
 super
 (
-TestTimeouts
-self
 )
 .
 setUp
@@ -179,8 +177,6 @@ close_all_tabs
         
 super
 (
-TestTimeouts
-self
 )
 .
 tearDown

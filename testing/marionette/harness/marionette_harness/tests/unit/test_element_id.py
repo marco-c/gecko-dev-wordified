@@ -146,11 +146,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self

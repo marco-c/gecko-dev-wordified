@@ -445,8 +445,6 @@ self
         
 super
 (
-ClickBaseTestCase
-self
 )
 .
 setUp
@@ -1690,8 +1688,6 @@ self
         
 super
 (
-TestLegacyClick
-self
 )
 .
 setUp
@@ -1753,8 +1749,6 @@ self
         
 super
 (
-TestClick
-self
 )
 .
 setUp
@@ -3151,8 +3145,6 @@ self
         
 super
 (
-TestClickNavigation
-self
 )
 .
 setUp
@@ -3927,8 +3919,6 @@ self
         
 super
 (
-TestClickCloseContext
-self
 )
 .
 setUp
@@ -3967,8 +3957,6 @@ close_all_tabs
         
 super
 (
-TestClickCloseContext
-self
 )
 .
 tearDown

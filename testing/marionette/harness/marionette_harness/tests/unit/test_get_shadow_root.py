@@ -256,23 +256,6 @@ MarionetteTestCase
 :
     
 def
-setUp
-(
-self
-)
-:
-        
-super
-(
-TestShadowDom
-self
-)
-.
-setUp
-(
-)
-    
-def
 test_can_get_open_shadow_root
 (
 self

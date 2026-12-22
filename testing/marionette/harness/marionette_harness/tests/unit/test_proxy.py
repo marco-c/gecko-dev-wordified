@@ -77,8 +77,6 @@ self
         
 super
 (
-TestProxyCapabilities
-self
 )
 .
 setUp
@@ -163,8 +161,6 @@ proxy
         
 super
 (
-TestProxyCapabilities
-self
 )
 .
 tearDown

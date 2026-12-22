@@ -106,8 +106,6 @@ self
         
 super
 (
-TestPageSourceChrome
-self
 )
 .
 setUp
@@ -166,8 +164,6 @@ close_all_windows
         
 super
 (
-TestPageSourceChrome
-self
 )
 .
 tearDown

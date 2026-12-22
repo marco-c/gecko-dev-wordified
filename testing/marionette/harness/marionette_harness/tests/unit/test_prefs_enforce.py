@@ -73,8 +73,6 @@ self
         
 super
 (
-TestEnforcePreferences
-self
 )
 .
 setUp
@@ -115,8 +113,6 @@ True
         
 super
 (
-TestEnforcePreferences
-self
 )
 .
 tearDown

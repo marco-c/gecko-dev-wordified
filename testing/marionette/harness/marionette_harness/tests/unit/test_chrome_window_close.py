@@ -106,8 +106,6 @@ self
         
 super
 (
-TestCloseWindow
-self
 )
 .
 setUp
@@ -146,8 +144,6 @@ close_all_tabs
         
 super
 (
-TestCloseWindow
-self
 )
 .
 tearDown

@@ -112,8 +112,6 @@ self
         
 super
 (
-TestTextChrome
-self
 )
 .
 setUp
@@ -172,8 +170,6 @@ close_all_windows
         
 super
 (
-TestTextChrome
-self
 )
 .
 tearDown

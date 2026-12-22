@@ -133,8 +133,6 @@ finally
             
 super
 (
-TestTitleChrome
-self
 )
 .
 tearDown

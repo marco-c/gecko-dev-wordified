@@ -116,8 +116,6 @@ self
         
 super
 (
-TestSwitchFrameChrome
-self
 )
 .
 setUp
@@ -192,8 +190,6 @@ close_all_windows
         
 super
 (
-TestSwitchFrameChrome
-self
 )
 .
 tearDown

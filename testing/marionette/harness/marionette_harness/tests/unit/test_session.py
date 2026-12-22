@@ -77,8 +77,6 @@ self
         
 super
 (
-TestSession
-self
 )
 .
 setUp

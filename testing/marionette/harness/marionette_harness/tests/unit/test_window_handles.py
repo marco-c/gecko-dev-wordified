@@ -147,8 +147,6 @@ self
         
 super
 (
-TestWindowHandles
-self
 )
 .
 setUp
@@ -190,8 +188,6 @@ close_all_tabs
         
 super
 (
-TestWindowHandles
-self
 )
 .
 tearDown

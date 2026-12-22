@@ -103,8 +103,6 @@ self
         
 super
 (
-TestSwitchWindowChrome
-self
 )
 .
 setUp
@@ -137,8 +135,6 @@ close_all_windows
         
 super
 (
-TestSwitchWindowChrome
-self
 )
 .
 tearDown

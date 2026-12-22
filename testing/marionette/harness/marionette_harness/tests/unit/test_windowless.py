@@ -78,8 +78,6 @@ self
         
 super
 (
-TestWindowless
-self
 )
 .
 setUp
@@ -148,8 +146,6 @@ delete_session
         
 super
 (
-TestWindowless
-self
 )
 .
 tearDown

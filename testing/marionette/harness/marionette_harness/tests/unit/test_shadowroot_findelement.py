@@ -201,11 +201,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self
@@ -507,11 +508,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self

@@ -129,8 +129,6 @@ self
         
 super
 (
-TypingTestCase
-self
 )
 .
 setUp
@@ -189,8 +187,6 @@ self
         
 super
 (
-TestTypingChrome
-self
 )
 .
 setUp
@@ -3477,8 +3473,6 @@ self
         
 super
 (
-TestTypingContent
-self
 )
 .
 setUp

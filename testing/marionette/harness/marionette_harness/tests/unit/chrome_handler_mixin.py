@@ -33,8 +33,6 @@ self
         
 super
 (
-ChromeHandlerMixin
-self
 )
 .
 setUp
@@ -139,8 +137,6 @@ pass
         
 super
 (
-ChromeHandlerMixin
-self
 )
 .
 tearDown

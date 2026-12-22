@@ -79,8 +79,6 @@ self
         
 super
 (
-TestExecuteIsolationContent
-self
 )
 .
 setUp
@@ -290,8 +288,6 @@ self
         
 super
 (
-TestExecuteIsolationChrome
-self
 )
 .
 setUp

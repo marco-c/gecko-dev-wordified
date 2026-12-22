@@ -122,8 +122,6 @@ self
         
 super
 (
-TestSendkeysMenupopup
-self
 )
 .
 setUp
@@ -502,8 +500,6 @@ finally
             
 super
 (
-TestSendkeysMenupopup
-self
 )
 .
 tearDown

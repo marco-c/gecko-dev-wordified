@@ -127,8 +127,6 @@ self
         
 super
 (
-TestSwitchToWindowContent
-self
 )
 .
 setUp
@@ -197,8 +195,6 @@ close_all_tabs
         
 super
 (
-TestSwitchToWindowContent
-self
 )
 .
 tearDown

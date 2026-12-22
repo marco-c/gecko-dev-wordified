@@ -161,8 +161,6 @@ close_all_tabs
         
 super
 (
-TestCloseWindow
-self
 )
 .
 tearDown

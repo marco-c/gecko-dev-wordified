@@ -3777,8 +3777,6 @@ self
         
 super
 (
-TestExecuteChrome
-self
 )
 .
 setUp
@@ -3837,8 +3835,6 @@ close_all_windows
         
 super
 (
-TestExecuteChrome
-self
 )
 .
 tearDown

@@ -99,8 +99,6 @@ self
         
 super
 (
-TestNoSuchWindowChrome
-self
 )
 .
 setUp
@@ -133,8 +131,6 @@ close_all_windows
         
 super
 (
-TestNoSuchWindowChrome
-self
 )
 .
 tearDown

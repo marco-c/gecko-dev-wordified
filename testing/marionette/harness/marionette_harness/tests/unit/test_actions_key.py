@@ -124,8 +124,6 @@ self
         
 super
 (
-TestKeyActions
-self
 )
 .
 setUp
@@ -258,8 +256,6 @@ release
         
 super
 (
-TestKeyActions
-self
 )
 .
 tearDown

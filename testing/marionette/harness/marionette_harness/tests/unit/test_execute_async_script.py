@@ -45,8 +45,6 @@ self
         
 super
 (
-TestExecuteAsyncContent
-self
 )
 .
 setUp
@@ -1316,8 +1314,6 @@ self
         
 super
 (
-TestExecuteAsyncChrome
-self
 )
 .
 setUp

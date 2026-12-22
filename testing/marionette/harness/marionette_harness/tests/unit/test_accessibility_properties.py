@@ -269,8 +269,6 @@ self
         
 super
 (
-TestGetAccessibilityPropertiesForAccessibilityNode
-self
 )
 .
 setUp

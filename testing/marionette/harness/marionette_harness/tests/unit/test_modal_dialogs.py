@@ -49,8 +49,6 @@ self
         
 super
 (
-TestModalDialogs
-self
 )
 .
 setUp
@@ -171,8 +169,6 @@ close_all_windows
         
 super
 (
-TestModalDialogs
-self
 )
 .
 tearDown

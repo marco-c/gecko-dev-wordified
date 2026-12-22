@@ -72,11 +72,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self
@@ -115,11 +116,12 @@ marionette
 CONTEXT_CHROME
 )
         
-MarionetteTestCase
+super
+(
+)
 .
 tearDown
 (
-self
 )
     
 def

@@ -120,8 +120,6 @@ self
         
 super
 (
-TestScreenCaptureChrome
-self
 )
 .
 setUp
@@ -154,8 +152,6 @@ close_all_windows
         
 super
 (
-TestScreenCaptureChrome
-self
 )
 .
 tearDown

@@ -122,8 +122,6 @@ self
         
 super
 (
-TestClickScrolling
-self
 )
 .
 setUp

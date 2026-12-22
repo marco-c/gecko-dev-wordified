@@ -84,8 +84,6 @@ self
         
 super
 (
-TestRecommendedPreferences
-self
 )
 .
 setUp
@@ -139,8 +137,6 @@ True
         
 super
 (
-TestRecommendedPreferences
-self
 )
 .
 tearDown

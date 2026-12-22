@@ -86,8 +86,6 @@ self
         
 super
 (
-TestSwitchFrame
-self
 )
 .
 setUp

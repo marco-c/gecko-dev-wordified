@@ -83,11 +83,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 test_url
@@ -162,11 +163,12 @@ delete_all_cookies
 (
 )
         
-MarionetteTestCase
+super
+(
+)
 .
 tearDown
 (
-self
 )
     
 def

@@ -612,11 +612,12 @@ self
 )
 :
         
-MarionetteTestCase
+super
+(
+)
 .
 setUp
 (
-self
 )
         
 self
@@ -775,11 +776,12 @@ homepage_welcome_url
 "
 )
         
-MarionetteTestCase
+super
+(
+)
 .
 tearDown
 (
-self
 )
     
 property

@@ -85,8 +85,6 @@ self
         
 super
 (
-ContextTestCase
-self
 )
 .
 setUp
