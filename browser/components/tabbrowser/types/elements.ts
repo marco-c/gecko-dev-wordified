@@ -925,6 +925,11 @@ extends
 XULElement
 {
 readonly
+scrollbox
+:
+Element
+;
+readonly
 overflowing
 :
 boolean
@@ -1010,6 +1015,12 @@ aInstant
 ?
 :
 boolean
+)
+:
+void
+;
+cancelEnsureElementIsVisible
+(
 )
 :
 void

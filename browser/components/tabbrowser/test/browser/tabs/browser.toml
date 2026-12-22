@@ -2209,6 +2209,13 @@ js
 ]
 [
 "
+browser_tabCloseOverflowPosition
+.
+js
+"
+]
+[
+"
 browser_tabCloseProbes
 .
 js
