@@ -2064,6 +2064,16 @@ uint64_t
 >
 mLastCompletedFrameId
 ;
+RefPtr
+<
+const
+wr
+:
+:
+WebRenderPipelineInfo
+>
+mLastProcessedInfo
+;
 std
 :
 :
