@@ -3,6 +3,9 @@
 anonymous
 "
 ping
+(
+obsolete
+)
 :
 :
 :

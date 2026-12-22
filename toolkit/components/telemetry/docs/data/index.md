@@ -23,9 +23,6 @@ environment
 main
 -
 ping
-anonymous
--
-ping
 first
 -
 shutdown
