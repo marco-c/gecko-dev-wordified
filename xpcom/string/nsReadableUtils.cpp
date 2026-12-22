@@ -98,6 +98,15 @@ h
 #
 include
 "
+mozilla
+/
+Utf8Iter
+.
+h
+"
+#
+include
+"
 nsString
 .
 h
@@ -3673,7 +3682,10 @@ else
 {
 scalar8
 =
-LossyDecodeOneUtf8CodePoint
+mozilla
+:
+:
+LossyDecodeOneUtf8Scalar
 (
 unit
 &

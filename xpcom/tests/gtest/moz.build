@@ -428,7 +428,17 @@ TestUTF
 cpp
 "
 "
+TestUtf8Iter
+.
+cpp
+"
+"
 TestVariant
+.
+cpp
+"
+"
+TestXPCOMThreadWrapper
 .
 cpp
 "

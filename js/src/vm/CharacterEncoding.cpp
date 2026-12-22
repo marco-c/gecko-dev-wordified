@@ -157,6 +157,15 @@ h
 "
 #
 include
+"
+mozilla
+/
+Utf8Iter
+.
+h
+"
+#
+include
 <
 bit
 >
@@ -6243,7 +6252,7 @@ codePoint
 mozilla
 :
 :
-DecodeOneUtf8CodePoint
+DecodeOneUtf8Scalar
 (
 utf8
 &
