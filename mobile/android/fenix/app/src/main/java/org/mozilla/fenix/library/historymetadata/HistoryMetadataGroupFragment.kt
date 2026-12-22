@@ -1484,6 +1484,16 @@ DeleteAllConfirmationDialogFragment
 TAG
 )
 }
+Suppress
+(
+"
+FragmentViewAccessInRunIfFragmentIsAttached
+"
+)
+/
+/
+Bug
+2099143
 private
 fun
 allDeletedSnackbar

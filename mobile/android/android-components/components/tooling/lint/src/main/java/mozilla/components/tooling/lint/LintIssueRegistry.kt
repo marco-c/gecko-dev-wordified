@@ -253,6 +253,9 @@ ISSUE
 ConstraintLayoutInflationDetector
 .
 ISSUE
+FragmentViewAccessInRunIfFragmentIsAttachedDetector
+.
+ISSUE
 )
 +
 ContextCompatDetector
