@@ -934,6 +934,14 @@ MOZ_ASSERT
 (
 index
 <
+numICModeHints_
+)
+;
+MOZ_ASSERT
+(
+numICModeHints_
+<
+=
 ICModeHintMaxEntries
 )
 ;
