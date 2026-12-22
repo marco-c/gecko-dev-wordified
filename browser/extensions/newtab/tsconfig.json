@@ -42,15 +42,6 @@ mjs
 "
 lib
 /
-NewTabAttributionService
-.
-sys
-.
-mjs
-"
-"
-lib
-/
 NewTabContentPing
 .
 sys
