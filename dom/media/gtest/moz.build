@@ -402,6 +402,11 @@ TestMediaCapabilities
 cpp
 "
 "
+TestMediaChangeMonitor
+.
+cpp
+"
+"
 TestMediaCodecsSupport
 .
 cpp
