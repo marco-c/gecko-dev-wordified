@@ -446,10 +446,6 @@ text
 color
 )
 ;
-cursor
-:
-pointer
-;
 display
 :
 flex
@@ -515,6 +511,20 @@ align
 start
 ;
 }
+button
+.
+action
+-
+result
+-
+header
+{
+cursor
+:
+pointer
+;
+}
+button
 .
 action
 -
@@ -645,6 +655,7 @@ is
 expanded
 ]
 )
+button
 .
 action
 -
@@ -672,6 +683,7 @@ dir
 rtl
 )
 )
+button
 .
 action
 -
@@ -724,6 +736,7 @@ is
 expanded
 ]
 )
+button
 .
 action
 -
