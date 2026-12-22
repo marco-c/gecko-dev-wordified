@@ -586,6 +586,11 @@ thread
 "
 )
 ;
+MOZ_ASSERT
+(
+pendingTransInfo
+)
+;
 RefPtr
 <
 ConnectionAttempt
