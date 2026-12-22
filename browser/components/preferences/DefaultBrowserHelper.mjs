@@ -279,17 +279,6 @@ hash
 =
 "
 #
-general
-"
-|
-|
-location
-.
-hash
-=
-=
-"
-#
 home
 "
 |

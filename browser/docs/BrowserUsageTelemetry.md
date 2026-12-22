@@ -567,10 +567,6 @@ paneDownloads
 -
 preferences
 -
-paneGeneral
--
-preferences
--
 paneHome
 -
 preferences

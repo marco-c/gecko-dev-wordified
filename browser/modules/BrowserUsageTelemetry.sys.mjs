@@ -1167,9 +1167,6 @@ paneDownloads
 paneExperimental
 "
 "
-paneGeneral
-"
-"
 paneHome
 "
 "
