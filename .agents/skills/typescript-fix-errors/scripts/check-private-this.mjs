@@ -170,7 +170,7 @@ checkout
 mach
 node
 .
-claude
+agents
 /
 skills
 /

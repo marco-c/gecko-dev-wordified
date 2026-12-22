@@ -43,7 +43,7 @@ checkout
 mach
 python
 .
-claude
+agents
 /
 skills
 /

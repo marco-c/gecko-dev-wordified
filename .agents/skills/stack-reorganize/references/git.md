@@ -1110,7 +1110,7 @@ beside
 this
 reference
 .
-claude
+agents
 /
 skills
 /

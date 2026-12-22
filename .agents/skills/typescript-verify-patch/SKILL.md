@@ -2850,7 +2850,7 @@ root
 mach
 python
 .
-claude
+agents
 /
 skills
 /

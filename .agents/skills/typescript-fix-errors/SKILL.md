@@ -851,7 +851,7 @@ properties
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -1163,7 +1163,7 @@ this
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -1342,7 +1342,7 @@ it
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -1557,7 +1557,7 @@ pass
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -1756,7 +1756,7 @@ types
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -1865,7 +1865,7 @@ bags
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -2018,7 +2018,7 @@ narrowing
 Rules
 in
 .
-claude
+agents
 /
 skills
 /
@@ -2268,7 +2268,7 @@ audience
 Rules
 in
 .
-claude
+agents
 /
 skills
 /

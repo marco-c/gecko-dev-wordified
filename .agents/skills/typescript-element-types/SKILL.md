@@ -1381,7 +1381,7 @@ interface
 mach
 node
 .
-claude
+agents
 /
 skills
 /

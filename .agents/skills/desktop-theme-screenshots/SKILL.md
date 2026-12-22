@@ -2794,7 +2794,7 @@ desktop
 -
 theme
 .
-claude
+agents
 /
 skills
 /

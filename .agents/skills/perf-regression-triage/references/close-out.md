@@ -980,7 +980,7 @@ can
 also
 patch
 .
-claude
+agents
 /
 skills
 /

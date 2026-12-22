@@ -968,7 +968,7 @@ runner
 *
 *
 .
-claude
+agents
 /
 skills
 /
@@ -1037,7 +1037,7 @@ desktop
 -
 theme
 .
-claude
+agents
 /
 skills
 /

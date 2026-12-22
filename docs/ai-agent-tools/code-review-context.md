@@ -239,7 +239,7 @@ review
 skill
 is
 .
-claude
+agents
 /
 skills
 /
@@ -349,7 +349,7 @@ path
 =
 "
 .
-claude
+agents
 /
 skills
 /

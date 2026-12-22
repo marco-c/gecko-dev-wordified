@@ -295,7 +295,7 @@ retrieval
 capability
 for
 .
-claude
+agents
 /
 skills
 /

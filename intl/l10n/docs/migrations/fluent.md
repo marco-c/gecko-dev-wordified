@@ -1071,7 +1071,7 @@ handles
 them
 :
 .
-claude
+agents
 /
 skills
 /
