@@ -215,10 +215,13 @@ SportsWidgetState
 to
 determine
 whether
-to
-show
 the
-onboarding
+widget
+is
+shown
+by
+*
+default
 .
 *
 *
@@ -323,7 +326,7 @@ region
 .
 map
 {
-SPORTS_WIDGET_ONBOARDING_REGIONS
+SPORTS_WIDGET_DEFAULT_ON_REGIONS
 .
 contains
 (
@@ -347,7 +350,7 @@ SportsWidgetAction
 .
 RegionChanged
 (
-isInOnboardingRegion
+isInDefaultOnRegion
 =
 it
 )
