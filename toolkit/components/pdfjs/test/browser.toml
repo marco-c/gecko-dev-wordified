@@ -348,6 +348,13 @@ sjs
 ]
 [
 "
+browser_pdfjs_favicon
+.
+js
+"
+]
+[
+"
 browser_pdfjs_features_notification
 .
 js
