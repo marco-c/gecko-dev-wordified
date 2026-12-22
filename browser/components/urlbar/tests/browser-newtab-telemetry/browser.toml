@@ -55,6 +55,17 @@ featureGate
 =
 true
 "
+"
+browser
+.
+urlbar
+.
+aboutprivatebrowsing
+.
+featureGate
+=
+true
+"
 ]
 [
 "
