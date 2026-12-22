@@ -6636,7 +6636,7 @@ JSLinearString
 input
 size_t
 startIndex
-VectorMatchPairs
+MatchPairs
 *
 matches
 uint32_t
@@ -6798,7 +6798,7 @@ JSLinearString
 input
 size_t
 startIndex
-VectorMatchPairs
+MatchPairs
 *
 matches
 )
@@ -7053,7 +7053,7 @@ JSLinearString
 input
 size_t
 startIndex
-VectorMatchPairs
+MatchPairs
 *
 matches
 )
@@ -7242,6 +7242,7 @@ cx
 re
 input
 startIndex
+false
 matches
 )
 ;
