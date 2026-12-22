@@ -1182,7 +1182,6 @@ Sephora
 in
 the
 US
-and
 Amazon
 Argos
 Currys
@@ -1191,6 +1190,14 @@ Boots
 in
 the
 UK
+and
+Cdiscount
+Boulanger
+Decathlon
+and
+Sephora
+in
+France
 .
 *
 "
@@ -1206,8 +1213,9 @@ of
 a
 US
 Canadian
-or
 UK
+or
+French
 retailer
 .
 *
@@ -1224,8 +1232,9 @@ of
 a
 US
 Canadian
-or
 UK
+or
+French
 news
 site
 .
