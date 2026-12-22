@@ -2179,7 +2179,7 @@ speedometer3
 "
 False
 None
-20
+25
 )
         
 #
