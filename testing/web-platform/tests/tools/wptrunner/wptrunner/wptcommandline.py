@@ -6018,11 +6018,7 @@ parser
 for
 product_name
 in
-products
-.
-get_all_products
-(
-)
+product_choices
 :
         
 try
