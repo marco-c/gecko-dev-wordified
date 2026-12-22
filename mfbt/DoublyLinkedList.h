@@ -722,7 +722,6 @@ T
 >
 class
 DoublyLinkedList
-final
 {
 T
 *

@@ -283,6 +283,16 @@ Mutex
 h
 "
 "
+RefPtrDoublyLinkedList
+.
+h
+"
+"
+RefPtrUtils
+.
+h
+"
+"
 Utils
 .
 h

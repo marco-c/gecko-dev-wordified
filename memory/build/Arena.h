@@ -147,6 +147,13 @@ RedBlackTree
 .
 h
 "
+#
+include
+"
+RefPtrUtils
+.
+h
+"
 /
 /
 *
@@ -1715,6 +1722,11 @@ arena_t
 :
 public
 BaseAllocClass
+public
+MallocRefCounted
+<
+arena_t
+>
 {
 #
 if
