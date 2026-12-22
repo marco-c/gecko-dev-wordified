@@ -4028,6 +4028,13 @@ type
 "
 )
 ;
+IDB_REPORT_INTERNAL_ERR
+(
+)
+;
+return
+NS_ERROR_DOM_INDEXEDDB_DATA_ERR
+;
 }
 return
 NS_OK
