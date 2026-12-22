@@ -917,6 +917,7 @@ WebrtcMediaDataEncoder
 >
 (
 aFormat
+aHardwarePref
 )
 )
 ;
