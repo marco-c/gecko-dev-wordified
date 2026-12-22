@@ -60,13 +60,13 @@ json
 import
 os
 import
-platform
-import
 shutil
 import
 signal
 import
 subprocess
+import
+sys
 import
 tempfile
 import
@@ -1111,15 +1111,13 @@ js
 )
     
 if
-platform
+sys
 .
-system
-(
-)
+platform
 =
 =
 "
-Windows
+win32
 "
 :
         
@@ -1760,15 +1758,13 @@ finally
 :
             
 if
-platform
+sys
 .
-system
-(
-)
+platform
 =
 =
 "
-Windows
+win32
 "
 :
                 
