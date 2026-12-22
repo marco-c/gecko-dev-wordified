@@ -70,6 +70,12 @@ maxdepth
 1
 gbrowser
 api
+tab
+-
+events
+progress
+-
+listeners
 opening
 -
 tabs
@@ -89,10 +95,7 @@ between
 windows
 tab
 -
-events
-progress
--
-listeners
+groups
 async
 -
 tab
