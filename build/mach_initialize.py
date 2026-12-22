@@ -1100,11 +1100,14 @@ exist_ok
 True
 )
         
+try
+:
+            
 os
 .
 symlink
 (
-            
+                
 os
 .
 path
@@ -1127,7 +1130,35 @@ link
 target_is_directory
 =
 True
+            
+)
         
+except
+OSError
+:
+            
+if
+sys
+.
+platform
+!
+=
+"
+win32
+"
+:
+                
+raise
+            
+import
+_winapi
+            
+_winapi
+.
+CreateJunction
+(
+skills
+link
 )
     
 except
