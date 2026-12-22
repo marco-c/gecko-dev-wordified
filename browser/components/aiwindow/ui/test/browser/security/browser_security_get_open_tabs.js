@@ -456,7 +456,9 @@ testWindow
 .
 engine
 conversation
-GET_OPEN_TABS
+GetOpenTabsTool
+.
+name
 )
 ;
 const
@@ -1118,7 +1120,9 @@ testWindow
 .
 engine
 conversation
-GET_OPEN_TABS
+GetOpenTabsTool
+.
+name
 )
 ;
 Assert
@@ -1387,7 +1391,9 @@ testWindow
 .
 engine
 conversation
-GET_OPEN_TABS
+GetOpenTabsTool
+.
+name
 )
 ;
 Assert

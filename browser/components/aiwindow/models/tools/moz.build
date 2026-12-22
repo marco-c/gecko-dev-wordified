@@ -94,6 +94,13 @@ sys
 mjs
 "
 "
+GetOpenTabsTool
+.
+sys
+.
+mjs
+"
+"
 GetSkillTool
 .
 sys

@@ -252,7 +252,7 @@ sys
 .
 mjs
 "
-GET_OPEN_TABS
+GetOpenTabsTool
 :
 "
 moz
@@ -270,7 +270,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GetOpenTabsTool
 .
 sys
 .
@@ -2804,7 +2806,9 @@ toolName
 :
 lazy
 .
-GET_OPEN_TABS
+GetOpenTabsTool
+.
+name
 toolParams
 :
 {

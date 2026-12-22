@@ -394,7 +394,9 @@ testWindow
 .
 engine
 conversation
-GET_OPEN_TABS
+GetOpenTabsTool
+.
+name
 )
 ;
 const
