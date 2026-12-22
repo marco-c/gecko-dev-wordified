@@ -66,13 +66,13 @@ json
 import
 os
 import
+platform
+import
 shutil
 import
 stat
 import
 subprocess
-import
-sys
 import
 tempfile
 import
@@ -191,13 +191,15 @@ shutil
 copyfile
 .
 if
-sys
-.
 platform
+.
+system
+(
+)
 !
 =
 "
-win32
+Windows
 "
 :
     
@@ -2005,13 +2007,15 @@ st_mode
 "
         
 if
-sys
-.
 platform
+.
+system
+(
+)
 =
 =
 "
-win32
+Windows
 "
 :
             
