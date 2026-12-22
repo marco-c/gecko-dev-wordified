@@ -225,6 +225,16 @@ cycleSlot
 (
 )
 ;
+Address
+toAddress
+(
+const
+MoveOperand
+&
+operand
+)
+const
+;
 MemOperand
 toMemOperand
 (
