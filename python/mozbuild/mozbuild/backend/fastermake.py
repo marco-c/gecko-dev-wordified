@@ -1843,6 +1843,18 @@ self
 _generated_files
 :
             
+tier
+=
+None
+if
+obj
+.
+required_during_compile
+else
+"
+default
+"
+            
 for
 stmt
 in
@@ -1851,9 +1863,7 @@ self
 _format_statements_for_generated_file
 (
 obj
-"
-default
-"
+tier
 )
 :
                 
