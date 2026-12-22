@@ -467,6 +467,8 @@ loginsSnackbarState
 LoginsSnackbarState
 .
 ImportSucceeded
+(
+)
 )
 is
 ImportAction
