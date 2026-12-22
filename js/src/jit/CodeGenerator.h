@@ -672,6 +672,9 @@ output
 void
 emitTypeOfObject
 (
+LInstruction
+*
+lir
 Register
 obj
 Register
@@ -705,6 +708,9 @@ slowCheck
 void
 emitTypeOfIsObjectOOL
 (
+LInstruction
+*
+lir
 MTypeOfIs
 *
 mir
@@ -742,6 +748,9 @@ ool
 void
 emitIsCallableOOL
 (
+LInstruction
+*
+lir
 Register
 object
 Register
@@ -977,6 +986,9 @@ result
 void
 visitStoreSlotByIteratorIndexCommon
 (
+LInstruction
+*
+lir
 const
 MInstruction
 *
@@ -1666,6 +1678,10 @@ Register
 temp
 Register
 front
+const
+LiveRegisterSet
+&
+barrierRegs
 )
 ;
 void
