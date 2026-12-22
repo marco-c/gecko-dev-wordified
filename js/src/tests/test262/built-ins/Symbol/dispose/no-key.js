@@ -41,7 +41,7 @@ sec
 -
 symbol
 .
-asyncdispose
+dispose
 description
 :
 Well
@@ -84,7 +84,7 @@ keyFor
 (
 Symbol
 .
-asyncDispose
+dispose
 )
 undefined
 )
