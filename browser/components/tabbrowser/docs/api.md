@@ -174,10 +174,12 @@ exclude
 members
 :
 Tabbrowser
+_callProgressListeners
 _endRemoveTab
 _findTabToBlurTo
 _getTabsToTheEndFrom
 _getTabsToTheStartFrom
+_tabAttrModified
 #
 #
 TabProgressListener
