@@ -65,11 +65,11 @@ fenix
 .
 perf
 import
-android
+androidx
 .
-app
+activity
 .
-Activity
+ComponentActivity
 import
 androidx
 .
@@ -347,7 +347,7 @@ the
 end
 of
 [
-Activity
+ComponentActivity
 .
 onCreate
 ]
@@ -362,8 +362,8 @@ finished
 creating
 .
 This
-advances
 *
+advances
 the
 startup
 state
@@ -380,7 +380,7 @@ param
 activity
 The
 [
-Activity
+ComponentActivity
 ]
 that
 has
@@ -394,7 +394,7 @@ onActivityCreateEndHome
 (
 activity
 :
-Activity
+ComponentActivity
 )
 {
 advanceState
@@ -436,7 +436,7 @@ onTopSitesItemBound
 (
 activity
 :
-Activity
+ComponentActivity
 )
 {
 reportFullyDrawn
