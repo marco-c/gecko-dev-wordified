@@ -141,6 +141,13 @@ sjs
 ]
 [
 "
+browser_smart_actions_toolbar_pause
+.
+js
+"
+]
+[
+"
 browser_smart_actions_toolbar_prompt
 .
 js
