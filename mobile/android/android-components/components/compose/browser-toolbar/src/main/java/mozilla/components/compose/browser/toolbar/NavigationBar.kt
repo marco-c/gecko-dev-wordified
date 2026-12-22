@@ -631,9 +631,13 @@ padding
 (
 horizontal
 =
-12
+AcornTheme
 .
-dp
+layout
+.
+space
+.
+static150
 )
 .
 fillMaxWidth

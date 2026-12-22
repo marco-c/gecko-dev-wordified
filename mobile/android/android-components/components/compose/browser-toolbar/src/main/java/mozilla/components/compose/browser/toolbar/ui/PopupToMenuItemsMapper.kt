@@ -816,9 +816,13 @@ padding
 (
 horizontal
 =
-16
+AcornTheme
 .
-dp
+layout
+.
+space
+.
+static200
 )
 )
 {
