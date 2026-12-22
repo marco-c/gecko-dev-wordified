@@ -283,10 +283,6 @@ doc
 getElementById
 (
 "
-shield
--
-studies
--
 learn
 -
 more
@@ -299,10 +295,6 @@ doc
 getElementById
 (
 "
-shield
--
-studies
--
 learn
 -
 more
@@ -498,10 +490,6 @@ doc
 getElementById
 (
 "
-shield
--
-studies
--
 update
 -
 preferences
@@ -516,10 +504,6 @@ document
 getElementById
 (
 "
-shield
--
-studies
--
 update
 -
 preferences
@@ -1419,10 +1403,6 @@ querySelector
 (
 "
 #
-shield
--
-studies
--
 learn
 -
 more
