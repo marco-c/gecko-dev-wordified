@@ -3324,8 +3324,9 @@ dom
 WindowGlobalChild
 *
 aWindowActor
-=
-nullptr
+nsIRequest
+*
+aRequest
 )
 ;
 /
