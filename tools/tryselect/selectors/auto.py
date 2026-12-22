@@ -155,6 +155,14 @@ TRY_AUTO_PARAMETERS
 {
     
 "
+bugbug_confidence_threshold
+"
+:
+"
+medium
+"
+    
+"
 filters
 "
 :
@@ -175,7 +183,7 @@ optimize
 :
 tryselect
 .
-bugbug_reduced_manifests_config_selection_medium
+bugbug_reduced_manifests_config_selection
 "
 #
 noqa
