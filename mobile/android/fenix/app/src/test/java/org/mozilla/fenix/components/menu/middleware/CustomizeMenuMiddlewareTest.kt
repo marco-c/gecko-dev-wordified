@@ -2562,6 +2562,9 @@ items
 of
 the
 tools
+accounts
+and
+settings
 and
 new
 tab
@@ -2601,6 +2604,7 @@ assertEquals
 setOf
 (
 TOOLS_GROUP_ID
+ACCOUNTS_AND_SETTINGS_GROUP_ID
 TABS_CONTROLS_GROUP_ID
 )
 it

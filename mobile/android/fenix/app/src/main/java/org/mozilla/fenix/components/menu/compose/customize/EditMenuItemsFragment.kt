@@ -518,6 +518,16 @@ string
 .
 edit_menu_items_section_cannot_be_empty
 )
+cannotHideRequiredItemMessage
+=
+getString
+(
+R
+.
+string
+.
+edit_menu_items_item_cannot_be_hidden
+)
 settings
 =
 requireComponents
