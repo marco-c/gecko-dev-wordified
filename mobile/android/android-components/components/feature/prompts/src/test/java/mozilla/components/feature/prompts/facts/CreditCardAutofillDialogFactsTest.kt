@@ -936,6 +936,8 @@ CreditCardAutofillDialogFacts
 CardStatus
 .
 NEW_CARD
+.
+value
 )
 fact
 .
@@ -1034,6 +1036,8 @@ CreditCardAutofillDialogFacts
 DismissMethod
 .
 OUTSIDE_SHEET
+.
+value
 CreditCardAutofillDialogFacts
 .
 MetadataKeys
@@ -1045,6 +1049,8 @@ CreditCardAutofillDialogFacts
 CardStatus
 .
 EXISTING_CARD_WITH_CVV
+.
+value
 )
 fact
 .
@@ -1148,6 +1154,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 CARD_NUMBER
+.
+value
 to
 false
 CreditCardAutofillDialogFacts
@@ -1155,6 +1163,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 NAME_ON_CARD
+.
+value
 to
 false
 CreditCardAutofillDialogFacts
@@ -1162,6 +1172,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 EXPIRY_MONTH
+.
+value
 to
 false
 CreditCardAutofillDialogFacts
@@ -1169,6 +1181,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 EXPIRY_YEAR
+.
+value
 to
 true
 CreditCardAutofillDialogFacts
@@ -1176,6 +1190,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 SECURITY_CODE
+.
+value
 to
 true
 CreditCardAutofillDialogFacts
@@ -1189,6 +1205,8 @@ CreditCardAutofillDialogFacts
 CardStatus
 .
 EXISTING_CARD_WITHOUT_CVV
+.
+value
 )
 fact
 .

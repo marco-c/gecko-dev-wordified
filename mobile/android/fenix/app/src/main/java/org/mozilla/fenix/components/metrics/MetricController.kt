@@ -2187,6 +2187,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 CARD_NUMBER
+.
+value
 )
 as
 ?
@@ -2203,6 +2205,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 NAME_ON_CARD
+.
+value
 )
 as
 ?
@@ -2219,6 +2223,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 EXPIRY_MONTH
+.
+value
 )
 as
 ?
@@ -2235,6 +2241,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 EXPIRY_YEAR
+.
+value
 )
 as
 ?
@@ -2251,6 +2259,8 @@ CreditCardAutofillDialogFacts
 EditedField
 .
 SECURITY_CODE
+.
+value
 )
 as
 ?

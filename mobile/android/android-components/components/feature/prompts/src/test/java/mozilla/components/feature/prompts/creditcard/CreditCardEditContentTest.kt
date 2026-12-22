@@ -1728,7 +1728,9 @@ savedFields
 :
 List
 <
-String
+CreditCardAutofillDialogFacts
+.
+EditedField
 >
 ?
 =

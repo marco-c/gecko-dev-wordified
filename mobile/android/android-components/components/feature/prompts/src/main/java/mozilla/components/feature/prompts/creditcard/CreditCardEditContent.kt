@@ -692,7 +692,9 @@ onSave
 CreditCardEntry
 List
 <
-String
+CreditCardAutofillDialogFacts
+.
+EditedField
 >
 )
 -
@@ -2285,7 +2287,9 @@ onSave
 CreditCardEntry
 List
 <
-String
+CreditCardAutofillDialogFacts
+.
+EditedField
 >
 )
 -
@@ -2367,7 +2371,9 @@ String
 :
 List
 <
-String
+CreditCardAutofillDialogFacts
+.
+EditedField
 >
 =
 buildList
