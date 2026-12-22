@@ -2520,6 +2520,8 @@ JSLinearString
 input
 size_t
 searchIndex
+bool
+useGlobalModeCache
 VectorMatchPairs
 *
 matches
@@ -2543,6 +2545,7 @@ cx
 re
 input
 searchIndex
+useGlobalModeCache
 matches
 )
 ;
@@ -2712,6 +2715,7 @@ shared
 input
 *
 lastIndex
+false
 &
 matches
 reobj
@@ -10880,6 +10884,10 @@ lastIndex
 VectorMatchPairs
 *
 matches
+bool
+useGlobalModeCache
+=
+false
 )
 {
 /
@@ -11117,6 +11125,7 @@ res
 re
 input
 lastIndex
+useGlobalModeCache
 matches
 reobj
 )
@@ -11790,6 +11799,8 @@ HandleString
 string
 int32_t
 lastIndex
+bool
+useGlobalModeCache
 int32_t
 *
 result
@@ -11873,6 +11884,7 @@ string
 lastIndex
 &
 matches
+useGlobalModeCache
 )
 ;
 if
@@ -12136,6 +12148,7 @@ cx
 regexp
 string
 lastIndex
+false
 &
 result
 )
@@ -12251,6 +12264,7 @@ cx
 regexp
 input
 lastIndex
+false
 result
 )
 ;

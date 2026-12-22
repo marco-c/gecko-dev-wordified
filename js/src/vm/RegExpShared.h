@@ -1548,6 +1548,8 @@ JSLinearString
 input
 size_t
 searchIndex
+bool
+useGlobalModeCache
 VectorMatchPairs
 *
 matches
