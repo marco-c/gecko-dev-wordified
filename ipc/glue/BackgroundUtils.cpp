@@ -4674,11 +4674,6 @@ loadInfoArgs
 initialSecurityCheckDone
 (
 )
-loadInfoArgs
-.
-isInThirdPartyContext
-(
-)
 isThirdPartyContextToTopWindow
 loadInfoArgs
 .
