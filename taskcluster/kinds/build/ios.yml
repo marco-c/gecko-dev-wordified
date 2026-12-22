@@ -216,10 +216,6 @@ cbindgen
 -
 linux64
 -
-mozmake
--
-linux64
--
 nasm
 -
 linux64

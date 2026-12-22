@@ -372,10 +372,6 @@ jdk
 -
 linux64
 -
-mozmake
--
-linux64
--
 node
 optimization
 :

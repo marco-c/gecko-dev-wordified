@@ -306,10 +306,6 @@ cbindgen
 -
 linux64
 -
-mozmake
--
-linux64
--
 node
 -
 linux64
@@ -432,10 +428,6 @@ rust
 linux64
 -
 cbindgen
--
-linux64
--
-mozmake
 -
 linux64
 -
