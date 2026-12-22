@@ -4786,3 +4786,16 @@ GDK_KEY_dead_macron
 GDK_KEY_dead_macron
 )
 ;
+const
+GDK_KEY_Return
+=
+0xff0d
+;
+_defineConstant
+(
+"
+GDK_KEY_Return
+"
+GDK_KEY_Return
+)
+;
