@@ -4536,6 +4536,14 @@ SdpParserInternalError
 {
 match
 name
+.
+to_ascii_lowercase
+(
+)
+.
+as_str
+(
+)
 {
 "
 sha
