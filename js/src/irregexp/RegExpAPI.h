@@ -412,7 +412,7 @@ JSLinearString
 input
 size_t
 start
-MatchPairs
+VectorMatchPairs
 *
 matches
 )

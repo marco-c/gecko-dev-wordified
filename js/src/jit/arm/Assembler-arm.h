@@ -1957,13 +1957,6 @@ RegExpSearcherLastIndexReg
 =
 CallTempReg2
 ;
-static
-constexpr
-Register
-RegExpUseGlobalModeCacheReg
-=
-CallTempReg3
-;
 /
 /
 Register

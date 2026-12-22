@@ -4003,13 +4003,6 @@ RegExpSearcherLastIndexReg
 =
 CallTempReg2
 ;
-static
-constexpr
-Register
-RegExpUseGlobalModeCacheReg
-=
-CallTempReg4
-;
 /
 /
 Register
