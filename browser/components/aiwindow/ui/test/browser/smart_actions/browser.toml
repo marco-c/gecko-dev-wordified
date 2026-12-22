@@ -164,3 +164,10 @@ test_smart_actions_toolbar_page
 html
 "
 ]
+[
+"
+browser_smart_actions_toolbar_visibility
+.
+js
+"
+]
