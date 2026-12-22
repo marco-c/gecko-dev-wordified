@@ -183,9 +183,6 @@ com
 triggeringPrincipal_base64
 }
 ]
-selected
-:
-1
 }
 closedId
 :
