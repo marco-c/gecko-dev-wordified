@@ -111,6 +111,13 @@ gdkwayland
 h
 >
 #
+include
+<
+unistd
+.
+h
+>
+#
 endif
 /
 *
@@ -1780,6 +1787,11 @@ uint32_t
 icc_size
 )
 {
+close
+(
+icc
+)
+;
 }
 /
 *
