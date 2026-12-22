@@ -174,11 +174,6 @@ PerformanceServerTiming
 h
 "
 "
-PerformanceService
-.
-h
-"
-"
 PerformanceStorage
 .
 h
@@ -295,11 +290,6 @@ cpp
 "
 "
 PerformanceServerTiming
-.
-cpp
-"
-"
-PerformanceService
 .
 cpp
 "

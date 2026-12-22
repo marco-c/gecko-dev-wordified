@@ -4179,7 +4179,7 @@ GetDOMTiming
 )
 -
 >
-GetNavigationStart
+GetNavigationStartHighRes
 (
 )
 ;
