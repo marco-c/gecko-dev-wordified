@@ -541,6 +541,16 @@ mTextureIsDirty
 true
 ;
 }
+bool
+IsTextureDirty
+(
+)
+const
+{
+return
+mTextureIsDirty
+;
+}
 /
 /
 Release
