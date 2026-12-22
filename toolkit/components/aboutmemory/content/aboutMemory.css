@@ -267,9 +267,7 @@ content
 ;
 margin
 -
-inline
--
-start
+left
 :
 1em
 ;
@@ -409,9 +407,7 @@ li
 {
 padding
 -
-inline
--
-start
+left
 :
 0
 .
@@ -430,9 +426,7 @@ padding
 ;
 margin
 -
-inline
--
-end
+right
 :
 0
 .
@@ -535,9 +529,7 @@ label
 {
 margin
 -
-inline
--
-start
+left
 :
 1em
 ;
@@ -660,9 +652,7 @@ h2
 {
 padding
 -
-inline
--
-start
+left
 :
 0
 .
@@ -1872,9 +1862,7 @@ auto
 ;
 padding
 -
-inline
--
-start
+left
 :
 2
 .
@@ -4348,7 +4336,7 @@ text
 -
 align
 :
-end
+right
 ;
 }
 .
