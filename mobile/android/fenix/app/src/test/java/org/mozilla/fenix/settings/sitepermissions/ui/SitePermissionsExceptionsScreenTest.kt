@@ -187,7 +187,7 @@ coroutines
 .
 flow
 .
-flowOf
+MutableStateFlow
 import
 mozilla
 .
@@ -816,7 +816,7 @@ SitePermissionsExceptionsScreen
 (
 exceptions
 =
-flowOf
+MutableStateFlow
 (
 PagingData
 .
