@@ -127,14 +127,6 @@ platform
 "
     
 "
-web
--
-platform
--
-test262
-"
-    
-"
 talos
 "
     
@@ -206,14 +198,6 @@ xpcshell
 web
 -
 platform
-"
-    
-"
-web
--
-platform
--
-test262
 "
     
 "
