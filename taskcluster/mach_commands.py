@@ -1700,8 +1700,6 @@ build_decision_perfherder_data
         
 get_decision_parameters
         
-prefetch_previous_push_schedules
-        
 shared_bugbug_query
         
 taskgraph_decision
@@ -2063,11 +2061,6 @@ begin_phase
 "
 taskgraph
 "
-)
-                
-prefetch_previous_push_schedules
-(
-parameters
 )
                 
 ret

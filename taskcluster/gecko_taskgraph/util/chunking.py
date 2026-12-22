@@ -147,17 +147,19 @@ bugbug
 import
 (
     
+CT_LOW
+    
 SUPPORTED_PROJECTS
     
 BugbugTimeoutException
     
 get_confidence_threshold
     
-get_push_schedules
-    
-get_selection_parameters
-    
 is_try_auto
+    
+push_rev
+    
+push_schedules
 )
 logger
 =
@@ -4345,18 +4347,14 @@ a
 query
 to
 bugbug
-like
-the
-bugbug
-strategies
-selecting
-    
-manifests
-do
 .
 "
 "
 "
+    
+CONFIDENCE_THRESHOLD
+=
+CT_LOW
     
 def
 __init__
@@ -4481,27 +4479,27 @@ timedout
 return
 manifests
         
-confidence_threshold
-num_pushes
-=
-get_selection_parameters
-(
-self
-.
-params
-)
-        
 try
 :
             
 data
 =
-get_push_schedules
+push_schedules
 (
 self
 .
 params
-num_pushes
+[
+"
+project
+"
+]
+push_rev
+(
+self
+.
+params
+)
 )
         
 except
@@ -4568,21 +4566,18 @@ logger
 .
 warning
 (
-                
 "
-Failed
-to
-get
-the
+Timed
+out
+waiting
+for
 bugbug
-results
 loading
 all
 test
 manifests
 .
 "
-            
 )
             
 self
@@ -4608,7 +4603,9 @@ data
 "
 groups
 "
-confidence_threshold
+self
+.
+CONFIDENCE_THRESHOLD
 )
         
 bugbug_manifests
