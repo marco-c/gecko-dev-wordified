@@ -171,6 +171,12 @@ DocsContainer
 jsx
 "
 ;
+window
+.
+IS_STORYBOOK
+=
+true
+;
 /
 /
 Base
