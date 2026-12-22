@@ -177,10 +177,6 @@ browser
 -
 icons
 '
-rootProject
-.
-ext
-.
 config
 .
 componentsVersion

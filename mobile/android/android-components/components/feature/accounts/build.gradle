@@ -129,10 +129,6 @@ extensions
 /
 fxawebchannel
 '
-rootProject
-.
-ext
-.
 config
 .
 componentsVersion

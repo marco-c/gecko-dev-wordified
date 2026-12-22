@@ -129,10 +129,6 @@ extensions
 /
 readerview
 '
-rootProject
-.
-ext
-.
 config
 .
 componentsVersion

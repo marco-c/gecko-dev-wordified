@@ -327,10 +327,6 @@ extensions
 /
 borderify
 '
-rootProject
-.
-ext
-.
 config
 .
 componentsVersion
@@ -363,10 +359,6 @@ extensions
 /
 test
 '
-rootProject
-.
-ext
-.
 config
 .
 componentsVersion
