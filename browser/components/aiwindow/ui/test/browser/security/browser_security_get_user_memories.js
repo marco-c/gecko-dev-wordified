@@ -182,7 +182,7 @@ text
 /
 const
 {
-GET_USER_MEMORIES
+GetUserMemoriesTool
 }
 =
 ChromeUtils
@@ -205,7 +205,9 @@ aiwindow
 /
 models
 /
-Tools
+tools
+/
+GetUserMemoriesTool
 .
 sys
 .
@@ -824,7 +826,9 @@ mock
 .
 engine
 conversation
-GET_USER_MEMORIES
+GetUserMemoriesTool
+.
+name
 )
 ;
 const
@@ -1224,7 +1228,9 @@ mock
 .
 engine
 conversation
-GET_USER_MEMORIES
+GetUserMemoriesTool
+.
+name
 )
 ;
 Assert
@@ -1425,7 +1431,9 @@ mock
 .
 engine
 conversation
-GET_USER_MEMORIES
+GetUserMemoriesTool
+.
+name
 )
 ;
 Assert

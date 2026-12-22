@@ -108,6 +108,13 @@ sys
 mjs
 "
 "
+GetUserMemoriesTool
+.
+sys
+.
+mjs
+"
+"
 Tool
 .
 sys
