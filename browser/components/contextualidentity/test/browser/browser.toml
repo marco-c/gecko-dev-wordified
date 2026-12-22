@@ -397,6 +397,11 @@ head_siteContainer
 .
 js
 "
+"
+siteContainer_redirect
+.
+sjs
+"
 ]
 [
 "
