@@ -114,13 +114,6 @@ linux
 docker
 -
 amd
-run
-:
-clone
--
-with
-:
-hg
 linux64
 -
 base
@@ -318,7 +311,7 @@ linux64
 -
 node
 -
-12
+18
 -
 linux64
 -
@@ -543,7 +536,7 @@ linux64
 -
 node
 -
-12
+18
 -
 linux64
 -
@@ -760,7 +753,7 @@ linux64
 -
 node
 -
-12
+18
 -
 linux64
 -
@@ -986,7 +979,7 @@ linux64
 -
 node
 -
-12
+18
 -
 linux64
 -

@@ -121,7 +121,7 @@ linux64
 -
 node
 -
-12
+18
 :
 treeherder
 :
@@ -131,7 +131,7 @@ TL
 (
 node
 -
-12
+18
 )
 fetches
 :
@@ -140,7 +140,7 @@ fetch
 -
 nodejs
 -
-12
+18
 -
 linux64
 linux64
