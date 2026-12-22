@@ -10756,15 +10756,38 @@ subtest_outcomes
             
 if
 status
-in
-(
+=
+=
 "
 SKIP
 "
+:
+                
+marker_data
+[
+"
+color
+"
+]
+=
+"
+grey
+"
+            
+elif
+status
+=
+=
 "
 TIMEOUT
 "
-)
+and
+test_outcome
+!
+=
+Outcome
+.
+KNOWN_INTERMITTENT
 :
                 
 marker_data
@@ -10843,7 +10866,7 @@ color
 ]
 =
 "
-yellow
+grey
 "
             
 else
@@ -11294,7 +11317,7 @@ color
 ]
 =
 "
-yellow
+grey
 "
             
 elif
@@ -11328,11 +11351,25 @@ green
                 
 elif
 status
-!
+=
 =
 "
 SKIP
 "
+:
+                    
+marker_data
+[
+"
+color
+"
+]
+=
+"
+grey
+"
+                
+else
 :
                     
 marker_name
@@ -11713,7 +11750,7 @@ in
 green
 "
 "
-yellow
+grey
 "
 )
                 
@@ -11726,16 +11763,11 @@ get
 status
 "
 )
-not
-in
-(
+!
+=
 "
 SKIP
 "
-"
-TIMEOUT
-"
-)
             
 )
 :
