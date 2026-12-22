@@ -431,6 +431,12 @@ nsCString
 aError
 )
 ;
+static
+void
+ShutdownRenderIdleCheck
+(
+)
+;
 /
 /
 Ensures
