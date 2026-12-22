@@ -309,6 +309,12 @@ PerformanceObserver
 (
 )
 ;
+uint64_t
+DroppedEntriesCountForObservedTypes
+(
+)
+const
+;
 nsCOMPtr
 <
 nsIGlobalObject
@@ -364,6 +370,11 @@ spec
 /
 bool
 mConnected
+;
+bool
+mRequiresDroppedEntries
+=
+false
 ;
 nsTArray
 <

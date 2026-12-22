@@ -119,6 +119,17 @@ WidgetEvent
 namespace
 dom
 {
+inline
+constexpr
+nsLiteralString
+kEventTimingName
+=
+u
+"
+event
+"
+_ns
+;
 class
 PerformanceEventTiming
 final

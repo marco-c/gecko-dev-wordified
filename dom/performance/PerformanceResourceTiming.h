@@ -118,6 +118,17 @@ RenderBlockingStatusType
 :
 uint8_t
 ;
+inline
+constexpr
+nsLiteralString
+kResourceTimingName
+=
+u
+"
+resource
+"
+_ns
+;
 #
 define
 IMPL_RESOURCE_TIMING_TAO_PROTECTED_TIMING_PROP
