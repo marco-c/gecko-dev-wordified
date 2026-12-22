@@ -1829,6 +1829,7 @@ lifetime
 def
 get_tracked_files
 (
+        
 self
 patterns
 :
@@ -1836,6 +1837,13 @@ list
 [
 str
 ]
+*
+untracked
+:
+bool
+=
+False
+    
 )
 -
 >
@@ -1922,6 +1930,22 @@ not
         
 supported
 .
+If
+untracked
+is
+set
+files
+that
+are
+neither
+managed
+nor
+        
+ignored
+are
+included
+too
+.
 "
 "
 "
@@ -1998,6 +2022,7 @@ self
 _get_tracked_files
 (
 patterns
+untracked
 )
     
 def
@@ -2010,6 +2035,9 @@ list
 [
 str
 ]
+untracked
+:
+bool
 )
 -
 >

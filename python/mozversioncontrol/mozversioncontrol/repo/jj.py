@@ -2888,6 +2888,7 @@ _get_tracked_files
 (
 self
 patterns
+untracked
 )
 :
         

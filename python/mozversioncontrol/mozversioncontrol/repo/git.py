@@ -1949,6 +1949,7 @@ _get_tracked_files
 (
 self
 patterns
+untracked
 )
 :
         
@@ -1971,6 +1972,33 @@ in
 patterns
 ]
         
+args
+=
+[
+"
+-
+-
+cached
+"
+"
+-
+-
+others
+"
+"
+-
+-
+exclude
+-
+standard
+"
+]
+if
+untracked
+else
+[
+]
+        
 files
 =
 self
@@ -1986,6 +2014,8 @@ files
 -
 z
 "
+*
+args
 "
 -
 -

@@ -75,6 +75,8 @@ get_repository_from_build_config
 get_repository_from_env
     
 get_repository_object
+    
+get_vcs_tracked_files
 )
 from
 mozversioncontrol
