@@ -1475,7 +1475,7 @@ components
 .
 intentProcessors
 .
-passwordManagerIntentProcessor
+staticShortcutIntentProcessors
 +
 modeDependentProcessors
 +

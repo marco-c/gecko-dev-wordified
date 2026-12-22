@@ -163,7 +163,7 @@ fenix
 .
 shortcut
 .
-PasswordManagerIntentProcessor
+StaticShortcutIntentProcessor
 import
 org
 .
@@ -415,9 +415,7 @@ apply
 {
 action
 =
-PasswordManagerIntentProcessor
-.
-Companion
+StaticShortcutIntentProcessor
 .
 ACTION_OPEN_PASSWORD_MANAGER
 putExtra
@@ -509,9 +507,7 @@ apply
 {
 action
 =
-PasswordManagerIntentProcessor
-.
-Companion
+StaticShortcutIntentProcessor
 .
 ACTION_OPEN_PASSWORD_MANAGER
 putExtra

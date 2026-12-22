@@ -447,7 +447,7 @@ fenix
 .
 shortcut
 .
-PasswordManagerIntentProcessor
+StaticShortcutIntentProcessor
 import
 org
 .
@@ -637,10 +637,10 @@ every
 {
 intentProcessors
 .
-passwordManagerIntentProcessor
+staticShortcutIntentProcessors
 }
 returns
-mockIntentProcessor
+emptyList
 (
 )
 every
@@ -2482,7 +2482,7 @@ intent
 .
 action
 =
-PasswordManagerIntentProcessor
+StaticShortcutIntentProcessor
 .
 ACTION_OPEN_PASSWORD_MANAGER
 val
