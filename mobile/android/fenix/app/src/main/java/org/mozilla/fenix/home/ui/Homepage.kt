@@ -2224,6 +2224,12 @@ interactor
 :
 :
 onSportsWidgetShown
+onGetStartedClicked
+=
+interactor
+:
+:
+onSportsWidgetGetStartedClicked
 )
 }
 MaybeAddSetupChecklist

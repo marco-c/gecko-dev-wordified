@@ -2260,4 +2260,16 @@ handleSportsWidgetShown
 (
 )
 }
+override
+fun
+onSportsWidgetGetStartedClicked
+(
+)
+{
+sportsWidgetController
+.
+handleSportsWidgetGetStartedClicked
+(
+)
+}
 }
