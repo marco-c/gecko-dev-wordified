@@ -163,12 +163,15 @@ h
 #
 include
 "
-js
+frontend
 /
-TypeDecls
+TokenKind
 .
 h
 "
+/
+/
+IF_DECORATORS
 #
 include
 "
