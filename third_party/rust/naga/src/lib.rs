@@ -353,10 +353,6 @@ new
 mut
 glsl_source
 &
-module
-&
-module_info
-&
 glsl
 :
 :
@@ -407,10 +403,13 @@ default
 (
 )
 )
-?
 .
 write
 (
+&
+module
+&
+module_info
 )
 ?
 ;

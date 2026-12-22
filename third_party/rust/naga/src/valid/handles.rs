@@ -4569,6 +4569,17 @@ committed
 :
 _
 }
+|
+crate
+:
+:
+Expression
+:
+:
+RayQueryGetCurrentTMax
+{
+query
+}
 =
 >
 {
@@ -5558,7 +5569,7 @@ predicate
 =
 >
 {
-validate_expr_opt
+validate_expr
 (
 predicate
 )

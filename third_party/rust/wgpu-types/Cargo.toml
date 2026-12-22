@@ -121,7 +121,7 @@ types
 version
 =
 "
-30
+31
 .
 0
 .
@@ -510,7 +510,7 @@ types
 version
 =
 "
-30
+31
 .
 0
 .
@@ -793,6 +793,16 @@ lints
 clippy
 ]
 alloc_instead_of_core
+=
+"
+warn
+"
+allow_attributes
+=
+"
+warn
+"
+allow_attributes_without_reason
 =
 "
 warn

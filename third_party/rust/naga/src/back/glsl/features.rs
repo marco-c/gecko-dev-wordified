@@ -12,10 +12,13 @@ super
 :
 :
 {
+writer
+:
+:
+ModuleWriter
 BackendResult
 Error
 Version
-Writer
 }
 ;
 use
@@ -2833,7 +2836,7 @@ impl
 <
 W
 >
-Writer
+ModuleWriter
 <
 '
 _

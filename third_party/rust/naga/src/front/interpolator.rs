@@ -226,6 +226,14 @@ and
 Center
 ]
 sampling
+/
+/
+/
+unless
+sampling
+is
+already
+set
 .
 /
 /
@@ -495,10 +503,9 @@ Interpolation
 Perspective
 )
 ;
-*
 sampling
-=
-Some
+.
+get_or_insert
 (
 crate
 :

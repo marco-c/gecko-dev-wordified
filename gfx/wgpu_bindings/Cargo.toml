@@ -104,7 +104,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 features
 =
@@ -155,7 +155,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 [
 dependencies
@@ -189,7 +189,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 features
 =
@@ -292,7 +292,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 features
 =
@@ -354,7 +354,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 features
 =
@@ -441,7 +441,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 features
 =
@@ -482,7 +482,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 [
 dependencies
@@ -516,7 +516,7 @@ wgpu
 rev
 =
 "
-9450c94c1ff2c734f7c73db604ad87501eee1803
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 [
 target

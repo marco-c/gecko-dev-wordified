@@ -232,7 +232,7 @@ wgpu
 ?
 rev
 =
-bce463b5194ae1b28e05c1b7afc90af586df9210
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 ]
 git
@@ -255,7 +255,7 @@ wgpu
 rev
 =
 "
-bce463b5194ae1b28e05c1b7afc90af586df9210
+f872ef51a4c01cdb0a2de7e9240d917ee9d5d2cb
 "
 replace
 -

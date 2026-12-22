@@ -125,7 +125,7 @@ types
 version
 =
 "
-30
+31
 .
 0
 .
@@ -340,6 +340,9 @@ inline
 -
 more
 "
+"
+serde
+"
 ]
 default
 -
@@ -356,7 +359,7 @@ types
 version
 =
 "
-30
+31
 .
 0
 .
@@ -401,7 +404,7 @@ types
 version
 =
 "
-30
+31
 .
 0
 .

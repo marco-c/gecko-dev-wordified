@@ -222,6 +222,7 @@ new
 device
 instance_flags
 required_limits
+required_features
 )
 {
 Ok
@@ -594,9 +595,11 @@ device
 .
 adapter
 .
+raw
+.
+capabilities
+.
 limits
-(
-)
 buffer_size
 buffer
 device

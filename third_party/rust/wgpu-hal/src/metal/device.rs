@@ -81,7 +81,6 @@ objc2_metal
 :
 {
 MTLAccelerationStructure
-MTLAccelerationStructureInstanceOptions
 MTLBuffer
 MTLCaptureManager
 MTLCaptureScope
@@ -15355,10 +15354,15 @@ transform
 }
 options
 :
-MTLAccelerationStructureInstanceOptions
+conv
 :
 :
-None
+map_acceleration_structure_instance_flags
+(
+instance
+.
+flags
+)
 mask
 :
 instance

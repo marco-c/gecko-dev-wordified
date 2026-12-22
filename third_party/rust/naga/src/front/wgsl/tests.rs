@@ -258,6 +258,9 @@ unwrap
 parse_str
 (
 "
+enable
+wgpu_int64
+;
 const
 a
 :

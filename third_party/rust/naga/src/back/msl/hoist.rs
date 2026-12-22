@@ -2022,6 +2022,15 @@ RayQueryVertexPositions
 Ex
 :
 :
+RayQueryGetCurrentTMax
+{
+.
+.
+}
+|
+Ex
+:
+:
 RayQueryGetIntersection
 {
 .

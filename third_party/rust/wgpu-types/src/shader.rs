@@ -377,6 +377,8 @@ have
 called
 before
 rayQueryProceed
+or
+rayQueryGetCurrentTMax
 /
 /
 /
