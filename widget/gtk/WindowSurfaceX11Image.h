@@ -173,6 +173,11 @@ DataSourceSurface
 >
 mImageSurface
 ;
+GC
+mGC
+=
+nullptr
+;
 }
 ;
 }

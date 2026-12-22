@@ -133,8 +133,6 @@ int
 aDepth
 )
 ;
-protected
-:
 static
 gfx
 :
@@ -151,6 +149,8 @@ int
 aDepth
 )
 ;
+protected
+:
 Display
 *
 const
