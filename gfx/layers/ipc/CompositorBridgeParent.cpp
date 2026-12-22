@@ -10822,8 +10822,11 @@ SendDidComposite
 (
 layersId
 transactions
+CompositeTimings
+{
 aCompositeStart
 aCompositeEnd
+}
 )
 ;
 if

@@ -1896,13 +1896,9 @@ TransactionId
 &
 aTransactionIds
 const
-TimeStamp
+CompositeTimings
 &
-aCompositeStart
-const
-TimeStamp
-&
-aCompositeEnd
+aTimings
 )
 {
 for
@@ -1974,8 +1970,7 @@ m
 DidComposite
 (
 id
-aCompositeStart
-aCompositeEnd
+aTimings
 )
 ;
 }
@@ -2020,8 +2015,7 @@ child
 DidComposite
 (
 id
-aCompositeStart
-aCompositeEnd
+aTimings
 )
 ;
 }

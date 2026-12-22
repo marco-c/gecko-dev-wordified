@@ -454,13 +454,9 @@ TransactionId
 &
 aTransactionIds
 const
-TimeStamp
+CompositeTimings
 &
-aCompositeStart
-const
-TimeStamp
-&
-aCompositeEnd
+aTimings
 )
 ;
 mozilla
