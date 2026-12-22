@@ -1,0 +1,17 @@
+asm
+2
++
+wasm
+-
+import
+-
+json
+-
+reexport
+/
+reexports
+-
+json
+.
+js
+fn
