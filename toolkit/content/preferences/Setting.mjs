@@ -2061,6 +2061,7 @@ controllingExtensionInfo
 this
 .
 config
+?
 .
 controllingExtensionInfo
 }
@@ -2548,6 +2549,7 @@ if
 this
 .
 config
+?
 .
 getControlConfig
 )
@@ -2737,10 +2739,13 @@ this
 ;
 }
 }
-async
 disableControllingExtension
+=
+async
 (
 )
+=
+>
 {
 if
 (
@@ -2816,6 +2821,7 @@ disable
 }
 }
 }
+;
 _checkForControllingExtension
 =
 async
