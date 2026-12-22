@@ -925,11 +925,6 @@ extends
 XULElement
 {
 readonly
-scrollbox
-:
-Element
-;
-readonly
 overflowing
 :
 boolean

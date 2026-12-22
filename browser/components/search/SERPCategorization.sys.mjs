@@ -8030,7 +8030,7 @@ store
 *
 param
 {
-ArrayBufferLike
+ArrayBuffer
 [
 ]
 }
@@ -8303,6 +8303,16 @@ false
 let
 buffer
 =
+/
+*
+*
+type
+{
+ArrayBuffer
+}
+*
+/
+(
 new
 TextEncoder
 (
@@ -8319,6 +8329,7 @@ domainToCategoriesMap
 )
 .
 buffer
+)
 ;
 await
 this
@@ -9584,7 +9595,7 @@ store
 *
 param
 {
-ArrayBufferLike
+ArrayBuffer
 [
 ]
 }
