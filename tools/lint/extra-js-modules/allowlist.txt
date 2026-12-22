@@ -3478,17 +3478,6 @@ toolkit
 /
 components
 /
-mozintl
-/
-mozIntl
-.
-sys
-.
-mjs
-toolkit
-/
-components
-/
 passwordmgr
 /
 BreachAlertStore
