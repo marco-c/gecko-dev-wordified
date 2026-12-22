@@ -4046,6 +4046,11 @@ LocalAccessible
 aFocusedAcc
 =
 nullptr
+uint32_t
+*
+aSubtreeflags
+=
+nullptr
 )
 ;
 void
