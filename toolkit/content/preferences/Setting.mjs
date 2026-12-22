@@ -821,9 +821,7 @@ property
 {
 string
 }
-[
 l10nId
-]
 A
 fluent
 id
@@ -2063,7 +2061,6 @@ controllingExtensionInfo
 this
 .
 config
-?
 .
 controllingExtensionInfo
 }
@@ -2551,7 +2548,6 @@ if
 this
 .
 config
-?
 .
 getControlConfig
 )
@@ -2741,13 +2737,10 @@ this
 ;
 }
 }
-disableControllingExtension
-=
 async
+disableControllingExtension
 (
 )
-=
->
 {
 if
 (
@@ -2823,7 +2816,6 @@ disable
 }
 }
 }
-;
 _checkForControllingExtension
 =
 async
