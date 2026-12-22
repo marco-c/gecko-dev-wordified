@@ -452,10 +452,6 @@ is
 ImportPasswordsOverflowMenuClicked
 is
 ImportPasswordsOverflowMenuDismissed
-is
-SnackbarAction
-.
-Dismissed
 -
 >
 Unit
