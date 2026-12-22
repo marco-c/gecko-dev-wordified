@@ -5196,6 +5196,13 @@ on
 Android
 [
 "
+test_http2_initial_window_size
+.
+js
+"
+]
+[
+"
 test_http2_max_header_list_size
 .
 js
