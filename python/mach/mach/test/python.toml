@@ -15,6 +15,13 @@ py
 ]
 [
 "
+test_claude_skills_link
+.
+py
+"
+]
+[
+"
 test_commands
 .
 py
