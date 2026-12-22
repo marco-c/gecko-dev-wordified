@@ -1321,8 +1321,7 @@ build_core_environment
 self
 env
 =
-{
-}
+None
 )
 :
         
@@ -1348,6 +1347,17 @@ systems
 "
 "
 "
+        
+if
+env
+is
+None
+:
+            
+env
+=
+{
+}
         
 env
 [
