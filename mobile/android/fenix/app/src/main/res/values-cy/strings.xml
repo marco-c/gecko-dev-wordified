@@ -21820,7 +21820,7 @@ sy
 \
 '
 n
-cysoni
+cydweddu
 ar
 y
 ddyfais
@@ -45672,7 +45672,7 @@ wedi
 \
 '
 i
-gysoni
+gydweddu
 dyfeisiau
 eraill
 .
@@ -45887,8 +45887,7 @@ delete_browsing_data_prompt_message_4
 Dileu
 data
 pori
-a
-ddewiswyd
+dewiswyd
 ?
 <
 /
@@ -46814,7 +46813,7 @@ Bydd
 s
 yn
 stopio
-cysoni
+cydweddu
 \
 '
 r
@@ -54339,7 +54338,7 @@ passwords_import_snackbar_success
 >
 Mewnforio
 yn
-llwyddiannus
+llwyddiant
 <
 /
 string
@@ -54421,11 +54420,15 @@ Methu
 mewnforio
 cyfrineiriau
 .
-Ni
-chefnogir
+Dyw
 fformat
 y
 ffeil
+ddim
+yn
+cael
+ei
+gefnogi
 .
 <
 /
@@ -59021,7 +59024,7 @@ wedi
 \
 '
 u
-cysoni
+cydweddu
 ?
 <
 /
@@ -61956,7 +61959,7 @@ wedi
 \
 '
 u
-cysoni
+cydweddu
 ?
 <
 /
@@ -63392,7 +63395,7 @@ wedi
 \
 '
 u
-cysoni
+cydweddu
 ?
 <
 /
@@ -64037,8 +64040,8 @@ synced_tabs_tab_syncing_off
 "
 >
 Mae
-cysoni
-tab
+cydweddu
+tabiau
 wedi
 \
 '
