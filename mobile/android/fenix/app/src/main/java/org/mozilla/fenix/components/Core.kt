@@ -1671,6 +1671,16 @@ mozilla
 .
 fenix
 .
+trackingprotection
+.
+TRACKERS_WINDOW_DAYS
+import
+org
+.
+mozilla
+.
+fenix
+.
 translations
 .
 TranslationsEnabledSettings
@@ -2167,6 +2177,9 @@ defaultLocation
 useContentBlockingDatabase
 =
 true
+trackerHostsRetentionDays
+=
+TRACKERS_WINDOW_DAYS
 )
 applyFingerprintingProtectionFeature
 (
