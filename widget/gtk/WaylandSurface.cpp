@@ -2331,6 +2331,14 @@ g_source_remove
 )
 ;
 }
+else
+{
+SetVSyncCallbackLocked
+(
+aProofOfLock
+)
+;
+}
 }
 void
 WaylandSurface
