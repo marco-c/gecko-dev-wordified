@@ -5518,13 +5518,6 @@ preventDefault
 (
 )
 ;
-if
-(
-target
-.
-href
-)
-{
 openContentLink
 (
 target
@@ -5532,7 +5525,6 @@ target
 href
 )
 ;
-}
 }
 }
 ;

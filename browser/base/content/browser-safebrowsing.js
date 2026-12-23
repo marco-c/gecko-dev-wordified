@@ -289,17 +289,6 @@ isPhishingPage
 |
 !
 isReportablePage
-|
-|
-!
-this
-.
-getReportURL
-(
-"
-Phish
-"
-)
 )
 {
 reportMenu
