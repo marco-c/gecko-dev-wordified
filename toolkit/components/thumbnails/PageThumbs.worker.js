@@ -854,6 +854,11 @@ IOUtils
 getChildren
 (
 path
+{
+ignoreAbsent
+:
+true
+}
 )
 ;
 try
