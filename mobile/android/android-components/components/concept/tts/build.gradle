@@ -79,6 +79,12 @@ analysis
 }
 android
 {
+testFixtures
+{
+enable
+=
+true
+}
 namespace
 =
 '
