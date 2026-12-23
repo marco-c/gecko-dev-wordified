@@ -1356,16 +1356,6 @@ traversalIndex
 =
 0f
 }
-appName
-=
-stringResource
-(
-R
-.
-string
-.
-firefox
-)
 totalTrackersBlockedAllTime
 =
 totalTrackersBlockedAllTime
