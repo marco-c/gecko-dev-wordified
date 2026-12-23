@@ -515,6 +515,17 @@ channel
 ;
 if
 (
+wrapper
+.
+type
+!
+=
+=
+"
+main_frame
+"
+|
+|
 !
 wrapper
 .
