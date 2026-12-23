@@ -563,7 +563,7 @@ already_AddRefed
 <
 AsyncEventDispatcher
 >
-PrepareLoadEventIfNeeded
+PrepareLoadEventAndRenderUnblockIfNeeded
 (
 )
 ;
