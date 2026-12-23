@@ -4292,9 +4292,9 @@ requireComponents
 .
 settings
 )
-view
+owner
 =
-view
+viewLifecycleOwner
 )
 /
 /
