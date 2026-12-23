@@ -6577,7 +6577,13 @@ PlacesUtils
 getString
 (
 "
-localhost
+places
+-
+history
+-
+local
+-
+files
 "
 )
 ?

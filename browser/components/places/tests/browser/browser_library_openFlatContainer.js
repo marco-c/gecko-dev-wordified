@@ -513,13 +513,13 @@ PlacesUtils
 getString
 (
 "
-finduri
+places
 -
-AgeInDays
+history
 -
-is
+age
 -
-0
+today
 "
 )
 ;
