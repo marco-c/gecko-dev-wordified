@@ -1392,6 +1392,13 @@ surface
 .
 filter
 {
+it
+.
+data
+.
+enabled
+&
+&
 !
 it
 .
