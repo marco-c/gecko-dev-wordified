@@ -6759,7 +6759,7 @@ wAAACwAAAAAAQABAAACAkQBADs
 "
 validBase64JpegString
 .
-extractBase6RawString
+extractBase64RawString
 (
 )
 )
@@ -6775,7 +6775,7 @@ wAAACwAAAAAAQABAAACAkQBADs
 "
 validBase64JpgString
 .
-extractBase6RawString
+extractBase64RawString
 (
 )
 )
@@ -6791,7 +6791,7 @@ wAAACwAAAAAAQABAAACAkQBADs
 "
 validBase64PngString
 .
-extractBase6RawString
+extractBase64RawString
 (
 )
 )
@@ -6799,7 +6799,7 @@ assertNull
 (
 invalidBase64String
 .
-extractBase6RawString
+extractBase64RawString
 (
 )
 )
@@ -6807,7 +6807,7 @@ assertNull
 (
 invalidBase64String2
 .
-extractBase6RawString
+extractBase64RawString
 (
 )
 )
