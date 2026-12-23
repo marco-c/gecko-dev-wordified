@@ -16121,12 +16121,11 @@ false
 }
 if
 (
+(
 !
 mIsKeySnooped
 &
 &
-(
-(
 !
 mHandlingKeyEvent
 &
@@ -16145,7 +16144,6 @@ mHandlingKeyEvent
 &
 &
 mKeyboardEventWasDispatched
-)
 )
 )
 {
