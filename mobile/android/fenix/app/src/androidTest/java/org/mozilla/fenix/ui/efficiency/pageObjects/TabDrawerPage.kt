@@ -893,7 +893,6 @@ this
 /
 *
 *
-*
 Tap
 the
 footer
@@ -906,12 +905,9 @@ dashboard
 (
 driven
 via
-a
-locally
--
-instantiated
-*
-ProtectionsDashboardPage
+on
+.
+protectionsDashboard
 )
 .
 *

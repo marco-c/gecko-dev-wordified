@@ -967,6 +967,9 @@ CollectionsPage
 MicrosurveysPage
 "
 "
+ProtectionsDashboardPage
+"
+"
 ShortcutsPage
 "
 )
