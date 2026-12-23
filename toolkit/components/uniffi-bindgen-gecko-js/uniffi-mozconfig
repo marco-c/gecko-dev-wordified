@@ -16,6 +16,12 @@ appservices
 in
 -
 tree
+ac_add_options
+-
+-
+disable
+-
+release
 mk_add_options
 AUTOCLOBBER
 =
