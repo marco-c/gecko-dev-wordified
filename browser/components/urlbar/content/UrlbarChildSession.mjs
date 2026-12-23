@@ -2245,6 +2245,11 @@ location
 snapshot
 .
 location
+?
+?
+smartbarData
+.
+location
 chatId
 :
 smartbarData
