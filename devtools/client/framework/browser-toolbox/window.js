@@ -2195,6 +2195,12 @@ Ci
 nsIAppStartup
 .
 eForceQuit
+|
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
 )
 ;
 }

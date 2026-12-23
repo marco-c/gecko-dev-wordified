@@ -724,6 +724,15 @@ nsIAppStartup
 eForceQuit
 ;
 }
+mode
+|
+=
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
+;
 /
 /
 Delay

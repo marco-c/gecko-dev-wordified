@@ -1527,6 +1527,12 @@ Ci
 nsIAppStartup
 .
 eRestart
+|
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
 )
 ;
 }

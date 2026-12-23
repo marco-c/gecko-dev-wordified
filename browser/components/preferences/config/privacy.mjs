@@ -17313,6 +17313,12 @@ Ci
 nsIAppStartup
 .
 eRestart
+|
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
 )
 ;
 return

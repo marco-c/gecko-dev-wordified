@@ -1813,6 +1813,12 @@ Ci
 nsIAppStartup
 .
 eAttemptQuit
+|
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
 )
 ;
 return
@@ -1835,6 +1841,12 @@ Ci
 nsIAppStartup
 .
 eRestart
+|
+Ci
+.
+nsIAppStartup
+.
+eSkipQuitRequest
 )
 ;
 if
