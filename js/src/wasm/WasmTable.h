@@ -195,6 +195,7 @@ are
 (
 code
 *
+*
 instance
 *
 )
@@ -615,9 +616,8 @@ setFuncRef
 (
 uint32_t
 address
-void
-*
-code
+uint32_t
+funcIndex
 Instance
 *
 instance

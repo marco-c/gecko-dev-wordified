@@ -4955,13 +4955,6 @@ wasmUncheckedCallEntry
 )
 const
 ;
-void
-*
-wasmCheckedCallEntry
-(
-)
-const
-;
 inline
 js
 :
