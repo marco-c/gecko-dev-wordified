@@ -67,10 +67,8 @@ const
 RESTOCK_MEMORY
 =
 "
-Waits
-for
-a
-restock
+Restock
+alerts
 "
 ;
 const
