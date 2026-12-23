@@ -34423,6 +34423,11 @@ IsAbsolutelyPositioned
 )
 )
 ;
+static
+constexpr
+nsRect
+sEmpty
+;
 nsRect
 *
 cb
@@ -34472,8 +34477,12 @@ cb
 )
 ;
 return
+cb
+?
 *
 cb
+:
+sEmpty
 ;
 }
 void
