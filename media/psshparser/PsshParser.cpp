@@ -1002,14 +1002,14 @@ ReadU32
 if
 (
 kidCount
-*
-CENC_KEY_LEN
 >
 reader
 .
 Remaining
 (
 )
+/
+CENC_KEY_LEN
 )
 {
 /
