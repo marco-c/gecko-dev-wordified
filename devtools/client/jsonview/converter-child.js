@@ -217,6 +217,14 @@ src
 '
 self
 '
+chrome
+:
+;
+style
+-
+src
+chrome
+:
 ;
 "
 ;
