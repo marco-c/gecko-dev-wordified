@@ -30109,7 +30109,7 @@ mCSSLoader
 mCSSLoader
 -
 >
-DeregisterFromSheetCache
+WillChangePrincipals
 (
 )
 ;
@@ -30138,7 +30138,7 @@ mCSSLoader
 mCSSLoader
 -
 >
-RegisterInSheetCache
+DidChangePrincipals
 (
 )
 ;
