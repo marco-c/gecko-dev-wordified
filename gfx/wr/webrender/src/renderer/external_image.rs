@@ -173,6 +173,9 @@ gpu_buffer
 &
 mut
 GpuBufferF
+external_composite_allowed
+:
+bool
 )
 {
 if
@@ -276,6 +279,9 @@ channel_index
 deferred_resolve
 .
 is_composited
+&
+&
+external_composite_allowed
 )
 ;
 let
