@@ -2532,12 +2532,6 @@ UpdateParentAddressSpaceInfo
 (
 )
 ;
-MOZ_NEVER_INLINE
-void
-ReleaseMembers
-(
-)
-;
 /
 /
 if
