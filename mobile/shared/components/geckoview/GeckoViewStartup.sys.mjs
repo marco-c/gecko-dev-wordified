@@ -1241,6 +1241,13 @@ GeckoView
 :
 TrackingDB
 :
+GetTrackerHostsByDateRange
+"
+"
+GeckoView
+:
+TrackingDB
+:
 SumAllEvents
 "
 "
