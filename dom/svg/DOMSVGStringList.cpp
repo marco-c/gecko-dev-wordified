@@ -563,6 +563,7 @@ RemoveTearoff
 InternalList
 (
 )
+this
 )
 ;
 mIsInTearoffTable

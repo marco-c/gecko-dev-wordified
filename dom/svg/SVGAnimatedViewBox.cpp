@@ -1392,6 +1392,19 @@ SVGRect
 (
 )
 {
+RemoveFromTearoffTable
+(
+)
+;
+}
+void
+SVGRect
+:
+:
+RemoveFromTearoffTable
+(
+)
+{
 switch
 (
 mType
@@ -1408,6 +1421,7 @@ sBaseSVGViewBoxTearoffTable
 RemoveTearoff
 (
 mVal
+this
 )
 ;
 break
@@ -1423,6 +1437,7 @@ sAnimSVGViewBoxTearoffTable
 RemoveTearoff
 (
 mVal
+this
 )
 ;
 break

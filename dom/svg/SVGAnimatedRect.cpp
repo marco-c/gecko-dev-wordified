@@ -145,6 +145,19 @@ SVGAnimatedRect
 (
 )
 {
+RemoveFromTearoffTable
+(
+)
+;
+}
+void
+SVGAnimatedRect
+:
+:
+RemoveFromTearoffTable
+(
+)
+{
 SVGAnimatedViewBox
 :
 :
@@ -153,6 +166,7 @@ sSVGAnimatedRectTearoffTable
 RemoveTearoff
 (
 mVal
+this
 )
 ;
 }

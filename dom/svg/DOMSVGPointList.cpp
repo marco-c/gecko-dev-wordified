@@ -541,6 +541,7 @@ SVGPointListTearoffTable
 RemoveTearoff
 (
 key
+this
 )
 ;
 mIsInTearoffTable

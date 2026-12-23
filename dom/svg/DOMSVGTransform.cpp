@@ -743,6 +743,7 @@ SVGMatrixTearoffTable
 RemoveTearoff
 (
 this
+matrix
 )
 ;
 NS_RELEASE

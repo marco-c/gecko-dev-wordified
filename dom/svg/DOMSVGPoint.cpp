@@ -1507,6 +1507,7 @@ sSVGTranslateTearOffTable
 RemoveTearoff
 (
 mVal
+this
 )
 ;
 mIsInTearoffTable
