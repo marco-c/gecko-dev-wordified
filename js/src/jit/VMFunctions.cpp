@@ -10825,6 +10825,9 @@ isGCThing
 )
 )
 ;
+#
+ifndef
+JS_GC_CONCURRENT_MARKING
 MOZ_ASSERT
 (
 !
@@ -10843,6 +10846,8 @@ isMarkedBlack
 )
 )
 ;
+#
+endif
 gc
 :
 :
