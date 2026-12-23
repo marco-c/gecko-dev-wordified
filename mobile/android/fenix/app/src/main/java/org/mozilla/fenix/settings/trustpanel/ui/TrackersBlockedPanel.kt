@@ -414,7 +414,7 @@ String
 numberOfTrackersBlocked
 :
 Int
-numberOfTrackersBlockedThisWeek
+numberOfTrackersBlockedLast30Days
 :
 Int
 bucketedTrackers
@@ -428,7 +428,7 @@ TrackingProtectionCategory
 -
 >
 Unit
-onTrackersBlockedThisWeekClicked
+onTrackersBlockedLast30DaysClicked
 :
 (
 )
@@ -642,9 +642,9 @@ R
 .
 plurals
 .
-trackers_blocked_panel_num_trackers_blocked_this_week_2
-numberOfTrackersBlockedThisWeek
-numberOfTrackersBlockedThisWeek
+trackers_blocked_panel_num_trackers_blocked_last_30_days
+numberOfTrackersBlockedLast30Days
+numberOfTrackersBlockedLast30Days
 )
 beforeIconPainter
 =
@@ -659,7 +659,7 @@ mozac_ic_shield_checkmark_24
 onClick
 =
 {
-onTrackersBlockedThisWeekClicked
+onTrackersBlockedLast30DaysClicked
 (
 )
 }
@@ -785,7 +785,7 @@ com
 numberOfTrackersBlocked
 =
 0
-numberOfTrackersBlockedThisWeek
+numberOfTrackersBlockedLast30Days
 =
 33
 bucketedTrackers
@@ -797,7 +797,7 @@ onTrackerCategoryClick
 =
 {
 }
-onTrackersBlockedThisWeekClicked
+onTrackersBlockedLast30DaysClicked
 =
 {
 }

@@ -225,7 +225,7 @@ AppAction
 .
 BlockedTrackersAction
 .
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 import
 org
 .
@@ -1823,7 +1823,7 @@ BlockedTrackersState
 trackersBlockedCount
 =
 3
-trackersBlockedThisWeek
+trackersBlockedLast30Days
 =
 listOf
 (
@@ -1856,7 +1856,7 @@ AppStoreReducer
 reduce
 (
 initialState
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 (
 newValue
 )
@@ -1868,7 +1868,7 @@ finalState
 .
 blockedTrackersState
 .
-trackersBlockedThisWeek
+trackersBlockedLast30Days
 )
 assertEquals
 (

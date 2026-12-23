@@ -650,10 +650,11 @@ number
 of
 trackers
 blocked
-for
+in
 the
-privacy
-report
+last
+30
+days
 .
 *
 property
@@ -1400,7 +1401,7 @@ trackersBlockedCount
 =
 blockedTrackersState
 .
-trackersBlockedCount
+trackersBlockedLast30DaysCount
 headerState
 =
 buildHeaderState

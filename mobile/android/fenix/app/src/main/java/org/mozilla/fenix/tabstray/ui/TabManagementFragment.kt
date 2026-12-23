@@ -2012,7 +2012,7 @@ appState
 .
 blockedTrackersState
 .
-trackersBlockedCount
+trackersBlockedLast30DaysCount
 false
 -
 >

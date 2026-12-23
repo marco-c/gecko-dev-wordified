@@ -323,6 +323,11 @@ number
 of
 trackers
 blocked
+in
+the
+last
+30
+days
 to
 display
 .

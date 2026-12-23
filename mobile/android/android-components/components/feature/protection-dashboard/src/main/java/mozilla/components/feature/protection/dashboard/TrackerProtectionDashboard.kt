@@ -576,8 +576,11 @@ number
 of
 trackers
 blocked
-this
-week
+in
+the
+last
+30
+days
 .
 *
 param
@@ -684,7 +687,6 @@ Inner
 padding
 for
 the
-weekly
 stats
 card
 content
@@ -696,8 +698,8 @@ content
 down
 while
 leaving
-*
 room
+*
 for
 an
 overlay
@@ -797,7 +799,7 @@ modifier
 modifier
 )
 {
-WeeklyStatsCard
+StatsCard
 (
 appName
 =
@@ -881,7 +883,7 @@ trackingSinceDate
 Composable
 private
 fun
-WeeklyStatsCard
+StatsCard
 (
 appName
 :
@@ -1024,14 +1026,14 @@ totalTrackersBlocked
 0
 )
 {
-WeeklyStatsEmptyContent
+StatsEmptyContent
 (
 appName
 )
 }
 else
 {
-WeeklyStatsContent
+StatsContent
 (
 totalTrackersBlocked
 =
@@ -1053,7 +1055,7 @@ colors
 Composable
 private
 fun
-WeeklyStatsEmptyContent
+StatsEmptyContent
 (
 appName
 :
@@ -1182,7 +1184,7 @@ Center
 Composable
 private
 fun
-WeeklyStatsContent
+StatsContent
 (
 totalTrackersBlocked
 :
@@ -1310,7 +1312,7 @@ R
 .
 string
 .
-mozac_protections_dashboard_trackers_blocked_this_week_title
+mozac_protections_dashboard_trackers_blocked_last_30_days_title
 )
 style
 =
@@ -2234,7 +2236,7 @@ static200
 )
 )
 {
-WeeklyStatsCard
+StatsCard
 (
 appName
 =
@@ -2456,7 +2458,7 @@ static200
 )
 )
 {
-WeeklyStatsCard
+StatsCard
 (
 appName
 =

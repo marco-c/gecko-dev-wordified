@@ -485,7 +485,7 @@ AppAction
 .
 BlockedTrackersAction
 .
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 import
 org
 .
@@ -503,9 +503,15 @@ TrackerCategoryHosts
 /
 *
 *
+*
 Days
 covered
 by
+the
+blocked
+tracker
+counts
+and
 the
 category
 details
@@ -517,6 +523,7 @@ engine
 keeps
 blocked
 tracker
+*
 domains
 .
 *
@@ -526,7 +533,7 @@ const
 val
 TRACKERS_WINDOW_DAYS
 =
-7
+30
 private
 data
 class
@@ -1300,7 +1307,7 @@ from
 to
 )
 =
-lastWeekRange
+last30DaysRange
 (
 )
 trackingProtectionUseCases
@@ -1320,7 +1327,7 @@ appStore
 .
 dispatch
 (
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 (
 it
 .
@@ -1380,7 +1387,7 @@ from
 to
 )
 =
-lastWeekRange
+last30DaysRange
 (
 )
 trackingProtectionUseCases
@@ -1473,7 +1480,7 @@ emptyList
 }
 private
 fun
-lastWeekRange
+last30DaysRange
 (
 )
 :

@@ -551,7 +551,7 @@ AppAction
 .
 BlockedTrackersAction
 .
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 import
 org
 .
@@ -1115,7 +1115,7 @@ DAYS
 .
 toMillis
 (
-7
+30
 )
 windowMs
 )
@@ -1139,8 +1139,11 @@ blocked
 and
 trackers
 blocked
-this
-week
+in
+the
+last
+30
+days
 but
 not
 earliest
@@ -1244,7 +1247,7 @@ DAYS
 .
 toMillis
 (
-7
+30
 )
 windowMs
 )
@@ -1375,9 +1378,15 @@ DAYS
 .
 toMillis
 (
-7
+30
 )
-windowMs
+fetchEventsDateTo
+.
+captured
+-
+fetchEventsDateFrom
+.
+captured
 )
 }
 OptIn
@@ -1699,7 +1708,7 @@ appActionsCaptorMiddleware
 .
 assertLastAction
 (
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 :
 :
 class
@@ -1852,7 +1861,7 @@ appActionsCaptorMiddleware
 .
 assertLastAction
 (
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 :
 :
 class
@@ -1985,7 +1994,7 @@ appActionsCaptorMiddleware
 .
 assertLastAction
 (
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 :
 :
 class
@@ -2066,7 +2075,7 @@ appActionsCaptorMiddleware
 .
 assertLastAction
 (
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 :
 :
 class
@@ -2308,7 +2317,7 @@ DAYS
 .
 toMillis
 (
-7
+30
 )
 fetchHostsDateTo
 .

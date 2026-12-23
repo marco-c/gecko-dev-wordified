@@ -161,7 +161,7 @@ AppAction
 .
 BlockedTrackersAction
 .
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 import
 org
 .
@@ -227,7 +227,7 @@ action
 )
 {
 is
-UpdateTrackersBlockedThisWeek
+UpdateTrackersBlockedLast30Days
 -
 >
 state
@@ -236,7 +236,7 @@ updateBlockedTrackersState
 {
 copy
 (
-trackersBlockedThisWeek
+trackersBlockedLast30Days
 =
 action
 .
