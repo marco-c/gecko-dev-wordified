@@ -537,11 +537,19 @@ https
 "
 if
 protocol
-=
-=
+in
+(
 "
 h2
 "
+"
+websocket
+-
+h3
+-
+https
+"
+)
 else
 protocol
     
@@ -5914,6 +5922,9 @@ target
 self
 .
 _run
+daemon
+=
+True
 )
         
 executor
