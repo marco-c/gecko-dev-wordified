@@ -2230,6 +2230,17 @@ wantUntrusted
 :
 true
 }
+"
+SmartWindowTasks
+:
+RequestDeleteResearchReport
+"
+:
+{
+wantUntrusted
+:
+true
+}
 }
 }
 allFrames
