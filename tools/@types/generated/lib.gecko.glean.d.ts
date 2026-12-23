@@ -7536,6 +7536,10 @@ generation_batches_skipped
 string
 |
 number
+inference_backend
+?
+:
+string
 journey_memory_candidates
 ?
 :
@@ -7904,6 +7908,10 @@ history_rows_pulled
 string
 |
 number
+inference_backend
+?
+:
+string
 is_first_run
 ?
 :

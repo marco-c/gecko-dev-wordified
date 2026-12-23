@@ -7315,6 +7315,11 @@ EXPECTED_GENERATION_REQUESTS
 save_updated
 :
 0
+inference_backend
+:
+"
+mlpa
+"
 }
 {
 stats
@@ -7885,6 +7890,11 @@ EXPECTED_GENERATION_REQUESTS
 save_updated
 :
 0
+inference_backend
+:
+"
+mlpa
+"
 }
 {
 stats
@@ -14026,6 +14036,11 @@ merge_groups_saved
 merge_components_removed
 :
 0
+inference_backend
+:
+"
+mlpa
+"
 }
 {
 stats
@@ -15576,6 +15591,11 @@ merge_groups_saved
 merge_components_removed
 :
 1
+inference_backend
+:
+"
+mlpa
+"
 }
 {
 stats
