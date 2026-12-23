@@ -13478,7 +13478,9 @@ args
 #
 ifdef
 __NR_fstat64
-return
+intptr_t
+rv
+=
 DoSyscall
 (
 __NR_fstat64
@@ -13488,7 +13490,9 @@ buf
 ;
 #
 else
-return
+intptr_t
+rv
+=
 DoSyscall
 (
 __NR_fstat
@@ -13498,6 +13502,14 @@ buf
 ;
 #
 endif
+close
+(
+fd
+)
+;
+return
+rv
+;
 }
 #
 endif
