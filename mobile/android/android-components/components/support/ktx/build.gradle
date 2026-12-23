@@ -134,14 +134,6 @@ libs
 .
 androidx
 .
-appcompat
-.
-resources
-implementation
-libs
-.
-androidx
-.
 core
 implementation
 libs
