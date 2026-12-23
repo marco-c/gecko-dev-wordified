@@ -4307,17 +4307,6 @@ toolkit
 /
 components
 /
-search
-/
-SearchSuggestions
-.
-sys
-.
-mjs
-toolkit
-/
-components
-/
 taskscheduler
 /
 TaskScheduler
