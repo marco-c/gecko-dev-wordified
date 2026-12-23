@@ -37,7 +37,7 @@ Sphinx
 =
 9
 .
-2
+1
 .
 0
 pypi
@@ -61,7 +61,7 @@ storage
 =
 3
 .
-18
+17
 .
 1
 pypi
@@ -115,7 +115,7 @@ pywatchman
 .
 0
 .
-1
+0
 pypi
 :
 sphinx
