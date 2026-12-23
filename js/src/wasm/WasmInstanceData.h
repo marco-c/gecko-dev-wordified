@@ -1433,13 +1433,13 @@ Func
 which
 carries
 a
-code
--
+jump
+table
+entry
 pointer
-slot
+/
+/
 and
-/
-/
 an
 instance
 pointer
@@ -1534,7 +1534,7 @@ id
 void
 *
 *
-code
+jumpTableEntry
 ;
 /
 /
@@ -1562,7 +1562,7 @@ before
 calling
 through
 '
-code
+jumpTableEntry
 '
 .
 Instance

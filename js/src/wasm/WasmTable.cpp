@@ -857,7 +857,7 @@ functions_
 i
 ]
 .
-code
+jumpTableEntry
 )
 ;
 continue
@@ -1128,7 +1128,7 @@ if
 !
 elem
 .
-code
+jumpTableEntry
 )
 {
 fun
@@ -1164,7 +1164,7 @@ funcIndexFromCheckedEntry
 (
 elem
 .
-code
+jumpTableEntry
 )
 ;
 AutoRealmUnchecked
@@ -1381,7 +1381,7 @@ objectUnbarriered
 }
 elem
 .
-code
+jumpTableEntry
 =
 instance
 -
@@ -1912,7 +1912,7 @@ objectUnbarriered
 }
 elem
 .
-code
+jumpTableEntry
 =
 nullptr
 ;
@@ -2060,11 +2060,11 @@ srcIndex
 ;
 dst
 .
-code
+jumpTableEntry
 =
 src
 .
-code
+jumpTableEntry
 ;
 dst
 .
@@ -2085,7 +2085,7 @@ MOZ_ASSERT
 (
 dst
 .
-code
+jumpTableEntry
 )
 ;
 MOZ_ASSERT
@@ -2123,7 +2123,7 @@ MOZ_ASSERT
 !
 dst
 .
-code
+jumpTableEntry
 )
 ;
 }
@@ -2685,7 +2685,7 @@ getFuncRef
 i
 )
 .
-code
+jumpTableEntry
 =
 =
 nullptr
@@ -2799,7 +2799,7 @@ getFuncRef
 i
 )
 .
-code
+jumpTableEntry
 !
 =
 nullptr

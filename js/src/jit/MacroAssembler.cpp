@@ -48495,7 +48495,7 @@ wasm
 :
 :
 FunctionTableElem
-code
+jumpTableEntry
 )
 )
 calleeScratch
@@ -48665,7 +48665,7 @@ wasm
 :
 :
 FunctionTableElem
-code
+jumpTableEntry
 )
 )
 calleeScratch
@@ -49238,7 +49238,7 @@ wasm
 :
 :
 FunctionTableElem
-code
+jumpTableEntry
 )
 )
 calleeScratch
@@ -49292,7 +49292,7 @@ wasm
 :
 :
 FunctionTableElem
-code
+jumpTableEntry
 )
 )
 calleeScratch

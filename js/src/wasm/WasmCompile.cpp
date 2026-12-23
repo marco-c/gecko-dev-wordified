@@ -3976,16 +3976,16 @@ entry
 holds
 a
 (
-code
+jumpTableEntry
 instance
 )
 pair
 where
-code
+*
+jumpTableEntry
 points
 to
 the
-*
 callee
 '
 s
@@ -3997,6 +3997,7 @@ checked
 entry
 jump
 table
+*
 (
 see
 JumpTables
@@ -4006,7 +4007,6 @@ WasmCode
 h
 )
 .
-*
 That
 slot
 is
@@ -4017,6 +4017,7 @@ tier
 up
 so
 table
+*
 calls
 then
 go
@@ -4025,7 +4026,6 @@ to
 tier
 -
 2
-*
 code
 .
 See
