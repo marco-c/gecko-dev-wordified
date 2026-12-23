@@ -1649,7 +1649,7 @@ nsIFrame
 ToExtremumLength
 (
 *
-maxISize
+minISize
 )
 )
 {
