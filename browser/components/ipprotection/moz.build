@@ -179,17 +179,3 @@ xpcshell
 toml
 "
 ]
-MARIONETTE_MANIFESTS
-+
-=
-[
-"
-tests
-/
-marionette
-/
-manifest
-.
-toml
-"
-]
