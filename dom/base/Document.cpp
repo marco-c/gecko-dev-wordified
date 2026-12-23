@@ -102068,7 +102068,7 @@ count
 ;
 }
 MOZ_CAN_RUN_SCRIPT
-void
+bool
 Document
 :
 :
@@ -102106,6 +102106,7 @@ EnsureCloseWatcherManager
 (
 )
 ;
+return
 manager
 -
 >
@@ -102115,6 +102116,9 @@ ProcessCloseRequest
 ;
 }
 }
+return
+false
+;
 }
 already_AddRefed
 <

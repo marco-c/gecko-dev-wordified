@@ -349,6 +349,13 @@ aarch64
 ]
 [
 "
+browser_fullscreen_escape_closes_dialog
+.
+js
+"
+]
+[
+"
 browser_fullscreen_from_minimize
 .
 js
