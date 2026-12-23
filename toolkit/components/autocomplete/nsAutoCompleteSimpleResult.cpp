@@ -203,7 +203,13 @@ rv
 ;
 mSearchString
 =
+std
+:
+:
+move
+(
 searchString
+)
 ;
 uint16_t
 searchResult
@@ -256,7 +262,13 @@ IsEmpty
 {
 mErrorDescription
 =
+std
+:
+:
+move
+(
 errorDescription
+)
 ;
 }
 int32_t

@@ -707,7 +707,13 @@ arg
 }
 aRetval
 =
+std
+:
+:
+move
+(
 str
+)
 ;
 return
 NS_OK

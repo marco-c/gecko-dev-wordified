@@ -6604,7 +6604,13 @@ Allow
 .
 Else
 (
+std
+:
+:
+move
+(
 failPolicy
+)
 )
 ;
 }

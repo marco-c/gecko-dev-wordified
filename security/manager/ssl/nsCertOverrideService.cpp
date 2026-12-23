@@ -3006,7 +3006,13 @@ entry
 >
 mKeyString
 =
+std
+:
+:
+move
+(
 keyString
+)
 ;
 RefPtr
 <

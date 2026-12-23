@@ -4841,7 +4841,13 @@ NS_ERROR_SIGNED_JAR_MANIFEST_INVALID
 ;
 curItemName
 =
+std
+:
+:
+move
+(
 attrValue
+)
 ;
 continue
 ;
