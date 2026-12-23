@@ -15,7 +15,7 @@ version
 .
 2
 .
-0
+1
 "
 description
 =
@@ -33,11 +33,6 @@ minidump
 writer
 "
 repository
-.
-workspace
-=
-true
-homepage
 .
 workspace
 =
