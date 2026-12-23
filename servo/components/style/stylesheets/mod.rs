@@ -7423,6 +7423,12 @@ read_with
 (
 guard
 )
+.
+deep_clone_with_lock
+(
+lock
+guard
+)
 ;
 CssRule
 :
@@ -7439,10 +7445,6 @@ lock
 wrap
 (
 decls
-.
-clone
-(
-)
 )
 )
 )
