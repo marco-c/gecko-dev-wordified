@@ -87,7 +87,7 @@ xpcshell
 toml
 "
 ]
-EXTRA_JS_MODULES
+MOZ_SRC_FILES
 +
 =
 [
@@ -112,7 +112,7 @@ OS_TARGET
 WINNT
 "
 :
-EXTRA_JS_MODULES
+MOZ_SRC_FILES
 +
 =
 [
@@ -219,7 +219,7 @@ OS_TARGET
 Darwin
 "
 :
-EXTRA_JS_MODULES
+MOZ_SRC_FILES
 +
 =
 [
