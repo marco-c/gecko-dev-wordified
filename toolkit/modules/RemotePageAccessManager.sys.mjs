@@ -1276,6 +1276,13 @@ RPMGetBoolPref
 "
 browser
 .
+nova
+.
+enabled
+"
+"
+browser
+.
 privateWindowRedesign
 .
 enabled
