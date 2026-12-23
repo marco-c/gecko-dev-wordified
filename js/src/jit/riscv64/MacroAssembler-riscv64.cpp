@@ -32038,6 +32038,12 @@ input
 }
 else
 {
+Trunc_l_s
+(
+output
+input
+)
+;
 UseScratchRegisterScope
 temps
 (
@@ -32051,13 +32057,6 @@ temps
 .
 Acquire
 (
-)
-;
-Trunc_l_s
-(
-output
-input
-scratch
 )
 ;
 /
