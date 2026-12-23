@@ -154,14 +154,14 @@ RobolectricTestRunner
 class
 )
 class
-DefaultOnboardingTermsOfServiceEventHandlerTest
+OnboardingTermsOfServiceEventHandlerTest
 {
 private
 lateinit
 var
 eventHandler
 :
-DefaultOnboardingTermsOfServiceEventHandler
+OnboardingTermsOfServiceEventHandler
 private
 lateinit
 var
@@ -223,7 +223,7 @@ testContext
 )
 eventHandler
 =
-DefaultOnboardingTermsOfServiceEventHandler
+OnboardingTermsOfServiceEventHandler
 (
 telemetryRecorder
 =
