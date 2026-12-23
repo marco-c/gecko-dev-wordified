@@ -3,6 +3,11 @@ UNIFIED_SOURCES
 =
 [
 "
+test_fpp_overrides
+.
+cpp
+"
+"
 test_mathml_prefs
 .
 cpp
