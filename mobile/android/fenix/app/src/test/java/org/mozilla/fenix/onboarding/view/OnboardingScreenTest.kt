@@ -392,7 +392,7 @@ in
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -412,7 +412,7 @@ syncPageUiData
 )
 assertTrue
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex
@@ -435,7 +435,7 @@ pairing
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -455,7 +455,7 @@ syncPairingPageUiData
 )
 assertTrue
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex
@@ -480,7 +480,7 @@ in
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -500,7 +500,7 @@ syncPageUiData
 )
 assertFalse
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex
@@ -524,7 +524,7 @@ pairing
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -544,7 +544,7 @@ syncPairingPageUiData
 )
 assertFalse
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex
@@ -571,7 +571,7 @@ a
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -591,7 +591,7 @@ syncPairingPageUiData
 )
 assertFalse
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex
@@ -614,7 +614,7 @@ second
 sync
 page
 WHEN
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 is
 called
 THEN
@@ -634,7 +634,7 @@ syncPairingPageUiData
 )
 assertTrue
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pages
 currentPageIndex

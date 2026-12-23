@@ -731,11 +731,9 @@ super
 onResume
 (
 )
-if
-(
-pairWithEmailStarted
-|
-|
+val
+isAuthenticated
+=
 requireComponents
 .
 backgroundServices
@@ -748,6 +746,12 @@ authenticatedAccount
 !
 =
 null
+if
+(
+pairWithEmailStarted
+|
+|
+isAuthenticated
 )
 {
 findNavController

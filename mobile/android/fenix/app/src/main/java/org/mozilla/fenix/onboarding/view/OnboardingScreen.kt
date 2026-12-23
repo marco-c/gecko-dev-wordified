@@ -2019,7 +2019,7 @@ isSignedIn
 {
 if
 (
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pagesToDisplay
 pagerState
@@ -2041,7 +2041,7 @@ isSetToDefault
 {
 if
 (
-scrollToNextCardFromSetToDefault
+shouldScrollToNextCardFromSetToDefault
 (
 pagesToDisplay
 pagerState
@@ -2060,7 +2060,7 @@ scrollToNextPageOrDismiss
 VisibleForTesting
 internal
 fun
-scrollToNextCardFromSignIn
+shouldScrollToNextCardFromSignIn
 (
 pagesToDisplay
 :
@@ -2088,7 +2088,7 @@ currentPageIndex
 )
 private
 fun
-scrollToNextCardFromSetToDefault
+shouldScrollToNextCardFromSetToDefault
 (
 pagesToDisplay
 :
