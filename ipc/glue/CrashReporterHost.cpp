@@ -168,7 +168,7 @@ toolkit
 /
 crashreporter
 /
-DirectAuxvDumpInfo
+rust_minidump_writer_linux_ffi_generated
 .
 h
 "

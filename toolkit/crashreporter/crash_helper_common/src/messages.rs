@@ -94,7 +94,10 @@ minidump_writer
 minidump_writer
 :
 :
+{
+AuxvType
 DirectAuxvDumpInfo
+}
 ;
 use
 num_derive
@@ -5551,7 +5554,7 @@ size_of
 :
 :
 <
-usize
+AuxvType
 >
 (
 )
@@ -5633,6 +5636,15 @@ self
 id
 )
 ;
+/
+/
+AuxvType
+is
+the
+size
+of
+a
+pointer
 payload
 .
 put_usize_ne
@@ -5642,6 +5654,8 @@ self
 auxv_info
 .
 program_header_count
+as
+usize
 )
 ;
 payload
@@ -5653,6 +5667,8 @@ self
 auxv_info
 .
 program_header_address
+as
+usize
 )
 ;
 payload
@@ -5664,6 +5680,8 @@ self
 auxv_info
 .
 linux_gate_address
+as
+usize
 )
 ;
 payload
@@ -5675,6 +5693,8 @@ self
 auxv_info
 .
 entry_address
+as
+usize
 )
 ;
 (
@@ -5763,6 +5783,8 @@ try_get_usize_ne
 (
 )
 ?
+as
+AuxvType
 ;
 let
 program_header_address
@@ -5773,6 +5795,8 @@ try_get_usize_ne
 (
 )
 ?
+as
+AuxvType
 ;
 let
 linux_gate_address
@@ -5783,6 +5807,8 @@ try_get_usize_ne
 (
 )
 ?
+as
+AuxvType
 ;
 let
 entry_address
@@ -5793,6 +5819,8 @@ try_get_usize_ne
 (
 )
 ?
+as
+AuxvType
 ;
 let
 auxv_info

@@ -52,7 +52,6 @@ wire
 :
 :
 {
-Bytes
 Operation
 ops
 }
@@ -1206,10 +1205,7 @@ max_response_output_len
 )
 }
 |
-Bytes
-(
 bytes
-)
 |
 {
 buf
@@ -1700,10 +1696,7 @@ max_response_output_len
 )
 }
 |
-Bytes
-(
 bytes
-)
 |
 {
 buf
@@ -1859,10 +1852,7 @@ max_response_output_len
 )
 }
 |
-Bytes
-(
 bytes
-)
 |
 {
 buf
@@ -2075,10 +2065,7 @@ if
 let
 Some
 (
-Bytes
-(
 bytes
-)
 )
 =
 maybe_bytes
@@ -2323,10 +2310,7 @@ max_response_output_len
 )
 }
 |
-Bytes
-(
 bytes
-)
 |
 {
 buf

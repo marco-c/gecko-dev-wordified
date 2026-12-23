@@ -464,7 +464,7 @@ ErrorPattern
 value
 (
 "
-IOError
+InvalidFormat
 "
 )
 .

@@ -3081,6 +3081,8 @@ auxv
 )
 )
 ?
+as
+usize
 ;
 let
 phdr
@@ -3106,6 +3108,8 @@ auxv
 )
 )
 ?
+as
+usize
 ;
 let
 memory_reader

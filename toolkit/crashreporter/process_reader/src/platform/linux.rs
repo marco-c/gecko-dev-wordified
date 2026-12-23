@@ -1173,6 +1173,7 @@ false
 }
 }
 ;
+if
 name
 .
 to_str
@@ -1194,6 +1195,12 @@ unwrap_or
 (
 false
 )
+{
+return
+true
+;
+}
+false
 }
 fn
 read_so_name

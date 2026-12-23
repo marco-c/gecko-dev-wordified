@@ -1702,7 +1702,14 @@ true
 test
 !
 (
+usize
+:
+:
+try_from
+(
 linux_gate_loc
+)
+?
 =
 =
 mapping
