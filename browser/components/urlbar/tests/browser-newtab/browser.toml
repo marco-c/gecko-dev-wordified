@@ -156,6 +156,13 @@ js
 ]
 [
 "
+browser_popoverMotion
+.
+js
+"
+]
+[
+"
 browser_recentSearches
 .
 js

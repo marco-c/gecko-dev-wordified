@@ -307,6 +307,9 @@ true
 )
 ;
 }
+opensDialog
+:
+true
 }
 )
 ;
