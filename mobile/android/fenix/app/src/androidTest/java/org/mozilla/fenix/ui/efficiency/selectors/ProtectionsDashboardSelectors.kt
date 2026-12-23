@@ -516,13 +516,12 @@ PROTECTIONS_DASHBOARD_VIEW
 )
 /
 /
-All
-four
+Non
+-
+zero
 category
 rows
-always
-render
-each
+are
 labelled
 with
 a
