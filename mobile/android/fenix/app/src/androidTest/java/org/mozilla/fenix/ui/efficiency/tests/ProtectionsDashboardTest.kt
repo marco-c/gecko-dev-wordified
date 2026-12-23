@@ -435,6 +435,18 @@ Fingerprinting
 blocked
 "
 )
+on
+.
+browserPage
+.
+verifyPageContentWithReload
+(
+trackingProtectionUrl
+"
+Cryptomining
+blocked
+"
+)
 /
 /
 Second
@@ -549,6 +561,9 @@ FINGERPRINTERS_CATEGORY
 ProtectionsDashboardSelectors
 .
 TRACKING_CONTENT_CATEGORY
+ProtectionsDashboardSelectors
+.
+CRYPTOMINERS_CATEGORY
 )
 /
 /
@@ -720,7 +735,7 @@ blocked
 so
 the
 other
-three
+four
 categories
 have
 no
@@ -806,6 +821,9 @@ SOCIAL_MEDIA_TRACKERS_CATEGORY
 ProtectionsDashboardSelectors
 .
 FINGERPRINTERS_CATEGORY
+ProtectionsDashboardSelectors
+.
+CRYPTOMINERS_CATEGORY
 )
 }
 }

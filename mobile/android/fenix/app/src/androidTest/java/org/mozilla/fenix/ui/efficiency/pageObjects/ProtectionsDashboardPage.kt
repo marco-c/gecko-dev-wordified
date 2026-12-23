@@ -467,6 +467,9 @@ FINGERPRINTERS_CATEGORY
 ProtectionsDashboardSelectors
 .
 TRACKING_CONTENT_CATEGORY
+ProtectionsDashboardSelectors
+.
+CRYPTOMINERS_CATEGORY
 )
 }
 /
