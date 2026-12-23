@@ -932,6 +932,17 @@ offset
 )
 ?
 .
+takeIf
+{
+it
+.
+key
+!
+in
+ignoredItems
+}
+?
+.
 also
 {
 draggingItemKey

@@ -2134,6 +2134,12 @@ interactor
 :
 :
 onPrivacyReportTapped
+onRemove
+=
+interactor
+:
+:
+onPrivacyReportRemoved
 modifier
 =
 Modifier

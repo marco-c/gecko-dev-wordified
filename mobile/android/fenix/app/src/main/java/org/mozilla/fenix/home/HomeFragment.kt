@@ -9705,6 +9705,11 @@ store
 state
 .
 selectedTabId
+settings
+=
+requireComponents
+.
+settings
 )
 sportsWidgetController
 =
