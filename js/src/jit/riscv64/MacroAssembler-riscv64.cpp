@@ -5990,8 +5990,6 @@ Register
 result
 CvtFunc
 fcvt_generator
-bool
-Inexact
 )
 {
 /
@@ -6032,25 +6030,11 @@ Acquire
 (
 )
 ;
-int
-exception_flags
-=
-kInvalidOperation
-;
-if
-(
-Inexact
-)
-exception_flags
-|
-=
-kInexact
-;
 csrrci
 (
 scratch
 csr_fflags
-exception_flags
+kInvalidOperation
 )
 ;
 /
@@ -6102,7 +6086,7 @@ andi
 (
 result
 result
-exception_flags
+kInvalidOperation
 )
 ;
 seqz
@@ -6168,8 +6152,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6200,7 +6182,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6216,8 +6197,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6248,7 +6227,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6264,8 +6242,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6296,7 +6272,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6312,8 +6287,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6344,7 +6317,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6360,8 +6332,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6392,7 +6362,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6408,8 +6377,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6440,7 +6407,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6456,8 +6422,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6488,7 +6452,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6504,8 +6467,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6536,7 +6497,6 @@ RTZ
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6736,8 +6696,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6768,7 +6726,6 @@ RNE
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6784,8 +6741,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6816,7 +6771,6 @@ RNE
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6832,8 +6786,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6864,7 +6816,6 @@ RUP
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6880,8 +6831,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6912,7 +6861,6 @@ RUP
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6928,8 +6876,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -6960,7 +6906,6 @@ RUP
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -6976,8 +6921,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7008,7 +6951,6 @@ RUP
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7024,8 +6966,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7056,7 +6996,6 @@ RDN
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7072,8 +7011,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7104,7 +7041,6 @@ RDN
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7120,8 +7056,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7152,7 +7086,6 @@ RDN
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7168,8 +7101,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7200,7 +7131,6 @@ RDN
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7216,8 +7146,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7248,7 +7176,6 @@ RMM
 )
 ;
 }
-Inexact
 )
 ;
 }
@@ -7264,8 +7191,6 @@ FPURegister
 fs
 Register
 result
-bool
-Inexact
 )
 {
 RoundFloatingPointToInteger
@@ -7296,7 +7221,6 @@ RMM
 )
 ;
 }
-Inexact
 )
 ;
 }
