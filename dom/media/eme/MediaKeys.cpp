@@ -5055,6 +5055,12 @@ if
 (
 !
 mProxy
+|
+|
+!
+GetParentObject
+(
+)
 )
 {
 NS_WARNING
@@ -5069,6 +5075,8 @@ which
 lost
 its
 CDM
+or
+window
 "
 )
 ;
