@@ -322,7 +322,7 @@ svg
 "
 about
 :
-logo
+robots
 "
 "
 resource

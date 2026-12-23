@@ -85,7 +85,7 @@ url_list
 "
 about
 :
-logo
+license
 "
 "
 about

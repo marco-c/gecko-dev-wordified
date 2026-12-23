@@ -412,7 +412,7 @@ tabState
 "
 about
 :
-logo
+mozilla
 "
 )
 ]

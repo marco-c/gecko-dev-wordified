@@ -28,7 +28,7 @@ robots
 "
 about
 :
-logo
+license
 "
 "
 about

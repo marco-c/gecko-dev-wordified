@@ -2093,7 +2093,9 @@ urlsBeforeGroup
 "
 about
 :
-logo
+mozilla
+?
+before
 "
 ]
 urlsAfterGroup
@@ -2136,7 +2138,9 @@ urlsBeforeGroup
 "
 about
 :
-logo
+mozilla
+?
+before
 "
 ]
 urlsAfterGroup
