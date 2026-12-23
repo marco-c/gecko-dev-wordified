@@ -375,6 +375,13 @@ html
 ]
 [
 "
+test_bug_2082119
+.
+html
+"
+]
+[
+"
 test_duplicate_modulepreload_bad_uri
 .
 html
