@@ -1647,6 +1647,16 @@ startsWith
 http
 "
 )
+|
+|
+lazy
+.
+PrivateBrowsingUtils
+.
+isWindowPrivate
+(
+window
+)
 )
 {
 return
