@@ -484,7 +484,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 {
@@ -588,7 +588,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 {
@@ -719,7 +719,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 ]
@@ -843,7 +843,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 {
@@ -901,7 +901,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 ]
@@ -1001,7 +1001,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 {
@@ -1081,7 +1081,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 ]
@@ -1239,7 +1239,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 ]
@@ -1381,7 +1381,7 @@ MerinoTestUtils
 .
 server
 .
-checkAndClearRequests
+checkAndClearSuggestRequests
 (
 [
 ]

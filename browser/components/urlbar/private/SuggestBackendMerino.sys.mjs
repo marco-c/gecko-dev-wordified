@@ -448,7 +448,7 @@ this
 #
 client
 .
-fetch
+fetchSuggest
 (
 {
 query
