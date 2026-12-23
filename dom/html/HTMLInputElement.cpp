@@ -28810,6 +28810,17 @@ mEventStatus
 |
 |
 !
+aVisitor
+.
+mEvent
+-
+>
+IsTrusted
+(
+)
+|
+|
+!
 (
 aVisitor
 .
