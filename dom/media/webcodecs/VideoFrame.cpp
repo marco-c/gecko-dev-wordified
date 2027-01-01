@@ -13058,7 +13058,7 @@ surface
 surface
 -
 >
-GetDataSurface
+GetOwnedDataSurface
 (
 )
 :
