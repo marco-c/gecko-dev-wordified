@@ -8481,15 +8481,6 @@ about
 .
 AboutLibrariesFragment
 "
-tools
-:
-layout
-=
-"
-layout
-/
-fragment_about_libraries
-"
 /
 >
 <
