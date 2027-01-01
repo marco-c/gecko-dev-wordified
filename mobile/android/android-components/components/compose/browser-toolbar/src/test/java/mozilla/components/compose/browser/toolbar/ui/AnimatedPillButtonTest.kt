@@ -266,7 +266,9 @@ animationMillis
 =
 ANIMATION_DELAY_MILLIS
 +
-FADE_OUT_DURATION_MILLIS
+2
+*
+RESIZE_DURATION_MILLIS
 private
 val
 marginMillis
