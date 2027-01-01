@@ -1289,6 +1289,15 @@ libyuv_sve_sources
 #
 conditions
 '
+defines
+'
+:
+[
+'
+LIBYUV_DISABLE_SME
+'
+]
+'
 include_dirs
 '
 :
