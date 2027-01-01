@@ -501,9 +501,6 @@ JOCTET
 mProfile
 ;
 uint32_t
-mProfileLength
-;
-uint32_t
 *
 mCMSLine
 ;

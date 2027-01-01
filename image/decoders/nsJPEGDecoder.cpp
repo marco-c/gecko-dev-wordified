@@ -394,10 +394,6 @@ mProfile
 (
 nullptr
 )
-mProfileLength
-(
-0
-)
 mCMSLine
 (
 nullptr
