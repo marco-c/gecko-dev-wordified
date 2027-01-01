@@ -874,7 +874,6 @@ browser
 const
 {
 item
-handledSchemas
 }
 =
 await
@@ -914,7 +913,16 @@ Assert
 .
 equal
 (
-handledSchemas
+engine
+.
+engines
+.
+get
+(
+SMART_FORM_FILL_MODEL_PURPOSE
+)
+.
+runRequests
 .
 size
 0
