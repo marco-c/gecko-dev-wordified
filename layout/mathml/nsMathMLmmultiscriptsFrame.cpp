@@ -750,9 +750,6 @@ nsGkAtoms
 msubsup
 ;
 }
-nsBoundingMetrics
-bmFrame
-;
 nscoord
 minShiftFromXHeight
 subDrop

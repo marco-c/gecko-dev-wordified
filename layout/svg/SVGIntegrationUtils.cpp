@@ -5186,9 +5186,6 @@ firstFrame
 aParams
 )
 ;
-Matrix
-clipMaskTransform
-;
 gfxMatrix
 cssPxToDevPxMatrix
 =

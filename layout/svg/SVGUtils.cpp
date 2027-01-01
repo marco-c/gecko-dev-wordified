@@ -11065,9 +11065,6 @@ mToTransformOrigin
 z
 }
 ;
-Matrix
-svgTransform
-;
 Matrix4x4
 trans
 ;
