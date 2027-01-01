@@ -425,16 +425,3 @@ license
 :
 String
 )
-{
-override
-fun
-toString
-(
-)
-:
-String
-{
-return
-name
-}
-}
