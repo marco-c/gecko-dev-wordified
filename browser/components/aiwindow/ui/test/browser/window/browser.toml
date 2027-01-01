@@ -178,6 +178,13 @@ js
 ]
 [
 "
+browser_smartwindow_guests_disabled_notification
+.
+js
+"
+]
+[
+"
 browser_smartwindow_init
 .
 js
