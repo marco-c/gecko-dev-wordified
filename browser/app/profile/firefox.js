@@ -49293,6 +49293,7 @@ the
 highest
 bandwidth
 warning
+infobar
 threshold
 (
 75
@@ -49300,8 +49301,6 @@ or
 90
 )
 dismissed
-per
-surface
 .
 /
 /
@@ -49311,11 +49310,6 @@ JSON
 :
 {
 infobar
-:
-<
-number
->
-panel
 :
 <
 number

@@ -1492,6 +1492,7 @@ error
 "
 )
 ;
+await
 checkBandwidth
 (
 bandwidthEl
