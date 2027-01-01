@@ -59,9 +59,7 @@ mozai
 driver
 import
 AIDriver
-Conversation
 DriverVersionError
-Tab
 __all__
 =
 [
@@ -69,12 +67,6 @@ __all__
 AIDriver
 "
 "
-Conversation
-"
-"
 DriverVersionError
-"
-"
-Tab
 "
 ]
