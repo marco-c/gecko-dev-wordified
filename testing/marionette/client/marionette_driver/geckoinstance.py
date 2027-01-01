@@ -2212,6 +2212,10 @@ verbose
 headless
 =
 False
+        
+env
+=
+None
     
 )
 :
@@ -2326,6 +2330,20 @@ self
 headless
 =
 headless
+        
+#
+Additional
+environment
+variables
+for
+the
+application
+        
+self
+.
+env
+=
+env
         
 #
 keep
@@ -3922,6 +3940,21 @@ copy
 (
 )
         
+if
+self
+.
+env
+:
+            
+env
+.
+update
+(
+self
+.
+env
+)
+        
 #
 Store
 all
@@ -4921,10 +4954,6 @@ package_name
 =
 None
         
-env
-=
-None
-        
 *
 args
         
@@ -5090,12 +5119,6 @@ self
 avd
 =
 avd
-        
-self
-.
-env
-=
-env
         
 self
 .
