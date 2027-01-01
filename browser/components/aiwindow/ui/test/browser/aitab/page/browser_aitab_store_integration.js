@@ -164,11 +164,7 @@ async
 >
 {
 await
-lazy
-.
-AITabStore
-.
-destroyDatabase
+clearAITabStore
 (
 )
 ;
@@ -184,11 +180,7 @@ async
 >
 {
 await
-lazy
-.
-AITabStore
-.
-destroyDatabase
+clearAITabStore
 (
 )
 ;

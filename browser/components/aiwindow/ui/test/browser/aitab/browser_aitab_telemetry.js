@@ -687,9 +687,7 @@ async
 >
 {
 await
-AITabStore
-.
-destroyDatabase
+clearAITabStore
 (
 )
 ;
@@ -713,9 +711,7 @@ async
 >
 {
 await
-AITabStore
-.
-destroyDatabase
+clearAITabStore
 (
 )
 ;

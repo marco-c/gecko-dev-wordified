@@ -115,6 +115,9 @@ null
 gAiWindow
 =
 null
+gTestMenuItem
+=
+null
 ;
 async
 function
@@ -147,6 +150,10 @@ makeMenuItem
 historyMenuItem
 "
 )
+;
+gTestMenuItem
+=
+testMenuItem
 ;
 const
 testEvent
@@ -381,6 +388,12 @@ BrowserTestUtils
 closeWindow
 (
 gAiWindow
+)
+;
+gTestMenuItem
+.
+remove
+(
 )
 ;
 gSandbox
