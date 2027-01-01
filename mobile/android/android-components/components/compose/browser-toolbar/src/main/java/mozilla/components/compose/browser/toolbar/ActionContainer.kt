@@ -1229,6 +1229,11 @@ testTag
 action
 .
 testTag
+onAnimationShown
+=
+action
+.
+onAnimationShown
 onAnimationFinished
 =
 action
