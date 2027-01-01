@@ -3,6 +3,11 @@ UNIFIED_SOURCES
 =
 [
 "
+test_canvasusagesource
+.
+cpp
+"
+"
 test_fpp_overrides
 .
 cpp
