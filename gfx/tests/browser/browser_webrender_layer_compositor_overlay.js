@@ -378,15 +378,6 @@ getContext
 "
 )
 ;
-document
-.
-body
-.
-appendChild
-(
-canvas2d
-)
-;
 var
 flags
 =

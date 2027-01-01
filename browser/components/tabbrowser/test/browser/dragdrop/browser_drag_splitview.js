@@ -2131,6 +2131,12 @@ close
 (
 )
 ;
+linkEl
+.
+remove
+(
+)
+;
 }
 add_task
 (

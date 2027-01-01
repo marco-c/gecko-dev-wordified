@@ -1859,6 +1859,14 @@ let
 screenX
 screenY
 ;
+BrowserTestUtils
+.
+restoreWindowOnCleanup
+(
+registerCleanupFunction
+window
+)
+;
 await
 runPopupNotificationSecurityDelayTest
 (

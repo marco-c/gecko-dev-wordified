@@ -790,6 +790,14 @@ testResizing
 (
 )
 {
+BrowserTestUtils
+.
+restoreWindowOnCleanup
+(
+registerCleanupFunction
+window
+)
+;
 if
 (
 window

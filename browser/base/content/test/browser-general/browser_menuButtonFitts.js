@@ -148,6 +148,14 @@ test_clicking_hamburger_edge_fitts
 (
 )
 {
+BrowserTestUtils
+.
+restoreWindowOnCleanup
+(
+registerCleanupFunction
+window
+)
+;
 if
 (
 window

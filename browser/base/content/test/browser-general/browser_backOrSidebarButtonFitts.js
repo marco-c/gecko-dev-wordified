@@ -485,6 +485,14 @@ childNodes
 .
 id
 ;
+BrowserTestUtils
+.
+restoreWindowOnCleanup
+(
+registerCleanupFunction
+window
+)
+;
 await
 maximizeWindow
 (
@@ -603,12 +611,6 @@ yPixel
 )
 ;
 }
-window
-.
-restore
-(
-)
-;
 }
 )
 ;

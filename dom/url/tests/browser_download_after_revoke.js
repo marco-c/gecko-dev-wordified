@@ -115,12 +115,6 @@ removeTab
 tab
 )
 ;
-window
-.
-restore
-(
-)
-;
 }
 )
 ;

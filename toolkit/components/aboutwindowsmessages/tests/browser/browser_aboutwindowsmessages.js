@@ -136,6 +136,14 @@ originalBrowserWindow
 .
 gBrowser
 ;
+BrowserTestUtils
+.
+restoreWindowOnCleanup
+(
+registerCleanupFunction
+originalBrowserWindow
+)
+;
 /
 /
 Resize
