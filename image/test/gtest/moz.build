@@ -289,6 +289,13 @@ webp
 "
 "
 downscaled
+-
+progressive
+.
+jpg
+"
+"
+downscaled
 .
 avif
 "

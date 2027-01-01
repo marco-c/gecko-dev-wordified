@@ -4338,6 +4338,11 @@ DownscaledJPGTestCase
 )
 ;
 ImageTestCase
+DownscaledProgressiveJPGTestCase
+(
+)
+;
+ImageTestCase
 DownscaledBMPTestCase
 (
 )
