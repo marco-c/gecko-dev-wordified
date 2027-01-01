@@ -609,10 +609,6 @@ is
 enabled
 by
 Nimbus
-or
-the
-secret
-setting
 .
 If
 not
@@ -621,9 +617,9 @@ the
 items
 leaves
 the
-*
 banner
 settings
+*
 untouched
 .
 *

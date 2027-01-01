@@ -732,10 +732,6 @@ is
 enabled
 by
 Nimbus
-or
-the
-secret
-setting
 .
 If
 not

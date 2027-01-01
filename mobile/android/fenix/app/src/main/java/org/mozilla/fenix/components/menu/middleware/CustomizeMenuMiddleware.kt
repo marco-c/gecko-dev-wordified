@@ -602,10 +602,6 @@ is
 enabled
 by
 Nimbus
-or
-the
-secret
-setting
 .
 If
 not
@@ -614,7 +610,6 @@ the
 menu
 leaves
 the
-*
 banner
 settings
 untouched
