@@ -512,6 +512,11 @@ mWasLoadedAsImage
 =
 false
 ;
+bool
+mWasLoadedAsData
+=
+false
+;
 }
 ;
 using
