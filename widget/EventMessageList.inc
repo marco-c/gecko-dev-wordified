@@ -1133,10 +1133,6 @@ eXULPopupHidden
 )
 NS_EVENT_MESSAGE
 (
-eXULBroadcast
-)
-NS_EVENT_MESSAGE
-(
 eXULCommandUpdate
 )
 NS_EVENT_MESSAGE

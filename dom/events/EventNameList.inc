@@ -2185,13 +2185,6 @@ eBasicEventClass
 )
 NON_IDL_EVENT
 (
-broadcast
-eXULBroadcast
-EventNameType_XUL
-eBasicEventClass
-)
-NON_IDL_EVENT
-(
 commandupdate
 eXULCommandUpdate
 EventNameType_XUL
