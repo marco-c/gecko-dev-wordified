@@ -704,6 +704,13 @@ xhtml
 ]
 [
 "
+test_contextmenu_mouseup
+.
+xhtml
+"
+]
+[
+"
 test_contextmenu_rtl
 .
 xhtml
