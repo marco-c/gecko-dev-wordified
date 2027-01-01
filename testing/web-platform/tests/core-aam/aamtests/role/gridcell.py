@@ -339,7 +339,7 @@ uia
 .
 PropertyId
 .
-IsSelectionPatternAvailable
+IsSelectionItemPatternAvailable
 )
     
 selection_container

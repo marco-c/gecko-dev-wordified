@@ -316,11 +316,10 @@ uia
 .
 PropertyId
 .
-IsSelectionItemPatternAvailable
+IsSelectionPatternAvailable
 )
     
-selection_pattern
-=
+assert
 node
 .
 GetCurrentPattern
@@ -329,15 +328,5 @@ uia
 .
 PatternId
 .
-SelectionItem
+Selection
 )
-    
-assert
-selection_pattern
-and
-selection_pattern
-.
-CurrentIsSelected
-=
-=
-0

@@ -554,7 +554,7 @@ uia
 .
 PropertyId
 .
-IsGridItemPatternAvailable
+IsGridPatternAvailable
 )
     
 assert
@@ -566,7 +566,7 @@ uia
 .
 PropertyId
 .
-IsTableItemPatternAvailable
+IsTablePatternAvailable
 )
     
 assert
