@@ -4400,6 +4400,10 @@ JPEG_DONE
 }
 else
 {
++
++
+mIntermediatePassCount
+;
 mInfo
 .
 output_scanline
