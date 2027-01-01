@@ -415,6 +415,13 @@ js
 ]
 [
 "
+browser_sma_scheduled_backups
+.
+js
+"
+]
+[
+"
 browser_sma_select_and_mark_menu_item
 .
 js
