@@ -17437,7 +17437,7 @@ IfNotVisible
 ScrollFlags
 :
 :
-ForZoomToFocusedInput
+None
 )
 ;
 }
