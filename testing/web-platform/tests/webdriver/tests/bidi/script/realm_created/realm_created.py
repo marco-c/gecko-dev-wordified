@@ -3684,13 +3684,12 @@ subscribe_events
 wait_for_bidi_events
 new_tab
 inline
+iframe
 )
 :
     
-frame_url
+frame_content
 =
-inline
-(
 "
 <
 script
@@ -3701,6 +3700,12 @@ script
 script
 >
 "
+    
+frame_url
+=
+inline
+(
+frame_content
 domain
 =
 "
@@ -3730,20 +3735,17 @@ script
 /
 script
 >
-<
+{
 iframe
-src
+(
+frame_content
+domain
 =
 '
-{
-frame_url
-}
+alt
 '
->
-<
-/
-iframe
->
+)
+}
 "
 )
     
