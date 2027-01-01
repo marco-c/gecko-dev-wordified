@@ -1512,6 +1512,9 @@ VideoFrameFromCanvas
 WebGPUCopyExternalImage
 =
 6
+GetBufferSubData
+=
+7
 }
 ;
 enum
@@ -1876,6 +1879,12 @@ AnyThread_AnyCanvas_ImageBitmap_WebGPUCopyExternalImage
 <
 <
 48
+AnyThread_AnyCanvas_WebGL2_getBufferSubData
+=
+1llu
+<
+<
+49
 /
 /
 Each
