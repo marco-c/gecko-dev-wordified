@@ -3337,6 +3337,12 @@ return
 mIsContextLost
 ;
 }
+bool
+SupportsRobustness
+(
+)
+const
+;
 /
 /
 -
