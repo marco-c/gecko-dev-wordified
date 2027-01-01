@@ -130,7 +130,7 @@ autoStart
 boolean
 default
 :
-false
+true
 )
 :
 Feature
