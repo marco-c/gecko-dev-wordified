@@ -8559,11 +8559,6 @@ tab
 )
 )
 {
-trackersBlockedAnimationPolicy
-.
-onAnimationShown
-(
-)
 pendingTrackersBlockedAnimation
 =
 PendingTrackersBlockedAnimation
@@ -8627,6 +8622,11 @@ copy
 isShown
 =
 true
+)
+trackersBlockedAnimationPolicy
+.
+onAnimationShown
+(
 )
 when
 (
