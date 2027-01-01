@@ -422,9 +422,9 @@ NavigationStep
 .
 Click
 (
-SettingsPasswordsSelectors
+SettingsLoginExceptionsSelectors
 .
-GO_BACK_BUTTON
+NAVIGATE_UP_BUTTON
 )
 )
 )
