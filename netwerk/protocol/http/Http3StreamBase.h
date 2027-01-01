@@ -524,12 +524,6 @@ mSendOrder
 0
 }
 ;
-bool
-mSendOrderIsSet
-{
-false
-}
-;
 RefPtr
 <
 nsAHttpTransaction

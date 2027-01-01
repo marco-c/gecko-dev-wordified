@@ -4051,12 +4051,6 @@ false
 }
 ;
 bool
-mStatusEventPending
-{
-false
-}
-;
-bool
 mHasRequestBody
 {
 false

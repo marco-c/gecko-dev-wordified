@@ -1207,11 +1207,6 @@ mTransactionLock
 PrimaryTransportSetup
 mPrimaryTransport
 ;
-bool
-mBackupConnStatsSet
-=
-false
-;
 nsCOMPtr
 <
 nsITimer
