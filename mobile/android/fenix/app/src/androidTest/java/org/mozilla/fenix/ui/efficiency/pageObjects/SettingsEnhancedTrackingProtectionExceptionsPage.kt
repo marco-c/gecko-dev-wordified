@@ -386,9 +386,9 @@ NavigationStep
 .
 Click
 (
-SettingsSelectors
+SettingsEnhancedTrackingProtectionExceptionsSelectors
 .
-GO_BACK_BUTTON
+NAVIGATE_UP_BUTTON
 )
 )
 )
