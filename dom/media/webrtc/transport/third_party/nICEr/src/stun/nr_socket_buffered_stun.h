@@ -367,6 +367,12 @@ nr_transport_addr
 remote_addr
 )
 ;
+/
+/
+Takes
+ownership
+of
+new_inner
 int
 nr_socket_buffered_stun_reset
 (

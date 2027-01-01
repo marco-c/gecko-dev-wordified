@@ -630,6 +630,7 @@ addr
 int
 nr_ip6_port_to_transport_addr
 (
+const
 struct
 in6_addr
 *
@@ -641,6 +642,18 @@ protocol
 nr_transport_addr
 *
 addr
+)
+;
+int
+nr_transport_addr_get_inaddr_any
+(
+unsigned
+ip_version
+unsigned
+protocol
+nr_transport_addr
+*
+addr_out
 )
 ;
 int
