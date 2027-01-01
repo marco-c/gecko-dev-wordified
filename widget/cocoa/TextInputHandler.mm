@@ -33749,6 +33749,8 @@ aIMENotification
 mTextChangeData
 -
 >
+mComposition
+.
 mCausedOnlyByComposition
 )
 {

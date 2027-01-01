@@ -1344,6 +1344,8 @@ aCausedOnlyByComposition
 mTextChangeData
 -
 >
+mComposition
+.
 mCausedOnlyByComposition
 ;
 return
@@ -1389,6 +1391,8 @@ aIncludingChangesDuringComposition
 mTextChangeData
 -
 >
+mComposition
+.
 mIncludingChangesDuringComposition
 ;
 return
@@ -1434,6 +1438,8 @@ aIncludingChangesWithoutComposition
 mTextChangeData
 -
 >
+mComposition
+.
 mIncludingChangesWithoutComposition
 ;
 return

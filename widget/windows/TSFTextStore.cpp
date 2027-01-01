@@ -6405,6 +6405,8 @@ IsValid
 !
 mPendingTextChangeData
 .
+mComposition
+.
 mCausedOnlyByComposition
 )
 {
@@ -11439,6 +11441,8 @@ IsValid
 &
 !
 mPendingTextChangeData
+.
+mComposition
 .
 mCausedOnlyByComposition
 )
@@ -24942,6 +24946,8 @@ changes
 if
 (
 mPendingTextChangeData
+.
+mComposition
 .
 mCausedOnlyByComposition
 )
