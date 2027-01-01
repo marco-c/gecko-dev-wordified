@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-541
+545
 *
 pdfjsBuild
 =
-7d3ced350
+bfede9ba0
 *
 /
 /
@@ -420704,7 +420704,7 @@ workerVersion
 .
 0
 .
-541
+545
 "
 ;
 if
