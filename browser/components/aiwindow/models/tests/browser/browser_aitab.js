@@ -1540,11 +1540,9 @@ cleanupMocks
 )
 ;
 await
-lazy
+AIWindowTestUtils
 .
-AITabStore
-.
-destroyDatabase
+clearAITabStore
 (
 )
 ;
