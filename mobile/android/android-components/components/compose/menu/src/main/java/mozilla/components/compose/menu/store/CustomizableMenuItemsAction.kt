@@ -297,6 +297,16 @@ user
 moved
 .
 *
+property
+method
+How
+the
+user
+moved
+the
+item
+.
+*
 /
 data
 class
@@ -320,6 +330,10 @@ val
 movedItemId
 :
 String
+val
+method
+:
+MenuMoveMethod
 )
 :
 CustomizableMenuItemsAction

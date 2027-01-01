@@ -3685,6 +3685,10 @@ to
 CustomizableMenuAction
 .
 MenuStructureChanged
+and
+CustomizableMenuItemsAction
+.
+ItemsChanged
 a
 MenuMoveMethod
 telling
@@ -3694,6 +3698,8 @@ user
 dragged
 the
 group
+or
+item
 chose
 an
 action

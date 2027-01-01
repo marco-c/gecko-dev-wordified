@@ -449,6 +449,18 @@ compose
 .
 menu
 .
+store
+.
+MenuMoveMethod
+import
+mozilla
+.
+components
+.
+compose
+.
+menu
+.
 ui
 .
 customize
@@ -1398,6 +1410,9 @@ action
 .
 result
 announcement
+MenuMoveMethod
+.
+ACTIONS_SHEET
 )
 }
 onDismissRequest
@@ -1564,6 +1579,7 @@ onMove
 itemId
 moved
 announcement
+method
 -
 >
 if
@@ -1610,6 +1626,9 @@ hidden
 movedItemId
 =
 itemId
+method
+=
+method
 )
 )
 announcer

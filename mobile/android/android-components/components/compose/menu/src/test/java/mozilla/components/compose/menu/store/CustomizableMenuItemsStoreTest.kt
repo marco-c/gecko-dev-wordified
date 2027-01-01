@@ -651,6 +651,11 @@ movedItemId
 "
 b
 "
+method
+=
+MenuMoveMethod
+.
+DRAG
 )
 )
 assertEquals
@@ -782,6 +787,11 @@ movedItemId
 "
 b
 "
+method
+=
+MenuMoveMethod
+.
+DRAG
 )
 )
 assertEquals
@@ -914,6 +924,11 @@ movedItemId
 "
 b
 "
+method
+=
+MenuMoveMethod
+.
+DRAG
 )
 )
 assertEquals
@@ -1261,6 +1276,11 @@ movedItemId
 "
 more
 "
+method
+=
+MenuMoveMethod
+.
+DRAG
 )
 )
 assertEquals
