@@ -33,6 +33,10 @@ http
 client
 import
 HTTPConnection
+from
+typing
+import
+Tuple
 import
 mozinfo
 import
@@ -6345,6 +6349,14 @@ default
 .
     
 async_input_default
+:
+Tuple
+[
+str
+.
+.
+.
+]
 =
 (
 "
