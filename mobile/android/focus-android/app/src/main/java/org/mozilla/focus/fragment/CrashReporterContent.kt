@@ -770,7 +770,7 @@ R
 .
 color
 .
-splash_screen_background
+colorPrimary
 )
 )
 .
