@@ -2710,9 +2710,14 @@ Message
 (
 messageId
 data
+Message
+.
+Envelope
+(
 styleData
 triggers
 except
+)
 metadata
 )
 private

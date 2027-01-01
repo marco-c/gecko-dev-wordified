@@ -974,6 +974,12 @@ key
 data
 =
 message
+envelope
+=
+Message
+.
+Envelope
+(
 style
 =
 style
@@ -983,6 +989,7 @@ triggerIfAll
 excludeIfAny
 =
 excludeIfAny
+)
 metadata
 =
 storageMetadata
@@ -1213,8 +1220,6 @@ key
 sortedByDescending
 {
 it
-.
-style
 .
 priority
 }
@@ -2788,6 +2793,8 @@ Boolean
 return
 message
 .
+envelope
+.
 triggerIfAll
 .
 all
@@ -2806,6 +2813,8 @@ condition
 &
 !
 message
+.
+envelope
 .
 excludeIfAny
 .

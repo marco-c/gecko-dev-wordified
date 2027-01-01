@@ -971,15 +971,8 @@ FenixMessageSurfaceId
 .
 HOMESCREEN
 )
-mockk
-(
-)
-emptyList
-(
-)
-emptyList
-(
-)
+metadata
+=
 mockk
 (
 )

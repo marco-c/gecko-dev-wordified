@@ -2130,6 +2130,12 @@ surface
 =
 surface
 )
+envelope
+=
+Message
+.
+Envelope
+(
 style
 =
 StyleData
@@ -2138,10 +2144,6 @@ maxDisplayCount
 =
 1
 )
-triggerIfAll
-=
-emptyList
-(
 )
 metadata
 =
