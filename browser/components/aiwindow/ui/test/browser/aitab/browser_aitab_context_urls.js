@@ -1033,14 +1033,6 @@ await
 waitForSmartbarIdle
 (
 browser
-"
-The
-smartbar
-finishes
-processing
-the
-prompt
-"
 )
 ;
 }

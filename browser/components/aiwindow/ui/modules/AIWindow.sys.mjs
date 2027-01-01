@@ -4849,6 +4849,14 @@ reported
 as
 0
 *
+returns
+{
+Promise
+<
+void
+>
+}
+*
 /
 recordOpenWindowTelemetry
 (
@@ -4872,6 +4880,7 @@ length
 ?
 0
 ;
+return
 this
 .
 getAuthTelemetryExtras
@@ -4995,6 +5004,14 @@ will
 be
 opened
 *
+returns
+{
+Promise
+<
+void
+>
+}
+*
 /
 recordLaunchCommandTelemetry
 (
@@ -5002,6 +5019,7 @@ trigger
 openNewWindow
 )
 {
+return
 this
 .
 getAuthTelemetryExtras
