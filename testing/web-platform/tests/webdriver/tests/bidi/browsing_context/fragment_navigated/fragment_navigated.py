@@ -575,6 +575,42 @@ else
 }
     
 )
+pytest
+.
+mark
+.
+parametrize
+(
+    
+"
+hash_before
+hash_after
+"
+    
+[
+        
+(
+"
+"
+"
+#
+foo
+"
+)
+        
+(
+"
+#
+foo
+"
+"
+#
+foo
+"
+)
+    
+]
+)
 async
 def
 test_navigation_id
@@ -586,6 +622,8 @@ url
 subscribe_events
 wait_for_event
 wait_for_future_safe
+hash_before
+hash_after
 )
 :
     
@@ -610,6 +648,8 @@ url
 url
 (
 EMPTY_PAGE
++
+hash_before
 )
 wait
 =
@@ -640,10 +680,7 @@ url
 (
 EMPTY_PAGE
 +
-'
-#
-foo
-'
+hash_after
 )
     
 result
