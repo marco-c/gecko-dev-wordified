@@ -124,9 +124,6 @@ attribute
 boolean
 disabled
 ;
-[
-CEReactions
-]
 attribute
 boolean
 checked
@@ -166,9 +163,6 @@ attribute
 boolean
 disabled
 ;
-[
-CEReactions
-]
 attribute
 boolean
 checked
