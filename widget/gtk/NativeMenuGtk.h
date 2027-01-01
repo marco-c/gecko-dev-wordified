@@ -312,11 +312,6 @@ FinishClose
 (
 )
 ;
-bool
-mPoppedUp
-=
-false
-;
 /
 /
 Whether
