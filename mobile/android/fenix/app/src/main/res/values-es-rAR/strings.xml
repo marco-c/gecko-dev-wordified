@@ -7544,8 +7544,9 @@ ellas
 .
 Despu
 s
-se
-podr
+vas
+a
+poder
 desbloquear
 todo
 lo
@@ -44208,7 +44209,7 @@ de
 Android
 .
 Desactiv
-aqu
+ac
 para
 administrar
 el
@@ -49253,7 +49254,7 @@ DNS
 seguro
 para
 proteger
-su
+tu
 privacidad
 .
 <
@@ -49330,7 +49331,7 @@ name
 preference_doh_default_protection_info_2
 "
 >
-Us
+Usar
 la
 resoluci
 n
@@ -53774,8 +53775,8 @@ name
 preferences_email_masks_suggest_summary
 "
 >
-Oculte
-su
+Ocult
+tu
 correo
 electr
 nico
@@ -54485,7 +54486,7 @@ name
 ip_protection_settings_message_gpi_reset_upsell_message
 "
 >
-Active
+Activ
 la
 VPN
 para
@@ -54587,7 +54588,7 @@ name
 ip_protection_settings_message_gpi_upsell_title
 "
 >
-Aumente
+Aument
 el
 l
 mite
@@ -55393,8 +55394,7 @@ name
 ip_protection_data_limit_reached_description
 "
 >
-Se
-usaron
+Usaste
 los
 %
 1
@@ -55403,7 +55403,7 @@ GB
 de
 datos
 de
-su
+tu
 VPN
 .
 El
@@ -62117,7 +62117,7 @@ phone_feature_blocked_step_settings
 >
 1
 .
-Vaya
+And
 a
 los
 ajustes
@@ -63556,7 +63556,7 @@ name
 synced_tabs_collapse_group
 "
 >
-Ocultar
+Contraer
 grupo
 de
 pesta
@@ -65381,7 +65381,9 @@ experiments_snackbar
 "
 >
 Habilitar
-telemetry
+la
+telemetr
+a
 para
 enviar
 datos
@@ -73099,11 +73101,10 @@ n
 lo
 especificado
 en
-la
-Regulaci
-n
+el
+Reglamento
 (
-EU
+UE
 )
 2024
 /
