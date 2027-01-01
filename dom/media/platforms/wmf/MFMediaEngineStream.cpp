@@ -2017,13 +2017,6 @@ ShutdownCleanUpOnTaskQueue
 (
 )
 ;
-self
--
->
-mTaskQueue
-=
-nullptr
-;
 }
 )
 )
