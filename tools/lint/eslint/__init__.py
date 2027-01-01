@@ -228,8 +228,7 @@ fix
 None
 rules
 =
-[
-]
+None
 setup
 =
 None
@@ -248,6 +247,17 @@ eslint
 "
 "
 "
+    
+if
+rules
+is
+None
+:
+        
+rules
+=
+[
+]
     
 log
 =
