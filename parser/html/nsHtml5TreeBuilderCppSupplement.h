@@ -505,7 +505,6 @@ nullptr
 }
 SanitizerState
 (
-const
 mozilla
 :
 :
@@ -2502,6 +2501,8 @@ nsIContent
 mPendingRedirects
 ;
 const
+RefPtr
+<
 mozilla
 :
 :
@@ -2509,8 +2510,7 @@ dom
 :
 :
 Sanitizer
-*
-const
+>
 mSanitizer
 ;
 const
