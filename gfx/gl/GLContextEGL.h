@@ -884,17 +884,7 @@ mBound
 false
 ;
 bool
-mIsPBuffer
-=
-false
-;
-bool
 mIsDoubleBuffered
-=
-false
-;
-bool
-mCanBindToTexture
 =
 false
 ;

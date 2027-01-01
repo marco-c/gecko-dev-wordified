@@ -884,11 +884,6 @@ mDisplays
 VRDisplayCapabilityFlags
 mRuntimeCapabilities
 ;
-bool
-mDisplaysInitialized
-=
-false
-;
 nsTArray
 <
 uint64_t

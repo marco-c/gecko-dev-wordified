@@ -274,17 +274,6 @@ aHandledResult
 )
 >
 ;
-struct
-InputBlockCallbackInfo
-{
-nsEventStatus
-mEagerStatus
-;
-InputBlockCallback
-mCallback
-;
-}
-;
 class
 InputQueueIterator
 {

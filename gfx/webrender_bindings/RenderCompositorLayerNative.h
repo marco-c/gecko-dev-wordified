@@ -791,12 +791,6 @@ NativeLayer
 >
 mAddedLayers
 ;
-gfx
-:
-:
-IntRect
-mVisibleBounds
-;
 std
 :
 :

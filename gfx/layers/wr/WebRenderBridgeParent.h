@@ -3454,9 +3454,6 @@ mSharedSurfaceIds
 TimeDuration
 mVsyncRate
 ;
-TimeStamp
-mPreviousFrameTimeStamp
-;
 std
 :
 :

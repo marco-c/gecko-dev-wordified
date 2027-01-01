@@ -901,12 +901,6 @@ mDrawnPixelCount
 =
 0
 ;
-gfx
-:
-:
-IntRect
-mVisibleBounds
-;
 std
 :
 :
