@@ -12532,8 +12532,6 @@ ICONDATA_FLAGS_RICH
 ASC
 width
 DESC
-root
-ASC
 i
 .
 id

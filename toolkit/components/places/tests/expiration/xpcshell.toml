@@ -52,13 +52,6 @@ js
 ]
 [
 "
-test_expire_shadowed_favicon_relations
-.
-js
-"
-]
-[
-"
 test_idle_daily
 .
 js
