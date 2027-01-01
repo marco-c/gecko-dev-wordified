@@ -187,6 +187,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 ;
 /
@@ -716,6 +718,10 @@ dom
 :
 ContentParentId
 mContentId
+;
+const
+GeckoChildID
+mChildID
 ;
 HostWebGLContext
 *

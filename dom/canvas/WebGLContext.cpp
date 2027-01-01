@@ -8736,9 +8736,7 @@ mHost
 mOwner
 -
 >
-OtherChildID
-(
-)
+mChildID
 ;
 mRemoteTextureOwner
 =
@@ -9570,9 +9568,7 @@ mHost
 mOwner
 -
 >
-OtherChildID
-(
-)
+mChildID
 ;
 mRemoteTextureOwner
 =

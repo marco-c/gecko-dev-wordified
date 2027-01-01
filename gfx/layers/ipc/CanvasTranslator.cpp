@@ -546,6 +546,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 uint32_t
 aManagerId
 )
@@ -566,6 +568,10 @@ gfx_canvas_remote_max_spin_count
 mContentId
 (
 aContentId
+)
+mChildID
+(
+aChildID
 )
 mManagerId
 (
@@ -965,12 +971,6 @@ aWebglTextureType
 mBackendType
 =
 aBackendType
-;
-mOtherChildID
-=
-OtherChildID
-(
-)
 ;
 mHeaderShmem
 =
@@ -9237,7 +9237,7 @@ mRemoteTextureOwner
 new
 RemoteTextureOwnerClient
 (
-mOtherChildID
+mChildID
 )
 ;
 }

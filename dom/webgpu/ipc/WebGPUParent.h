@@ -332,7 +332,6 @@ override
 )
 public
 :
-explicit
 WebGPUParent
 (
 const
@@ -342,6 +341,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 ;
 void
@@ -1051,6 +1052,10 @@ dom
 :
 ContentParentId
 mContentId
+;
+const
+GeckoChildID
+mChildID
 ;
 private
 :

@@ -174,6 +174,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 ;
 static
@@ -203,6 +205,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 ;
 void
@@ -407,6 +411,10 @@ dom
 :
 ContentParentId
 mContentId
+;
+const
+GeckoChildID
+mChildID
 ;
 uint32_t
 mId

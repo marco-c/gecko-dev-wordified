@@ -210,7 +210,6 @@ instances
 *
 /
 [
-NeedsOtherPid
 ParentProc
 =
 compositor

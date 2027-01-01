@@ -331,6 +331,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 uint32_t
 aManagerId
 )
@@ -3298,6 +3300,10 @@ dom
 ContentParentId
 mContentId
 ;
+const
+GeckoChildID
+mChildID
+;
 uint32_t
 mManagerId
 ;
@@ -3335,11 +3341,6 @@ BackendType
 :
 :
 NONE
-;
-GeckoChildID
-mOtherChildID
-=
-kInvalidGeckoChildID
 ;
 struct
 TextureInfo

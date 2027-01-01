@@ -279,6 +279,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 {
 MOZ_ASSERT
@@ -332,6 +334,7 @@ CanvasManagerParent
 (
 aSharedSurfacesHolder
 aContentId
+aChildID
 )
 ;
 owningThread
@@ -761,6 +764,8 @@ dom
 ContentParentId
 &
 aContentId
+GeckoChildID
+aChildID
 )
 :
 mSharedSurfacesHolder
@@ -770,6 +775,10 @@ aSharedSurfacesHolder
 mContentId
 (
 aContentId
+)
+mChildID
+(
+aChildID
 )
 {
 }
@@ -847,14 +856,10 @@ mContentId
 i
 -
 >
-OtherChildIDMaybeInvalid
-(
-)
+mChildID
 =
 =
-OtherChildIDMaybeInvalid
-(
-)
+mChildID
 )
 ;
 }
@@ -978,6 +983,7 @@ WebGLParent
 (
 mSharedSurfacesHolder
 mContentId
+mChildID
 )
 ;
 }
@@ -1138,6 +1144,7 @@ WebGPUParent
 >
 (
 mContentId
+mChildID
 )
 ;
 }
@@ -1280,6 +1287,7 @@ CanvasTranslator
 (
 mSharedSurfacesHolder
 mContentId
+mChildID
 mId
 )
 ;

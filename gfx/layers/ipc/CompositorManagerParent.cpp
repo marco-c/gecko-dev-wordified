@@ -2690,6 +2690,9 @@ aEndpoint
 )
 mSharedSurfacesHolder
 mContentId
+OtherChildID
+(
+)
 )
 ;
 mRemoteTextureTxnScheduler
