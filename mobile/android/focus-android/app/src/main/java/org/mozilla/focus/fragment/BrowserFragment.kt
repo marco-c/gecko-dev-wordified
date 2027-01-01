@@ -4441,6 +4441,9 @@ tabsPopup
 dismiss
 (
 )
+tabsPopup
+=
+null
 trackingProtectionPanel
 ?
 .

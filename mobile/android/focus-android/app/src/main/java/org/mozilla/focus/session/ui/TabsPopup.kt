@@ -422,6 +422,14 @@ dismiss
 (
 )
 {
+if
+(
+!
+isShowing
+)
+{
+return
+}
 super
 .
 dismiss
