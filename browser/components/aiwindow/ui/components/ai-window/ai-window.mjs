@@ -14320,10 +14320,10 @@ smartbar
 setAttribute
 (
 "
-popover
+role
 "
 "
-manual
+group
 "
 )
 ;
