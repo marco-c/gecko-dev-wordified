@@ -3517,7 +3517,7 @@ name
 mozac_feature_prompts_edit_credit_card_expiry_month
 "
 >
-Expiration
+Expiry
 Date
 Month
 <
@@ -3642,7 +3642,7 @@ name
 mozac_feature_prompts_edit_credit_card_expiry_year
 "
 >
-Expiration
+Expiry
 Date
 Year
 <
