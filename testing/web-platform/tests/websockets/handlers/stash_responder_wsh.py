@@ -311,14 +311,6 @@ scheme
 "
 :
               
-if
-request
-.
-is_https
-(
-)
-:
-                  
 stash
 .
 take
@@ -330,6 +322,14 @@ path
 =
 path
 )
+              
+if
+request
+.
+is_https
+(
+)
+:
                   
 stash
 .
