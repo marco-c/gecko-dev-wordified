@@ -17247,6 +17247,17 @@ child
 as_mut
 (
 )
+&
+&
+leaf
+.
+canonical_value
+(
+)
+.
+is_some
+(
+)
 {
 value_or_stop
 !
