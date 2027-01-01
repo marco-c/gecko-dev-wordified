@@ -1691,6 +1691,8 @@ on
 promo
 -
 success
+-
+1
 =
 .
 heading
@@ -1712,6 +1714,7 @@ short
 -
 name
 }
+.
 .
 message
 =

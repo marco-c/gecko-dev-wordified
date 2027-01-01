@@ -3924,6 +3924,8 @@ on
 promo
 -
 success
+-
+1
 "
 dismissable
 message
