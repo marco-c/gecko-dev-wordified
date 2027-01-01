@@ -5396,6 +5396,11 @@ HardcodedSpacingUsage
 active
 :
 true
+HardcodedSizeUsage
+:
+active
+:
+true
 AcornThemeUsage
 :
 active
