@@ -520,6 +520,13 @@ js
 ]
 [
 "
+browser_syncedtabs_entrypoints
+.
+js
+"
+]
+[
+"
 browser_syncedtabs_sidebar
 .
 js
