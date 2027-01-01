@@ -1275,8 +1275,11 @@ RegisterFrameCaptureListener
 FrameCaptureListener
 *
 aListener
-bool
-aReturnPlaceholderData
+CanvasUtils
+:
+:
+ImageExtraction
+aExtraction
 )
 ;
 /
