@@ -677,7 +677,7 @@ rv
 permissionManager
 -
 >
-TestPermissionFromPrincipal
+TestExactPermissionFromPrincipal
 (
 aPrincipal
 PERMISSION_CANVAS_EXTRACT_DATA

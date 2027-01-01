@@ -6521,6 +6521,9 @@ BLOCK
 canvas
 :
 {
+exactHostMatch
+:
+true
 get
 disabled
 (
