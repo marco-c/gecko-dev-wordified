@@ -672,14 +672,6 @@ aEndOffset
 )
 ;
 }
-nsresult
-SetEndAfter
-(
-nsIContent
-*
-aEndContainer
-)
-;
 void
 SetStartAndEnd
 (
