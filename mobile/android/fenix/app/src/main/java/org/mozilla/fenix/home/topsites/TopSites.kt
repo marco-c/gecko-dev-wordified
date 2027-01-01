@@ -1515,9 +1515,6 @@ topSites
 size
 <
 collapsedCount
-scrollable
-=
-false
 menuItems
 =
 {
