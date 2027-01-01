@@ -1100,7 +1100,7 @@ obs
 .
 notifyObservers
 (
-null
+window
 "
 firefoxview
 -
@@ -1173,7 +1173,7 @@ obs
 .
 notifyObservers
 (
-null
+window
 "
 firefoxview
 -
