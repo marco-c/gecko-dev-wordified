@@ -3751,9 +3751,6 @@ RandomizePixels
 nsICookieJarSettings
 *
 aCookieJarSettings
-nsIPrincipal
-*
-aPrincipal
 uint8_t
 *
 aData
@@ -3878,9 +3875,6 @@ RandomizeElements
 nsICookieJarSettings
 *
 aCookieJarSettings
-nsIPrincipal
-*
-aPrincipal
 uint8_t
 *
 aData

@@ -13531,9 +13531,6 @@ RandomizePixels
 nsICookieJarSettings
 *
 aCookieJarSettings
-nsIPrincipal
-*
-aPrincipal
 uint8_t
 *
 aData
@@ -13626,7 +13623,6 @@ return
 RandomizeElements
 (
 aCookieJarSettings
-aPrincipal
 aData
 aSize
 bytesPerPixel
@@ -13648,9 +13644,6 @@ RandomizeElements
 nsICookieJarSettings
 *
 aCookieJarSettings
-nsIPrincipal
-*
-aPrincipal
 uint8_t
 *
 aData
