@@ -153,12 +153,10 @@ WEBSITE_TITLE_PAGE
 )
 ;
 await
-waitForAttribute
+TestUtils
+.
+waitForCondition
 (
-tab
-"
-label
-"
 (
 )
 =
