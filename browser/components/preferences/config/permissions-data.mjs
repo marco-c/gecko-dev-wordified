@@ -1256,6 +1256,16 @@ id
 "
 notificationSettingsButton
 "
+visible
+:
+(
+)
+=
+>
+!
+lazy
+.
+notificationsSectionEnabled
 onUserClick
 :
 (
