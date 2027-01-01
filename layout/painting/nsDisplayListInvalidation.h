@@ -751,11 +751,6 @@ mUserSpaceOffset
 nsPoint
 mFrameOffsetToReferenceFrame
 ;
-bool
-mHandleOpacity
-=
-false
-;
 }
 ;
 class

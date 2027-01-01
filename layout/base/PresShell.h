@@ -18168,9 +18168,6 @@ WidgetEvent
 *
 mEvent
 ;
-TimeStamp
-mHandlingStartTime
-;
 }
 ;
 /

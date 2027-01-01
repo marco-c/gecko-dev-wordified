@@ -32622,11 +32622,6 @@ override
 protected
 :
 bool
-mForceDispatchToContentRegion
-{
-}
-;
-bool
 mShouldFlatten
 ;
 nsSubDocumentFrame
