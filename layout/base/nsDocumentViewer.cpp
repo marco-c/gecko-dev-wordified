@@ -2304,9 +2304,6 @@ LayoutDeviceIntRect
 mBounds
 ;
 int16_t
-mNumURLStarts
-;
-int16_t
 mDestroyBlockedCount
 ;
 unsigned
@@ -2316,11 +2313,6 @@ mStopped
 ;
 unsigned
 mLoaded
-:
-1
-;
-unsigned
-mDeferredWindowClose
 :
 1
 ;
@@ -2383,9 +2375,6 @@ RefPtr
 nsPrintJob
 >
 mPrintJob
-;
-bool
-mInitializedForPrintPreview
 ;
 bool
 mHidden
@@ -2694,10 +2683,6 @@ mLoaded
 =
 false
 ;
-mDeferredWindowClose
-=
-false
-;
 mClosingWhilePrinting
 =
 false
@@ -2808,10 +2793,6 @@ mParentWidget
 (
 nullptr
 )
-mNumURLStarts
-(
-0
-)
 mDestroyBlockedCount
 (
 0
@@ -2821,10 +2802,6 @@ mStopped
 false
 )
 mLoaded
-(
-false
-)
-mDeferredWindowClose
 (
 false
 )
@@ -2845,10 +2822,6 @@ mClosingWhilePrinting
 false
 )
 mCloseWindowAfterPrint
-(
-false
-)
-mInitializedForPrintPreview
 (
 false
 )

@@ -1490,10 +1490,6 @@ mNonBorderChildCount
 =
 0
 ;
-mNonBlankChildCount
-=
-0
-;
 mDragger
 =
 nullptr
@@ -2484,10 +2480,6 @@ mChildCount
 +
 ;
 }
-mNonBlankChildCount
-=
-mChildCount
-;
 /
 /
 add

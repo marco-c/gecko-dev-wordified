@@ -1034,9 +1034,6 @@ int32_t
 mNonBorderChildCount
 ;
 int32_t
-mNonBlankChildCount
-;
-int32_t
 mEdgeVisibility
 ;
 nsFrameborder
