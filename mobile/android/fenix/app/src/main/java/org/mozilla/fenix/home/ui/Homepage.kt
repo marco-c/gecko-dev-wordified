@@ -2234,12 +2234,6 @@ interactor
 :
 :
 onSportsWidgetShown
-onOnboardingShown
-=
-interactor
-:
-:
-onSportsWidgetOnboardingShown
 onGetStartedClicked
 =
 interactor

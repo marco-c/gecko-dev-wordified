@@ -309,6 +309,9 @@ async
 =
 >
 {
+const
+tab
+=
 await
 createAITabFromAllTabs
 (
@@ -317,9 +320,7 @@ createAITabFromAllTabs
 await
 assertAITabCreatedFrom
 (
-page
-.
-win
+tab
 gUrlsNewestFirst
 .
 slice
@@ -382,6 +383,9 @@ gBrowser
 smartPageUrl
 )
 ;
+const
+tab
+=
 await
 createAITabFromAllTabs
 (
@@ -390,9 +394,7 @@ createAITabFromAllTabs
 await
 assertAITabCreatedFrom
 (
-page
-.
-win
+tab
 [
 smartPageUrl
 .

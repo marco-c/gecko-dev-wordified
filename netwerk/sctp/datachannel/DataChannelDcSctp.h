@@ -64,11 +64,6 @@ define
 NETWERK_SCTP_DATACHANNEL_DATACHANNELDCSCTP_H_
 #
 include
-<
-map
->
-#
-include
 "
 DataChannel
 .
@@ -1223,6 +1218,15 @@ unique_ptr
 DcSctpSocketInterface
 >
 mDcSctp
+;
+std
+:
+:
+set
+<
+uint16_t
+>
+mStreamsAwaitingAck
 ;
 /
 /

@@ -9835,13 +9835,6 @@ AddStateBits
 NS_FRAME_IS_OVERFLOW_CONTAINER
 )
 ;
-childNIF
--
->
-MarkSubtreeDirty
-(
-)
-;
 if
 (
 parent
@@ -10793,13 +10786,6 @@ overflowContainers
 RemoveFrame
 (
 f
-)
-;
-f
--
->
-MarkSubtreeDirty
-(
 )
 ;
 moveToEOC

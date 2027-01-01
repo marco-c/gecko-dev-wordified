@@ -311,9 +311,9 @@ label
 string_id
 :
 "
-mr2022
--
 onboarding
+-
+multistage
 -
 import
 -
@@ -322,10 +322,6 @@ primary
 button
 -
 label
--
-no
--
-attribution
 "
 }
 action
