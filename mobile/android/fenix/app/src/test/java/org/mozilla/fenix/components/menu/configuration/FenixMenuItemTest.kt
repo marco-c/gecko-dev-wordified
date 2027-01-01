@@ -503,6 +503,16 @@ forward
 "
 FenixMenuItem
 .
+Home
+:
+:
+class
+to
+"
+home
+"
+FenixMenuItem
+.
 Share
 :
 :
