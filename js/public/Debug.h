@@ -1493,7 +1493,7 @@ const
 uint32_t
 VERSION
 =
-4
+6
 ;
 /
 /
@@ -2288,7 +2288,7 @@ works
 as
 long
 as
-0xf
+0x1
 is
 not
 a
@@ -2303,7 +2303,7 @@ const
 uint8_t
 GETTER_SETTER_MAGIC
 =
-0x0f
+0x01
 ;
 enum
 class
