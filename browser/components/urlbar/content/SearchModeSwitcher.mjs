@@ -4588,6 +4588,15 @@ searchMode
 if
 (
 !
+this
+.
+#
+button
+.
+isConnected
+|
+|
+!
 icon
 |
 |
