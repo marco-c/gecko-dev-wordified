@@ -420,6 +420,12 @@ sConnectivityManager
 null
 )
 ;
+GeckoNetworkManager
+.
+destroy
+(
+)
+;
 }
 private
 static
