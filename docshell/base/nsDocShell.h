@@ -9247,11 +9247,6 @@ mEODForCurrentDocument
 1
 ;
 bool
-mURIResultedInDocument
-:
-1
-;
-bool
 mIsBeingDestroyed
 :
 1
