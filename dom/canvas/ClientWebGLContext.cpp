@@ -22018,11 +22018,17 @@ nsContentUtils
 GetCurrentJSContext
 (
 )
+CanvasUtils
+:
+:
+GetExtractionCallerPrincipal
+(
 aCanvasElement
 -
 >
 NodePrincipal
 (
+)
 )
 )
 ;
@@ -22045,6 +22051,11 @@ nsContentUtils
 GetCurrentJSContext
 (
 )
+CanvasUtils
+:
+:
+GetExtractionCallerPrincipal
+(
 aOffscreenCanvas
 -
 >
@@ -22065,6 +22076,7 @@ PrincipalOrNull
 )
 :
 nullptr
+)
 )
 ;
 }

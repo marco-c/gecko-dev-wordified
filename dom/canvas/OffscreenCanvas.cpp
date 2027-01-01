@@ -3240,6 +3240,11 @@ nsContentUtils
 GetCurrentJSContext
 (
 )
+CanvasUtils
+:
+:
+GetExtractionCallerPrincipal
+(
 mCurrentContext
 ?
 mCurrentContext
@@ -3250,6 +3255,7 @@ PrincipalOrNull
 )
 :
 nullptr
+)
 )
 ;
 if
@@ -3529,6 +3535,11 @@ ImageExtractionResult
 (
 this
 aCx
+CanvasUtils
+:
+:
+GetExtractionCallerPrincipal
+(
 mCurrentContext
 ?
 mCurrentContext
@@ -3539,6 +3550,7 @@ PrincipalOrNull
 )
 :
 nullptr
+)
 )
 ;
 if
