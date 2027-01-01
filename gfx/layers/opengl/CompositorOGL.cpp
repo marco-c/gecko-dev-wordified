@@ -1747,10 +1747,6 @@ mGLContext
 =
 nullptr
 ;
-mNativeLayersReferenceRT
-=
-nullptr
-;
 mFullWindowRenderTarget
 =
 nullptr
@@ -1759,10 +1755,6 @@ return
 ;
 }
 mProgramsHolder
-=
-nullptr
-;
-mNativeLayersReferenceRT
 =
 nullptr
 ;
@@ -9640,10 +9632,6 @@ target
 #
 endif
 mFrameInProgress
-=
-false
-;
-mShouldInvalidateWindow
 =
 false
 ;

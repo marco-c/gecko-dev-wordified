@@ -1257,9 +1257,6 @@ mCompositables
 bool
 mIsInTransaction
 ;
-bool
-mIsInClearCachedResources
-;
 wr
 :
 :
