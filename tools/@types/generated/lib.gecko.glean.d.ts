@@ -7442,6 +7442,10 @@ chat_id
 ?
 :
 string
+error_type
+?
+:
+string
 length
 ?
 :
@@ -7458,6 +7462,10 @@ message_seq
 string
 |
 number
+outcome
+?
+:
+string
 time
 ?
 :
