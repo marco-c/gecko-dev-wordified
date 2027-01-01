@@ -2957,6 +2957,10 @@ MOZ_ASSERT
 frameCountComplete
 )
 ;
++
++
+i
+;
 }
 }
 if
