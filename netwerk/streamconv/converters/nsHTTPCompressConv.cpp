@@ -4422,7 +4422,7 @@ mZstd
 >
 mOutBuffer
 =
-MakeUniqueFallible
+MakeUniqueForOverwriteFallible
 <
 uint8_t
 [
