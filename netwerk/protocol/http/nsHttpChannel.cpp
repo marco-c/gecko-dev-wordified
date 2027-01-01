@@ -45431,10 +45431,6 @@ mListener
 =
 tee
 ;
-mWritingToCache
-=
-true
-;
 /
 /
 If
@@ -73807,10 +73803,6 @@ CloseCacheEntry
 !
 aContentComplete
 )
-;
-mWritingToCache
-=
-false
 ;
 if
 (

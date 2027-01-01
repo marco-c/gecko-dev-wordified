@@ -7269,10 +7269,6 @@ Transaction
 (
 )
 ;
-mOutputConnId
-=
-aId
-;
 mAddrFamily
 =
 addr

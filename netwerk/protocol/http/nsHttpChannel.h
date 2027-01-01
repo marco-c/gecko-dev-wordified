@@ -6820,11 +6820,6 @@ false
 }
 ;
 bool
-mWritingToCache
-=
-false
-;
-bool
 mWaitingForProxy
 =
 false

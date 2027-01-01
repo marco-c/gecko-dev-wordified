@@ -2545,12 +2545,6 @@ HappyEyeballsTransaction
 >
 mOutputTrans
 ;
-uint64_t
-mOutputConnId
-{
-0
-}
-;
 uint16_t
 mAddrFamily
 {
