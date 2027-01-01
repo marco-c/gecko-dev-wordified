@@ -3533,7 +3533,7 @@ Link
 ElementState
 :
 :
-UNVISITED
+VISITED_OR_UNVISITED
 Self
 :
 :
@@ -3723,7 +3723,7 @@ Visited
 ElementState
 :
 :
-VISITED
+VISITED_OR_UNVISITED
 Self
 :
 :
