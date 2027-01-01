@@ -70,6 +70,13 @@ js
 ]
 [
 "
+browser_telemetry_chat_tokens
+.
+js
+"
+]
+[
+"
 browser_telemetry_memories
 .
 js

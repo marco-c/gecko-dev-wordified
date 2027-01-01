@@ -41,6 +41,13 @@ js
 ]
 [
 "
+browser_run_search_token_telemetry
+.
+js
+"
+]
+[
+"
 browser_smartwindow_run_search
 .
 js

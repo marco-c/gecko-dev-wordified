@@ -554,9 +554,9 @@ Assert
 .
 ok
 (
-Chat
+conversation
 .
-lastUsage
+turnUsage
 "
 Usage
 should
@@ -571,9 +571,9 @@ Assert
 .
 equal
 (
-Chat
+conversation
 .
-lastUsage
+turnUsage
 .
 prompt_tokens
 10
@@ -589,9 +589,9 @@ Assert
 .
 equal
 (
-Chat
+conversation
 .
-lastUsage
+turnUsage
 .
 completion_tokens
 5
@@ -607,9 +607,9 @@ Assert
 .
 equal
 (
-Chat
+conversation
 .
-lastUsage
+turnUsage
 .
 total_tokens
 15
