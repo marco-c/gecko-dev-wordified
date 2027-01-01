@@ -3683,12 +3683,10 @@ string
 if
 value_2
 >
-=
 59
 or
 value_3
 >
-=
 59
 :
             
