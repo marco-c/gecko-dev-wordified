@@ -2742,10 +2742,10 @@ allocKind
 )
 )
 ;
-Label
+NearLabel
 fallback
 ;
-Label
+NearLabel
 success
 ;
 /
@@ -5463,7 +5463,7 @@ Register
 site
 )
 {
-Label
+NearLabel
 done
 ;
 add32
@@ -10295,7 +10295,7 @@ op
 )
 )
 {
-Label
+NearLabel
 done
 ;
 jump
@@ -10784,7 +10784,7 @@ length
 setNotEqualResult
 )
 ;
-Label
+NearLabel
 compareChars
 ;
 Label
@@ -21627,7 +21627,7 @@ Label
 fail
 )
 {
-Label
+NearLabel
 found
 done
 notAtomRef
@@ -43241,7 +43241,7 @@ Assembler
 NonZero
 )
 ;
-Label
+NearLabel
 done
 ;
 Label
@@ -70475,8 +70475,10 @@ MagicValue
 JS_NO_ITER_VALUE
 )
 .
-Label
+NearLabel
 iterDone
+;
+Label
 restart
 ;
 bind
@@ -70955,6 +70957,8 @@ deletions
 )
 Label
 clearDeletedLoopStart
+;
+NearLabel
 clearDeletedLoopEnd
 ;
 branchTest32
@@ -71767,10 +71771,12 @@ non
 -
 packed
 .
-Label
+NearLabel
 noHoles
-loop
 done
+;
+Label
+loop
 ;
 branch32
 (

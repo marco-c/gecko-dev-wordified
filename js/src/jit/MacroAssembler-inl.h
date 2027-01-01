@@ -5673,7 +5673,7 @@ label
 return
 ;
 }
-Label
+NearLabel
 isClass
 ;
 branchPtr
@@ -7962,7 +7962,7 @@ Label
 failure
 )
 {
-Label
+NearLabel
 isDouble
 done
 ;
