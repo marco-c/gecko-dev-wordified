@@ -13875,12 +13875,6 @@ triggerNode
 ;
 this
 .
-updateToolbarButton
-(
-)
-;
-this
-.
 dismissSidebarBadge
 (
 commandID
@@ -14296,6 +14290,12 @@ _state
 command
 =
 commandID
+;
+this
+.
+updateToolbarButton
+(
+)
 ;
 let
 {
