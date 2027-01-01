@@ -54,7 +54,7 @@ MPL
 /
 .
 import
-ipaddr
+ipaddress
 import
 socket
 import
@@ -2799,9 +2799,9 @@ attr_type
         
 ip_address
 =
-ipaddr
+ipaddress
 .
-IPAddress
+ip_address
 (
 addr_port
 .
@@ -2947,9 +2947,14 @@ self
 __v4addr_fmt
 )
         
-addr_ctor
+port
 =
-IPv4Address
+self
+.
+get_xport
+(
+xport
+)
         
 if
 family
@@ -2957,6 +2962,15 @@ family
 =
 STUN_IPV6
 :
+            
+#
+Unpack
+again
+to
+get
+the
+full
+address
             
 padding
 family
@@ -2972,10 +2986,6 @@ self
 .
 __v6addr_fmt
 )
-            
-addr_ctor
-=
-IPv6Address
         
 elif
 family
@@ -3001,20 +3011,8 @@ family
 )
 )
         
-return
-addr_ctor
-(
-            
-"
-UDP
-"
-            
-str
-(
-ipaddr
-.
-IPAddress
-(
+addr
+=
 self
 .
 get_xaddr
@@ -3022,16 +3020,51 @@ get_xaddr
 xaddr
 family
 )
-)
-)
+        
+if
+family
+=
+=
+STUN_IPV6
+:
             
-self
-.
-get_xport
+return
+IPv6Address
 (
-xport
+"
+UDP
+"
+str
+(
+ipaddress
+.
+IPv6Address
+(
+addr
+)
+)
+port
 )
         
+else
+:
+            
+return
+IPv4Address
+(
+"
+UDP
+"
+str
+(
+ipaddress
+.
+IPv4Address
+(
+addr
+)
+)
+port
 )
     
 def
@@ -3380,9 +3413,9 @@ port
         
 address
 =
-ipaddr
+ipaddress
 .
-IPAddress
+ip_address
 (
 host
 )
