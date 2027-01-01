@@ -3929,12 +3929,6 @@ std
 string
 mFingerprint
 ;
-std
-:
-:
-string
-mRemoteFingerprint
-;
 /
 /
 identity

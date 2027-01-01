@@ -10601,11 +10601,6 @@ mRemoteMaxMessageSize
 =
 0
 ;
-bool
-mRemoteMMSSet
-=
-false
-;
 }
 ;
 }
