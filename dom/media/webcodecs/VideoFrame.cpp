@@ -10886,7 +10886,7 @@ nsRFPService
 :
 IsWebCodecsRFPTargetEnabled
 (
-aCx
+aObj
 )
 ;
 }

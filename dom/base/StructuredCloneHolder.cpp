@@ -7229,6 +7229,7 @@ VideoFrame
 PrefEnabled
 (
 aCx
+global
 )
 &
 &
@@ -8157,6 +8158,13 @@ VideoFrame
 PrefEnabled
 (
 aCx
+JS
+:
+:
+CurrentGlobalOrNull
+(
+aCx
+)
 )
 )
 {
@@ -9445,6 +9453,7 @@ VideoFrame
 PrefEnabled
 (
 aCx
+global
 )
 &
 &
@@ -10452,6 +10461,13 @@ VideoFrame
 PrefEnabled
 (
 aCx
+JS
+:
+:
+CurrentGlobalOrNull
+(
+aCx
+)
 )
 )
 {
@@ -11998,6 +12014,13 @@ VideoFrame
 PrefEnabled
 (
 aCx
+JS
+:
+:
+CurrentGlobalOrNull
+(
+aCx
+)
 )
 )
 {

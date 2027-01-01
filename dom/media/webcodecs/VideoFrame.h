@@ -545,8 +545,6 @@ aCx
 JSObject
 *
 aObj
-=
-nullptr
 )
 ;
 static

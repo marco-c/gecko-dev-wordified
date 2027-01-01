@@ -84,6 +84,17 @@ MOCHITEST_MANIFESTS
 test
 /
 mochitest
+-
+rfp
+-
+exemption
+.
+toml
+"
+"
+test
+/
+mochitest
 .
 toml
 "

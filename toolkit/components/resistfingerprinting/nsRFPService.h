@@ -4662,9 +4662,9 @@ static
 bool
 IsWebCodecsRFPTargetEnabled
 (
-JSContext
+JSObject
 *
-aCx
+aObj
 )
 ;
 static
