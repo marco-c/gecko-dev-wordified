@@ -4337,9 +4337,9 @@ IPCResult
 RecvShowCanvasPermissionPrompt
 (
 const
-nsCString
+uint64_t
 &
-aOrigin
+aInnerWindowId
 const
 bool
 &
