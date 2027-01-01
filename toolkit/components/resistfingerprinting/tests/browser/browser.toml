@@ -124,6 +124,13 @@ js
 ]
 [
 "
+browser_canvas_readback_paths
+.
+js
+"
+]
+[
+"
 browser_dpr_media_queries
 .
 js

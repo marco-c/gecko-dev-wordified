@@ -519,6 +519,7 @@ IntSize
 aOutImageSize
 )
 ;
+virtual
 nsICookieJarSettings
 *
 GetCookieJarSettings

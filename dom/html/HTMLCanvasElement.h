@@ -1754,6 +1754,14 @@ GetWidthHeight
 )
 override
 ;
+nsICookieJarSettings
+*
+GetCookieJarSettings
+(
+)
+const
+override
+;
 virtual
 already_AddRefed
 <
