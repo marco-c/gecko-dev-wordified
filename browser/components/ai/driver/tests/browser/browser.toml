@@ -57,3 +57,10 @@ browser_aidriver_pageextractor
 js
 "
 ]
+[
+"
+browser_aidriver_profiler
+.
+js
+"
+]
