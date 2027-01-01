@@ -3061,10 +3061,6 @@ name_
 =
 name
 ;
-nameForAnonymousClass_
-=
-nameForAnonymousClass
-;
 hasNameOnStack_
 =
 hasNameOnStack
@@ -3198,10 +3194,6 @@ HERITAGE
 name_
 =
 name
-;
-nameForAnonymousClass_
-=
-nameForAnonymousClass
 ;
 hasNameOnStack_
 =

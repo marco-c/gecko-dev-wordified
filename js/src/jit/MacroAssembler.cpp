@@ -10801,9 +10801,6 @@ compareChars
 :
 fail
 ;
-Label
-forwardedPtrEqual
-;
 tryFastAtomize
 (
 input
@@ -32553,9 +32550,6 @@ the
 double
 case
 .
-Label
-handleStringIndex
-;
 if
 (
 handleStrings

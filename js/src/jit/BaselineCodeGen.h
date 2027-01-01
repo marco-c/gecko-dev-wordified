@@ -2967,9 +2967,6 @@ DebugTrapEntryVector
 debugTrapEntries_
 ;
 CodeOffset
-profilerPushToggleOffset_
-;
-CodeOffset
 debugModeOSREpilogueOffset_
 ;
 BaselinePerfSpewer

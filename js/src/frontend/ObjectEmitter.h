@@ -7989,9 +7989,6 @@ endif
 TaggedParserAtomIndex
 name_
 ;
-TaggedParserAtomIndex
-nameForAnonymousClass_
-;
 bool
 hasNameOnStack_
 =

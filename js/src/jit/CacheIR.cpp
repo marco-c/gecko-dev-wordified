@@ -104529,9 +104529,6 @@ guardStringToNumber
 stringId
 )
 ;
-Int32OperandId
-truncatedId
-;
 switch
 (
 op_
