@@ -30631,14 +30631,6 @@ trackQuota
 &
 !
 aForGroup
-&
-&
-StaticPrefs
-:
-:
-dom_quotaManager_loadQuotaFromSecondaryCache
-(
-)
 )
 {
 const
