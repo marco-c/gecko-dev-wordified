@@ -964,7 +964,7 @@ tab1
 .
 title
 )
-verifyTheCloseOtherTabsButtonIsDisplayed
+verifyTheCloseOtherTabsButtonIsNotDisplayed
 (
 )
 }
@@ -991,6 +991,9 @@ verifyNumberOfTabsOpened
 .
 openTabsTray
 {
+verifyTheCloseOtherTabsButtonIsDisplayed
+(
+)
 }
 .
 clickTheAddNewTabButton
