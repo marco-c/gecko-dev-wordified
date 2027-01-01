@@ -450,14 +450,6 @@ TextTrackCueList
 ownerWindow
 )
 ;
-mCuePos
-=
-0
-;
-mDirty
-=
-false
-;
 }
 JSObject
 *
