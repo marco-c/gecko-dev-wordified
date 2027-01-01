@@ -5754,7 +5754,13 @@ Difference
 const
 {
 return
+static_cast
+<
+int64_t
+>
+(
 mAddedEndOffset
+)
 -
 mRemovedEndOffset
 ;
