@@ -23359,6 +23359,12 @@ GetServoRestyleRoot
 this
 )
 ;
+MOZ_DIAGNOSTIC_ASSERT
+(
+!
+mPrimaryFrame
+)
+;
 }
 UniquePtr
 <
