@@ -966,7 +966,7 @@ return
 ;
 }
 const
-isAllowed
+isSmartWindow
 =
 await
 this
@@ -976,7 +976,7 @@ sendQuery
 "
 SmartFormFill
 :
-IsAllowed
+IsSmartWindow
 "
 )
 .
@@ -1006,11 +1006,9 @@ Could
 not
 determine
 if
+in
 Smart
-Form
-Fill
-is
-allowed
+Window
 "
 error
 )
@@ -1025,7 +1023,7 @@ false
 if
 (
 !
-isAllowed
+isSmartWindow
 |
 |
 this
