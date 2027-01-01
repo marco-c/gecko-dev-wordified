@@ -2724,6 +2724,12 @@ aNotify
 {
 if
 (
+aNamespaceID
+=
+=
+kNameSpaceID_None
+&
+&
 IsEventAttributeName
 (
 aName
