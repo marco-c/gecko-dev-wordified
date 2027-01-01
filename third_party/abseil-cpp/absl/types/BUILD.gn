@@ -396,9 +396,6 @@ meta
 type_traits
 "
 ]
-check_includes_strict
-=
-CHECK_INCLUDES_STRICT_PUBLIC_INCLUDES_PRIVATE
 }
 absl_test
 (
@@ -692,9 +689,6 @@ meta
 type_traits
 "
 ]
-check_includes_strict
-=
-CHECK_INCLUDES_STRICT_PUBLIC_INCLUDES_PRIVATE
 }
 #
 any_span_test

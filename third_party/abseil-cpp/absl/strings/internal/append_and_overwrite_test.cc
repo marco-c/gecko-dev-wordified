@@ -347,10 +347,6 @@ expected
 EXPECT_EQ
 (
 s
-.
-c_str
-(
-)
 [
 s
 .

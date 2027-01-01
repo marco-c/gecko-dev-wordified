@@ -1047,15 +1047,6 @@ absl
 /
 base
 :
-errno_saver
-"
-"
-/
-/
-absl
-/
-base
-:
 log_severity
 "
 "
@@ -1090,9 +1081,7 @@ strerror
 /
 absl
 /
-container
-:
-inlined_vector
+cleanup
 "
 "
 /

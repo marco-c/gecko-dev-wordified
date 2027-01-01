@@ -318,8 +318,8 @@ binary
 Returns
 :
 2
-inline
 ABSL_ATTRIBUTE_ALWAYS_INLINE
+inline
 int
 Fls128
 (

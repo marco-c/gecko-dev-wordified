@@ -770,6 +770,7 @@ value
 =
 7
 ;
+constexpr
 auto
 *
 fn
@@ -880,6 +881,7 @@ value
 =
 7
 ;
+constexpr
 auto
 *
 fn

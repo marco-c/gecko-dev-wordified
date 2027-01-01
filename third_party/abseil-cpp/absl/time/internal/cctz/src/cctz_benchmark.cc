@@ -257,6 +257,9 @@ h
 "
 namespace
 {
+/
+/
+SKIP_ABSL_INLINE_NAMESPACE_CHECK
 namespace
 cctz
 =
@@ -2159,12 +2162,6 @@ defined
 (
 _WIN32
 )
-|
-|
-defined
-(
-_WIN64
-)
 benchmark
 :
 :
@@ -2339,12 +2336,6 @@ if
 defined
 (
 _WIN32
-)
-|
-|
-defined
-(
-_WIN64
 )
 benchmark
 :

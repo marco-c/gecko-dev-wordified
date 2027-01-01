@@ -5566,6 +5566,11 @@ static
 unsigned
 char
 successes
+[
+[
+maybe_unused
+]
+]
 ;
 }
 ;

@@ -267,7 +267,7 @@ and
 "
 libc
 :
-*
+UTC
 "
 to
 access

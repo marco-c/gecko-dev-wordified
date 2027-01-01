@@ -200,7 +200,7 @@ kSmallSourceOffset
 ;
 constexpr
 size_t
-kSmallH1
+kSmallNewOffset
 =
 25
 ;
@@ -273,7 +273,7 @@ item
 (
 h2
 kSmallSourceOffset
-kSmallH1
+kSmallNewOffset
 )
 ;
 EXPECT_EQ
@@ -296,13 +296,13 @@ EXPECT_EQ
 (
 item
 .
-h1
+new_offset
 &
 ProbedItem
 :
 :
 kMaxNewCapacity
-kSmallH1
+kSmallNewOffset
 )
 ;
 }
@@ -372,7 +372,7 @@ max
 )
 ;
 size_t
-h1
+new_offset
 =
 static_cast
 <
@@ -413,7 +413,7 @@ item
 (
 h2
 source_offset
-h1
+new_offset
 )
 ;
 EXPECT_EQ
@@ -436,13 +436,13 @@ EXPECT_EQ
 (
 item
 .
-h1
+new_offset
 &
 ProbedItem
 :
 :
 kMaxNewCapacity
-h1
+new_offset
 )
 ;
 }

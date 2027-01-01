@@ -1213,7 +1213,6 @@ SimpleDelimiter
 {
 /
 /
-const
 char
 c_
 ;
@@ -2234,7 +2233,6 @@ const
 ;
 private
 :
-const
 std
 :
 :
@@ -2516,7 +2514,6 @@ const
 ;
 private
 :
-const
 ptrdiff_t
 length_
 ;
@@ -2862,7 +2859,6 @@ private
 Delimiter
 delimiter_
 ;
-const
 int
 limit_
 ;
@@ -4842,12 +4838,13 @@ std
 :
 :
 multiset
-'
 std
 :
 :
 map
 and
+/
+/
 std
 :
 :

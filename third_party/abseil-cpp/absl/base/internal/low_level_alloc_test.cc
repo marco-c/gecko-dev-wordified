@@ -519,6 +519,11 @@ LowLevelAlloc
 static
 bool
 using_low_level_alloc
+[
+[
+maybe_unused
+]
+]
 =
 false
 ;

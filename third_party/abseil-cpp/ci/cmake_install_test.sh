@@ -392,7 +392,7 @@ DOCKER_CONTAINER
 /
 bin
 /
-bash
+sh
 -
 c
 "
@@ -544,7 +544,7 @@ DOCKER_CONTAINER
 /
 bin
 /
-bash
+sh
 -
 c
 "

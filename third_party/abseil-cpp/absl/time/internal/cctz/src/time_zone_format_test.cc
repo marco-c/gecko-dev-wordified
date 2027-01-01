@@ -24686,12 +24686,6 @@ defined
 (
 _WIN32
 )
-|
-|
-defined
-(
-_WIN64
-)
 /
 /
 Initial

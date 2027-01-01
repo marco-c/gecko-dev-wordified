@@ -344,10 +344,6 @@ optional
 absl
 :
 :
-str_format
-absl
-:
-:
 string_view
 absl
 :
@@ -577,6 +573,10 @@ no_destructor
 absl
 :
 :
+nullability
+absl
+:
+:
 string_view
 absl
 :
@@ -662,6 +662,14 @@ absl
 :
 :
 flags_marshalling
+absl
+:
+:
+flat_hash_map
+absl
+:
+:
+int128
 absl
 :
 :
@@ -963,6 +971,10 @@ flags_usage
 absl
 :
 :
+int128
+absl
+:
+:
 no_destructor
 absl
 :
@@ -1231,7 +1243,7 @@ flags_marshalling
 GTest
 :
 :
-gtest_main
+gmock_main
 )
 absl_cc_test
 (
@@ -1434,6 +1446,8 @@ GTest
 :
 :
 gmock_main
+SHARD_COUNT
+31
 )
 absl_cc_test
 (

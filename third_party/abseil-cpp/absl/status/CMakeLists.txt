@@ -619,6 +619,10 @@ core_headers
 absl
 :
 :
+preprocessor
+absl
+:
+:
 source_location
 absl
 :
@@ -632,6 +636,10 @@ absl
 :
 :
 statusor
+absl
+:
+:
+type_traits
 PUBLIC
 )
 absl_cc_test

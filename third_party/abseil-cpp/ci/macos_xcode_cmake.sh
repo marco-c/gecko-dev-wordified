@@ -447,9 +447,11 @@ GXcode
 -
 DBUILD_SHARED_LIBS
 =
+"
 {
 build_shared
 }
+"
 \
 -
 DABSL_BUILD_TESTING
@@ -459,9 +461,11 @@ ON
 -
 DCMAKE_BUILD_TYPE
 =
+"
 {
 compilation_mode
 }
+"
 \
 -
 DCMAKE_CXX_STANDARD
@@ -484,9 +488,11 @@ undefined
 -
 DABSL_BUILD_MONOLITHIC_SHARED_LIBS
 =
+"
 {
 monolithic_shared
 }
+"
 \
 -
 DABSL_GOOGLETEST_DOWNLOAD_URL

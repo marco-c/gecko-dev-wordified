@@ -269,8 +269,6 @@ EXCEPTIONS_MODE
 fno
 -
 exceptions
--
-fexceptions
 "
 fi
 source
@@ -344,9 +342,8 @@ root
 /
 cached_bazel_versions
 #
-USE_BAZEL_CACHE
-=
-1
+Bazel
+cache
 only
 works
 on
@@ -368,14 +365,10 @@ if
 [
 [
 {
-USE_BAZEL_CACHE
+KOKORO_KEYSTORE_DIR
 :
 -
-0
 }
--
-ne
-0
 ]
 ]
 ;
@@ -440,7 +433,7 @@ container
 to
 the
 #
-remote_http_cache
+remote_cache
 url
 we
 make
@@ -983,10 +976,7 @@ DOCKER_CONTAINER
 /
 bin
 /
-bash
--
--
-login
+sh
 -
 c
 "

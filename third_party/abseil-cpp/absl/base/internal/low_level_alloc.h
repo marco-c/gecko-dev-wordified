@@ -515,6 +515,10 @@ is
 not
 available
 .
+ABSL_ATTRIBUTE_SECTION
+(
+malloc_hook
+)
 static
 void
 *
@@ -523,11 +527,11 @@ Alloc
 size_t
 request
 )
+;
 ABSL_ATTRIBUTE_SECTION
 (
 malloc_hook
 )
-;
 static
 void
 *
@@ -538,10 +542,6 @@ request
 Arena
 *
 arena
-)
-ABSL_ATTRIBUTE_SECTION
-(
-malloc_hook
 )
 ;
 /
@@ -622,6 +622,10 @@ it
 was
 allocated
 .
+ABSL_ATTRIBUTE_SECTION
+(
+malloc_hook
+)
 static
 void
 Free
@@ -629,10 +633,6 @@ Free
 void
 *
 s
-)
-ABSL_ATTRIBUTE_SECTION
-(
-malloc_hook
 )
 ;
 /

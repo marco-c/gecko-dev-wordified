@@ -605,8 +605,9 @@ const
 UDT
 &
 )
-{
-}
+=
+default
+;
 UDT
 &
 operator
@@ -616,12 +617,9 @@ const
 UDT
 &
 )
-{
-return
-*
-this
+=
+default
 ;
-}
 }
 ;
 /

@@ -144,11 +144,6 @@ functional
 #
 include
 <
-memory
->
-#
-include
-<
 string
 >
 #
@@ -291,8 +286,8 @@ typename
 .
 Args
 >
-void
 ABSL_ATTRIBUTE_NOINLINE
+void
 CallFunction
 (
 Function

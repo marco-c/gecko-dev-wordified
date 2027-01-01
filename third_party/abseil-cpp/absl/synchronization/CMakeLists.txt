@@ -735,6 +735,8 @@ GTest
 :
 :
 gmock_main
+SHARD_COUNT
+25
 )
 absl_cc_test
 (
@@ -945,6 +947,8 @@ GTest
 :
 :
 gmock_main
+SHARD_COUNT
+4
 )
 absl_cc_test
 (

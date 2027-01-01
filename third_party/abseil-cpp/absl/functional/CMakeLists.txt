@@ -350,6 +350,10 @@ bind_front
 absl
 :
 :
+config
+absl
+:
+:
 memory
 GTest
 :

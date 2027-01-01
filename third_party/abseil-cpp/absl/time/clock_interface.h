@@ -588,6 +588,7 @@ test_clock
 /
 /
 class
+ABSL_DLL
 Clock
 {
 public

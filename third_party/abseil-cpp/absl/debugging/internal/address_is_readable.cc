@@ -194,12 +194,6 @@ defined
 (
 __linux__
 )
-|
-|
-defined
-(
-__ANDROID__
-)
 namespace
 absl
 {
@@ -251,10 +245,6 @@ else
 /
 /
 __linux__
-&
-&
-!
-__ANDROID__
 #
 include
 <
@@ -787,7 +777,3 @@ endif
 /
 /
 __linux__
-&
-&
-!
-__ANDROID__

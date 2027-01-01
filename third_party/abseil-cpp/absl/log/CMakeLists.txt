@@ -597,6 +597,10 @@ base
 absl
 :
 :
+cleanup
+absl
+:
+:
 config
 absl
 :
@@ -605,15 +609,7 @@ core_headers
 absl
 :
 :
-errno_saver
-absl
-:
-:
 examine_stack
-absl
-:
-:
-inlined_vector
 absl
 :
 :
@@ -2289,6 +2285,8 @@ GTest
 :
 :
 gmock_main
+SHARD_COUNT
+4
 )
 absl_cc_test
 (
@@ -2415,6 +2413,8 @@ GTest
 :
 :
 gmock_main
+SHARD_COUNT
+4
 )
 absl_cc_test
 (

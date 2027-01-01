@@ -2381,12 +2381,12 @@ return
 current_time_nanos_from_system
 ;
 }
+ABSL_ATTRIBUTE_COLD
 static
 int64_t
 GetCurrentTimeNanosSlowPath
 (
 )
-ABSL_ATTRIBUTE_COLD
 ;
 /
 /
@@ -3679,6 +3679,7 @@ return
 quotient
 ;
 }
+ABSL_ATTRIBUTE_COLD
 static
 uint64_t
 UpdateLastSample
@@ -3695,7 +3696,6 @@ TimeSample
 *
 sample
 )
-ABSL_ATTRIBUTE_COLD
 ;
 /
 /

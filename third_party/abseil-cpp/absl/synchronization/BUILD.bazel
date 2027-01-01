@@ -737,6 +737,17 @@ emscripten
 [
 ]
 "
+platforms
+/
+/
+os
+:
+wasi
+"
+:
+[
+]
+"
 /
 /
 conditions
@@ -1381,7 +1392,7 @@ mutex_test
 size
 =
 "
-large
+medium
 "
 srcs
 =
@@ -1917,6 +1928,9 @@ flaky
 linkopts
 =
 ABSL_DEFAULT_LINKOPTS
+shard_count
+=
+4
 deps
 =
 [

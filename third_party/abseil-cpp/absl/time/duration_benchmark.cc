@@ -137,16 +137,6 @@ License
 #
 include
 <
-cmath
->
-#
-include
-<
-cstddef
->
-#
-include
-<
 cstdint
 >
 #

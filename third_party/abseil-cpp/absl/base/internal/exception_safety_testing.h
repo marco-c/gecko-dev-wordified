@@ -258,6 +258,17 @@ absl
 /
 base
 /
+attributes
+.
+h
+"
+#
+include
+"
+absl
+/
+base
+/
 internal
 /
 pretty_function
@@ -3333,6 +3344,7 @@ is
 Memory
 management
 operators
+ABSL_ATTRIBUTE_NOINLINE
 static
 void
 *
@@ -3385,6 +3397,7 @@ s
 )
 ;
 }
+ABSL_ATTRIBUTE_NOINLINE
 static
 void
 *
@@ -3449,6 +3462,7 @@ typename
 .
 Args
 >
+ABSL_ATTRIBUTE_NOINLINE
 static
 void
 *
@@ -3529,6 +3543,7 @@ typename
 .
 Args
 >
+ABSL_ATTRIBUTE_NOINLINE
 static
 void
 *
@@ -3634,6 +3649,7 @@ up
 after
 itself
 .
+ABSL_ATTRIBUTE_NOINLINE
 void
 operator
 delete
@@ -3661,6 +3677,7 @@ typename
 .
 Args
 >
+ABSL_ATTRIBUTE_NOINLINE
 void
 operator
 delete
@@ -3700,6 +3717,7 @@ args
 )
 ;
 }
+ABSL_ATTRIBUTE_NOINLINE
 void
 operator
 delete
@@ -3732,6 +3750,7 @@ typename
 .
 Args
 >
+ABSL_ATTRIBUTE_NOINLINE
 void
 operator
 delete

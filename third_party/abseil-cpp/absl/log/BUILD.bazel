@@ -1722,6 +1722,9 @@ ABSL_TEST_COPTS
 linkopts
 =
 ABSL_DEFAULT_LINKOPTS
+shard_count
+=
+4
 tags
 =
 [
@@ -1857,6 +1860,9 @@ ABSL_TEST_COPTS
 linkopts
 =
 ABSL_DEFAULT_LINKOPTS
+shard_count
+=
+4
 tags
 =
 [
@@ -3734,15 +3740,6 @@ log_sink_registry
 "
 :
 vlog_is_on
-"
-"
-/
-/
-absl
-/
-base
-:
-core_headers
 "
 "
 /
