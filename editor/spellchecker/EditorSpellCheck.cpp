@@ -811,12 +811,6 @@ nsCString
 aDictionaries
 )
 {
-nsTArray
-<
-nsCString
->
-asDictionaries
-;
 for
 (
 const
