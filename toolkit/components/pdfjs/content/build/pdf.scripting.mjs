@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-495
+514
 *
 pdfjsBuild
 =
-fee7cd0a7
+1086b4080
 *
 /
 /
@@ -723,7 +723,6 @@ true
 )
 ;
 }
-;
 ;
 /
 /
@@ -2502,7 +2501,6 @@ _
 }
 }
 ;
-;
 /
 /
 .
@@ -2511,9 +2509,37 @@ src
 /
 shared
 /
-math_clamp
+proposals
 .
 js
+function
+getAndDelete
+(
+map
+key
+)
+{
+const
+val
+=
+map
+.
+get
+(
+key
+)
+;
+map
+.
+delete
+(
+key
+)
+;
+return
+val
+;
+}
 function
 MathClamp
 (
@@ -2538,7 +2564,6 @@ max
 )
 ;
 }
-;
 ;
 /
 /
@@ -3294,7 +3319,6 @@ b
 ;
 }
 ;
-;
 /
 /
 .
@@ -3875,7 +3899,6 @@ i
 }
 }
 ;
-;
 /
 /
 .
@@ -4034,7 +4057,6 @@ end
 {
 }
 }
-;
 ;
 /
 /
@@ -6715,7 +6737,6 @@ trustPropagatorFunction
 }
 }
 ;
-;
 /
 /
 .
@@ -6891,7 +6912,6 @@ FieldType
 none
 ;
 }
-;
 ;
 /
 /
@@ -11646,7 +11666,6 @@ true
 }
 }
 ;
-;
 /
 /
 .
@@ -12184,7 +12203,6 @@ lastPage
 ;
 }
 }
-;
 ;
 /
 /
@@ -17469,7 +17487,6 @@ syncAnnotScan
 }
 }
 ;
-;
 /
 /
 .
@@ -19260,7 +19277,6 @@ formattedValue
 }
 }
 }
-;
 ;
 /
 /
@@ -22546,7 +22562,6 @@ str
 }
 }
 ;
-;
 /
 /
 .
@@ -22686,7 +22701,6 @@ show
 {
 }
 }
-;
 ;
 /
 /
@@ -26700,7 +26714,6 @@ xmlToSpans
 }
 }
 ;
-;
 /
 /
 .
@@ -27545,7 +27558,6 @@ error
 }
 ;
 }
-;
 ;
 /
 /

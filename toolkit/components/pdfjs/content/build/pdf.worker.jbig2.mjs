@@ -171,11 +171,11 @@ pdfjsVersion
 .
 0
 .
-495
+514
 *
 pdfjsBuild
 =
-fee7cd0a7
+1086b4080
 *
 /
 export
