@@ -3257,6 +3257,9 @@ APP_MENU
 browserIsSelected
 :
 true
+isActiveWindow
+:
+true
 isAIWindow
 :
 false
@@ -3329,6 +3332,9 @@ SOURCES
 .
 PXI_MENU
 browserIsSelected
+:
+true
+isActiveWindow
 :
 true
 isAIWindow

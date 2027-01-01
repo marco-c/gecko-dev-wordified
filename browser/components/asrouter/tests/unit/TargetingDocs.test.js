@@ -414,6 +414,9 @@ browserIsSelected
 isAIWindow
 "
 "
+isActiveWindow
+"
+"
 isFirstStartup
 "
 "
