@@ -1587,13 +1587,6 @@ aParams
 mRate
 .
 mValue
-media
-:
-:
-MediaCodecDecoderChoice
-:
-:
-Default
 )
 )
 {
