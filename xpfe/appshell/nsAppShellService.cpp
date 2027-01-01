@@ -369,10 +369,6 @@ mXPCOMShuttingDown
 (
 false
 )
-mModalWindowCount
-(
-0
-)
 mScreenId
 (
 0

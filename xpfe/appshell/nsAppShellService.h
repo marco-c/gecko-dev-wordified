@@ -210,9 +210,6 @@ mXPCOMWillShutDown
 bool
 mXPCOMShuttingDown
 ;
-uint16_t
-mModalWindowCount
-;
 uint32_t
 mScreenId
 ;
