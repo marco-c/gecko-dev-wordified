@@ -58,6 +58,11 @@ UNIFIED_SOURCES
 =
 [
 "
+TestMediaCodecDecodeSupport
+.
+cpp
+"
+"
 TestRemoteDataDecoder
 .
 cpp
