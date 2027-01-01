@@ -219,9 +219,6 @@ ctaButtonSponsors
 "
 "
 ]
-anySectionsFollowed
-:
-false
 data
 :
 {
@@ -7914,9 +7911,6 @@ ctaButtonSponsors
 "
 "
 ]
-anySectionsFollowed
-:
-false
 data
 :
 {
