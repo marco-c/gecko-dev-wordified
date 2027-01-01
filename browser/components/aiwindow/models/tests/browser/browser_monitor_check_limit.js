@@ -528,9 +528,7 @@ prompt
 )
 ;
 await
-MonitorAgent
-.
-_waitForSnapshotForTesting
+waitForMonitorSnapshot
 (
 monitor
 .
