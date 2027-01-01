@@ -944,10 +944,6 @@ mLoadFlags
 (
 0
 )
-mWarnedWidthHeight
-(
-false
-)
 mIsPlainText
 (
 false

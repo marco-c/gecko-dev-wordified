@@ -1444,10 +1444,6 @@ mObservingOwnerContent
 (
 false
 )
-mHadDetachedFrame
-(
-false
-)
 mTabProcessCrashFired
 (
 false

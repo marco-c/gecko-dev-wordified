@@ -996,9 +996,6 @@ channel
 uint32_t
 mLoadFlags
 ;
-bool
-mWarnedWidthHeight
-;
 /
 *
 *

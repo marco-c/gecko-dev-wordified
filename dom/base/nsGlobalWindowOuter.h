@@ -6904,9 +6904,6 @@ DEBUG
 uint32_t
 mSerial
 ;
-bool
-mSetOpenerWindowCalled
-;
 nsCOMPtr
 <
 nsIURI

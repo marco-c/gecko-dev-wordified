@@ -1520,9 +1520,6 @@ bool
 mThrottleTimeouts
 ;
 bool
-mThrottleTrackingTimeouts
-;
-bool
 mBudgetThrottleTimeouts
 ;
 bool

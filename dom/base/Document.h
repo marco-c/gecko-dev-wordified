@@ -34840,11 +34840,6 @@ mReportedDocumentUseCounters
 :
 1
 ;
-bool
-mHasReportedShadowDOMUsage
-:
-1
-;
 /
 /
 The

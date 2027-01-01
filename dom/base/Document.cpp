@@ -10658,10 +10658,6 @@ mReportedDocumentUseCounters
 (
 false
 )
-mHasReportedShadowDOMUsage
-(
-false
-)
 mLoadEventFiring
 (
 false

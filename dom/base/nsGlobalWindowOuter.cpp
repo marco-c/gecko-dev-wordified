@@ -10363,10 +10363,6 @@ mSerial
 (
 0
 )
-mSetOpenerWindowCalled
-(
-false
-)
 #
 endif
 mCleanedUp
