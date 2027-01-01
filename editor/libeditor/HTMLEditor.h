@@ -31342,9 +31342,6 @@ mIsResizing
 bool
 mPreserveRatio
 ;
-bool
-mResizedObjectIsAnImage
-;
 /
 /
 absolute
@@ -31461,12 +31458,6 @@ mWidthIncrementFactor
 ;
 int32_t
 mHeightIncrementFactor
-;
-int8_t
-mInfoXIncrement
-;
-int8_t
-mInfoYIncrement
 ;
 /
 /

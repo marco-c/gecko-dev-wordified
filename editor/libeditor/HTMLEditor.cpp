@@ -1735,10 +1735,6 @@ mPreserveRatio
 (
 false
 )
-mResizedObjectIsAnImage
-(
-false
-)
 mIsAbsolutelyPositioningEnabled
 (
 StaticPrefs
@@ -1837,14 +1833,6 @@ mWidthIncrementFactor
 mHeightIncrementFactor
 (
 0
-)
-mInfoXIncrement
-(
-20
-)
-mInfoYIncrement
-(
-20
 )
 mPositionedObjectX
 (

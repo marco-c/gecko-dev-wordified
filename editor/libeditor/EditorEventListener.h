@@ -668,12 +668,6 @@ nsCaret
 mCaret
 ;
 bool
-mCommitText
-;
-bool
-mInTransaction
-;
-bool
 mMouseDownOrUpConsumedByIME
 ;
 #

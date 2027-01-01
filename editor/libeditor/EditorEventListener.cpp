@@ -830,14 +830,6 @@ mEditorBase
 (
 nullptr
 )
-mCommitText
-(
-false
-)
-mInTransaction
-(
-false
-)
 mMouseDownOrUpConsumedByIME
 (
 false
