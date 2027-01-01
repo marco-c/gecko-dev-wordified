@@ -562,6 +562,7 @@ Map
 (
 )
 ;
+await
 lazy
 .
 SearchService
