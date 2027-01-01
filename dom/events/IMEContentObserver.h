@@ -1860,14 +1860,6 @@ MaybeNotifyIMEOfTextChange
 )
 ;
 void
-MaybeNotifyIMEOfTextChange
-(
-const
-TextChangeData
-&
-)
-;
-void
 CancelNotifyingIMEOfTextChange
 (
 )
