@@ -1839,9 +1839,6 @@ mCommand
 nsresult
 mInternalState
 ;
-nsresult
-mStreamStatus
-;
 int32_t
 mCharsetSource
 ;

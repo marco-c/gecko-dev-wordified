@@ -874,10 +874,6 @@ mInternalState
 =
 NS_OK
 ;
-mStreamStatus
-=
-NS_OK
-;
 mCommand
 =
 eViewNormal
@@ -6990,10 +6986,6 @@ nsresult
 rv
 =
 NS_OK
-;
-mStreamStatus
-=
-status
 ;
 /
 /

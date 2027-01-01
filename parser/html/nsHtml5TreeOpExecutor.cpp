@@ -1186,10 +1186,6 @@ nsHtml5DocumentBuilder
 (
 false
 )
-mSuppressEOF
-(
-false
-)
 mReadingFromStage
 (
 false
@@ -1218,10 +1214,6 @@ mStarted
 false
 )
 mRunFlushLoopOnStack
-(
-false
-)
-mCallContinueInterruptedParsingIfEnabled
 (
 false
 )

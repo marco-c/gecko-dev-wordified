@@ -301,12 +301,6 @@ eUnknownDetect
 eParserCommands
 mParserCommand
 ;
-bool
-mMultipart
-;
-bool
-mCopyUnused
-;
 }
 ;
 #
