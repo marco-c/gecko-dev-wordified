@@ -188,7 +188,14 @@ js
 ]
 [
 "
-test_SmartActionsPageInfo
+test_PageFacts
+.
+js
+"
+]
+[
+"
+test_ProductData
 .
 js
 "

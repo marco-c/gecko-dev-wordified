@@ -508,6 +508,11 @@ FIREFOX_INTERNAL
 "
 firefox_internal
 "
+PROMPT_UNAVAILABLE
+:
+"
+prompt_unavailable
+"
 }
 )
 ;

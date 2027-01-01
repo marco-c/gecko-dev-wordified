@@ -508,6 +508,9 @@ toolbar_panel
 about_page
 "
 "
+suggestions_bar
+"
+"
 test
 "
 ]
@@ -3098,6 +3101,9 @@ toolbar_panel
 "
 "
 about_page
+"
+"
+suggestions_bar
 "
 or
 "
