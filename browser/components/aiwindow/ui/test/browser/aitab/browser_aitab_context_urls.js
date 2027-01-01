@@ -257,9 +257,6 @@ async
 =
 >
 {
-const
-tab
-=
 await
 createAITabFromTabMenu
 (
@@ -282,7 +279,9 @@ tabUrl
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 tabUrl
 (
@@ -331,9 +330,6 @@ ignore
 about
 :
 robots
-const
-tab
-=
 await
 createAITabFromTabMenu
 (
@@ -357,7 +353,9 @@ tabUrl
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 tabUrl
 (
@@ -406,9 +404,6 @@ tabUrl
 (
 0
 )
-const
-tab
-=
 await
 createAITabFromTabMenu
 (
@@ -431,7 +426,9 @@ tabUrl
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 tabUrl
 (
@@ -469,9 +466,6 @@ async
 =
 >
 {
-const
-tab
-=
 await
 createAITabFromTabMenu
 (
@@ -492,7 +486,9 @@ smartpage
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 SMART_PAGE_URL
 tabUrl
