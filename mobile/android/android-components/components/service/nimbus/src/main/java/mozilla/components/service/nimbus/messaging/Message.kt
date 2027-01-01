@@ -108,6 +108,17 @@ provided
 from
 Nimbus
 .
+Message
+surfaces
+decode
+it
+into
+the
+form
+that
+they
+show
+.
 *
 property
 envelope
@@ -145,7 +156,6 @@ val
 id
 :
 String
-internal
 val
 data
 :
