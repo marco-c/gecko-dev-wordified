@@ -33619,6 +33619,10 @@ mDocumentURI
 (
 aDocumentURI
 )
+mNextLoadIndex
+(
+0
+)
 mTotalLength
 (
 0
