@@ -18139,9 +18139,6 @@ State
 mState
 ;
 bool
-mWaitingForPermissionRetry
-;
-bool
 mEnforcingQuota
 ;
 const
@@ -85167,10 +85164,6 @@ State
 :
 :
 Initial
-)
-mWaitingForPermissionRetry
-(
-false
 )
 mEnforcingQuota
 (
