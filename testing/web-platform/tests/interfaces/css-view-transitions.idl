@@ -116,6 +116,15 @@ types
 =
 null
 ;
+sequence
+<
+ShadowRoot
+>
+shadowRoots
+=
+[
+]
+;
 }
 ;
 partial

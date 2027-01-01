@@ -67,11 +67,6 @@ PerformanceEntry
 readonly
 attribute
 DOMHighResTimeStamp
-renderTime
-;
-readonly
-attribute
-DOMHighResTimeStamp
 loadTime
 ;
 readonly

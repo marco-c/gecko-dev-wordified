@@ -870,6 +870,10 @@ remoteCertificateId
 DOMString
 tlsVersion
 ;
+unsigned
+short
+tlsGroup
+;
 DOMString
 dtlsCipher
 ;

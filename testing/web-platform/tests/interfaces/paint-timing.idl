@@ -73,6 +73,11 @@ DOMHighResTimeStamp
 ?
 presentationTime
 ;
+readonly
+attribute
+DOMHighResTimeStamp
+renderTime
+;
 }
 ;
 [

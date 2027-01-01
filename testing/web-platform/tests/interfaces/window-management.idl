@@ -141,6 +141,11 @@ boolean
 resizable
 )
 ;
+readonly
+attribute
+boolean
+alwaysOnTopPopup
+;
 }
 ;
 [
