@@ -77,8 +77,6 @@ input
 '
 lib
 /
-esm
-/
 puppeteer
 /
 puppeteer
@@ -208,7 +206,6 @@ join
 (
 cwd
 lib
-esm
 puppeteer
 bidi
 )
@@ -231,7 +228,6 @@ join
 (
 cwd
 lib
-esm
 puppeteer
 node
 )

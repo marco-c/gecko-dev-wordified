@@ -1016,6 +1016,10 @@ this
 .
 #
 handlers
+.
+values
+(
+)
 )
 {
 scriptInjector

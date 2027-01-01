@@ -83,8 +83,6 @@ bidi
 /
 lib
 /
-cjs
-/
 bidiMapper
 /
 BidiMapper
@@ -105,8 +103,6 @@ chromium
 bidi
 /
 lib
-/
-cjs
 /
 bidiMapper
 /

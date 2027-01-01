@@ -103,12 +103,12 @@ get
 if
 you
 ran
-require
-(
+import
+puppeteer
+from
 '
 puppeteer
 '
-)
 .
 -
 puppeteerPath

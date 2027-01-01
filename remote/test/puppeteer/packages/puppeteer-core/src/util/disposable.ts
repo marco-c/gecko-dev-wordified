@@ -172,7 +172,7 @@ asyncDispose
 *
 *
 *
-internal
+public
 *
 /
 export
@@ -192,7 +192,7 @@ dispose
 *
 *
 *
-internal
+public
 *
 /
 export

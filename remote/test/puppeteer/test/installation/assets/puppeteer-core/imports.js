@@ -51,8 +51,6 @@ core
 /
 lib
 /
-esm
-/
 puppeteer
 /
 revisions

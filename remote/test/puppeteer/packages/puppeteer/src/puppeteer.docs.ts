@@ -94,13 +94,6 @@ getConfiguration
 js
 '
 ;
-const
-configuration
-=
-getConfiguration
-(
-)
-;
 /
 *
 *
@@ -121,6 +114,8 @@ isPuppeteerCore
 :
 false
 configuration
+:
+getConfiguration
 }
 )
 ;

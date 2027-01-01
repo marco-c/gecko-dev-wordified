@@ -55,10 +55,6 @@ devkit
 schematics
 /
 tasks
-/
-index
-.
-js
 '
 ;
 import
@@ -262,6 +258,7 @@ Rule
 {
 return
 (
+(
 tree
 :
 Tree
@@ -418,6 +415,11 @@ tree
 )
 ;
 }
+)
+as
+unknown
+as
+Rule
 ;
 }
 function

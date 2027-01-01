@@ -22,13 +22,6 @@ compilerOptions
 :
 {
 "
-baseUrl
-"
-:
-"
-tsconfig
-"
-"
 module
 "
 :

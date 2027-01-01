@@ -584,7 +584,7 @@ AngularProjectSingle
 (
 args
 .
-testRunner
+runner
 args
 .
 name
@@ -598,7 +598,7 @@ AngularProjectMulti
 (
 args
 .
-testRunner
+runner
 args
 .
 name

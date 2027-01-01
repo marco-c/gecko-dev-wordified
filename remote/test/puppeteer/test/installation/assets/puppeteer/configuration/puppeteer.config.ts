@@ -26,7 +26,11 @@ cacheDirectory
 :
 join
 (
-__dirname
+import
+.
+meta
+.
+dirname
 '
 .
 cache

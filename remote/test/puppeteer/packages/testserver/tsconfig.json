@@ -59,6 +59,15 @@ rootDir
 "
 src
 "
+"
+types
+"
+:
+[
+"
+node
+"
+]
 }
 "
 include

@@ -98,6 +98,7 @@ Browser
 BrowserPlatform
 BrowserTag
 ChromeReleaseChannel
+verifyChromeReleaseChannel
 type
 ProfileOptions
 }
@@ -329,6 +330,7 @@ export
 Browser
 BrowserPlatform
 ChromeReleaseChannel
+verifyChromeReleaseChannel
 }
 ;
 /
@@ -1197,9 +1199,7 @@ yet
 public
 *
 *
-Get
-'
-s
+Gets
 the
 first
 resolved

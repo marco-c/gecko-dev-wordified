@@ -395,6 +395,9 @@ pSelector
 polling
 :
 hasAria
+|
+|
+hasPseudoClasses
 ?
 PollingOptions
 .

@@ -226,6 +226,13 @@ Promise
 DeviceRequestPrompt
 >
 {
+signal
+?
+.
+throwIfAborted
+(
+)
+;
 const
 deferred
 =

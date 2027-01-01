@@ -54,7 +54,6 @@ out
 this
 repository
 and
-and
 install
 the
 package

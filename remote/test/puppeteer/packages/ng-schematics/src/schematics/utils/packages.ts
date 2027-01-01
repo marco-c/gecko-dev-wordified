@@ -518,6 +518,11 @@ push
 '
 jasmine
 '
+'
+types
+/
+jasmine
+'
 )
 ;
 break

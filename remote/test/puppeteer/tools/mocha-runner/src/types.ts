@@ -147,6 +147,11 @@ record
 (
 z
 .
+string
+(
+)
+z
+.
 any
 (
 )

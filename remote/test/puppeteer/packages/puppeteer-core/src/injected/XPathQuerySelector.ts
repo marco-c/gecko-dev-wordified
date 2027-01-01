@@ -200,11 +200,12 @@ item
 as
 Node
 ;
-delete
 items
 [
 i
 ]
+=
+null
 ;
 }
 }

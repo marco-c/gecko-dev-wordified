@@ -73,5 +73,17 @@ composite
 "
 :
 false
+"
+types
+"
+:
+[
+"
+node
+"
+"
+mocha
+"
+]
 }
 }

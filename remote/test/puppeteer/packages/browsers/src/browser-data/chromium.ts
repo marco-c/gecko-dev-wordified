@@ -321,7 +321,7 @@ relativeExecutablePath
 platform
 :
 BrowserPlatform
-_buildId
+buildId
 :
 string
 )
@@ -409,11 +409,11 @@ path
 .
 join
 (
-'
-chrome
--
-win
-'
+archive
+(
+platform
+buildId
+)
 '
 chrome
 .

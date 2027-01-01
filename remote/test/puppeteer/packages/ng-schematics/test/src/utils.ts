@@ -84,10 +84,6 @@ devkit
 schematics
 /
 testing
-/
-index
-.
-js
 '
 ;
 import

@@ -126,8 +126,6 @@ Deferred
 <
 T
 V
-extends
-Error
 =
 Error
 >
@@ -137,8 +135,6 @@ create
 <
 R
 X
-extends
-Error
 =
 Error
 >

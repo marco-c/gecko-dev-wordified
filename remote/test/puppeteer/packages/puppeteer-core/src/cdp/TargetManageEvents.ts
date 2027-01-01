@@ -108,6 +108,10 @@ and
 whenever
 its
 URL
+or
+its
+*
+subtype
 changes
 .
 *

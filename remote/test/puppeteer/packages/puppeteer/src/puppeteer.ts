@@ -56,13 +56,6 @@ getConfiguration
 js
 '
 ;
-const
-configuration
-=
-getConfiguration
-(
-)
-;
 /
 *
 *
@@ -92,6 +85,8 @@ isPuppeteerCore
 :
 false
 configuration
+:
+getConfiguration
 }
 )
 ;
@@ -138,6 +133,14 @@ public
 *
 /
 trimCache
+/
+*
+*
+*
+public
+*
+/
+setFollowSymlinks
 }
 =
 puppeteer

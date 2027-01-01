@@ -44,8 +44,6 @@ core
 /
 lib
 /
-esm
-/
 puppeteer
 /
 puppeteer

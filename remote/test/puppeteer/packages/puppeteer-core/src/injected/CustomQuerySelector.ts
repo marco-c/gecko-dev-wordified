@@ -117,7 +117,9 @@ CustomQuerySelectorRegistry
 }
 .
 *
+*
 /
+export
 class
 CustomQuerySelectorRegistry
 {
@@ -355,6 +357,8 @@ name
 clear
 (
 )
+:
+void
 {
 this
 .

@@ -271,6 +271,7 @@ importInstaller
 (
 )
 ;
+await
 downloadBrowsers
 (
 )

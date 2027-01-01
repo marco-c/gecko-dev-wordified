@@ -798,6 +798,9 @@ return
 true
 ;
 }
+timeout
+=
+5000
 )
 :
 Promise
@@ -819,8 +822,6 @@ T
 (
 {
 timeout
-:
-5000
 message
 :
 Waiting

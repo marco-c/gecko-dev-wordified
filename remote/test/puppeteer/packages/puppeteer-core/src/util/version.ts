@@ -48,9 +48,9 @@ const
 packageVersion
 =
 '
-24
+26
 .
-35
+3
 .
 0
 '

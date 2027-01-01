@@ -116,6 +116,13 @@ params
 ]
 ;
 }
+&
+{
+closed
+:
+undefined
+;
+}
 ;
 /
 *
@@ -140,6 +147,12 @@ EventEmitter
 Events
 >
 {
+readonly
+closed
+?
+:
+boolean
+;
 send
 <
 T

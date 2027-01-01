@@ -203,6 +203,9 @@ BidiRealm
 {
 super
 (
+realm
+.
+logger
 )
 ;
 this

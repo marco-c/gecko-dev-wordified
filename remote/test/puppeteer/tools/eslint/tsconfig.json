@@ -73,5 +73,14 @@ removeComments
 "
 :
 true
+"
+types
+"
+:
+[
+"
+node
+"
+]
 }
 }

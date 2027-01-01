@@ -44,7 +44,10 @@ recursive
 true
 maxRetries
 :
-5
+10
+retryDelay
+:
+100
 }
 ;
 /

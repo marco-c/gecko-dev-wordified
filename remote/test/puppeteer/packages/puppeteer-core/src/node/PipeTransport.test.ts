@@ -287,6 +287,15 @@ PipeTransport
 (
 myWritable
 myReadable
+(
+)
+=
+>
+{
+return
+undefined
+;
+}
 )
 ;
 }

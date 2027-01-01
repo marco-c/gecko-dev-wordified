@@ -1376,8 +1376,6 @@ on
 *
 '
 handler
-as
-any
 )
 ;
 return
