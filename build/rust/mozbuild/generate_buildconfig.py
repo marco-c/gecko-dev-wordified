@@ -1093,6 +1093,18 @@ LIB_SUFFIX
 )
 )
     
+output
+.
+write
+(
+generate_string
+(
+"
+MOZ_BRANDING_DIRECTORY
+"
+)
+)
+    
 #
 Write
 out
