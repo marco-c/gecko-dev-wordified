@@ -283,9 +283,6 @@ class
 MediaStreamTrack
 ;
 class
-SpeechTrackListener
-;
-class
 SpeechRecognitionInstallTransaction
 final
 {
@@ -1933,12 +1930,6 @@ bool
 mTrackIsOwned
 =
 false
-;
-RefPtr
-<
-SpeechTrackListener
->
-mSpeechListener
 ;
 /
 /
