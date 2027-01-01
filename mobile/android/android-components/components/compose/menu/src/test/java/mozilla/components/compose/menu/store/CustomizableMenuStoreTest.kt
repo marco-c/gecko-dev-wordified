@@ -474,6 +474,11 @@ movedGroupId
 "
 b
 "
+method
+=
+MenuMoveMethod
+.
+DRAG
 )
 )
 assertEquals
