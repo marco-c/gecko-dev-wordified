@@ -11,9 +11,9 @@ version
 "
 72
 .
-0
+1
 .
-0
+1
 "
 authors
 =
@@ -134,7 +134,7 @@ version
 "
 1
 .
-90
+95
 "
 [
 badges
@@ -186,9 +186,9 @@ version
 "
 72
 .
-0
+1
 .
-0
+1
 "
 [
 dependencies
