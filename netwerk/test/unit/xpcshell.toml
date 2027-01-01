@@ -5243,6 +5243,13 @@ android
 ]
 [
 "
+test_http2_proxy_inner_goaway
+.
+js
+"
+]
+[
+"
 test_http2_stalled_upload
 .
 js
