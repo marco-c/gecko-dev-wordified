@@ -2526,7 +2526,7 @@ tmp
 ;
 #
 endif
-Label
+NearLabel
 ok
 ;
 masm
@@ -2635,7 +2635,7 @@ RegI32
 rhs
 )
 {
-Label
+NearLabel
 nonZero
 ;
 masm
@@ -2679,7 +2679,7 @@ RegI64
 r
 )
 {
-Label
+NearLabel
 nonZero
 ;
 ScratchI32
@@ -2738,7 +2738,7 @@ bool
 zeroOnOverflow
 )
 {
-Label
+NearLabel
 notMin
 ;
 masm
@@ -2850,7 +2850,7 @@ bool
 zeroOnOverflow
 )
 {
-Label
+NearLabel
 notmin
 ;
 masm
@@ -43507,7 +43507,7 @@ false
 then
 true
 .
-Label
+NearLabel
 done
 ;
 BranchState
@@ -44453,7 +44453,7 @@ compareType
 return
 ;
 }
-Label
+NearLabel
 across
 ;
 RegF32
@@ -44560,7 +44560,7 @@ compareType
 return
 ;
 }
-Label
+NearLabel
 across
 ;
 RegF64
@@ -45569,7 +45569,7 @@ popRef
 (
 )
 ;
-Label
+NearLabel
 ok
 ;
 masm
@@ -50213,7 +50213,7 @@ RegPtr
 valueAddr
 )
 {
-Label
+NearLabel
 skipBarrier
 ;
 ScratchPtr
@@ -51684,7 +51684,7 @@ RegRef
 rp
 )
 {
-Label
+NearLabel
 ok
 ;
 MacroAssembler
@@ -52077,7 +52077,7 @@ RegI32
 numElements
 )
 {
-Label
+NearLabel
 inBounds
 ;
 masm
@@ -60942,7 +60942,7 @@ true
 Label
 success
 ;
-Label
+NearLabel
 join
 ;
 RegRef

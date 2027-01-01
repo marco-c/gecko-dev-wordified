@@ -3188,7 +3188,7 @@ pointer
 bits
 here
 .
-Label
+NearLabel
 ok
 ;
 branchTestLowZero
