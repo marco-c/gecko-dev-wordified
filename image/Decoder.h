@@ -1997,11 +1997,6 @@ frame
 right
 now
 ?
-Used
-for
-assertions
-only
-.
 bool
 InFrame
 (
