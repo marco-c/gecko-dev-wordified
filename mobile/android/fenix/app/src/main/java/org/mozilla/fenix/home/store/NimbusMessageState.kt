@@ -117,7 +117,7 @@ fenix
 .
 messaging
 .
-FenixMessageSurfaceId
+FenixMessageSurfaces
 import
 org
 .
@@ -308,11 +308,11 @@ appState
 messaging
 .
 messageToShow
-[
-FenixMessageSurfaceId
+(
+FenixMessageSurfaces
 .
 HOMESCREEN
-]
+)
 ?
 .
 let
@@ -325,9 +325,11 @@ MessageCardState
 .
 build
 (
-message
+content
 =
 it
+.
+content
 wallpaperState
 =
 appState
@@ -342,6 +344,8 @@ id
 action
 =
 it
+.
+content
 .
 messageAction
 )

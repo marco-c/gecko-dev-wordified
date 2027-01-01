@@ -115,7 +115,7 @@ fenix
 .
 messaging
 .
-FenixMessageSurfaceId
+FenixMessageSurfaces
 /
 *
 *
@@ -160,11 +160,11 @@ state
 messaging
 .
 messageToShow
-[
-FenixMessageSurfaceId
+(
+FenixMessageSurfaces
 .
 MICROSURVEY
-]
+)
 !
 =
 null
