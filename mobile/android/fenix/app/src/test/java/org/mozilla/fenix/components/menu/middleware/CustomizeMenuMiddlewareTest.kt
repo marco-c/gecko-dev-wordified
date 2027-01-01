@@ -2560,15 +2560,9 @@ THEN
 the
 items
 of
-the
-tools
-accounts
-and
-settings
-and
-new
-tab
-sections
+every
+named
+section
 can
 be
 edited
@@ -2606,6 +2600,8 @@ setOf
 TOOLS_GROUP_ID
 ACCOUNTS_AND_SETTINGS_GROUP_ID
 TABS_CONTROLS_GROUP_ID
+PAGE_CONTROLS_GROUP_ID
+LIBRARY_GROUP_ID
 )
 it
 .

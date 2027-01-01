@@ -827,11 +827,13 @@ BrowserMenuConfiguration
 defaultSectionsInfo
 (
 )
-.
-getValue
-(
+[
 sectionId
-)
+]
+?
+:
+return
+launch
 store
 .
 dispatch

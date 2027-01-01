@@ -1149,6 +1149,9 @@ showTitles
 group
 .
 showTitles
+hasSmallEndCorners
+=
+hasSmallEndCorners
 )
 is
 MenuItemsGroup
