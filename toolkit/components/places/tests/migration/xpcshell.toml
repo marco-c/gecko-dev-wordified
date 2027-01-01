@@ -229,6 +229,11 @@ places_v89
 .
 sqlite
 "
+"
+places_v90
+.
+sqlite
+"
 ]
 [
 "
@@ -366,6 +371,13 @@ js
 [
 "
 test_current_from_v88
+.
+js
+"
+]
+[
+"
+test_current_from_v89
 .
 js
 "
