@@ -7967,15 +7967,9 @@ mediaSourceURLs
 docGroup
 -
 >
-UnregisterMediaSourceURL
+RemoveMediaSourceURL
 (
 url
-/
-*
-aNotifyWindow
-*
-/
-false
 )
 ;
 }
