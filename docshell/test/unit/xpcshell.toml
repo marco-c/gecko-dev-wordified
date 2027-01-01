@@ -162,6 +162,13 @@ test_allowJavascript
 js
 "
 ]
+firefox
+-
+appdir
+=
+"
+browser
+"
 support
 -
 files
@@ -210,3 +217,10 @@ test_subframe_stop_after_parent_error
 js
 "
 ]
+firefox
+-
+appdir
+=
+"
+browser
+"
