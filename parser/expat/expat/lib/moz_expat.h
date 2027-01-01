@@ -375,8 +375,9 @@ XML_Parser
 parser
 )
 ;
-XML_Index
-MOZ_XML_GetCurrentByteIndex
+long
+long
+MOZ_XML_GetCurrentByteIndex64
 (
 XML_Parser
 parser
