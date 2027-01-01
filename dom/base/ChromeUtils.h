@@ -1605,6 +1605,15 @@ ErrorResult
 aRv
 )
 ;
+static
+bool
+IsWindowsDomainMember
+(
+const
+GlobalObject
+&
+)
+;
 #
 endif
 static
