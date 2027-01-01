@@ -71,6 +71,12 @@ fake
 import
 android
 .
+graphics
+.
+Bitmap
+import
+android
+.
 net
 .
 Uri
@@ -166,6 +172,13 @@ ShareSheetChooserAction
 listOf
 (
 )
+val
+icon
+:
+Bitmap
+?
+=
+null
 )
 data
 class
@@ -269,6 +282,10 @@ List
 <
 ShareSheetChooserAction
 >
+icon
+:
+Bitmap
+?
 )
 {
 urlShares
@@ -284,6 +301,7 @@ isCustomTab
 text
 subject
 chooserActions
+icon
 )
 }
 override
