@@ -637,6 +637,8 @@ out_error
 const
 override
 ;
+private
+:
 bool
 AllowBlitSd
 (
@@ -720,8 +722,6 @@ const
 out_error
 bool
 allowFallback
-=
-false
 )
 const
 ;
