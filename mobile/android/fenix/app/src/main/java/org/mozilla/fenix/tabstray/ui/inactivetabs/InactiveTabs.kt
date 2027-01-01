@@ -1830,9 +1830,13 @@ Modifier
 .
 size
 (
-20
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static250
 )
 )
 {

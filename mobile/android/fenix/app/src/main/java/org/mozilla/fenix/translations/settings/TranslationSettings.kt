@@ -1124,9 +1124,13 @@ heightIn
 (
 min
 =
-32
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static400
 )
 .
 fillMaxWidth

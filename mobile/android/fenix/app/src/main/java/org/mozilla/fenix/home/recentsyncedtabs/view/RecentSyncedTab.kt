@@ -1506,9 +1506,13 @@ Modifier
 .
 height
 (
-12
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static150
 )
 .
 fillMaxWidth

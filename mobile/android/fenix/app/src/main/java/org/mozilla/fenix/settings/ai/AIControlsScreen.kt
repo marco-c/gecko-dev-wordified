@@ -1965,9 +1965,13 @@ static50
 .
 height
 (
-48
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static600
 )
 )
 {

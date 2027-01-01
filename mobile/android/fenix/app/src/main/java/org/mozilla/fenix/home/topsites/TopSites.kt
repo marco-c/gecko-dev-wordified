@@ -2472,9 +2472,13 @@ Modifier
 .
 size
 (
-16
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static200
 )
 contentAlignment
 =

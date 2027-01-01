@@ -1139,9 +1139,13 @@ heightIn
 (
 min
 =
-48
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static600
 )
 colors
 =

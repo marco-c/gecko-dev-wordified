@@ -782,9 +782,13 @@ Modifier
 .
 size
 (
-24
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static300
 )
 tint
 =

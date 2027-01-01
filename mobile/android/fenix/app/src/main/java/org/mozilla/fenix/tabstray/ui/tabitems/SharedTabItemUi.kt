@@ -1951,9 +1951,13 @@ modifier
 .
 size
 (
-48
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static600
 )
 )
 {

@@ -712,9 +712,13 @@ isExpanded
 .
 height
 (
-48
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static600
 )
 shape
 =

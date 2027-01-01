@@ -862,9 +862,13 @@ Modifier
 .
 height
 (
-112
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static1400
 )
 .
 width

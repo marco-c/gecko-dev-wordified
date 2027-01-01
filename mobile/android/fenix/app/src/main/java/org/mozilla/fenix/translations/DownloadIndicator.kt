@@ -648,9 +648,13 @@ modifier
 .
 size
 (
-8
+FirefoxTheme
 .
-dp
+layout
+.
+size
+.
+static100
 )
 painter
 =
