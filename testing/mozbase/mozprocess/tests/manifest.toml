@@ -8,6 +8,13 @@ mozbase
 "
 [
 "
+test_cleanup
+.
+py
+"
+]
+[
+"
 test_detached
 .
 py
