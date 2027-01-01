@@ -9318,11 +9318,6 @@ nsITimer
 >
 mSendShutdownTimer
 ;
-bool
-mSentShutdownMessage
-=
-false
-;
 /
 /
 After

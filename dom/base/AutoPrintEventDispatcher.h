@@ -427,9 +427,6 @@ const
 nsSize
 mPageSize
 ;
-nsRect
-mVisibleAreaToRestore
-;
 }
 ;
 }

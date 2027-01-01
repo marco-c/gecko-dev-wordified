@@ -404,13 +404,6 @@ InProcessChild
 >
 sSingleton
 ;
-nsRefPtrHashtable
-<
-nsCStringHashKey
-JSProcessActorChild
->
-mProcessActors
-;
 }
 ;
 }

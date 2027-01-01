@@ -38485,9 +38485,6 @@ mScaleMaxFloat
 LayoutDeviceToScreenScale
 mScaleFloat
 ;
-CSSToLayoutDeviceScale
-mPixelRatio
-;
 CSSCoord
 mMinWidth
 ;
@@ -39013,9 +39010,6 @@ nsCOMPtr
 nsICookieJarSettings
 >
 mCookieJarSettings
-;
-bool
-mHasStoragePermission
 ;
 net
 :

@@ -409,13 +409,6 @@ static
 bool
 sShutdown
 ;
-nsRefPtrHashtable
-<
-nsCStringHashKey
-JSProcessActorParent
->
-mProcessActors
-;
 }
 ;
 }

@@ -6426,9 +6426,6 @@ mHadFCPDoNotUseDirectly
 =
 false
 ;
-TimeDuration
-mMainThreadParseTime
-;
 nsCOMPtr
 <
 nsIConsoleReportCollector
