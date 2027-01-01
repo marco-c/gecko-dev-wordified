@@ -241,9 +241,6 @@ STUNS_PORT
 TURN_REDIRECT_PORT
 =
 3479
-TURNS_REDIRECT_PORT
-=
-5350
 TURN_WRONG_RELAYED_ADDR_PORT
 =
 3480
@@ -7939,10 +7936,6 @@ TcpStunWrongRelayedAddrHandlerFactory
     
 )
     
-turns_redirect_port
-=
-TURNS_REDIRECT_PORT
-    
 try
 :
         
@@ -7992,39 +7985,6 @@ TcpStunHandlerFactory
 tls_context_factory
 )
         
-)
-        
-if
-interface_6
-in
-interfaces
-:
-            
-turns_redirect_port
-=
-listen_all
-(
-                
-TURNS_REDIRECT_PORT
-                
-tls_listeners
-(
-                    
-[
-interface_6
-]
-                    
-lambda
-:
-TcpStunRedirectHandlerFactory
-(
-stuns_port
-)
-                    
-tls_context_factory
-                
-)
-            
 )
         
 f
@@ -8255,13 +8215,6 @@ turn_redirect_port
 "
 TURN_REDIRECT_PORT
 "
-"
-turns_redirect_port
-"
-:
-"
-TURNS_REDIRECT_PORT
-"
 \
 "
 turn_wrong_relayed_addr_port
@@ -8327,10 +8280,6 @@ STUN_PORT
 TURN_REDIRECT_PORT
 =
 turn_redirect_port
-            
-TURNS_REDIRECT_PORT
-=
-turns_redirect_port
             
 TURN_WRONG_RELAYED_ADDR_PORT
 =
