@@ -6871,7 +6871,7 @@ lazy
 .
 AuthProvider
 .
-promptSignIn
+maybeSignIn
 (
 browser
 )

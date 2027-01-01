@@ -87,6 +87,13 @@ js
 ]
 [
 "
+test_FxaAuthProviderImpl
+.
+js
+"
+]
+[
+"
 test_FxaSignedInWatcher
 .
 js

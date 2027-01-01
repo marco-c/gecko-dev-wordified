@@ -1154,7 +1154,7 @@ true
 )
 ;
 const
-promptSignIn
+maybeSignIn
 =
 sb
 .
@@ -1162,7 +1162,7 @@ stub
 (
 AuthProvider
 "
-promptSignIn
+maybeSignIn
 "
 )
 .
@@ -1235,7 +1235,7 @@ Assert
 .
 ok
 (
-promptSignIn
+maybeSignIn
 .
 notCalled
 "
@@ -1372,7 +1372,7 @@ fxaSignInFlow
 )
 ;
 const
-promptSignIn
+maybeSignIn
 =
 sb
 .
@@ -1380,7 +1380,7 @@ stub
 (
 AuthProvider
 "
-promptSignIn
+maybeSignIn
 "
 )
 .
@@ -1410,7 +1410,7 @@ Assert
 .
 ok
 (
-promptSignIn
+maybeSignIn
 .
 calledOnce
 "
@@ -1499,7 +1499,7 @@ fxaSignInFlow
 )
 ;
 const
-promptSignIn
+maybeSignIn
 =
 sb
 .
@@ -1507,7 +1507,7 @@ stub
 (
 AuthProvider
 "
-promptSignIn
+maybeSignIn
 "
 )
 .
@@ -1542,7 +1542,7 @@ Assert
 .
 ok
 (
-promptSignIn
+maybeSignIn
 .
 calledOnce
 "
