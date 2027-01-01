@@ -89,6 +89,8 @@ from
 .
 /
 TopSitesConstants
+.
+mjs
 "
 ;
 import
@@ -155,6 +157,8 @@ link
 menu
 -
 options
+.
+mjs
 "
 ;
 import
@@ -215,6 +219,8 @@ lib
 screenshot
 -
 utils
+.
+mjs
 "
 ;
 import

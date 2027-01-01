@@ -84,6 +84,8 @@ from
 .
 /
 TopSitesConstants
+.
+mjs
 "
 ;
 import

@@ -83,6 +83,8 @@ from
 .
 /
 types
+.
+mjs
 "
 ;
 import
@@ -128,6 +130,8 @@ link
 menu
 -
 options
+.
+mjs
 "
 ;
 import
@@ -188,6 +192,8 @@ lib
 screenshot
 -
 utils
+.
+mjs
 "
 ;
 /

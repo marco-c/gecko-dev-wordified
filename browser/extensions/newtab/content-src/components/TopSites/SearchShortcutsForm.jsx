@@ -90,6 +90,8 @@ from
 .
 /
 TopSitesConstants
+.
+mjs
 "
 ;
 export

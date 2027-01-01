@@ -133,6 +133,8 @@ from
 .
 /
 TopSitesConstants
+.
+mjs
 "
 ;
 import

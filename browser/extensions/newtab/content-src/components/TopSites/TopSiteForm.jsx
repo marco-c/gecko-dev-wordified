@@ -107,6 +107,8 @@ from
 .
 /
 TopSitesConstants
+.
+mjs
 "
 ;
 import

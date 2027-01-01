@@ -88,6 +88,8 @@ src
 lib
 /
 constants
+.
+mjs
 "
 ;
 import
@@ -108,6 +110,8 @@ theme
 picker
 -
 shown
+.
+mjs
 "
 ;
 import
@@ -127,6 +131,8 @@ customize
 panel
 -
 telemetry
+.
+mjs
 "
 ;
 import
