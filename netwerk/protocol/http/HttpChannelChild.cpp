@@ -23256,7 +23256,6 @@ NS_ERROR_FAILURE
 RetargetDeliveryToImpl
 (
 aNewTarget
-lock
 )
 ;
 return
@@ -23272,18 +23271,8 @@ RetargetDeliveryToImpl
 nsISerialEventTarget
 *
 aNewTarget
-MutexAutoLock
-&
-aLockRef
 )
 {
-aLockRef
-.
-AssertOwns
-(
-mEventTargetMutex
-)
-;
 mODATarget
 =
 aNewTarget
