@@ -311,6 +311,12 @@ aOnResume
 override
 ;
 nsresult
+BeforeFinishInternal
+(
+)
+override
+;
+nsresult
 FinishInternal
 (
 )
