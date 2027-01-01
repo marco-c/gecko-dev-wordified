@@ -3834,9 +3834,11 @@ lpcnet
 -
 >
 fec_fill_pos
-!
-=
-0
+>
+lpcnet
+-
+>
+fec_read_pos
 ;
 if
 (
