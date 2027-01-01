@@ -3875,6 +3875,16 @@ void
 EnsureImageClient
 (
 )
+MOZ_EXCLUDES
+(
+mRecursiveMutex
+)
+;
+bool
+HasOpenImageClient
+(
+)
+const
 MOZ_REQUIRES
 (
 mRecursiveMutex
