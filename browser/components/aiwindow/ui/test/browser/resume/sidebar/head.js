@@ -203,6 +203,10 @@ org
 /
 "
 ;
+useSidebarStarters
+(
+)
+;
 useFilePrefs
 (
 [

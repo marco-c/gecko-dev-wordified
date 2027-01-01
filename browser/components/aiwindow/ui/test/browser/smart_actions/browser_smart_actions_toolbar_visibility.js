@@ -376,8 +376,8 @@ it
 (
 "
 offers
-Show
 Suggestions
+Toolbar
 on
 right
 -
@@ -484,8 +484,8 @@ visibility
 "
 Offers
 the
-Show
 Suggestions
+Toolbar
 submenu
 "
 )
@@ -1415,8 +1415,8 @@ toolbar
 "
 Has
 no
-Show
 Suggestions
+Toolbar
 entry
 before
 consent

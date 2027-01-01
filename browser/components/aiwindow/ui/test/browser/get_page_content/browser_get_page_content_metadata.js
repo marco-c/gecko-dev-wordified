@@ -353,6 +353,10 @@ blend
 p
 >
 ;
+useSidebarStarters
+(
+)
+;
 let
 win
 ;

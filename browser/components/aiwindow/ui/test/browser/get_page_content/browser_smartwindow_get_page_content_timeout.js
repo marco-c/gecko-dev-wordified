@@ -61,6 +61,10 @@ mjs
 "
 *
 /
+useSidebarStarters
+(
+)
+;
 describe
 (
 "
