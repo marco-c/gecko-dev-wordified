@@ -9805,15 +9805,6 @@ advanced
 .
 LocaleSettingsFragment
 "
-tools
-:
-layout
-=
-"
-layout
-/
-fragment_locale_settings
-"
 /
 >
 <
