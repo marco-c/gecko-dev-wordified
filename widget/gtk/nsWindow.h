@@ -4703,11 +4703,6 @@ mCompositedScreen
 1
 ;
 bool
-mIsAccelerated
-:
-1
-;
-bool
 mIsAlert
 :
 1
