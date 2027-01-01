@@ -6740,6 +6740,10 @@ chat_id
 ?
 :
 string
+component
+?
+:
+string
 filename
 ?
 :
