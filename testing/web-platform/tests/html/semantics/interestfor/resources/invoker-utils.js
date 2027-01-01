@@ -180,6 +180,11 @@ element
 .
 focus
 (
+{
+focusVisible
+:
+true
+}
 )
 ;
 await
@@ -596,6 +601,11 @@ element
 .
 focus
 (
+{
+focusVisible
+:
+true
+}
 )
 ;
 return
@@ -642,6 +652,11 @@ element
 .
 focus
 (
+{
+focusVisible
+:
+true
+}
 )
 ;
 await
