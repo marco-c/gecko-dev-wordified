@@ -3004,6 +3004,7 @@ Value
 RemoveElementsBy
 (
 [
+&
 loginHint
 ]
 (
@@ -3126,6 +3127,7 @@ Value
 RemoveElementsBy
 (
 [
+&
 domainHint
 ]
 (
@@ -3277,6 +3279,7 @@ Value
 RemoveElementsBy
 (
 [
+&
 accountHint
 ]
 (
