@@ -1720,6 +1720,16 @@ lazy
 .
 SmartFormFillTelemetry
 (
+(
+)
+=
+>
+this
+.
+#
+getWindowMode
+(
+)
 )
 ;
 }
