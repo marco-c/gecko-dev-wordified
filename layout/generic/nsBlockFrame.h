@@ -2151,6 +2151,11 @@ MarkIntrinsicISizesDirty
 )
 override
 ;
+void
+ResolveBidiIfNeeded
+(
+)
+;
 private
 :
 /
