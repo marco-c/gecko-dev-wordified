@@ -593,6 +593,13 @@ js
 ]
 [
 "
+browser_webcodecs_granular_overrides
+.
+js
+"
+]
+[
+"
 browser_worker_granular_overrides
 .
 js
