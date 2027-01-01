@@ -89,6 +89,13 @@ js
 ]
 [
 "
+browser_canvas_fingerprinter_telemetry_sources
+.
+js
+"
+]
+[
+"
 browser_canvas_randomization
 .
 js
