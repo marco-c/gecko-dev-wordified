@@ -554,7 +554,7 @@ R
 .
 string
 .
-edit_menu_items_item_cannot_be_hidden
+edit_menu_items_item_cannot_be_hidden_2
 )
 settings
 =
