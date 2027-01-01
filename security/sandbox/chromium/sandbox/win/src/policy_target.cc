@@ -875,11 +875,11 @@ to
 use
 AddressSanitizer
 .
-ABSL_ATTRIBUTE_NO_SANITIZE_ADDRESS
 SANDBOX_INTERCEPT
 NTSTATUS
 __stdcall
 TargetNtOpenSection
+ABSL_ATTRIBUTE_NO_SANITIZE_ADDRESS
 (
 NtOpenSectionFunction
 orig_NtOpenSection
