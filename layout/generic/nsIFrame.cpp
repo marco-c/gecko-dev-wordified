@@ -3201,6 +3201,13 @@ MOZ_COUNT_DTOR
 nsIFrame
 )
 ;
+mPresContext
+-
+>
+FrameDestroyed
+(
+)
+;
 MOZ_ASSERT
 (
 GetVisibility

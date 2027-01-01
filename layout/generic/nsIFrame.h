@@ -5857,6 +5857,13 @@ PodZero
 mOverflow
 )
 ;
+mPresContext
+-
+>
+FrameCreated
+(
+)
+;
 MOZ_COUNT_CTOR
 (
 nsIFrame
