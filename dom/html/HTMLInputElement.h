@@ -9928,11 +9928,6 @@ mPickerRunning
 1
 ;
 bool
-mIsPreviewEnabled
-:
-1
-;
-bool
 mHasBeenTypePassword
 :
 1

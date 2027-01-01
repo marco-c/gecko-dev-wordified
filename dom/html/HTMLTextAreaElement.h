@@ -590,11 +590,8 @@ aModType
 const
 override
 ;
-NS_IMETHOD_
-(
 bool
-)
-IsAttributeMapped
+IsNoNamespaceAttrMapped
 (
 const
 nsAtom
@@ -1908,11 +1905,6 @@ default
 /
 bool
 mDisabledChanged
-=
-false
-;
-bool
-mIsPreviewEnabled
 =
 false
 ;
