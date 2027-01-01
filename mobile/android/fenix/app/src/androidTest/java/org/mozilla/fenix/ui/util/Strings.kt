@@ -82,6 +82,13 @@ Limb
 "
 const
 val
+DANISH_LANGUAGE_HEADER
+=
+"
+Sprog
+"
+const
+val
 ARABIC_LANGUAGE_HEADER
 =
 "

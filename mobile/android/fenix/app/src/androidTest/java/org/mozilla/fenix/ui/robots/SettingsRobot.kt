@@ -5786,6 +5786,9 @@ composeTestRule
 fun
 openLanguageSubMenu
 (
+composeTestRule
+:
+ComposeTestRule
 localizedText
 :
 String
@@ -5887,6 +5890,7 @@ button
 )
 SettingsSubMenuLanguageRobot
 (
+composeTestRule
 )
 .
 interact
