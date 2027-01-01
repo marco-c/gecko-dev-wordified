@@ -4550,9 +4550,6 @@ nsIntSize
 0
 )
 ;
-nsIntPoint
-mLastPoint
-;
 HWND
 mWnd
 =
@@ -4574,11 +4571,6 @@ mPrevWndProc
 ;
 IMEContext
 mDefaultIMC
-;
-HDEVNOTIFY
-mDeviceNotifyHandle
-=
-nullptr
 ;
 bool
 mInDtor

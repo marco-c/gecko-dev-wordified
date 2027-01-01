@@ -558,11 +558,6 @@ return
 NS_OK
 ;
 }
-uint32_t
-mLastModifierKeyState
-=
-0
-;
 protected
 :
 already_AddRefed

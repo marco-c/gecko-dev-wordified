@@ -1844,11 +1844,6 @@ mDragEventDispatchedToChildProcess
 false
 ;
 bool
-mIsDraggingTextInTextControl
-=
-false
-;
-bool
 mSessionIsSynthesizedForTests
 =
 false
