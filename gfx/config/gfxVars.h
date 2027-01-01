@@ -806,13 +806,6 @@ uint64_t
 \
 _
 (
-WebRenderRequiresHardwareDriver
-bool
-false
-)
-\
-_
-(
 SupportsThreadsafeGL
 bool
 false

@@ -10674,9 +10674,6 @@ i32
 picture_tile_height
 :
 i32
-reject_software_rasterizer
-:
-bool
 low_quality_pinch_zoom
 :
 bool
@@ -11835,7 +11832,6 @@ compositor_config
 enable_gpu_markers
 picture_tile_size
 texture_cache_config
-reject_software_rasterizer
 low_quality_pinch_zoom
 max_shared_surface_size
 enable_dithering

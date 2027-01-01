@@ -6497,7 +6497,6 @@ io
 Error
 )
 MaxTextureSize
-SoftwareRasterizer
 OutOfMemory
 }
 /
