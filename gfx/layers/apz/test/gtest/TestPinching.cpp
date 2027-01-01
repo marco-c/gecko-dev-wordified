@@ -80,6 +80,13 @@ h
 #
 include
 "
+Units
+.
+h
+"
+#
+include
+"
 mozilla
 /
 StaticPrefs_apz
@@ -289,6 +296,12 @@ tm
 SetDPI
 (
 mDPI
+tm
+-
+>
+GetWidgetScale
+(
+)
 )
 ;
 }

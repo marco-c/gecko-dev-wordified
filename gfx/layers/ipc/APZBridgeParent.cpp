@@ -1247,6 +1247,10 @@ const
 float
 &
 aDpiValue
+const
+CSSToLayoutDeviceScale
+&
+aWidgetScale
 )
 {
 mTreeManager
@@ -1260,6 +1264,7 @@ Bridge
 SetDPI
 (
 aDpiValue
+aWidgetScale
 )
 ;
 return

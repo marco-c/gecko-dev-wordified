@@ -4132,6 +4132,9 @@ SetDPI
 GetDPI
 (
 )
+GetDefaultScale
+(
+)
 )
 ;
 }
@@ -7832,6 +7835,9 @@ Bridge
 SetDPI
 (
 GetDPI
+(
+)
+GetDefaultScale
 (
 )
 )

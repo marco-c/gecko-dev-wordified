@@ -374,6 +374,10 @@ const
 float
 &
 aDpiValue
+const
+CSSToLayoutDeviceScale
+&
+aWidgetScale
 )
 ;
 mozilla

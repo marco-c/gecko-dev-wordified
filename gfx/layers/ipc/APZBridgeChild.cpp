@@ -2316,6 +2316,8 @@ SetDPI
 (
 float
 aDpiValue
+CSSToLayoutDeviceScale
+aWidgetScale
 )
 {
 if
@@ -2337,6 +2339,7 @@ RunOnControllerThread
 NewRunnableMethod
 <
 float
+CSSToLayoutDeviceScale
 >
 (
 "
@@ -2355,6 +2358,7 @@ APZBridgeChild
 :
 SetDPI
 aDpiValue
+aWidgetScale
 )
 )
 ;
@@ -2373,6 +2377,7 @@ return
 SendSetDPI
 (
 aDpiValue
+aWidgetScale
 )
 ;
 }

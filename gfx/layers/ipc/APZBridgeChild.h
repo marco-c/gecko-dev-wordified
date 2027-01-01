@@ -189,6 +189,8 @@ SetDPI
 (
 float
 aDpiValue
+CSSToLayoutDeviceScale
+aWidgetScale
 )
 override
 ;
