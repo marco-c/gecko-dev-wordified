@@ -1223,9 +1223,13 @@ fillMaxWidth
 .
 height
 (
-20
+AcornTheme
 .
-dp
+layout
+.
+size
+.
+static250
 )
 .
 scale

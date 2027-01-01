@@ -627,9 +627,13 @@ CenterVertically
 .
 requiredSize
 (
-24
+AcornTheme
 .
-dp
+layout
+.
+size
+.
+static300
 )
 )
 {

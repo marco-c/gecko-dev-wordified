@@ -2206,9 +2206,13 @@ Modifier
 .
 size
 (
-20
+AcornTheme
 .
-dp
+layout
+.
+size
+.
+static250
 )
 painter
 =

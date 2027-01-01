@@ -1238,9 +1238,13 @@ fillMaxWidth
 .
 height
 (
-64
+AcornTheme
 .
-dp
+layout
+.
+size
+.
+static800
 )
 .
 background

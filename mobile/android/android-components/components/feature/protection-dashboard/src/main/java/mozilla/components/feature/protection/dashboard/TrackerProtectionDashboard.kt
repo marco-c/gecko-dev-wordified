@@ -1796,9 +1796,13 @@ defaultMinSize
 (
 minHeight
 =
-48
+AcornTheme
 .
-dp
+layout
+.
+size
+.
+static600
 )
 .
 clip
