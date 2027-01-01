@@ -92,6 +92,9 @@ OS_INCLUDES
 =
 [
 ]
+HiddenVisibilityFlags
+(
+)
 AllowCompilerWarnings
 (
 )
@@ -620,14 +623,6 @@ __STD_C
 ]
 =
 True
-OS_LIBS
-+
-=
-[
-"
-bcrypt
-"
-]
 if
 CONFIG
 [
@@ -1013,9 +1008,3 @@ _GNU_SOURCE
 ]
 =
 True
-Library
-(
-"
-bit_gen_ref_gn
-"
-)

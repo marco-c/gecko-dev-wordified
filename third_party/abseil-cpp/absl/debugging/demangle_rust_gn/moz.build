@@ -92,6 +92,9 @@ OS_INCLUDES
 =
 [
 ]
+HiddenVisibilityFlags
+(
+)
 AllowCompilerWarnings
 (
 )
@@ -1118,9 +1121,3 @@ _GNU_SOURCE
 ]
 =
 True
-Library
-(
-"
-demangle_rust_gn
-"
-)

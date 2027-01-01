@@ -1149,6 +1149,32 @@ AllowCompilerWarnings
 "
             
 )
+            
+(
+                
+(
+"
+COMPILE_FLAGS
+"
+'
+"
+VISIBILITY
+"
+'
+'
+"
+hidden
+"
+'
+)
+                
+"
+HiddenVisibilityFlags
+(
+)
+"
+            
+)
         
 )
         

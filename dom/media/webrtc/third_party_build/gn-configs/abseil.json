@@ -49,6 +49,13 @@ COMPILE_FLAGS
 :
 {
 "
+VISIBILITY
+"
+:
+"
+hidden
+"
+"
 WARNINGS_AS_ERRORS
 "
 :
@@ -61,6 +68,12 @@ FINAL_LIBRARY
 :
 "
 abseil
+"
+"
+LIBRARY_NAME
+"
+:
+"
 "
 }
 "

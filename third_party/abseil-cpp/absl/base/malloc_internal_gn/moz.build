@@ -92,6 +92,9 @@ OS_INCLUDES
 =
 [
 ]
+HiddenVisibilityFlags
+(
+)
 AllowCompilerWarnings
 (
 )
@@ -104,14 +107,6 @@ CXXFLAGS
 Wno
 -
 comma
-"
-"
--
-Wno
--
-unused
--
-template
 "
 "
 -
@@ -1126,9 +1121,3 @@ _GNU_SOURCE
 ]
 =
 True
-Library
-(
-"
-malloc_internal_gn
-"
-)

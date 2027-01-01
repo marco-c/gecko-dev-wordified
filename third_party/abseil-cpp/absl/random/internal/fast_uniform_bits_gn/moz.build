@@ -92,6 +92,9 @@ OS_INCLUDES
 =
 [
 ]
+HiddenVisibilityFlags
+(
+)
 AllowCompilerWarnings
 (
 )
@@ -1005,9 +1008,3 @@ _GNU_SOURCE
 ]
 =
 True
-Library
-(
-"
-fast_uniform_bits_gn
-"
-)
