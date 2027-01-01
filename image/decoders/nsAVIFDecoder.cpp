@@ -2371,14 +2371,13 @@ image_avif_sequence_animate_avif_major_branded_images_AtStartup
 &
 &
 !
-!
 memcmp
 (
 mInfo
 .
 major_brand
 "
-avis
+avif
 "
 sizeof
 (
