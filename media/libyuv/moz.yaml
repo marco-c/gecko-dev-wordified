@@ -358,3 +358,7 @@ patch
 06_disable_gcc_amx_old_binutils
 .
 patch
+-
+07_no_xtile_permission_syscall
+.
+patch
