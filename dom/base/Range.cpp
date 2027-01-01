@@ -22641,7 +22641,16 @@ aContent
 >
 HasFlag
 (
-NS_CREATE_FRAME_IF_NON_WHITESPACE
+NS_REFRAME_IF_NON_WHITESPACE
+)
+&
+&
+!
+aContent
+-
+>
+GetPrimaryFrame
+(
 )
 ;
 }

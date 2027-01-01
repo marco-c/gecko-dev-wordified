@@ -9494,7 +9494,7 @@ for
 it
 .
 void
-ReframeTextIfNeeded
+CreateWhitespaceTextFrameIfNeeded
 (
 nsIContent
 *
