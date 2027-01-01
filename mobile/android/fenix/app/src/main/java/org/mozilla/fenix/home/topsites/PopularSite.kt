@@ -66,8 +66,6 @@ fenix
 home
 .
 topsites
-.
-store
 import
 mozilla
 .

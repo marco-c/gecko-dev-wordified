@@ -323,7 +323,7 @@ home
 .
 topsites
 .
-TopSitesTestTag
+PopularSite
 import
 org
 .
@@ -335,9 +335,7 @@ home
 .
 topsites
 .
-store
-.
-PopularSite
+TopSitesTestTag
 import
 org
 .

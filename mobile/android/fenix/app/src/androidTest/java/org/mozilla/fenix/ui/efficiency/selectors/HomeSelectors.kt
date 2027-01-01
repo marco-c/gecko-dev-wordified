@@ -1167,7 +1167,7 @@ titles
 There
 are
 always
-POPULAR_SITES_LIMIT
+POPULAR_SITES_TO_SHOW
 of
 them
 .

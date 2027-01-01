@@ -115,11 +115,9 @@ fenix
 .
 home
 .
-topsites
+ui
 .
-middleware
-.
-POPULAR_SITES_LIMIT
+POPULAR_SITES_TO_SHOW
 import
 org
 .
@@ -404,7 +402,7 @@ HomeSelectors
 ADD_TO_HOMEPAGE_BOTTOM_SHEET_POPULAR_SITES
 count
 =
-POPULAR_SITES_LIMIT
+POPULAR_SITES_TO_SHOW
 )
 /
 /

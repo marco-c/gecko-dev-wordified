@@ -73591,9 +73591,6 @@ are
 "
 homepage
 "
-"
-shortcuts_library
-"
 or
 "
 page_menu
@@ -73701,15 +73698,9 @@ was
 opened
 from
 .
-Options
-are
-:
+Always
 "
 homepage
-"
-or
-"
-shortcuts_library
 "
 .
 bugs
