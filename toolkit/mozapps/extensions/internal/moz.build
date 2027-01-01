@@ -53,9 +53,7 @@ MPL
 0
 /
 .
-EXTRA_JS_MODULES
-.
-addons
+MOZ_SRC_FILES
 +
 =
 [
@@ -156,9 +154,7 @@ MOZ_WIDGET_TOOLKIT
 android
 "
 :
-EXTRA_JS_MODULES
-.
-addons
+MOZ_SRC_FILES
 +
 =
 [

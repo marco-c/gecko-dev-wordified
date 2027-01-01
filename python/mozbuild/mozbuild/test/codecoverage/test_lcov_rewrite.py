@@ -2914,15 +2914,20 @@ contains
 (
                 
 "
-resource
+moz
+-
+src
 :
 /
 /
-gre
 /
-modules
+toolkit
 /
-addons
+mozapps
+/
+extensions
+/
+internal
 /
 XPIProvider
 .
