@@ -43,7 +43,7 @@ exposed
 /
 /
 to
-exposedTo
+exposedToOrigins
 .
 function
 toolsFrameUrl
@@ -57,7 +57,7 @@ tools
 =
 [
 ]
-exposedTo
+exposedToOrigins
 =
 [
 ]
@@ -92,7 +92,7 @@ for
 const
 exposed
 of
-exposedTo
+exposedToOrigins
 )
 {
 params
@@ -100,7 +100,7 @@ params
 append
 (
 '
-exposedTo
+exposedToOrigins
 '
 exposed
 )
