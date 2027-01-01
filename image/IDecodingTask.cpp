@@ -507,6 +507,13 @@ aImage
 NotifyProgress
 (
 progress
+/
+*
+aWasMetadataDecode
+=
+*
+/
+false
 invalidRect
 frameCount
 decoderFlags
@@ -615,6 +622,13 @@ image
 NotifyProgress
 (
 progress
+/
+*
+aWasMetadataDecode
+=
+*
+/
+false
 invalidRect
 frameCount
 decoderFlags
