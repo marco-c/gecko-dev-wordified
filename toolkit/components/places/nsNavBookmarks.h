@@ -174,9 +174,6 @@ nsINavBookmarksService
 :
 SYNC_STATUS_UNKNOWN
 ;
-nsCString
-serviceCID
-;
 PRTime
 dateAdded
 =

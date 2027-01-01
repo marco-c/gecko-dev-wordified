@@ -262,13 +262,6 @@ h
 #
 include
 "
-nsIIDNService
-.
-h
-"
-#
-include
-"
 nsQueryObject
 .
 h

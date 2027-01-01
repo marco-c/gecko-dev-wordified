@@ -378,9 +378,6 @@ class
 nsIEffectiveTLDService
 ;
 class
-nsIIDNService
-;
-class
 nsNavHistory
 ;
 class
@@ -1947,12 +1944,6 @@ nsCOMPtr
 nsIEffectiveTLDService
 >
 mTLDService
-;
-nsCOMPtr
-<
-nsIIDNService
->
-mIDNService
 ;
 /
 /
