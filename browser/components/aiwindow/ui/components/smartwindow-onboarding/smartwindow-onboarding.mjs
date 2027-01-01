@@ -1718,7 +1718,7 @@ id
 "
 smartwindow
 -
-onboarding
+firstrun
 -
 title
 "
@@ -1745,7 +1745,7 @@ id
 "
 smartwindow
 -
-onboarding
+firstrun
 -
 subtitle
 "

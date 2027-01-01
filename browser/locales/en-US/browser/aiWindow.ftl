@@ -3698,7 +3698,7 @@ more
 .
 smartwindow
 -
-onboarding
+firstrun
 -
 title
 =
@@ -3709,7 +3709,7 @@ it
 yours
 smartwindow
 -
-onboarding
+firstrun
 -
 subtitle
 =
