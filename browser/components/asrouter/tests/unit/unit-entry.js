@@ -2045,13 +2045,6 @@ logStringMessage
 {
 }
 }
-focus
-:
-{
-activeWindow
-:
-null
-}
 prefs
 :
 new
