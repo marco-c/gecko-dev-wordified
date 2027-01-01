@@ -622,6 +622,13 @@ js
 ]
 [
 "
+browser_vertical_tabs_context_menu
+.
+js
+"
+]
+[
+"
 browser_vertical_tabs_cui_reset
 .
 js
