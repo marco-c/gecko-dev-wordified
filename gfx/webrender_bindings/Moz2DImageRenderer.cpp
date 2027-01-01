@@ -3170,10 +3170,9 @@ ret
 =
 translator
 .
-TranslateItem
+TranslateRecording
 (
 (
-const
 char
 *
 )
