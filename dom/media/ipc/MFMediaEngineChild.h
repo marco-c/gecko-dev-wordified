@@ -759,7 +759,10 @@ aTargetTime
 )
 override
 ;
-void
+RefPtr
+<
+ShutdownPromise
+>
 Shutdown
 (
 )
@@ -838,6 +841,7 @@ IsInited
 (
 )
 const
+override
 {
 return
 mEngine

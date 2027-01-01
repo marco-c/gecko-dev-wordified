@@ -2635,7 +2635,10 @@ aFlags
 0
 ;
 virtual
-void
+RefPtr
+<
+ShutdownPromise
+>
 Shutdown
 (
 )
