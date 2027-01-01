@@ -391,6 +391,9 @@ Refresh
 isSticky
 =
 true
+showTitles
+=
+false
 )
 val
 rest

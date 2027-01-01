@@ -2409,6 +2409,9 @@ Refresh
 isSticky
 =
 true
+showTitles
+=
+false
 name
 =
 R

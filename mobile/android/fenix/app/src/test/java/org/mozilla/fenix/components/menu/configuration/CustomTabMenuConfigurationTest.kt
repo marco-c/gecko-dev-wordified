@@ -79,6 +79,12 @@ kotlin
 .
 test
 .
+assertFalse
+import
+kotlin
+.
+test
+.
 assertTrue
 import
 org
@@ -471,7 +477,7 @@ in
 Grid
 mode
 and
-show
+hide
 their
 titles
 (
@@ -542,7 +548,7 @@ pageControlsSection
 .
 isSticky
 )
-assertTrue
+assertFalse
 (
 pageControlsSection
 .

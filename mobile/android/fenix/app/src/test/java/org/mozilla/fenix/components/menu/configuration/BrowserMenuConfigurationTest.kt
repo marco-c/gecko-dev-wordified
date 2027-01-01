@@ -1891,7 +1891,7 @@ in
 Grid
 mode
 and
-shows
+hides
 their
 titles
 (
@@ -1941,7 +1941,7 @@ pageControlsSection
 .
 isSticky
 )
-assertTrue
+assertFalse
 (
 pageControlsSection
 .
