@@ -59,8 +59,7 @@ one
 creates
 while
 the
-selected
-tab
+window
 shows
 its
 *
@@ -709,9 +708,6 @@ async
 =
 >
 {
-const
-tab
-=
 await
 activateAndWaitForAITabCreation
 (
@@ -747,7 +743,9 @@ aitab
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 TEST_PAGE_URL
 ]
@@ -947,9 +945,6 @@ async
 =
 >
 {
-const
-tab
-=
 await
 activateAndWaitForAITabCreation
 (
@@ -984,7 +979,9 @@ win
 await
 assertAITabCreatedFrom
 (
-tab
+page
+.
+win
 [
 TEST_URL2
 TEST_URL
