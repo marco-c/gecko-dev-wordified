@@ -1126,7 +1126,7 @@ down
 .
 *
 /
-private
+internal
 fun
 AwaitPointerEventScope
 .
@@ -1211,7 +1211,7 @@ cancelled
 .
 *
 /
-private
+internal
 suspend
 fun
 AwaitPointerEventScope
