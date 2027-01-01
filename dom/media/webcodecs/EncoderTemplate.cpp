@@ -673,10 +673,6 @@ mLatestConfigureId
 (
 0
 )
-mEncodeCounter
-(
-0
-)
 mFlushCounter
 (
 0
@@ -918,10 +914,6 @@ CodecState
 :
 :
 Configured
-;
-mEncodeCounter
-=
-0
 ;
 mFlushCounter
 =
@@ -2091,10 +2083,6 @@ CodecState
 :
 :
 Unconfigured
-;
-mEncodeCounter
-=
-0
 ;
 mFlushCounter
 =
