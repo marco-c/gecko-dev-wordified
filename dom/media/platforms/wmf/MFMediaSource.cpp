@@ -3381,8 +3381,10 @@ Get
 )
 ;
 }
+ComPtr
+<
 MFMediaEngineStream
-*
+>
 MFMediaSource
 :
 :
@@ -3417,10 +3419,6 @@ aStreamId
 {
 return
 mAudioStream
-.
-Get
-(
-)
 ;
 }
 if
@@ -3441,10 +3439,6 @@ aStreamId
 {
 return
 mVideoStream
-.
-Get
-(
-)
 ;
 }
 return

@@ -566,8 +566,16 @@ GetVideoStream
 (
 )
 ;
+Microsoft
+:
+:
+WRL
+:
+:
+ComPtr
+<
 MFMediaEngineStream
-*
+>
 GetStreamByIndentifier
 (
 DWORD
