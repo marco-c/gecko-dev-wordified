@@ -1855,7 +1855,7 @@ false
 ;
 }
 void
-PostTextChangeNotification
+MaybeNotifyIMEOfTextChange
 (
 )
 ;
