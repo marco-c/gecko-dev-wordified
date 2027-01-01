@@ -3703,7 +3703,6 @@ nsRubyFrame
 :
 PullOneSegment
 (
-const
 nsLineLayout
 *
 aLineLayout
@@ -3865,6 +3864,13 @@ true
 ;
 }
 }
+aLineLayout
+-
+>
+SetDirtyNextLine
+(
+)
+;
 return
 static_cast
 <

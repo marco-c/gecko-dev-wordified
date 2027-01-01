@@ -326,7 +326,6 @@ nsRubyBaseContainerFrame
 *
 PullOneSegment
 (
-const
 nsLineLayout
 *
 aLineLayout
