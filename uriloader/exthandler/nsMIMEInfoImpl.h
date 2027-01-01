@@ -1185,9 +1185,6 @@ this
 <
 type
 nsString
-mPreferredAppDescription
-;
-nsString
 mDefaultAppDescription
 ;
 bool

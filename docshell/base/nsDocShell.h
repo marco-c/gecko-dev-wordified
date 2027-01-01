@@ -9096,11 +9096,6 @@ mDisableMetaRefreshWhenInactive
 1
 ;
 bool
-mIsAppTab
-:
-1
-;
-bool
 mWindowDraggingAllowed
 :
 1

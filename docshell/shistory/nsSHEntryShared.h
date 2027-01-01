@@ -1011,12 +1011,6 @@ Document
 >
 mDocument
 ;
-nsCOMPtr
-<
-nsISupports
->
-mWindowState
-;
 /
 /
 FIXME
