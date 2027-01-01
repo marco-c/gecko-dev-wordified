@@ -140,11 +140,6 @@ topFrameElement
 this
 .
 manager
-.
-documentURI
-this
-.
-manager
 )
 ;
 }

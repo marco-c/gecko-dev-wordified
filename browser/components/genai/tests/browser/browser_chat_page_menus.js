@@ -1219,16 +1219,6 @@ browser
 .
 highlightToSearch
 .
-ignoredSites
-"
-:
-"
-"
-"
-browser
-.
-highlightToSearch
-.
 detectPageMenus
 "
 :
