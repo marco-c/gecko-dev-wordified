@@ -94,6 +94,13 @@ js
 ]
 [
 "
+test_MLPAErrors
+.
+js
+"
+]
+[
+"
 test_ManageTabs
 .
 js

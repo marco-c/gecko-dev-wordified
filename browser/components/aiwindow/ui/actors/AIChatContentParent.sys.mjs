@@ -1109,6 +1109,7 @@ this
 #
 handleAccountSignIn
 (
+data
 )
 ;
 break
@@ -2006,6 +2007,7 @@ async
 #
 handleAccountSignIn
 (
+data
 )
 {
 const
@@ -2030,6 +2032,16 @@ AIWindow
 launchSignInFlow
 (
 browser
+{
+mozillaAccount
+:
+!
+!
+data
+?
+.
+mozillaAccount
+}
 )
 ;
 if

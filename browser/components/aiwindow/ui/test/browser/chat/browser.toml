@@ -310,6 +310,13 @@ js
 ]
 [
 "
+browser_smartwindow_guest_chat_errors
+.
+js
+"
+]
+[
+"
 browser_smartwindow_jump_to_bottom
 .
 js
