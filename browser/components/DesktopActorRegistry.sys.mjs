@@ -1876,6 +1876,17 @@ true
 "
 AITab
 :
+SetChecklistItemChecked
+"
+:
+{
+wantUntrusted
+:
+true
+}
+"
+AITab
+:
 OpenLink
 "
 :

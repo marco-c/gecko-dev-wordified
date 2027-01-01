@@ -156,6 +156,13 @@ AITab
 DeletePage
 "
 :
+case
+"
+AITab
+:
+SetChecklistItemChecked
+"
+:
 this
 .
 #
