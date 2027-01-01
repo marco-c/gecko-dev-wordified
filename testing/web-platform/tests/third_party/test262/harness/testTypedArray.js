@@ -59,6 +59,8 @@ intArrayConstructors
 -
 typedArrayConstructors
 -
+bigIntArrayConstructors
+-
 TypedArray
 -
 testWithAllTypedArrayConstructors
