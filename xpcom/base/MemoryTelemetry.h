@@ -395,11 +395,6 @@ mLastRun
 {
 }
 ;
-TimeStamp
-mLastPoke
-{
-}
-;
 UniquePtr
 <
 TimeStampWindow

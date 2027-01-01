@@ -1192,10 +1192,6 @@ mPokeWindow
 =
 nullptr
 ;
-mLastPoke
-=
-now
-;
 if
 (
 !
